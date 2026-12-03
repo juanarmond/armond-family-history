@@ -8,82 +8,80 @@
 
 ## Current objective
 
-Obtain and catalogue Aristão Ferreira Armond's baptism and his marriage to
-Liliosa Paz Armond from the FamilySearch image ranges now confirmed viewable
-(baptism film `004640627` from image 54; marriage film `004640632` from image
-6), and locate Liliosa's own vital records. FamilySearch retrieval now runs through the external
-retrieval agent, which syncs its finds into `research/from-retrieval/`; this
-assistant runs the value gate (`research/from-retrieval-triage-ledger.md`) and
-catalogues each valuable image as evidence. The deeper open problem — **Simplício José Ferreira Armond's (P-0016) unknown parentage** — is the family's central genealogical gap; its current state, candidate short-list and the three decisive records are consolidated in Next steps §1.
+Identify the parents of Simplício José Ferreira Armond (P-0016), the family's central gap, and of
+Liliosa Paz Armond (P-0009). Their decisive records are all access-gated (Next steps §1–§2) and are
+retrieved by the external agent through `research/from-retrieval/`. Between cycles this assistant runs
+`make intake` and the value gate (`make triage-audit`; dispositions in `data/triage-index.yaml`,
+narrative in `private/triage/from-retrieval-triage-ledger.md`), promotes only with the owner's
+per-task authorisation, and works the ungated items of §0.
 
 ### Objective completion signal
 
-- Aristão's baptism entry is retrieved, transcribed and catalogued as a source,
-  or the target image range is exhausted with a documented negative result.
-- The Aristão×Liliosa marriage entry is retrieved and catalogued, recording both
-  parties' reported parents where present.
-- Liliosa's own death, birth or marriage record is located, or the searched
-  series and their bounds are recorded as negative results.
-- Any retained image uses the highest resolution authorised by the provider.
+- Simplício's marriage to Eliza (Argirita, ~1868–72) or his baptism is read and names his parents,
+  or the searched books and bounds are recorded as negatives.
+- A record naming Liliosa's parents (her óbito, her marriage, a child's civil birth naming the
+  grandparents) is read, or the searched series are recorded as negatives.
+- Aristão's baptism and marriage (films `004640627` from img 54, `004640632` from img 6) are
+  retrieved, or the ranges are exhausted with a documented negative.
+- Retained images use the highest resolution the provider authorises.
 
 ## Next steps
 
-_Resume checkpoint refreshed 2026-10-12._ Ordered queue; per-record detail lives in
+_Resume checkpoint refreshed 2026-12-03._ Ordered queue; per-record detail lives in
 `data/record-coverage.yaml`, archive replies in `logs/correspondence-log.md`.
 
 0. **Next:** Margarida's 1693 death; Gaspar's 1694 marriage, whose witnesses may settle whether the 1661
    Manuel (PAR-0105) is the Alferes Manoel Machado Ermonde (open); Muriaé 1905 images 682/688 (retrieval
    must fetch them); Procopio's 1840 baptism; a 300-dpi BPAR C-1673-1766 p.0036 for the 1690 bride's surname.
 
-1. **PRIMARY OPEN PROBLEM — Simplício José Ferreira Armond (P-0016): father unknown.**
-   Modelled only as Eliza's husband (union F-0006), a child in no family, but the gap is
-   well-bounded. _Ruled out (sourced):_ not the childless elder Simplício (b.~1785; PUB-0002
-   + GOV-0002), and not a Toledo — the 2026-08-13/14 PRB-0006/PRB-0009 re-reads confirm his
-   **Armond** surname separates him from all three Toledo "Simplícios". _Leading unproven
-   hypothesis:_ descent from the Barbacena/Azorean Ferreira Armonde trunk — one of the six
-   adult "Ferreira Armonde" heirs of Honório's 1845 inventário (Manoel Ignácio, Simão José,
-   Pedro José Joaquim, Flávio José, Marcelino, Padre Francisco Antonio); circumstantial only,
-   mint no trunk nodes. _Three decisive records, all needing physical/authorised retrieval:_
-   (a) the Simplício × Eliza marriage (~1868–72, Argirita) — best test; book 1 (1860–1882) is at
-   the Argirita parish itself, undigitised; access is with the retrieval side (C-014);
-   (b) his ~1853 baptism; (c) the
-   Barbacena Ferreira Armonde _principal_ autos (off-tool, AHMPAJS) and the Pitanguy inventário
+1. **PRIMARY OPEN PROBLEM — Simplício José Ferreira Armond (P-0016): father unknown.** Modelled only as Eliza's
+   husband (union F-0006), a child in no family, but the gap is well-bounded. _Ruled out (sourced):_ not the
+   childless elder Simplício (b.~1785; PUB-0002 + GOV-0002), and not a Toledo — the 2026-08-13/14 PRB-0006/PRB-0009
+   re-reads confirm his **Armond** surname separates him from all three Toledo "Simplícios". _Leading unproven
+   hypothesis:_ descent from the Barbacena/Azorean Ferreira Armonde trunk — one of the six adult "Ferreira Armonde"
+   heirs of Honório's 1845 inventário (Manoel Ignácio, Simão José, Pedro José Joaquim, Flávio José, Marcelino, Padre
+   Francisco Antonio); circumstantial only, mint no trunk nodes. _Three decisive records, all needing
+   physical/authorised retrieval:_ (a) the Simplício × Eliza marriage (~1868–72, Argirita) — best test; book 1
+   (1860–1882) is at the Argirita parish itself, undigitised; access is with the retrieval side (C-014); (b) his ~1853
+   baptism; (c) the Barbacena Ferreira Armonde _principal_ autos (off-tool, AHMPAJS) and the Pitanguy inventário
    (proc. 39803183/39803190, COARPE BH via the C-006 form).
 2. **Aristão & Liliosa (external agent):** Aristão's baptism (film 004640627 img 54) and his
    marriage to Liliosa (film 004640632 img 6); Liliosa's own records (her 1946 Eugenópolis
-   óbito naming her parents; Barra Mansa 1946 civil-death index). Value-gate and catalogue.
+   óbito naming her parents; Barra Mansa 1946 civil-death index); Maria Aparecida's daughter's Rio
+   birth registration (index `1:1:6VJG-SQ1N`, DGS 104753572 img 141, FHC playbook item 16), proving
+   Maria Aparecida a daughter of the couple (coverage P-0009). Value-gate and catalogue.
 3. **P-0016 nearer leads (2026-10-10):** the 1905 "natural de Barbacena" moves his baptism search to Barbacena (six
    Simplício baptisms 1840–56 there, none Armond; a stated age decides); the Tombos "Simplicio José Ferreira" is the
    excluded Fonseca candidate; Meia Pataca 1838 has no Armond. Detail: `record-coverage` P-0016 (trunk stays LEAD).
 4. **Azevedo / Fernandes (2026-10-12):** Thereza's family catalogued (F-0070–F-0075; link confirmed). _Next:_ the
    Secundino × Thereza marriage (before 1890, probably Laranjal); Liliosa's Muriaé "Paz" lead excluded (coverage P-0009).
-5. **Other lines:** Vicente's Portuguese parish (CIV-0007) — the São João Batista do Rio Claro
-   marriage is microfilmed at FamilySearch (DGS 004632513–515, rolls 1252455/1252454) but
-   access-restricted online, so **flag it as a free FS-retrieval-agent target FIRST**; the
-   **Diocese de Piracicaba** documental centre (C-010, replied 2026-09-10 with a paid
-   "Solicitação de Pesquisa e Certidão" intake form) is a **paid fallback only — do not pay
-   without the owner's go-ahead**; the João–Susanna Sapucaia ceremony
-   entry (Cúria, needs authorisation); the Antonio Engracio × Maria Aurora marriage;
-   Iris Bohrer's (P-0007) 1929 baptism — request from São Lourenço de Manhuaçu (1929 matriz),
-   then N. Sra. da Conceição Alto Jequitibá (C-007); conflict #15 (Francisco Leocádio son vs son-in-law).
+5. **Other lines:** Vicente's Portuguese parish (CIV-0007) — the São João Batista do Rio Claro marriage is microfilmed
+   at FamilySearch (DGS 004632513–515, rolls 1252455/1252454) but access-restricted online, so **flag it as a free
+   FS-retrieval-agent target FIRST**; the **Diocese de Piracicaba** documental centre (C-010, replied 2026-09-10 with a
+   paid "Solicitação de Pesquisa e Certidão" intake form) is a **paid fallback only — do not pay without the owner's
+   go-ahead**; the João–Susanna Sapucaia ceremony entry (Cúria, needs authorisation); the Antonio Engracio × Maria
+   Aurora marriage; Iris Bohrer's (P-0007) 1929 baptism — request from São Lourenço de Manhuaçu (1929 matriz), then
+   N. Sra. da Conceição Alto Jequitibá (C-007); conflict #15 (Francisco Leocádio son vs son-in-law).
 
 ## Current blockers and dependencies
 
-- **Simplício (P-0016) parentage bridge:** the decisive Simplício × Eliza marriage book is at the
-  Argirita parish (C-014), not digitised; access is being pursued by the retrieval side, and any
-  paid search needs the owner's authorisation. Juiz de Fora holds the Mar de Espanha and Taruaçu
-  registers (Mar de Espanha 1864–69 queued as 160/2026; Taruaçu untested; C-004). The Barbacena/Pitanguy trunk probate is reachable via the COARPE
-  form (C-006, BH central); the Honório 1845 _principal_ autos are off-tool (AHMPAJS Barbacena).
-  BPAR Angra: the 6 € high-res set was declined, but a €2 order (Requisição nº101) was delivered
-  2026-09-25 to the retrieval side (C-005).
+- **Handoff sync lag (2026-12-03):** the drop dates from 2026-10-13 (`8f74dcc0…`, an echo of the
+  2026-10-12 re-reads), but the producer holds later work, by file date to 2026-11-24 (correspondence
+  on Geraldo's 1915 baptism and civil birth, a Sapucaia parish reply). Ask for a sync before the next
+  value gate; nothing unsynced has been folded in.
+- **Simplício (P-0016) parentage bridge:** the decisive Simplício × Eliza marriage book is at the Argirita parish
+  (C-014), not digitised; access is being pursued by the retrieval side, and any paid search needs the owner's
+  authorisation. Juiz de Fora holds the Mar de Espanha and Taruaçu registers (Mar de Espanha 1864–69 queued as
+  160/2026; Taruaçu untested; C-004). The Barbacena/Pitanguy trunk probate is reachable via the COARPE form (C-006,
+  BH central); the Honório 1845 _principal_ autos are off-tool (AHMPAJS Barbacena). BPAR Angra: the 6 € high-res set
+  was declined, but a €2 order (Requisição nº101) was delivered 2026-09-25 to the retrieval side (C-005).
 - **Scans held in the retrieval repo, not yet authorised:** the handoff never carries images; they are
   read by path, each promotion owner-authorised (AGENTS.md intake block). Pending: Jacob Borer's
   Beinwil baptism, the two BPARPD Muniz inventários (1819, 1867), the AMAP São Paio baptisms, the
   Terceira A2–A4/A6 primaries, and documents naming P-0008, P-0019, P-0032, P-0056 and P-0021
-  (triage ledger, 2026-10-10).
-- **FamilySearch restricted images:** groups `004640627` (Aristão baptism, from img 54) and
-  `004640632` (Aristão × Liliosa marriage, from img 6) are queued for the external retrieval
-  agent; earlier images in each group need authorised FS Center/Library access.
+  (triage ledger, 2026-10-10). Backlog: 291 older producer scans have no disposition (`make triage-audit`).
+- **FamilySearch restricted images:** `004640627` and `004640632` open only from images 54 and 6;
+  earlier images need authorised FS Center/Library access.
 - **Authorisation-gated:** archive enquiries, paid certificates and parish/conservatory requests
   need explicit owner authorisation; the João–Susanna Sapucaia ceremony entry and the
   repository-health branch rule are pending human access.

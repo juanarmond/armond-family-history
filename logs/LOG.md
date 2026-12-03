@@ -5,6 +5,27 @@ sessions. Detailed reproducible notes live under `logs/` using
 `YYYY-MM-DD-short-question.md`. Later corrections must identify the earlier
 entry they amend; they must not erase it.
 
+## 2026-12-03 — Intake of the 2026-10-13 handoff; value gate of two new producer scans
+
+No promotion; nothing needed the owner's authorisation.
+- `make intake` pinned a new generation, `8f74dcc0…` (generated 2026-10-13T05:14Z; 354 files, as before). It is not
+  drift: the intake text matches the accepted pin. The content change is four research profiles that fold in this
+  repository's 2026-10-12 re-reads: "insustentável" in PRB-0015, the Azevedo/Azeredo will witness, the original will's
+  "Antonio Cardoso Monteiro e Silva" and "Santo Antonio de Itaverava", and a probable second Manoel Fernandes × Jozefa
+  couple at Quintão (P-0143). All four were already recorded here.
+- `make triage-audit`: 293 scans without a disposition, two of them new (2026-10-28). They are a page of the Mar de
+  Espanha electoral roll (APM; FamilySearch DGS 105381704) with entry 1337, "Adalberto Armond … Honorio A. F. Armond
+  … Soledade … 96", and the roll's closing certificate of 1 January 1902. Both were read on the images. Adalberto is a
+  titled Pitangui-branch collateral with no bridge to P-0016, so both are reviewed-lead and nothing is promoted. The
+  retrieval side's whole-roll bounded negative for Simplício is recorded in record-coverage P-0016, attributed to that
+  side and not re-read here.
+- The lead on the Rio birth registration of Maria Aparecida's daughter was already in record-coverage (P-0009). Its
+  FamilySearch identifiers were added.
+- STATUS refreshed. The current objective, which still led with the Aristão retrievals, now leads with the parents of
+  Simplício and Liliosa. The triage-ledger path is corrected. A new blocker: the producer holds work dated up to
+  2026-11-24 that no drop carries yet.
+- 291 older producer scans remain untriaged (the standing backlog).
+
 ## 2026-10-12 — Thereza Fernandes de Azevedo's Portuguese family and the sibling records
 
 Retrieval cycle 2026-10-12, promoted on the owner's instruction of the same day

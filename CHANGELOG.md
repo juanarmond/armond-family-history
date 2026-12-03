@@ -5,6 +5,15 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Intake of the 2026-10-13 handoff; STATUS refreshed (2026-12-03)
+
+- Intake log: generation `8f74dcc0…` accepted. It is an echo of the 2026-10-12 re-reads, with no drift.
+- Triage index: two new producer scans recorded as reviewed-lead (the 1901 Mar de Espanha electoral roll). The
+  narrative is in the private ledger.
+- record-coverage: P-0016 gains the electoral-roll result; P-0009's Maria Aparecida lead gains its FamilySearch
+  identifiers.
+- STATUS: new current objective, corrected ledger path, and two new blockers (handoff sync lag; triage backlog).
+
 ### Changed — Thereza's parentage confirmed on re-verification (2026-10-12)
 
 - After re-reading the key records on the images at the owner's request, Thereza's parent links (F-0070), her
