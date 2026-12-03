@@ -30,9 +30,10 @@ per-task authorisation, and works the ungated items of §0.
 _Resume checkpoint refreshed 2026-12-03._ Ordered queue; per-record detail lives in
 `data/record-coverage.yaml`, archive replies in `logs/correspondence-log.md`.
 
-0. **Next:** Margarida's 1693 death; Gaspar's 1694 marriage, whose witnesses may settle whether the 1661
-   Manuel (PAR-0105) is the Alferes Manoel Machado Ermonde (open); Muriaé 1905 images 682/688 (retrieval
-   must fetch them); Procopio's 1840 baptism; a 300-dpi BPAR C-1673-1766 p.0036 for the 1690 bride's surname.
+0. **Next:** promote the Itaboraí Lemos/Campello set if authorised (11 producer scans, Procopio's 1840 baptism among
+   them; value-gated 2026-12-03, private ledger); Margarida's 1693 death; Gaspar's 1694 marriage, whose witnesses may
+   settle whether the 1661 Manuel (PAR-0105) is the Alferes Manoel Machado Ermonde (open); Muriaé 1905 images 682/688
+   (retrieval must fetch them); a 300-dpi BPAR C-1673-1766 p.0036 for the 1690 bride's surname.
 
 1. **PRIMARY OPEN PROBLEM — Simplício José Ferreira Armond (P-0016): father unknown.** Modelled only as Eliza's
    husband (union F-0006), a child in no family, but the gap is well-bounded. _Ruled out (sourced):_ not the
@@ -79,7 +80,7 @@ _Resume checkpoint refreshed 2026-12-03._ Ordered queue; per-record detail lives
   read by path, each promotion owner-authorised (AGENTS.md intake block). Pending: Jacob Borer's
   Beinwil baptism, the two BPARPD Muniz inventários (1819, 1867), the AMAP São Paio baptisms, the
   Terceira A2–A4/A6 primaries, and documents naming P-0008, P-0019, P-0032, P-0056 and P-0021
-  (triage ledger, 2026-10-10). Backlog: 291 older producer scans have no disposition (`make triage-audit`).
+  (triage ledger, 2026-10-10). Backlog: 280 producer scans have no disposition (`make triage-audit`), many filed under modelled people's names (Muniz, Engracio).
 - **FamilySearch restricted images:** `004640627` and `004640632` open only from images 54 and 6;
   earlier images need authorised FS Center/Library access.
 - **Authorisation-gated:** archive enquiries, paid certificates and parish/conservatory requests

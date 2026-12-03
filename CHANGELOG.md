@@ -13,6 +13,7 @@ also remain traceable through source records and research logs.
 - record-coverage: P-0016 gains the electoral-roll result; P-0009's Maria Aparecida lead gains its FamilySearch
   identifiers.
 - STATUS: new current objective, corrected ledger path, and two new blockers (handoff sync lag; triage backlog).
+- Triage index: the 11 Itaboraí Lemos/Campello scans are recorded as candidate-for-promotion, awaiting authorisation.
 
 ### Changed — Thereza's parentage confirmed on re-verification (2026-10-12)
 

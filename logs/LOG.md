@@ -5,7 +5,7 @@ sessions. Detailed reproducible notes live under `logs/` using
 `YYYY-MM-DD-short-question.md`. Later corrections must identify the earlier
 entry they amend; they must not erase it.
 
-## 2026-12-03 — Intake of the 2026-10-13 handoff; value gate of two new producer scans
+## 2026-12-03 — Intake of the 2026-10-13 handoff; value gate of two new producer scans and the Itaboraí set
 
 No promotion; nothing needed the owner's authorisation.
 - `make intake` pinned a new generation, `8f74dcc0…` (generated 2026-10-13T05:14Z; 354 files, as before). It is not
@@ -24,7 +24,13 @@ No promotion; nothing needed the owner's authorisation.
 - STATUS refreshed. The current objective, which still led with the Aristão retrievals, now leads with the parents of
   Simplício and Liliosa. The triage-ledger path is corrected. A new blocker: the producer holds work dated up to
   2026-11-24 that no drop carries yet.
-- 291 older producer scans remain untriaged (the standing backlog).
+- The Itaboraí Lemos/Campello set: 11 scans, Procopio's 1840 baptism among them. STATUS §0 and the ledger had these as
+  awaiting retrieval, but they have been in the producer repository since 2026-10-09. All were read on the images and
+  recorded as candidate-for-promotion: five parish sources (Joaquim 1822, Joaquina 1823, Manoel 1831, Procopio 1840,
+  Joaquina 1840) and six FAN godparent and enslaved-person entries. A daughter, Emerenciana Maria de Jesus, of Manoel
+  de Lemos Pereira × Maria Thereza de Jesus appears in the 1840 entry. Three conflicts are noted for the promotion.
+  Promotion awaits the owner's authorisation.
+- 280 producer scans remain untriaged (the standing backlog).
 
 ## 2026-10-12 — Thereza Fernandes de Azevedo's Portuguese family and the sibling records
 
