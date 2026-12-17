@@ -15,16 +15,21 @@ byte-identical duplicate or an image naming no modelled person may be skipped, a
 either way the decision is recorded in the triage index.
 
 Local-only (CI has neither the producer nor the drop); never mutates repository data.
+It also prints the index's totals by disposition (read from the index alone, so they print
+even when the producer is unavailable) — the place to read how many files await promotion,
+rather than a hand-kept count. `--candidates` lists the candidate-for-promotion files.
+
 Exit codes: 0 ok (or findings without --strict), 1 untriaged scans under --strict,
 2 blocked — the producer's scans or the triage index cannot be read.
 
 Usage:
-    uv run --frozen python scripts/triage_audit.py [--strict]
+    uv run --frozen python scripts/triage_audit.py [--strict] [--candidates]
 """
 from __future__ import annotations
 
 import argparse
 import sys
+from collections import Counter
 from pathlib import Path
 
 import yaml
@@ -56,22 +61,41 @@ def find_untriaged(scans: list[Path], triaged: set[str], held: set[str], cache: 
     return [path for path in scans if (digest := cache.sha256(path)) not in triaged and digest not in held]
 
 
+def disposition_totals(entries: list[dict]) -> Counter:
+    """Count of index entries per disposition."""
+    return Counter(entry["disposition"] for entry in entries)
+
+
+def candidates(entries: list[dict]) -> list[dict]:
+    """The entries still awaiting the owner's promotion decision, in index order."""
+    return [entry for entry in entries if entry["disposition"] == "candidate-for-promotion"]
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--strict", action="store_true", help="exit non-zero if any scan is untriaged or inputs are missing")
+    parser.add_argument("--candidates", action="store_true", help="list the candidate-for-promotion files")
     args = parser.parse_args()
 
     if not INDEX.is_file():
         print(f"BLOCKED: the triage index {INDEX.relative_to(ROOT)} is missing.")
         return 2 if args.strict else 0
+    index = yaml.safe_load(INDEX.read_text(encoding="utf-8")) or {}
+    entries = index.get("entries") or []
+    totals = disposition_totals(entries)
+    print(f"Triage index: {len(entries)} entries — "
+          + ", ".join(f"{name} {count}" for name, count in sorted(totals.items(), key=lambda kv: (-kv[1], kv[0]))))
+    if args.candidates:
+        print("CANDIDATES FOR PROMOTION (awaiting the owner's authorisation):")
+        for entry in candidates(entries):
+            print(f"  {entry['producer_path'] or entry['sha256']}")
     try:
         scans = scan_files()
     except ProducerUnavailable as exc:
         print(f"BLOCKED: {exc} — an environment problem, not 'nothing delivered'.")
         return 2 if args.strict else 0
 
-    index = yaml.safe_load(INDEX.read_text(encoding="utf-8")) or {}
-    triaged = {entry["sha256"] for entry in index.get("entries") or []}
+    triaged = {entry["sha256"] for entry in entries}
     held = held_hashes()
     cache = HashCache()
     untriaged = find_untriaged(scans, triaged, held, cache)

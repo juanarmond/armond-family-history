@@ -5,6 +5,25 @@ sessions. Detailed reproducible notes live under `logs/` using
 `YYYY-MM-DD-short-question.md`. Later corrections must identify the earlier
 entry they amend; they must not erase it.
 
+
+## 2026-12-17 (c) — Four flagged corrections checked on the images; GOV-0007 re-read
+
+On the owner's go-ahead ("yes please" to the recommendations, including bringing in the higher-resolution GOV-0007
+scans). Each correction was checked on the image here before it was applied.
+- **GOV-0007**, the Nova Friburgo settler register: re-transcribed from the Fundação D. João VI digitisations
+  (producer scans, copied in as its images). The blog crops had misread most rows. House 73 / lot 86 is headed by "Jean
+  Jacques Verhly · 70" with "Elis Borer sa fem. · 59" — Johann Jacob Wehrli and Elisabetha Borer (P-0072, P-0073; ages
+  fit their baptisms) — and their children, among them "Anne Marie fille · 26" (P-0069); "Laurent Borher · 18" (P-0068)
+  is listed inside that household. House 70 / lot 56 is headed by "Victor Propst · 35", with "Jacques Borrher · 17"
+  (P-0050); that Victor is maternal kin of Jacob (whose mother was a Probst) is a lead only. All received the first
+  subsidy on 1 January 1820. This is the first primary record placing P-0072, P-0073 and P-0069 in the colony; it does not
+  confirm their later deaths (E-0066, E-0067 stay hypotheses).
+- **P-0067**: the proposed 1737 Itu baptism reads "Aos vinte dias de Março"; the "30 March" came from the entry above.
+- **FAN-0011**: the petition is dated 29 May 1917, the judge's "Março" is a slip (the identical despacho of the same day
+  on fl. 57 reads "Maio"), and the autos are an arrecadação (estate with no heirs present), not an inventário.
+- **FAN-0012**: the creditor written "Eucario" is Euchario Alves Godinho, as he signs on fls. 21 and 57.
+- `triage-audit` now prints disposition totals and can list the candidates for promotion.
+
 ## 2026-12-17 (c) — Owner-approved promotions: Itaboraí set, the 1892 Aurora birth; E-0137 confirmed
 
 On the owner's instruction ("please do all your recommendation"), every image re-read here before promotion.

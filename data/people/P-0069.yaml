@@ -21,6 +21,14 @@ name_variants:
   type: other
   source_ids:
   - PUB-0003
+- value: Anne Marie
+  type: source
+  source_ids:
+  - GOV-0007
+  note: >-
+    The Nova Friburgo settler register, house 73 / lot 86: "Anne Marie fille · 26", a daughter
+    in the household of "Jean Jacques Verhly · 70" and "Elis Borer", Heureux Voyage, first
+    subsidy 1 January 1820. Her surname is not repeated on the line.
 event_ids:
 - E-0111
 - E-0061
@@ -223,6 +231,10 @@ profile: >-
 
   - PAR-0062 (Vicente's 1864 Nova Friburgo marriage — names her again as the groom's mother).
 
+  - GOV-0007 (Nova Friburgo settler register — "Anne Marie fille · 26" in her parents'
+  household, house 73 / lot 86, with Laurent Borer listed in the same household, Heureux
+  Voyage, first subsidy 1 January 1820; 26 fits her 1793 birth year).
+
   - PUB-0003 (*Imigrantes de Nova Friburgo* and the Casa Suíça database) — the secondary
   source for her birth year, parentage, emigration and children.
 
@@ -421,6 +433,10 @@ profile_pt: >-
 
   - PAR-0062 (casamento de 1864, em Nova Friburgo, de Vicente — a nomeia novamente como mãe do
   noivo).
+
+  - GOV-0007 (registro de colonos de Nova Friburgo — "Anne Marie fille · 26" no domicílio dos
+  pais, casa 73 / lote 86, com Laurent Borer listado no mesmo domicílio, Heureux Voyage,
+  primeiro subsídio a 1 de janeiro de 1820; os 26 condizem com o ano de nascimento de 1793).
 
   - PUB-0003 (*Imigrantes de Nova Friburgo* e o banco de dados da Casa Suíça) — a fonte
   secundária de seu ano de nascimento, filiação, emigração e filhos.

@@ -8647,3 +8647,55 @@ documents:
     resolution: reduced-res
     authorisation: "owner 2026-12-17: 'please do all your recommendation' (approval to promote the 1892 Aurora birth, candidate-for-promotion of the same day)"
     transferred_at: "2026-12-17"
+- inventory_id: DOC-0181
+  status: catalogued
+  added_date: "2026-12-17"
+  apparent_record_type: Colonist settler register (Nova Friburgo Swiss colony), two openings —
+    Fundação D. João VI digitisations
+  apparent_people:
+  - Jean Jacques Verhly (P-0072), Elis Borer (P-0073), Anne Marie (P-0069), Laurent Borher (P-0068)
+  - Jacques Borrher (P-0050)
+  apparent_event: immigration
+  image_quality: adequate
+  provenance: >-
+    Fundação D. João VI (Nova Friburgo) photographs of the Arquivo Nacional settler ledger,
+    watermarked web derivatives (1000 px wide), delivered to the retrieval side. Authorised by
+    the owner on 2026-12-17 as the new images of GOV-0007, replacing the low-resolution blog
+    crops (kept as additional pages); read in place at
+    ~/Documents/meu/armond-genealogy-retrieval/research/evidence/images/rec-bohrer-borer-arrival-laurent-lote73-djoaovi.jpg
+    and …-jacob-lote70-djoaovi.jpg and copied byte-for-byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/government/GOV-0007-nova-friburgo-colonist-register-1820-casa73-lote86-djoaovi.jpg
+    sha256: 4f830391914b5f70ec43db502d64a392aebda999beefd2b5917e781b21d53848
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1000
+      pixel_height: 1533
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/government/GOV-0007-nova-friburgo-colonist-register-1820-casa70-lote56-djoaovi.jpg
+    sha256: 05836bbbcf5b7971e8f3111d31f11e4985f9d7655a39ed61e44341b2cb78618e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1000
+      pixel_height: 1478
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: GOV-0007
+  notes:
+  - The foundation's web derivatives; the original ledger is at the Arquivo Nacional, Rio de Janeiro.
+  transfer:
+    producer_path: evidence/images/rec-bohrer-borer-arrival-laurent-lote73-djoaovi.jpg
+    producer_sha256: 4f830391914b5f70ec43db502d64a392aebda999beefd2b5917e781b21d53848
+    handoff_digest: 8f74dcc07218132b5f75a06122005d957345daa1985ba70e0e8bac30143e820c
+    resolution: max-res
+    authorisation: "owner 2026-12-17: 'yes please' — authorised bringing in the producer's higher-resolution scans as GOV-0007's images"
+    transferred_at: "2026-12-17"

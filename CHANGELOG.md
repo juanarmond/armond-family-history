@@ -5,6 +5,21 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — triage-audit totals; four flagged corrections; GOV-0007 re-read (2026-12-17)
+
+- `scripts/triage_audit.py` prints the index's totals by disposition (from the index alone) and lists the
+  candidates for promotion with `--candidates`; test added.
+- GOV-0007: the Fundação D. João VI digitisations (owner-authorised) replace the low-resolution blog crops as its
+  images (the crops kept as additional pages); both openings re-transcribed in full (EN/PT). House 73 / lot 86 is the
+  Wehrli household — "Jean Jacques Verhly · 70" and "Elis Borer sa fem. · 59" (P-0072, P-0073), "Anne Marie fille ·
+  26" (P-0069), with "Laurent Borher · 18" (P-0068) inside it; house 70 / lot 56 is headed by Victor Propst, with
+  "Jacques Borrher · 17" (P-0050). Superseded readings kept in a dated note; P-0068, P-0050, P-0069, P-0072 and P-0073
+  synced (name variants, sources held). Inventory DOC-0181; triage entries now promoted.
+- FAN-0011: dated 29 May 1917 (the "c.1917 … 1907 debt … indexed 1919" was unsupported); the despacho's "Março" is
+  marked [sic]; the case is an arrecadação, not an inventário; "E. R. J." read. FAN-0012: the creditor is Euchario
+  Alves Godinho ("Eucario" as written in the rateio).
+- P-0067: the proposed 1737 Itu baptism is dated 20 March, as the register reads, not 30 March (EN/PT).
+
 ### Added — Owner-approved promotions: the Itaboraí set, the 1892 Aurora birth; E-0137 confirmed (2026-12-17)
 
 - Itaboraí (one change set): PAR-0138–PAR-0142 (baptisms of Joaquim 1822 [late entry 1861], Joaquina 1823, Manoel

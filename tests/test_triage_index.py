@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from producer_scans import HashCache, scan_files  # noqa: E402
-from triage_audit import find_untriaged  # noqa: E402
+from triage_audit import candidates, disposition_totals, find_untriaged  # noqa: E402
 
 from tests.test_validate_data import RepositoryFixture  # noqa: E402
 
@@ -90,6 +90,17 @@ class TriageIndexValidationTest(unittest.TestCase):
     def test_schema_rejects_free_text_dispositions(self) -> None:
         self.write_index([entry(disposition="catalogued as the 1900 deed")])
         self.assertTrue(any("is not one of" in m for m in self.messages()))
+
+
+class TriageTotalsTest(unittest.TestCase):
+    def test_totals_count_each_disposition_and_candidates_are_listed(self) -> None:
+        entries = [
+            entry(disposition="candidate-for-promotion", producer_path="evidence/images/a.jpg"),
+            entry(disposition="candidate-for-promotion", producer_path="evidence/images/b.jpg"),
+            entry(disposition="reviewed-lead"),
+        ]
+        self.assertEqual(disposition_totals(entries), {"candidate-for-promotion": 2, "reviewed-lead": 1})
+        self.assertEqual([e["producer_path"] for e in candidates(entries)], ["evidence/images/a.jpg", "evidence/images/b.jpg"])
 
 
 class ContentIdentityAuditTest(unittest.TestCase):

@@ -10,12 +10,9 @@ record_type: Auto de inventário (probate inventory)
 record_category: court_or_probate
 usage: context
 event_date:
-  kind: approximate
-  text: >-
-    c.1917 (references a 1907 debt); the containing FamilySearch file is indexed
-    1919.
-  earliest: 1917
-  latest: 1919
+  kind: exact
+  value: "1917-05-29"
+  original_text: S. Paulo do Muriaé, 29 de Maio de 1917
 event_place_text: São Paulo do Muriaé, Minas Gerais, Brazil
 repository:
   name: FamilySearch Full-Text (Minas Gerais court and notarial records)
@@ -33,7 +30,7 @@ transcription: |-
   Ill.mo e Ex.mo Snr. Dr. Juiz de Direito
 
   Sim após o rateio, desde que não ha
-  privilegio. M.é 29 d[e] Março d[e] 1917
+  privilegio. M.é 29 d[e] Março d[e] 1917 [sic — the petition below is dated 29 May 1917; the identical despacho on fl. 57, of the same day, reads "Maio"]
   [assinatura: [uncertain: L. A. Bandeira e Mello]]
 
   Aristão Ferreira Armond, abaixo assig-
@@ -45,7 +42,7 @@ transcription: |-
   mento
 
   P. Deferimento
-  [uncertain: E. R. M.]
+  E. R. J.
   S. Paulo do Muriaé, 29 de Maio de 1917
   Aristão Ferreira Armond
 
@@ -75,3 +72,24 @@ notes:
     transcription is the Full-Text OCR extract of a faint preview, not a full
     manual reading. Search context in
     logs/2026-07-29-fulltext-muriae-leopoldina-probate-hits.md.
+- text: >-
+    Corrected 2026-12-17 after reading this page and the producer's later pull of the same
+    autos (fls. ~10v–67, March–July 1917; scans rec-amsilva-inventario-muriae-1917-i299–i369,
+    triaged 2026-12-17). (1) Date: the petition is dated 29 May 1917; the earlier "c.1917
+    (references a 1907 debt) … indexed 1919" is not supported by the page or the autos, and is
+    superseded. The judge's despacho reads "29 d[e] Março" — a slip, since the identical despacho
+    on Euchario Alves Godinho's petition of the same day (fl. 57) reads "Maio". (2) Record type:
+    the case is the autos de arrecadação of the estate of Antonio Marques da Silva, who died
+    with no heirs present ("a intervir nos autos da arrecadação", an unfoliated verso of April 1917, scan i306), not an inventário;
+    the title is kept as catalogued. (3) The closing formula reads "E. R. J.", not "E. R. M.".
+  text_pt: >-
+    Corrigido em 2026-12-17 após leitura desta página e da recolha posterior, pelo produtor, dos
+    mesmos autos (fls. ~10v–67, março–julho de 1917; digitalizações
+    rec-amsilva-inventario-muriae-1917-i299–i369, triadas em 2026-12-17). (1) Data: a petição é
+    de 29 de maio de 1917; o anterior "c.1917 (references a 1907 debt) … indexed 1919" não tem
+    apoio na página nem nos autos e fica substituído. O despacho do juiz lê "29 d[e] Março" —
+    lapso, pois o despacho idêntico na petição de Euchario Alves Godinho do mesmo dia (fl. 57) lê
+    "Maio". (2) Tipo de registo: o processo são os autos de arrecadação do espólio de Antonio
+    Marques da Silva, falecido sem herdeiros presentes ("a intervir nos autos da arrecadação", um verso sem
+    número de folha de abril de 1917, digitalização i306), não um inventário; o título fica como catalogado. (3) A fórmula final lê "E. R.
+    J.", não "E. R. M.".
