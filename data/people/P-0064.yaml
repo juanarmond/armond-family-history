@@ -13,6 +13,10 @@ event_ids:
 - E-0117
 family_ids:
 - F-0031
+deliberate_omissions:
+- field: parents
+  reason: 'Parents not named in any held record. He is named only as a grandfather in the 1777 Piracatu baptism of his granddaughter (PAR-0025), which gives his origin but not his parents.'
+  reason_pt: 'Pais não nomeados em nenhum registo guardado. Só é nomeado como avô no baptismo da neta em Piracatu, 1777 (PAR-0025), que dá a origem mas não os pais.'
 notes:
 - text: >-
     Father of Alferes Amaro da Silva Xavier (P-0059) per PAR-0025 and family F-0031,

@@ -14,6 +14,10 @@ event_ids:
 - E-0012
 family_ids:
 - F-0009
+deliberate_omissions:
+- field: parents
+  reason: 'Parents not named in any held record. Her events derive from her grandchildren''s 1915 collective birth registration (CIV-0007), which names no parents of hers.'
+  reason_pt: 'Pais não nomeados em nenhum registo guardado. Os eventos derivam do registo coletivo de nascimento dos netos, de 1915 (CIV-0007), que não nomeia pais dela.'
 notes:
 - text: Ahnentafel position 45.
   text_pt: Posição 45 no Ahnentafel.

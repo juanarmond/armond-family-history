@@ -17,6 +17,8 @@ from pathlib import Path
 
 import yaml
 
+from scripts.build_updates import check_curated
+
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 UPDATES_PATH = PROJECT_ROOT / "family-tree-viewer" / "updates.json"
 SOURCES_GLOB = str(PROJECT_ROOT / "data" / "sources" / "*" / "*.yaml")
@@ -51,6 +53,33 @@ class UpdatesFeedTests(unittest.TestCase):
             "absent from the feed; regenerate it with `make updates`: "
             + ", ".join(missing),
         )
+
+
+class CuratedGuardTests(unittest.TestCase):
+    """The curated-entry guard checks `primary` as well as `links`, and withheld sources."""
+
+    LIVING = {"P-0001"}
+    WITHHELD = {"CIV-0009"}
+
+    def check(self, entry: dict) -> None:
+        check_curated([entry], lambda pid: pid in self.LIVING, self.WITHHELD)
+
+    def test_living_person_as_primary_is_rejected(self) -> None:
+        with self.assertRaises(SystemExit):
+            self.check({"title": "t", "primary": "P-0001"})
+
+    def test_living_person_in_links_is_rejected(self) -> None:
+        with self.assertRaises(SystemExit):
+            self.check({"title": "t", "links": ["P-0004", "P-0001"]})
+
+    def test_withheld_source_is_rejected_as_primary_or_link(self) -> None:
+        for entry in ({"title": "t", "primary": "CIV-0009"},
+                      {"title": "t", "links": ["CIV-0009"]}):
+            with self.assertRaises(SystemExit):
+                self.check(entry)
+
+    def test_deceased_and_public_references_pass(self) -> None:
+        self.check({"title": "t", "primary": "CIV-0002", "links": ["P-0004"]})
 
 
 if __name__ == "__main__":

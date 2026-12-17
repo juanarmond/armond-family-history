@@ -10,11 +10,17 @@ never to print it.
 
 from __future__ import annotations
 
+import contextlib
+import io
+import shutil
 import subprocess
+import tempfile
 import unittest
 from pathlib import Path
 
 import yaml
+
+from scripts import privacy_audit
 
 ROOT = Path(__file__).resolve().parent.parent
 STUB_FREE_FIELDS = ("transcription", "transcription_pt", "event_date", "event_place_text", "registration_date")
@@ -69,6 +75,60 @@ class PublicSurfaceTest(unittest.TestCase):
                 if isinstance(scan, str) and (scan in tracked or not scan.startswith("private/")):
                     problems.append(f"{source['id']}: scan {scan}")
         self.assertEqual(problems, [], f"private material is tracked: {problems}")
+
+
+@unittest.skipUnless(shutil.which("git"), "git is not installed")
+class PrivacyAuditSurfacesTest(unittest.TestCase):
+    """A throwaway Git repository with a synthetic term: the hook mode reads the index,
+    the manual mode also reads untracked files that Git does not ignore."""
+
+    TERM = "Zebulon Quixote Example"
+
+    def setUp(self) -> None:
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.git("init", "-q")
+        (self.root / "private").mkdir()
+        (self.root / "private" / "redaction-terms.txt").write_text(f"# test\n{self.TERM}\n", encoding="utf-8")
+        (self.root / ".gitignore").write_text("private/\nignored.txt\n", encoding="utf-8")
+        saved = {name: getattr(privacy_audit, name) for name in ("ROOT", "TERMS", "SITE")}
+        self.addCleanup(lambda: [setattr(privacy_audit, k, v) for k, v in saved.items()])
+        privacy_audit.ROOT = self.root
+        privacy_audit.TERMS = self.root / "private" / "redaction-terms.txt"
+        privacy_audit.SITE = self.root / "_site"
+
+    def git(self, *args: str) -> None:
+        subprocess.run(["git", *args], cwd=self.root, check=True, capture_output=True)
+
+    def audit(self, *args: str) -> tuple[int, str]:
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code = privacy_audit.main(list(args))
+        return code, out.getvalue()
+
+    def test_staged_mode_reads_the_index_not_the_working_tree(self) -> None:
+        note = self.root / "note.md"
+        note.write_text(f"Mentions {self.TERM}.\n", encoding="utf-8")
+        self.git("add", "note.md")
+        note.write_text("Cleaned in the working tree only.\n", encoding="utf-8")
+        code, output = self.audit("--staged")
+        self.assertEqual(code, 1, output)
+        self.assertIn("note.md: term line(s) 2", output)
+        self.assertNotIn(self.TERM, output)  # a term is never printed
+        # Once the clean version is staged, the commit is clean.
+        self.git("add", "note.md")
+        self.assertEqual(self.audit("--staged")[0], 0)
+
+    def test_manual_mode_includes_untracked_but_not_ignored_files(self) -> None:
+        (self.root / "draft.md").write_text(f"{self.TERM}\n", encoding="utf-8")
+        (self.root / "ignored.txt").write_text(f"{self.TERM}\n", encoding="utf-8")
+        code, output = self.audit("--strict")
+        self.assertEqual(code, 1, output)
+        self.assertIn("draft.md: term line(s) 2", output)
+        self.assertNotIn("ignored.txt", output)
+        (self.root / "draft.md").unlink()
+        self.assertEqual(self.audit("--strict")[0], 0)
 
 
 if __name__ == "__main__":

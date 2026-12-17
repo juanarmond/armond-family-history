@@ -104,6 +104,27 @@ def load_yaml(path: str) -> dict:
         return yaml.safe_load(fh) or {}
 
 
+def check_curated(entries: list[dict], is_living, withheld_sources: set[str]) -> None:
+    """Never let a curated entry surface a living person or a withheld source.
+
+    Both the entry's ``primary`` and its ``links`` are checked. A source is withheld when
+    it is ``withhold_from_site`` or ``held_privately``: the site publishes no scan or
+    transcription for it, so the feed must not point readers at it.
+    """
+    for entry in entries:
+        tokens = [token for token in [entry.get("primary"), *(entry.get("links") or [])]
+                  if isinstance(token, str)]
+        living = [token for token in tokens if is_living(token)]
+        if living:
+            raise SystemExit(f"updates.yaml references living people {living} in: {entry.get('title')}")
+        withheld = [token for token in tokens if token in withheld_sources]
+        if withheld:
+            raise SystemExit(
+                f"updates.yaml references withheld or privately held sources {withheld} in: "
+                f"{entry.get('title')}"
+            )
+
+
 def main() -> int:
     people = {}
     for path in glob.glob(os.path.join(ROOT, "data", "people", "*.yaml")):
@@ -113,7 +134,8 @@ def main() -> int:
             people[pid] = data
 
     def is_living(pid: str) -> bool:
-        return (people.get(pid) or {}).get("privacy") == "living"
+        # Fail closed: a modelled person not explicitly deceased counts as living.
+        return pid in people and people[pid].get("privacy") != "deceased"
 
     def subject_person(source: dict) -> str | None:
         for pid in source.get("linked_people") or []:
@@ -124,9 +146,12 @@ def main() -> int:
     public_dates = git_public_dates("data/sources", git_add_dates("data/sources"))
 
     auto: list[dict] = []
+    withheld_sources: set[str] = set()
     for path in sorted(glob.glob(os.path.join(ROOT, "data", "sources", "*", "*.yaml"))):
         source = load_yaml(path)
         sid = source.get("id")
+        if sid and (source.get("withhold_from_site") is True or source.get("held_privately") is True):
+            withheld_sources.add(sid)
         if not sid or source.get("private"):
             continue  # never surface a private (living-adjacent) record
         rel = os.path.relpath(path, ROOT)
@@ -151,10 +176,8 @@ def main() -> int:
         for token in [entry.get("primary")] + list(entry.get("links") or []):
             if isinstance(token, str) and token.split("-")[0] in SOURCE_ID_PREFIXES:
                 curated_source_ids.add(token)
-        # Guard: never let a curated entry surface a living person.
-        living = [pid for pid in (entry.get("links") or []) if is_living(pid)]
-        if living:
-            raise SystemExit(f"updates.yaml references living people {living} in: {entry.get('title')}")
+    # Guard: never let a curated entry surface a living person or a withheld source.
+    check_curated(curated, is_living, withheld_sources)
 
     auto = [e for e in auto if e["primary"] not in curated_source_ids]
 

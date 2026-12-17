@@ -13,6 +13,10 @@ event_ids:
 - E-0118
 family_ids:
 - F-0031
+deliberate_omissions:
+- field: parents
+  reason: 'Parents not modelled: the only held record naming her (PAR-0025, 1777) gives no parents. Silva Leme''s Dultra Machado parentage is a published-genealogy lead, deliberately not promoted.'
+  reason_pt: 'Pais não modelados: o único registo guardado que a nomeia (PAR-0025, 1777) não dá pais. A filiação Dultra Machado de Silva Leme é uma pista de genealogia publicada, de propósito não promovida.'
 notes:
 - text: >-
     Mother of Alferes Amaro da Silva Xavier (P-0059) per PAR-0025 and family F-0031,

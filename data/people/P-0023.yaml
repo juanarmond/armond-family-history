@@ -14,6 +14,10 @@ event_ids:
 - E-0010
 family_ids:
 - F-0009
+deliberate_omissions:
+- field: parents
+  reason: 'Parents not named in any held record. His events derive from his grandchildren''s 1915 collective birth registration (CIV-0007), which states only that he was Portuguese; his Brazilian marriage would name them.'
+  reason_pt: 'Pais não nomeados em nenhum registo guardado. Os eventos derivam do registo coletivo de nascimento dos netos, de 1915 (CIV-0007), que só diz que era português; o casamento dele no Brasil nomeá-los-ia.'
 notes:
 - text: Ahnentafel position 44.
   text_pt: Posição 44 no Ahnentafel.

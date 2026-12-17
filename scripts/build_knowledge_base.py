@@ -18,11 +18,12 @@ Emits three JSON artefacts under ``family-tree-viewer/kb/`` that the
 Privacy model mirrors ``build_pages_site.py`` exactly — this only ever contains
 what is already public on the deployed site:
 
-* living people (``privacy: living`` → P-0001/2/3) are excluded entirely: no
-  summary, no Tier B file, no name-index entry.
+* living people (``privacy: living`` → P-0001/2/3; fail closed, so anyone whose
+  ``privacy`` is not ``deceased``) are excluded entirely: no summary, no Tier B
+  file, no name-index entry.
 * a source that names any living person (the owner's own documents), or is marked
-  ``withhold_from_site: true``, is skipped entirely — no transcription reaches the
-  knowledge base.
+  ``withhold_from_site: true`` or ``held_privately: true``, is skipped entirely — no
+  transcription reaches the knowledge base.
 * an event with any living participant is skipped.
 * families are kept structurally (they carry no evidence text); a living partner
   or child appears only as an opaque P-ID with no name or profile anywhere.
@@ -79,15 +80,16 @@ LIVING_LABEL = "a living person"
 def living_name_scrubber(people: dict[str, dict]):
     """Return a function that replaces living people's full names in published text.
 
-    Living people are already reduced to stubs, but their names can still surface in
-    other records' prose (a family note, a deceased relative's notes). Every recorded
-    full name of two or more words is replaced, case-insensitively, by LIVING_LABEL.
+    Living people (anyone whose ``privacy`` is not ``deceased``) are already reduced to
+    stubs, but their names can still surface in other records' prose (a family note, a
+    deceased relative's notes). Every recorded full name of two or more words is
+    replaced, case-insensitively, by LIVING_LABEL.
     The site build applies the same scrubber, so the two outputs stay in step.
     """
     names: set[str] = set()
     for person in people.values():
-        if person.get("privacy") != "living":
-            continue
+        if person.get("privacy") == "deceased":
+            continue  # fail closed: "unknown" or unset counts as living
         variants = [v.get("value") for v in person.get("name_variants") or [] if isinstance(v, dict)]
         for name in [person.get("preferred_name"), *variants]:
             if isinstance(name, str) and len(name.split()) >= 2:
@@ -124,7 +126,8 @@ def build(data_root: Path, output_dir: Path) -> dict[str, int]:
     events = load_entities(data_root / "events")
     sources = load_entities(data_root / "sources")
 
-    living_ids = {pid for pid, p in people.items() if p.get("privacy") == "living"}
+    # Fail closed: anyone not explicitly deceased counts as living.
+    living_ids = {pid for pid, p in people.items() if p.get("privacy") != "deceased"}
     scrub = living_name_scrubber(people)
 
     def has_living(person_ids: object) -> bool:
@@ -148,7 +151,8 @@ def build(data_root: Path, output_dir: Path) -> dict[str, int]:
     skipped_sources = 0
     for sid, src in sources.items():
         linked = src.get("linked_people") or []
-        if has_living(linked) or src.get("withhold_from_site") is True:
+        if (has_living(linked) or src.get("withhold_from_site") is True
+                or src.get("held_privately") is True):
             skipped_sources += 1
             continue
         public_linked = [pid for pid in linked if pid not in living_ids]

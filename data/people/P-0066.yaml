@@ -13,6 +13,10 @@ event_ids:
 - E-0119
 family_ids:
 - F-0032
+deliberate_omissions:
+- field: parents
+  reason: 'Parents not modelled: the only held record naming him (PAR-0025, 1777) gives his origin, not his parents. The FamilySearch tree''s parents are a lead only.'
+  reason_pt: 'Pais não modelados: o único registo guardado que o nomeia (PAR-0025, 1777) dá a origem, não os pais. Os pais da árvore do FamilySearch são só uma pista.'
 notes:
 - text: >-
     Father of Ignez Francisca de Lima (P-0060), and maternal grandfather of her

@@ -14,7 +14,8 @@ Privacy model (the site and the repository are both public; records naming livin
 people are held privately outside the repository — owner decision, 2026-10-11):
 
 * people    – deceased verbatim; living reduced to a private stub (structural
-              family links only, name and all attributes withheld).
+              family links only, name and all attributes withheld). Fail closed:
+              anyone whose ``privacy`` is not ``deceased`` counts as living.
 * events    – dropped when any participant is living; otherwise verbatim.
 * families  – verbatim, except that a family whose partners include a living person
               loses its notes.
@@ -23,8 +24,8 @@ people are held privately outside the repository — owner decision, 2026-10-11)
               evidence scan is deployed (owner directive: the dead may be shown).
               A record involving any living person (the owner's own documents), or
               marked ``withhold_from_site: true`` because its scan names a living person
-              who is not modelled, is reduced to display metadata, with no scan,
-              transcription or link.
+              who is not modelled, or ``held_privately: true``, is reduced to display
+              metadata, with no scan, transcription or link.
 * fan       – same rule; all are third-party (deceased) records, so published with
               their scans unless one ever names a living participant.
 * everywhere – living people's full names are scrubbed from every published record
@@ -111,6 +112,12 @@ def source_subpaths() -> dict[str, str]:
             if isinstance(value, dict) and isinstance(value.get("id"), str):
                 mapping[value["id"]] = path.parent.relative_to(sources_root).as_posix()
     return mapping
+
+
+def withheld(record: dict) -> bool:
+    """A record kept off the site's evidence layer: ``withhold_from_site``, or held in the
+    private store (``held_privately``), whatever its other flags say."""
+    return record.get("withhold_from_site") is True or record.get("held_privately") is True
 
 
 def reduce_record(record: dict, fields: tuple[str, ...]) -> dict:
@@ -219,7 +226,9 @@ def main() -> None:
     sources = load_entities(DATA / "sources")
     fan = load_entities(DATA / "fan")
 
-    living_ids = {pid for pid, p in people.items() if p.get("privacy") == "living"}
+    # Fail closed: anyone not explicitly deceased ("living", "unknown" or unset) is
+    # treated as living.
+    living_ids = {pid for pid, p in people.items() if p.get("privacy") != "deceased"}
 
     def involves_living(participants: object) -> bool:
         return any(
@@ -271,7 +280,7 @@ def main() -> None:
     rendered_pages = 0
     for sid, source in sources.items():
         living_linked = any(pid in living_ids for pid in source.get("linked_people", []) or [])
-        if living_linked or source.get("withhold_from_site") is True:
+        if living_linked or withheld(source):
             reduced = reduce_record(source, PUBLIC_SOURCE_FIELDS)
             if living_linked:
                 reduced.pop("event_date", None)  # a living person's own date stays private
@@ -289,7 +298,7 @@ def main() -> None:
     public_fan: dict[str, dict] = {}
     for fid, ref in fan.items():
         living_part = involves_living(ref.get("participants"))
-        if living_part or ref.get("withhold_from_site") is True:
+        if living_part or withheld(ref):
             reduced = reduce_record(ref, PUBLIC_FAN_FIELDS)
             reduced["participants"] = [
                 {k: v for k, v in item.items() if k in ("person_id", "role", "note")}

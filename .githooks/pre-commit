@@ -20,5 +20,6 @@ if printf '%s\n' "$changed" | grep -qE '^(data/|scripts/|schemas/|tests/|Makefil
 fi
 
 # Every commit, structural or not: no private string may enter a tracked file
-# (logs and docs included). Skipped where this clone has no private store.
-uv run --frozen python scripts/privacy_audit.py
+# (logs and docs included). --staged searches what the commit records (the index),
+# not the working tree. Skipped where this clone has no private store.
+uv run --frozen python scripts/privacy_audit.py --staged

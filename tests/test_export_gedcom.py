@@ -15,7 +15,13 @@ from pathlib import Path
 
 import yaml
 
-from scripts.export_gedcom import SUPPORTED_VERSIONS, build_gedcom, write_gedzip
+from scripts.export_gedcom import (
+    LINE_WRAP,
+    SUPPORTED_VERSIONS,
+    build_gedcom,
+    split_for_conc,
+    write_gedzip,
+)
 
 
 TRANSCRIPTION = "sob No 132 encontra-se o assento"
@@ -176,11 +182,148 @@ def _assert_well_formed(text: str) -> None:
     assert not (used - defined), f"dangling pointers: {sorted(used - defined)}"
 
 
+def _record(text: str, xref: str) -> str:
+    """The lines of one level-0 record, up to the next record."""
+    return text.split(f"0 @{xref}@ ", 1)[1].split("\n0 ", 1)[0]
+
+
 class ExportGedcomTest(unittest.TestCase):
     def setUp(self) -> None:
         self.fixture = GedcomFixture()
         self.addCleanup(self.fixture.cleanup)
         self.root = self.fixture.root / "data"
+
+    def _add_second_family(self) -> None:
+        """F-0002: two female partners, a child whose every parent link is rejected
+        (P-0007) and a hypothesis-only child (P-0008)."""
+        for person_id, name, sex in (
+            ("P-0005", "Ana Maria Souza", "female"),
+            ("P-0006", "Rosa Maria Souza", "female"),
+            ("P-0007", "Gaspar Ferreira", "male"),
+            ("P-0008", "Joana Souza", "female"),
+        ):
+            _write(self.fixture.root, "people", {
+                "id": person_id, "preferred_name": name, "privacy": "deceased",
+                "sex": sex, "event_ids": [], "family_ids": ["F-0002"], "notes": [],
+            })
+
+        def links(status: str, source_id: str) -> list[dict]:
+            return [{"parent_id": parent, "status": status, "source_ids": [source_id]}
+                    for parent in ("P-0005", "P-0006")]
+
+        _write(self.fixture.root, "families", {
+            "id": "F-0002",
+            "partners": [{"person_id": "P-0005", "role": "spouse"},
+                         {"person_id": "P-0006", "role": "spouse"}],
+            "children": [
+                {"person_id": "P-0007", "parent_relationships": links("rejected", "CIV-0001")},
+                {"person_id": "P-0008", "parent_relationships": links("hypothesis", "CIV-0002")},
+            ],
+            "event_ids": [], "notes": [],
+        })
+
+    def test_rejected_child_links_become_a_note_not_chil_or_famc(self) -> None:
+        self._add_second_family()
+        for version in SUPPORTED_VERSIONS:
+            text = build_gedcom(self.root, version=version)
+            _assert_well_formed(text)
+            family = _record(text, "F0002")
+            self.assertNotIn("CHIL @P0007@", family, version)
+            self.assertNotIn("FAMC @F0002@", _record(text, "P0007"), version)
+            self.assertIn("1 NOTE Rejected child link: P-0007 (Gaspar Ferreira).", family)
+            self.assertIn("2 SOUR @CIV0001@\n3 QUAY 0", family, version)
+            # The rejected link's source is never cited as plain fact on the FAM.
+            self.assertNotIn("\n1 SOUR @CIV0001@", family, version)
+
+    def test_hypothesis_only_children_follow_include_hypotheses(self) -> None:
+        self._add_second_family()
+        text = build_gedcom(self.root, include_hypotheses=True)
+        self.assertIn("1 CHIL @P0008@", _record(text, "F0002"))
+        self.assertIn("1 FAMC @F0002@\n2 NOTE Unproven hypothesis",
+                      _record(text, "P0008"))
+        text = build_gedcom(self.root, include_hypotheses=False)
+        _assert_well_formed(text)
+        self.assertNotIn("CHIL @P0008@", _record(text, "F0002"))
+        self.assertNotIn("FAMC @F0002@", _record(text, "P0008"))
+
+    def test_no_partner_is_dropped_without_a_male(self) -> None:
+        self._add_second_family()
+        family = _record(build_gedcom(self.root), "F0002")
+        self.assertIn("1 HUSB @P0005@", family)
+        self.assertIn("1 WIFE @P0006@", family)
+
+    def test_every_scan_page_is_referenced_and_bundled(self) -> None:
+        extra = "evidence/civil/CIV-0002-scan-p2.jpg"
+        (self.fixture.root / extra).write_bytes(b"\xff\xd8\xff\xe0 page two")
+        source = yaml.safe_load(
+            (self.root / "sources/civil/CIV-0002.yaml").read_text(encoding="utf-8")
+        )
+        source["additional_pages"] = [{"path": extra, "sha256": "b" * 64}]
+        _write(self.fixture.root, "sources/civil", source)
+        for version in SUPPORTED_VERSIONS:
+            text = build_gedcom(self.root, version=version)
+            _assert_well_formed(text)
+            self.assertIn(f"FILE {SCAN_PATH}", text, version)
+            self.assertIn(f"FILE {extra}", text, version)
+            self.assertIn("sha256: " + "b" * 64, text, version)
+        out = self.fixture.root / "backup.gdz"
+        count, missing = write_gedzip(self.root, out, repo_root=self.fixture.root)
+        self.assertEqual((count, missing), (2, []))
+        with zipfile.ZipFile(out) as archive:
+            self.assertIn(extra, archive.namelist())
+
+    def test_uncited_sources_are_exported_and_linked_people_cited(self) -> None:
+        _write(self.fixture.root, "sources/government", {
+            "id": "GOV-0001", "title": "A list naming the child, cited nowhere",
+            "linked_people": ["P-0004"],
+        })
+        _write(self.fixture.root, "sources/government", {
+            "id": "GOV-0002", "title": "A record linked to nobody",
+        })
+        for version in SUPPORTED_VERSIONS:
+            text = build_gedcom(self.root, version=version)
+            _assert_well_formed(text)
+            self.assertIn("\n0 @GOV0001@ SOUR\n", text, version)
+            self.assertIn("\n0 @GOV0002@ SOUR\n", text, version)
+            self.assertIn("\n1 SOUR @GOV0001@", _record(text, "P0004"), version)
+
+    def test_marriage_is_matched_by_its_spouses_when_the_family_omits_it(self) -> None:
+        family = yaml.safe_load(
+            (self.root / "families/F-0001.yaml").read_text(encoding="utf-8")
+        )
+        family["event_ids"] = []
+        _write(self.fixture.root, "families", family)
+        event = yaml.safe_load(
+            (self.root / "events/E-0003.yaml").read_text(encoding="utf-8")
+        )
+        for participant in event["participants"]:
+            participant["role"] = "spouse"
+        _write(self.fixture.root, "events", event)
+        fam = _record(build_gedcom(self.root), "F0001")
+        self.assertIn("1 MARR\n2 DATE 1910", fam)
+
+    def test_conc_split_keeps_every_space_and_the_octet_cap(self) -> None:
+        # A space falls exactly on the old 200-character boundary.
+        text = "a" * (LINE_WRAP - 1) + " " + "word " * 60 + "çãé" * 80
+        chunks = split_for_conc(text)
+        self.assertEqual("".join(chunks), text)
+        for chunk in chunks:
+            self.assertLessEqual(len(chunk.encode("utf-8")), LINE_WRAP)
+            self.assertFalse(chunk.startswith(" ") or chunk.endswith(" "), repr(chunk))
+
+        person = yaml.safe_load((self.root / "people/P-0004.yaml").read_text(encoding="utf-8"))
+        person["notes"] = [{"text": text}]
+        _write(self.fixture.root, "people", person)
+        ged = build_gedcom(self.root, version="5.5.1")
+        _assert_well_formed(ged)
+        lines = _record(ged, "P0004").splitlines()
+        start = next(i for i, line in enumerate(lines) if line.startswith("1 NOTE a"))
+        rejoined = lines[start][len("1 NOTE "):]
+        for line in lines[start + 1:]:
+            if not line.startswith("2 CONC "):
+                break
+            rejoined += line[len("2 CONC "):]
+        self.assertEqual(rejoined, text)
 
     def test_both_versions_are_well_formed(self) -> None:
         for version in SUPPORTED_VERSIONS:

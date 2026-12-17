@@ -30,6 +30,18 @@ class ClassifyTest(unittest.TestCase):
         person = {"id": "P-9003", "notes": [{"text": "Parents not located in the register."}]}
         self.assertEqual(classify(person), "phrase")
 
+    def test_portuguese_note_text_also_counts(self) -> None:
+        person = {"id": "P-9005", "notes": [{"text": "Nothing.", "text_pt": "[OPEN] pais por localizar"}]}
+        self.assertEqual(classify(person), "phrase")
+
+    def test_profile_and_other_fields_do_not_acknowledge(self) -> None:
+        # Generic producer tags in a profile say nothing about the parents.
+        person = {"id": "P-9006", "notes": [{"text": "Baptised 1801."}],
+                  "profile": "Known from a published genealogy and a collaborative tree.",
+                  "profile_pt": "Conhecido de uma genealogia; [LEAD] not held.",
+                  "occupations": [{"value": "farmer", "note": "only a lead"}]}
+        self.assertEqual(classify(person), "review")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -12,6 +12,8 @@ withheld records ship nothing.
 
 from __future__ import annotations
 
+import json
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -19,9 +21,11 @@ from pathlib import Path
 import pypdfium2 as pdfium
 import yaml
 
-from scripts import build_pages_site
-
 ROOT = Path(__file__).resolve().parent.parent
+# build_pages_site imports its sibling build_knowledge_base as a top-level module.
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from scripts import build_pages_site  # noqa: E402
 
 
 def _load_dir(directory: Path) -> list[dict]:
@@ -37,7 +41,11 @@ def _published(rec: dict, living: set[str]) -> bool:
     linked = rec.get("linked_people") or [
         p.get("person_id") for p in (rec.get("participants") or []) if isinstance(p, dict)
     ]
-    return not any(pid in living for pid in linked) and rec.get("withhold_from_site") is not True
+    return (
+        not any(pid in living for pid in linked)
+        and rec.get("withhold_from_site") is not True
+        and rec.get("held_privately") is not True
+    )
 
 
 class PagesSiteEvidenceTest(unittest.TestCase):
@@ -170,6 +178,108 @@ class PagesSiteEvidenceTest(unittest.TestCase):
                 if isinstance(data, dict) and data.get("transcription"):
                     leaked.append(f"{rec['id']}: transcription")
         self.assertEqual(leaked, [], f"withheld records were published: {leaked}")
+
+
+def _write_yaml(path: Path, value: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(yaml.safe_dump(value, allow_unicode=True, sort_keys=False), encoding="utf-8")
+
+
+class PagesSiteFailsClosedTest(unittest.TestCase):
+    """A synthetic repository: privacy other than ``deceased`` counts as living, and a
+    ``held_privately`` record is withheld even without ``withhold_from_site``."""
+
+    UNSURE_NAME = "Uncertain Status Person"
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls._tmp = tempfile.TemporaryDirectory()
+        root = Path(cls._tmp.name)
+        viewer = root / "family-tree-viewer"
+        viewer.mkdir()
+        (viewer / "data-loader.js").write_text(
+            'const DATA_ROOT = "../data";\nconst EVIDENCE_ROOT = "..";\n', encoding="utf-8"
+        )
+        data = root / "data"
+        _write_yaml(data / "people" / "P-0001.yaml", {
+            "id": "P-0001", "preferred_name": "Maria Deceased Example", "privacy": "deceased",
+            "family_ids": ["F-0001"],
+            "notes": [{"text": f"Married {cls.UNSURE_NAME}."}],
+        })
+        _write_yaml(data / "people" / "P-0002.yaml", {
+            "id": "P-0002", "preferred_name": cls.UNSURE_NAME, "privacy": "unknown",
+            "family_ids": ["F-0001"], "notes": [],
+        })
+        _write_yaml(data / "families" / "F-0001.yaml", {
+            "id": "F-0001",
+            "partners": [{"person_id": "P-0001"}, {"person_id": "P-0002"}],
+            "notes": [{"text": "A note about the couple."}],
+        })
+        _write_yaml(data / "events" / "E-0001.yaml", {
+            "id": "E-0001", "event_type": "birth",
+            "participants": [{"person_id": "P-0002", "role": "principal"}],
+        })
+        for sid, extra in (
+            ("CIV-0001", {"linked_people": ["P-0001"], "held_privately": True}),
+            ("CIV-0002", {"linked_people": ["P-0002"]}),
+            ("CIV-0003", {"linked_people": ["P-0001"]}),
+        ):
+            scan = f"evidence/civil/{sid}.jpg"
+            (root / scan).parent.mkdir(parents=True, exist_ok=True)
+            (root / scan).write_bytes(b"\xff\xd8\xff\xe0 fake")
+            _write_yaml(data / "sources" / "civil" / f"{sid}.yaml", {
+                "id": sid, "title": f"Record {sid}", "transcription": f"Transcript {sid}",
+                "digital_file": {"path": scan, "sha256": "a" * 64}, **extra,
+            })
+
+        cls._saved = {name: getattr(build_pages_site, name) for name in ("ROOT", "VIEWER", "DATA", "OUTPUT")}
+        build_pages_site.ROOT = root
+        build_pages_site.VIEWER = viewer
+        build_pages_site.DATA = data
+        build_pages_site.OUTPUT = root / "_site"
+        try:
+            build_pages_site.main()
+        finally:
+            for name, value in cls._saved.items():
+                setattr(build_pages_site, name, value)
+        cls.site = root / "_site"
+
+    @classmethod
+    def tearDownClass(cls) -> None:
+        cls._tmp.cleanup()
+
+    def _site_yaml(self, rel: str) -> dict:
+        return yaml.safe_load((self.site / rel).read_text(encoding="utf-8"))
+
+    def test_unknown_privacy_is_treated_as_living(self) -> None:
+        self.assertEqual(self._site_yaml("data/people/P-0002.yaml")["preferred_name"],
+                         "Private living person")
+        self.assertFalse((self.site / "data/events/E-0001.yaml").exists())
+        self.assertNotIn("notes", self._site_yaml("data/families/F-0001.yaml"))
+        source = self._site_yaml("data/sources/civil/CIV-0002.yaml")
+        self.assertNotIn("transcription", source)
+        self.assertFalse((self.site / "evidence/civil/CIV-0002.jpg").exists())
+
+    def test_held_privately_is_withheld_without_withhold_from_site(self) -> None:
+        source = self._site_yaml("data/sources/civil/CIV-0001.yaml")
+        self.assertNotIn("transcription", source)
+        self.assertNotIn("digital_file", source)
+        self.assertFalse((self.site / "evidence/civil/CIV-0001.jpg").exists())
+        # The control record about the deceased person still ships in full.
+        self.assertIn("transcription", self._site_yaml("data/sources/civil/CIV-0003.yaml"))
+        self.assertTrue((self.site / "evidence/civil/CIV-0003.jpg").exists())
+
+    def test_knowledge_base_applies_the_same_rules(self) -> None:
+        kb = self.site / "kb"
+        self.assertFalse((kb / "P-0002.json").exists())
+        self.assertFalse((kb / "CIV-0001.json").exists())
+        self.assertFalse((kb / "CIV-0002.json").exists())
+        self.assertTrue((kb / "CIV-0003.json").exists())
+        base = json.loads((kb / "knowledge-base.json").read_text(encoding="utf-8"))
+        self.assertEqual(sorted(base["sources"]), ["CIV-0003"])
+        for path in self.site.rglob("*"):
+            if path.suffix in {".yaml", ".json"}:
+                self.assertNotIn(self.UNSURE_NAME, path.read_text(encoding="utf-8"), path.name)
 
 
 if __name__ == "__main__":

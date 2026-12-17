@@ -2,9 +2,10 @@
 """Export the canonical YAML data model to a GEDCOM file (7.0 or 5.5.1).
 
 This is a **full backup**: everything, no redaction — people, families, events,
-source citations, living people in full, transcriptions, scan paths/checksums,
-``OBJE`` records referencing the scans, and rejected edges (flagged `QUAY 0`, never
-as plain fact). The repository is public, so every export is a **local, private
+every source record (cited or not), living people in full, transcriptions, scan
+paths/checksums, ``OBJE`` records referencing every scan (each continuation page
+included), and rejected edges (flagged `QUAY 0` or kept as a note, never as plain
+fact). The repository is public, so every export is a **local, private
 backup** and is never committed (owner decision, 2026-10-11). Where the private
 store is present (``private/data/``), its full originals of the privately held
 records replace their public citation stubs, so the backup stays complete.
@@ -38,6 +39,8 @@ MONTHS = ["", "JAN", "FEB", "MAR", "APR", "MAY", "JUN",
           "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 
 QUAY = {"confirmed": "3", "strong-evidence": "2", "hypothesis": "1", "rejected": "0"}
+# Strongest first: a child's CHIL/FAMC link follows its best parent-link status.
+STATUS_RANK = ("confirmed", "strong-evidence", "hypothesis", "rejected")
 SEX_TAG = {"male": "M", "female": "F", "unknown": "U"}
 
 STATUS_NOTE = {
@@ -90,6 +93,32 @@ def _clean(value: Any) -> str:
 def _year_in(text: Any) -> str | None:
     match = _YEAR.search(str(text or ""))
     return match.group(1) if match else None
+
+
+def split_for_conc(text: str, width: int = LINE_WRAP) -> list[str]:
+    """Split a 5.5.1 value into CONC chunks of at most `width` UTF-8 octets.
+
+    Readers trim line ends, so a chunk must neither end nor begin with a space: the
+    split point moves back to a position between two non-space characters (5.5.1
+    advises splitting CONC values at a non-space), so no space is lost on rejoining.
+    """
+    chunks: list[str] = []
+    while len(text.encode("utf-8")) > width:
+        limit, size = 0, 0
+        for char in text:
+            size += len(char.encode("utf-8"))
+            if size > width:
+                break
+            limit += 1
+        cut = limit
+        while cut > 1 and (text[cut - 1] == " " or text[cut] == " "):
+            cut -= 1
+        if cut <= 1:  # nothing but spaces to split at: fall back to a hard cut
+            cut = limit
+        chunks.append(text[:cut])
+        text = text[cut:]
+    chunks.append(text)
+    return chunks
 
 
 def format_date(date_obj: Any) -> tuple[str | None, str | None]:
@@ -194,7 +223,23 @@ class GedcomBuilder:
         self.version = version
         self.include_hypotheses = include_hypotheses
         self.include_notes = include_notes
-        self.used_sources: set[str] = set()
+        # Person ID -> the sources whose linked_people names them, cited on the INDI.
+        self.linked_sources: dict[str, list[str]] = {}
+        for source_id in sorted(self.sources):
+            for person_id in self.sources[source_id].get("linked_people") or []:
+                self.linked_sources.setdefault(person_id, []).append(source_id)
+        # Spouse set -> marriage event IDs, for marriages a family does not list.
+        self.marriages_by_spouses: dict[frozenset[str], list[str]] = {}
+        for event_id in sorted(self.events):
+            event = self.events[event_id]
+            if event.get("event_type") != "marriage":
+                continue
+            spouses = frozenset(
+                p.get("person_id") for p in event.get("participants", [])
+                if p.get("role") in ("spouse", "principal") and p.get("person_id")
+            )
+            if len(spouses) >= 2:
+                self.marriages_by_spouses.setdefault(spouses, []).append(event_id)
         # 7.0 OBJE records to emit: (xref, path, media-type, title, sha256).
         self.media: list[tuple[str, str, str, str, str]] = []
         self.lines: list[str] = []
@@ -209,10 +254,9 @@ class GedcomBuilder:
         if self.version != "5.5.1":
             self.lines.append(f"{level} {tag} {text}".rstrip())
             return
-        first, rest = text[:LINE_WRAP], text[LINE_WRAP:]
+        first, *rest = split_for_conc(text)
         self.lines.append(f"{level} {tag} {first}".rstrip())
-        while rest:
-            chunk, rest = rest[:LINE_WRAP], rest[LINE_WRAP:]
+        for chunk in rest:
             self.lines.append(f"{level + 1} CONC {chunk}")
 
     def pointer(self, level: int, tag: str, entity_id: str) -> None:
@@ -223,7 +267,6 @@ class GedcomBuilder:
             if source_id not in self.sources:
                 continue
             self.pointer(level, "SOUR", source_id)
-            self.used_sources.add(source_id)
             if status and status in QUAY:
                 self.emit(level + 1, "QUAY", QUAY[status])
 
@@ -263,6 +306,19 @@ class GedcomBuilder:
         text = STATUS_NOTE.get(status)
         if text:
             self.emit(level, "NOTE", text)
+
+    @staticmethod
+    def child_link_status(child: dict) -> str | None:
+        """The strongest status among a child's parent links (None when it has none)."""
+        statuses = {r.get("status") for r in child.get("parent_relationships", [])}
+        return next((status for status in STATUS_RANK if status in statuses), None)
+
+    def child_linked(self, child: dict) -> bool:
+        """Whether the child is written as CHIL/FAMC: never when every parent link is
+        rejected (a note keeps it instead), nor when the best link is a hypothesis
+        and hypotheses are excluded."""
+        status = self.child_link_status(child)
+        return status != "rejected" and self.allowed(status)
 
     def resn_privacy(self, level: int) -> None:
         self.emit(level, "RESN", "PRIVACY" if self.version != "5.5.1" else "privacy")
@@ -343,6 +399,8 @@ class GedcomBuilder:
             self.cite(2, occupation.get("source_ids"))
 
         self.emit_family_links(person_id)
+        # Every source that names the person, cited or not elsewhere in the record.
+        self.cite(1, self.linked_sources.get(person_id))
 
         if self.include_notes:
             for entry in person.get("notes", []):
@@ -383,14 +441,16 @@ class GedcomBuilder:
                 partner.get("person_id") == person_id
                 for partner in family.get("partners", [])
             )
-            is_child = any(
-                child.get("person_id") == person_id
-                for child in family.get("children", [])
+            child = next(
+                (child for child in family.get("children", [])
+                 if child.get("person_id") == person_id),
+                None,
             )
             if is_partner:
                 self.pointer(1, "FAMS", family_id)
-            if is_child:
+            if child is not None and self.child_linked(child):
                 self.pointer(1, "FAMC", family_id)
+                self.emit_status_note(2, self.child_link_status(child))
 
     def documented_child_xref(self, family_id: str, index: int) -> str:
         return f"DOC{xref(family_id)}_{index}"
@@ -430,19 +490,29 @@ class GedcomBuilder:
                  if self.people.get(p.get("person_id"), {}).get("sex") == "male"]
         females = [p for p in partners
                    if self.people.get(p.get("person_id"), {}).get("sex") == "female"]
-        husband = males[0] if males else (partners[0] if partners else None)
-        wife = females[0] if females else (
-            next((p for p in partners if p is not husband), None)
+        # HUSB/WIFE are partner slots: prefer a male (else a non-female) for HUSB, then
+        # a female for WIFE, and never drop the second partner.
+        husband = males[0] if males else next(
+            (p for p in partners if not any(p is f for f in females)),
+            partners[0] if partners else None,
+        )
+        wife = next((p for p in females if p is not husband), None) or next(
+            (p for p in partners if p is not husband), None
         )
         if husband:
             self.pointer(1, "HUSB", husband["person_id"])
-        if wife and wife is not husband:
+        if wife:
             self.pointer(1, "WIFE", wife["person_id"])
 
+        rejected_children: list[dict] = []
         for child in family.get("children", []):
             child_id = child.get("person_id")
-            if child_id:
+            if not child_id:
+                continue
+            if self.child_linked(child):
                 self.pointer(1, "CHIL", child_id)
+            elif self.child_link_status(child) == "rejected":
+                rejected_children.append(child)
         for index, _documented in enumerate(family.get("documented_children", []), 1):
             self.lines.append(
                 f"1 CHIL @{self.documented_child_xref(family_id, index)}@"
@@ -452,15 +522,38 @@ class GedcomBuilder:
 
         for source_id in self.collect_parentage_sources(family):
             self.pointer(1, "SOUR", source_id)
-            self.used_sources.add(source_id)
+
+        for child in rejected_children:
+            self.emit_rejected_child_note(child)
 
         if self.include_notes:
             for entry in family.get("notes", []):
                 self.note(1, entry.get("text"), entry.get("source_ids"))
 
+    def emit_rejected_child_note(self, child: dict) -> None:
+        """A child whose every parent link is rejected gets no CHIL/FAMC; this note
+        keeps the disproven link visible, its sources cited at QUAY 0."""
+        child_id = child.get("person_id")
+        name = _clean(self.people.get(child_id, {}).get("preferred_name"))
+        label = f"{child_id} ({name})" if name else child_id
+        self.emit(1, "NOTE", f"Rejected child link: {label}. {STATUS_NOTE['rejected']}")
+        source_ids: list[str] = []
+        for relationship in child.get("parent_relationships", []):
+            for source_id in relationship.get("source_ids", []):
+                if source_id not in source_ids:
+                    source_ids.append(source_id)
+        self.cite(2, source_ids, "rejected")
+
     def emit_marriage(self, family: dict) -> None:
+        # The family's own event_ids first; then a marriage whose spouses are exactly
+        # the family's partners, which the family does not list.
+        spouses = frozenset(
+            p.get("person_id") for p in family.get("partners", []) if p.get("person_id")
+        )
+        candidates = [*family.get("event_ids", []),
+                      *self.marriages_by_spouses.get(spouses, [])]
         marriage_event = None
-        for event_id in family.get("event_ids", []):
+        for event_id in candidates:
             event = self.events.get(event_id)
             if event and event.get("event_type") == "marriage" and self.allowed(
                 event.get("status")
@@ -486,9 +579,12 @@ class GedcomBuilder:
         collected: list[str] = []
         seen: set[str] = set()
         for child in family.get("children", []):
+            if not self.child_linked(child):
+                continue
             for relationship in child.get("parent_relationships", []):
-                if not self.allowed(relationship.get("status")):
-                    continue
+                status = relationship.get("status")
+                if status == "rejected" or not self.allowed(status):
+                    continue  # a rejected link's sources are never cited as plain fact
                 for source_id in relationship.get("source_ids", []):
                     if source_id in self.sources and source_id not in seen:
                         seen.add(source_id)
@@ -497,8 +593,10 @@ class GedcomBuilder:
 
     # -- sources ------------------------------------------------------------
     def emit_sources(self) -> None:
+        # Every loaded source, cited or not: one named only in linked_people (or in
+        # nothing) still belongs in the full backup.
         repositories: dict[str, str] = {}
-        for source_id in sorted(self.used_sources):
+        for source_id in sorted(self.sources):
             source = self.sources[source_id]
             name = _clean((source.get("repository") or {}).get("name"))
             if name and name not in repositories:
@@ -508,7 +606,7 @@ class GedcomBuilder:
             self.lines.append(f"0 @{xref(repo_id)}@ REPO")
             self.emit(1, "NAME", name)
 
-        for source_id in sorted(self.used_sources):
+        for source_id in sorted(self.sources):
             source = self.sources[source_id]
             self.lines.append(f"0 @{xref(source_id)}@ SOUR")
             self.emit(1, "TITL", source.get("title"))
@@ -537,7 +635,7 @@ class GedcomBuilder:
             self.emit_private_source_detail(source_id, source)
 
     def emit_private_source_detail(self, source_id: str, source: dict) -> None:
-        """Archival-only: transcription, private paths, and the scan as OBJE."""
+        """Archival-only: transcription, private paths, and every scan page as OBJE."""
         transcription = _clean(source.get("transcription"))
         if transcription:
             self.emit(1, "NOTE", f"Transcription: {transcription}")
@@ -548,28 +646,35 @@ class GedcomBuilder:
         repo_path = _clean(repository.get("repository_path"))
         if repo_path:
             self.emit(1, "NOTE", f"Repository file: {repo_path}")
-        digital = source.get("digital_file") or {}
-        path = _clean(digital.get("path"))
-        if not path:
-            return
-        extension = path.rsplit(".", 1)[-1].lower()
-        form_551, form_70 = MEDIA_FORMS.get(
-            extension, (extension, "application/octet-stream")
-        )
-        title = _clean(source.get("title"))
-        sha = _clean(digital.get("sha256"))
-        if self.version == "5.5.1":
-            self.emit(1, "OBJE")
-            self.emit(2, "FILE", path)
-            self.emit(3, "FORM", form_551)
-            if title:
-                self.emit(2, "TITL", title)
-            if sha:
-                self.emit(2, "NOTE", f"sha256: {sha}")
-        else:
-            obj_xref = f"OBJ{xref(source_id)}"
-            self.lines.append(f"1 OBJE @{obj_xref}@")
-            self.media.append((obj_xref, path, form_70, title, sha))
+        # The primary scan, then every continuation page in reading order.
+        source_title = _clean(source.get("title"))
+        refs = [source.get("digital_file"), *(source.get("additional_pages") or [])]
+        for index, ref in enumerate(refs):
+            if not isinstance(ref, dict):
+                continue
+            path = _clean(ref.get("path"))
+            if not path:
+                continue
+            extension = path.rsplit(".", 1)[-1].lower()
+            form_551, form_70 = MEDIA_FORMS.get(
+                extension, (extension, "application/octet-stream")
+            )
+            title = source_title
+            if index and title:
+                title = f"{title} (additional page {index})"
+            sha = _clean(ref.get("sha256"))
+            if self.version == "5.5.1":
+                self.emit(1, "OBJE")
+                self.emit(2, "FILE", path)
+                self.emit(3, "FORM", form_551)
+                if title:
+                    self.emit(2, "TITL", title)
+                if sha:
+                    self.emit(2, "NOTE", f"sha256: {sha}")
+            else:
+                obj_xref = f"OBJ{xref(source_id)}" + (f"_{index}" if index else "")
+                self.lines.append(f"1 OBJE @{obj_xref}@")
+                self.media.append((obj_xref, path, form_70, title, sha))
 
     def emit_media(self) -> None:
         """7.0 requires OBJE to be a record; emit the collected scan records."""

@@ -79,10 +79,16 @@ def classify(person: dict) -> str:
     for omission in person.get("deliberate_omissions") or []:
         if isinstance(omission, dict) and omission.get("field") == "parents":
             return "declared"
-    # Match phrases in the notes only: a reason given for another declared field (say, a death
+    # Match phrases in the person's notes only (text and text_pt). Not the profiles, whose
+    # generic producer tags ("published genealogy", "[LEAD]") say nothing about the parents,
+    # and not deliberate_omissions: a reason given for another declared field (say, a death
     # "not located") must not silently acknowledge the parents.
-    legacy = {key: value for key, value in person.items() if key != "deliberate_omissions"}
-    blob = yaml.safe_dump(legacy, allow_unicode=True).lower()
+    blob = " ".join(
+        str(note.get(key) or "")
+        for note in person.get("notes") or []
+        if isinstance(note, dict)
+        for key in ("text", "text_pt")
+    ).lower()
     return "phrase" if any(k in blob for k in ACKNOWLEDGED) else "review"
 
 

@@ -17,6 +17,10 @@ event_ids:
 - E-0028
 family_ids:
 - F-0003
+deliberate_omissions:
+- field: parents
+  reason: 'Parents not named in any held record. Her birth and death events derive from her son Geraldo''s 1952 marriage (CIV-0002), which names her but not her parents; the decisive record is her 1946 Eugenópolis óbito.'
+  reason_pt: 'Pais não nomeados em nenhum registo guardado. Os eventos de nascimento e óbito derivam do casamento do filho Geraldo em 1952 (CIV-0002), que a nomeia mas não aos pais; o registo decisivo é o óbito de Eugenópolis, 1946.'
 notes:
 - text: >-
     Ahnentafel position 9. Died 16 April 1946, per her son Geraldo's 1952 marriage
