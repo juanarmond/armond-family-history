@@ -26,12 +26,13 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from scripts import build_pages_site  # noqa: E402
+from validation.model import safe_load  # noqa: E402
 
 
 def _load_dir(directory: Path) -> list[dict]:
     out = []
     for path in directory.rglob("*.yaml"):
-        rec = yaml.safe_load(path.read_text(encoding="utf-8"))
+        rec = safe_load(path.read_text(encoding="utf-8"))
         if isinstance(rec, dict) and rec.get("id"):
             out.append(rec)
     return out
@@ -56,28 +57,32 @@ class PagesSiteEvidenceTest(unittest.TestCase):
         build_pages_site.OUTPUT = Path(cls._tmp.name) / "_site"
         build_pages_site.main()
         cls.site = build_pages_site.OUTPUT
+        cls.people = _load_dir(ROOT / "data" / "people")
+        cls.living = {p["id"] for p in cls.people if p.get("privacy") == "living"}
+        # Source and FAN records, read once for every test.
+        cls.records = _load_dir(ROOT / "data" / "sources") + _load_dir(ROOT / "data" / "fan")
+        # Each published entity's YAML, by id (a file is named after its id).
+        cls.site_yaml = {path.stem: path for path in (cls.site / "data").rglob("*.yaml")}
 
     @classmethod
     def tearDownClass(cls) -> None:
         build_pages_site.OUTPUT = cls._original
         cls._tmp.cleanup()
 
+    def published_records(self) -> list[dict]:
+        """Records published with their scans: they name no living person and are not withheld."""
+        return [rec for rec in self.records if _published(rec, self.living)]
+
     def test_publishable_multipage_documents_ship_every_page(self) -> None:
-        living = {p["id"] for p in _load_dir(ROOT / "data" / "people") if p.get("privacy") == "living"}
         missing: list[str] = []
         checked_pages = 0
-        # A record is published with its scans only when it names no living person and is
-        # not withheld.
-        for directory in (ROOT / "data" / "sources", ROOT / "data" / "fan"):
-            for rec in _load_dir(directory):
-                if not _published(rec, living):
-                    continue
-                for ref in [rec.get("digital_file"), *(rec.get("additional_pages") or [])]:
-                    path = ref.get("path") if isinstance(ref, dict) else None
-                    if isinstance(path, str) and path.startswith("evidence/"):
-                        checked_pages += 1
-                        if not (self.site / path).exists():
-                            missing.append(f"{rec.get('id')}: {path}")
+        for rec in self.published_records():
+            for ref in [rec.get("digital_file"), *(rec.get("additional_pages") or [])]:
+                path = ref.get("path") if isinstance(ref, dict) else None
+                if isinstance(path, str) and path.startswith("evidence/"):
+                    checked_pages += 1
+                    if not (self.site / path).exists():
+                        missing.append(f"{rec.get('id')}: {path}")
 
         self.assertGreater(checked_pages, 0, "no evidence pages were checked")
         self.assertEqual(
@@ -88,58 +93,48 @@ class PagesSiteEvidenceTest(unittest.TestCase):
         )
 
     def test_multipage_pdfs_ship_their_page_images(self) -> None:
-        living = {p["id"] for p in _load_dir(ROOT / "data" / "people") if p.get("privacy") == "living"}
         problems: list[str] = []
         checked = 0
-        for directory in (ROOT / "data" / "sources", ROOT / "data" / "fan"):
-            for rec in _load_dir(directory):
-                if not _published(rec, living):
+        for rec in self.published_records():
+            site_rec = safe_load(self.site_yaml[rec["id"]].read_text(encoding="utf-8"))
+            for ref in [site_rec.get("digital_file"), *(site_rec.get("additional_pages") or [])]:
+                path = ref.get("path") if isinstance(ref, dict) else None
+                if not isinstance(path, str) or not path.lower().endswith(".pdf"):
                     continue
-                published = next(self.site.rglob(f"data/**/{rec['id']}.yaml"))
-                site_rec = yaml.safe_load(published.read_text(encoding="utf-8"))
-                for ref in [site_rec.get("digital_file"), *(site_rec.get("additional_pages") or [])]:
-                    path = ref.get("path") if isinstance(ref, dict) else None
-                    if not isinstance(path, str) or not path.lower().endswith(".pdf"):
-                        continue
-                    pdf = pdfium.PdfDocument(ROOT / path)
-                    total = len(pdf)
-                    pdf.close()
-                    listed = [spec["page"] for spec in ref.get("show_pages") or []]
-                    expected = listed or (list(range(1, total + 1)) if total > 1 else [])
-                    rendered = ref.get("rendered_pages") or []
-                    if [page["page"] for page in rendered] != expected:
-                        problems.append(f"{rec['id']}: {path} rendered {[p['page'] for p in rendered]}, expected {expected}")
-                    problems += [
-                        f"{rec['id']}: missing {page['path']}"
-                        for page in rendered
-                        if not (self.site / page["path"]).is_file()
-                    ]
-                    checked += bool(expected)
+                pdf = pdfium.PdfDocument(ROOT / path)
+                total = len(pdf)
+                pdf.close()
+                listed = [spec["page"] for spec in ref.get("show_pages") or []]
+                expected = listed or (list(range(1, total + 1)) if total > 1 else [])
+                rendered = ref.get("rendered_pages") or []
+                if [page["page"] for page in rendered] != expected:
+                    problems.append(f"{rec['id']}: {path} rendered {[p['page'] for p in rendered]}, expected {expected}")
+                problems += [
+                    f"{rec['id']}: missing {page['path']}"
+                    for page in rendered
+                    if not (self.site / page["path"]).is_file()
+                ]
+                checked += bool(expected)
         self.assertGreater(checked, 0, "no multi-page PDF was checked")
         self.assertEqual(problems, [], f"multi-page PDFs would show only their first page on iOS: {problems}")
 
     def test_tiff_scans_ship_a_displayable_rendering(self) -> None:
         # Browsers cannot draw a TIFF; the site must carry a JPEG beside each published one.
-        living = {p["id"] for p in _load_dir(ROOT / "data" / "people") if p.get("privacy") == "living"}
         problems: list[str] = []
-        for directory in (ROOT / "data" / "sources", ROOT / "data" / "fan"):
-            for rec in _load_dir(directory):
-                if not _published(rec, living):
+        for rec in self.published_records():
+            site_rec = safe_load(self.site_yaml[rec["id"]].read_text(encoding="utf-8"))
+            for ref in [site_rec.get("digital_file"), *(site_rec.get("additional_pages") or [])]:
+                path = ref.get("path") if isinstance(ref, dict) else None
+                if not isinstance(path, str) or not path.lower().endswith((".tif", ".tiff")):
                     continue
-                published = next(self.site.rglob(f"data/**/{rec['id']}.yaml"))
-                site_rec = yaml.safe_load(published.read_text(encoding="utf-8"))
-                for ref in [site_rec.get("digital_file"), *(site_rec.get("additional_pages") or [])]:
-                    path = ref.get("path") if isinstance(ref, dict) else None
-                    if not isinstance(path, str) or not path.lower().endswith((".tif", ".tiff")):
-                        continue
-                    rendered = ref.get("rendered_pages") or []
-                    if not rendered or not all((self.site / page["path"]).is_file() for page in rendered):
-                        problems.append(f"{rec['id']}: {path}")
+                rendered = ref.get("rendered_pages") or []
+                if not rendered or not all((self.site / page["path"]).is_file() for page in rendered):
+                    problems.append(f"{rec['id']}: {path}")
         self.assertEqual(problems, [], f"TIFF scans without a displayable rendering: {problems}")
 
     def test_no_living_person_name_or_private_path_is_published(self) -> None:
         living_names = set()
-        for person in _load_dir(ROOT / "data" / "people"):
+        for person in self.people:
             if person.get("privacy") != "living":
                 continue
             variants = [v.get("value") for v in person.get("name_variants") or [] if isinstance(v, dict)]
@@ -161,20 +156,16 @@ class PagesSiteEvidenceTest(unittest.TestCase):
         self.assertEqual(leaked, [], f"published files leak private material: {leaked}")
 
     def test_withheld_records_ship_no_scan_or_transcription(self) -> None:
-        withheld = [
-            rec
-            for directory in (ROOT / "data" / "sources", ROOT / "data" / "fan")
-            for rec in _load_dir(directory)
-            if rec.get("withhold_from_site") is True
-        ]
+        withheld = [rec for rec in self.records if rec.get("withhold_from_site") is True]
         leaked: list[str] = []
         for rec in withheld:
             for ref in [rec.get("digital_file"), *(rec.get("additional_pages") or [])]:
                 path = ref.get("path") if isinstance(ref, dict) else None
                 if isinstance(path, str) and (self.site / path).exists():
                     leaked.append(f"{rec['id']}: {path}")
-            for published in self.site.rglob(f"{rec['id']}.yaml"):
-                data = yaml.safe_load(published.read_text(encoding="utf-8"))
+            published = self.site_yaml.get(rec["id"])
+            if published is not None:
+                data = safe_load(published.read_text(encoding="utf-8"))
                 if isinstance(data, dict) and data.get("transcription"):
                     leaked.append(f"{rec['id']}: transcription")
         self.assertEqual(leaked, [], f"withheld records were published: {leaked}")
@@ -249,7 +240,7 @@ class PagesSiteFailsClosedTest(unittest.TestCase):
         cls._tmp.cleanup()
 
     def _site_yaml(self, rel: str) -> dict:
-        return yaml.safe_load((self.site / rel).read_text(encoding="utf-8"))
+        return safe_load((self.site / rel).read_text(encoding="utf-8"))
 
     def test_unknown_privacy_is_treated_as_living(self) -> None:
         self.assertEqual(self._site_yaml("data/people/P-0002.yaml")["preferred_name"],

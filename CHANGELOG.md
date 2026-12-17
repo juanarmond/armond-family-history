@@ -5,6 +5,24 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Whole-repository simplify pass (2026-12-17)
+
+- Python tooling: one owner each for YAML loading (libyaml C loader/dumper when available), entity loading, evidence
+  file records, SHA-256, atomic writes, the source-kind union, identifier lookup and the publication privacy predicates
+  (`scripts/validation/model.py`, `identifiers.py`); `SOURCE_KINDS` and the ID patterns derive from `ENTITY_CONFIGS`.
+  Duplicated validator, builder, audit and change-set code folded into shared helpers; messages and outputs unchanged.
+  `validate` ~3.9 s → ~2.4 s, site build ~14 s → ~7 s, GEDZIP ~18 s → ~3 s (scans stored, not deflated).
+- Schemas share `sha256`, `evidencePath`, `evidencePage`, `isoDate` and `year` definitions; the triage index refs the
+  common ID patterns (now also rejecting `-0000`); `tests/test_schema_parity.py` keeps schema ID patterns in step with
+  `ENTITY_CONFIGS`.
+- Viewer: the tree loads before `app.js` is imported and is handed over without a JSON round trip; the entity index is
+  fetched once and data files are revalidated (`no-cache`) rather than re-downloaded; living people get an explicit
+  allow-list view; one rule each for who is living, visible relationships, source-ID routing and entity links; dead
+  projection fields, strings and helpers removed; `app.js` ~400 lines shorter.
+- Workers (not deployed): shared JSON/cache helpers; cached answers no longer download the knowledge base; source IDs
+  match any known prefix; `tests/js/worker-parity.test.mjs` holds the per-Worker copies of the origin/secret helpers,
+  `NOTIFY_API` and the branch list in step. The service worker uses navigation preload.
+
 ### Fixed — Whole-repository code review (2026-12-17)
 
 - Validator: living-person privacy rules now follow the full citation graph and FAN participants; duplicate source IDs

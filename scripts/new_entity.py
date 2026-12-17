@@ -12,6 +12,7 @@ import os
 import re
 import shutil
 import stat
+import sys
 import tempfile
 import uuid
 from collections import defaultdict
@@ -19,7 +20,7 @@ from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Iterator
+from typing import Any, BinaryIO, Iterator
 
 import yaml
 
@@ -27,34 +28,46 @@ if __package__:
     from .validate_data import REPOSITORY_ROOT, validate_repository
     from .validation.identifiers import (
         ENTITY_CONFIGS,
+        EVIDENCE_KINDS,
         KINDS_BY_SINGULAR,
         SOURCE_KINDS,
         EntityConfig,
+        config_for_identifier,
         format_identifier,
         parse_identifier,
     )
     from .validation.model import (
         ValidationResult,
+        atomic_write,
+        evidence_file_records,
         is_private_store_path,
         load_yaml,
+        safe_load,
         sha256_file,
     )
-else:
+    from .validation.triage import _inventory_documents
+else:  # run as a script, or imported with scripts/ on sys.path
     from validate_data import REPOSITORY_ROOT, validate_repository
     from validation.identifiers import (
         ENTITY_CONFIGS,
+        EVIDENCE_KINDS,
         KINDS_BY_SINGULAR,
         SOURCE_KINDS,
         EntityConfig,
+        config_for_identifier,
         format_identifier,
         parse_identifier,
     )
     from validation.model import (
         ValidationResult,
+        atomic_write,
+        evidence_file_records,
         is_private_store_path,
         load_yaml,
+        safe_load,
         sha256_file,
     )
+    from validation.triage import _inventory_documents
 
 
 TRANSACTION_DIRECTORY = ".entity-promotion-transaction"
@@ -64,6 +77,8 @@ CHANGE_SET_KEYS = {"id", "promote", "replace", "evidence"}
 REPLACE_KEYS = {"path", "base_sha256", "content_from"}
 EVIDENCE_KEYS = {"from", "sha256", "to", "authorisation"}
 LEDGER_RELATIVE_PATH = "data/id-ledger.yaml"
+INVENTORY_RELATIVE_PATH = "data/document-inventory.yaml"
+DRAFTS_RELATIVE_PATH = "research/entity-drafts"
 # The tracked, public evidence tree and the gitignored private store's evidence.
 EVIDENCE_ROOTS = ("evidence", "private/evidence")
 
@@ -159,7 +174,7 @@ def _pid_is_running(pid: int) -> bool:
 
 
 def _read_lock_pid(lock_path: Path) -> int | None:
-    document = yaml.safe_load(lock_path.read_text(encoding="utf-8"))
+    document = safe_load(lock_path.read_text(encoding="utf-8"))
     pid = document.get("pid") if isinstance(document, dict) else None
     if isinstance(pid, int) and not isinstance(pid, bool) and pid > 0:
         return pid
@@ -248,18 +263,43 @@ def _transaction_guard(root: Path) -> None:
         )
 
 
+def _raise_if_invalid(
+    result: ValidationResult,
+    stage: str,
+    problem: str,
+    consequence: str,
+    *,
+    limit: int,
+    live_warnings: frozenset[str] | None = None,
+) -> None:
+    """Raise on any validation error and, when ``live_warnings`` is given, on any
+    warning it does not already contain."""
+    if result.errors:
+        details = "\n".join(issue.render() for issue in result.errors[:limit])
+        raise AllocationError(f"{stage}: {problem}; {consequence}:\n{details}")
+    if live_warnings is None:
+        return
+    introduced = [
+        issue.render()
+        for issue in result.warnings
+        if issue.render() not in live_warnings
+    ]
+    if introduced:
+        raise AllocationError(
+            f"{stage}: "
+            + "; ".join(f"new warning introduced: {issue}" for issue in introduced)
+            + f"; {consequence}"
+        )
+
+
 def _live_precheck(
     root: Path, schema_dir: Path | None, consequence: str
 ) -> tuple[dict[str, Any], frozenset[str]]:
     result = validate_repository(root, schema_dir=schema_dir)
-    if result.errors:
-        details = "\n".join(issue.render() for issue in result.errors[:10])
-        raise AllocationError(
-            f"live pre-check: repository validation failed; {consequence}"
-            + (f":\n{details}" if details else "")
-        )
-    ledger_path = root / "data" / "id-ledger.yaml"
-    ledger = load_yaml(ledger_path)
+    _raise_if_invalid(
+        result, "live pre-check", "repository validation failed", consequence, limit=10
+    )
+    ledger = load_yaml(root / LEDGER_RELATIVE_PATH)
     if not isinstance(ledger, dict) or ledger.get("version") != 2:
         raise AllocationError("live pre-check: ID ledger version 2 is required")
     return ledger, frozenset(issue.render() for issue in result.warnings)
@@ -272,11 +312,12 @@ def _validated_ledger(
     return ledger
 
 
-def _config_for_identifier(identifier: str) -> tuple[str, EntityConfig] | None:
-    for kind, config in ENTITY_CONFIGS.items():
-        if parse_identifier(identifier, config) is not None:
-            return kind, config
-    return None
+def _draft_path(root: Path, identifier: str) -> Path:
+    return root / DRAFTS_RELATIVE_PATH / f"{identifier}.yaml"
+
+
+def _live_path(root: Path, config: EntityConfig, identifier: str) -> Path:
+    return root / "data" / config.directory / f"{identifier}.yaml"
 
 
 def _render_draft(
@@ -303,12 +344,19 @@ def _render_draft(
     return yaml.safe_dump(document, sort_keys=False, allow_unicode=True)
 
 
-def _as_bytes(content: str | bytes) -> bytes:
-    return content.encode("utf-8") if isinstance(content, str) else content
+def _fsync_write(handle: BinaryIO, content: bytes | BinaryIO) -> None:
+    """Write ``content`` (bytes, or all of an open reader), flush and fsync."""
+    if isinstance(content, bytes):
+        handle.write(content)
+    else:
+        shutil.copyfileobj(content, handle, 1024 * 1024)
+    handle.flush()
+    os.fsync(handle.fileno())
 
 
-def _atomic_replace(path: Path, content: str | bytes) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
+@contextmanager
+def _durable_temp(path: Path, content: bytes | BinaryIO) -> Iterator[Path]:
+    """Yield a durably written temporary file beside ``path``; removed on exit."""
     descriptor, temporary_name = tempfile.mkstemp(
         dir=path.parent,
         prefix=f".{path.name}.",
@@ -317,38 +365,22 @@ def _atomic_replace(path: Path, content: str | bytes) -> None:
     temporary_path = Path(temporary_name)
     try:
         with os.fdopen(descriptor, "wb") as handle:
-            handle.write(_as_bytes(content))
-            handle.flush()
-            os.fsync(handle.fileno())
-        if path.exists():
-            os.chmod(temporary_path, path.stat().st_mode & 0o777)
-        os.replace(temporary_path, path)
+            _fsync_write(handle, content)
+        yield temporary_path
     finally:
         temporary_path.unlink(missing_ok=True)
 
 
 def _link_new_file(path: Path, content: bytes) -> None:
     """Create ``path`` with ``content`` atomically; FileExistsError if present."""
-    descriptor, temporary_name = tempfile.mkstemp(
-        dir=path.parent,
-        prefix=f".{path.name}.",
-        suffix=".tmp",
-    )
-    temporary_path = Path(temporary_name)
-    try:
-        with os.fdopen(descriptor, "wb") as handle:
-            handle.write(content)
-            handle.flush()
-            os.fsync(handle.fileno())
+    with _durable_temp(path, content) as temporary_path:
         os.link(temporary_path, path)
-    finally:
-        temporary_path.unlink(missing_ok=True)
 
 
-def _atomic_create(path: Path, content: str | bytes) -> None:
+def _atomic_create(path: Path, content: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     try:
-        _link_new_file(path, _as_bytes(content))
+        _link_new_file(path, content.encode("utf-8"))
     except FileExistsError as exc:
         raise AllocationError(f"refusing to overwrite {path}") from exc
 
@@ -365,7 +397,7 @@ def _allocated_numbers(
         # A reclassified source keeps its ID (and prefix) in another category
         # directory, so every category directory can hold this prefix.
         paths += (root / "data" / "sources").glob("*/*.yaml")
-    paths += (root / "research" / "entity-drafts").glob("*.yaml")
+    paths += (root / DRAFTS_RELATIVE_PATH).glob("*.yaml")
     for path in paths:
         number = parse_identifier(path.stem, config)
         if number is not None:
@@ -403,7 +435,7 @@ def reserve_entity(
                 f"{config.prefix} identifier space is exhausted at four digits"
             )
         identifier = format_identifier(next_number, config.prefix)
-        draft_path = root / "research" / "entity-drafts" / f"{identifier}.yaml"
+        draft_path = _draft_path(root, identifier)
         if draft_path.exists():
             raise AllocationError(f"refusing to overwrite {draft_path}")
         content = _render_draft(root, config, identifier, template_dir)
@@ -417,7 +449,7 @@ def reserve_entity(
         ledger_content = yaml.safe_dump(
             updated_ledger, sort_keys=False, allow_unicode=True
         )
-        _atomic_replace(root / "data" / "id-ledger.yaml", ledger_content)
+        atomic_write(root / LEDGER_RELATIVE_PATH, ledger_content)
         try:
             _atomic_create(draft_path, content)
         except Exception as exc:
@@ -437,7 +469,7 @@ def materialize_reserved_entity(
     template_dir: Path | None = None,
 ) -> ReservationResult:
     root = root.resolve()
-    resolved = _config_for_identifier(identifier)
+    resolved = config_for_identifier(identifier)
     if resolved is None:
         raise AllocationError(f"invalid entity identifier {identifier!r}")
     kind, config = resolved
@@ -446,7 +478,7 @@ def materialize_reserved_entity(
         ledger = _validated_ledger(root, schema_dir)
         if identifier not in ledger["reserved_ids"][kind]:
             raise AllocationError(f"{identifier} is not reserved")
-        draft_path = root / "research" / "entity-drafts" / f"{identifier}.yaml"
+        draft_path = _draft_path(root, identifier)
         if draft_path.exists():
             raise AllocationError(f"refusing to overwrite {draft_path}")
         content = _render_draft(root, config, identifier, template_dir)
@@ -607,16 +639,16 @@ def _resolve_promotion_batch(
         raise AllocationError("promotion identifiers must be distinct")
     resolved_batch: list[tuple[str, str, EntityConfig, Path, Path]] = []
     for identifier in identifiers:
-        resolved = _config_for_identifier(identifier)
+        resolved = config_for_identifier(identifier)
         if resolved is None:
             raise AllocationError(f"invalid entity identifier {identifier!r}")
         kind, config = resolved
         if identifier not in ledger["reserved_ids"][kind]:
             raise AllocationError(f"{identifier} is not reserved")
-        draft_path = root / "research" / "entity-drafts" / f"{identifier}.yaml"
+        draft_path = _draft_path(root, identifier)
         if not draft_path.is_file():
             raise AllocationError(f"reserved draft is missing: {draft_path}")
-        target_path = root / "data" / config.directory / f"{identifier}.yaml"
+        target_path = _live_path(root, config, identifier)
         if target_path.exists():
             raise AllocationError(f"refusing to overwrite {target_path}")
         resolved_batch.append(
@@ -635,33 +667,19 @@ def _ledger_without_reservations(
     return updated
 
 
-def _evidence_file_records(entity: dict[str, Any]) -> list[dict[str, Any]]:
-    """A source or FAN entity's digital_file and additional_pages records."""
-    digital_file = entity.get("digital_file")
-    files = [digital_file] if isinstance(digital_file, dict) else []
-    pages = entity.get("additional_pages")
-    if isinstance(pages, list):
-        files += [page for page in pages if isinstance(page, dict)]
-    return files
-
-
 def _held_evidence_hashes(root: Path) -> dict[str, str]:
     """Map every evidence sha256 already held to the record that holds it."""
     held: dict[str, str] = {}
-    inventory = load_yaml(root / "data" / "document-inventory.yaml")
-    documents = inventory.get("documents") if isinstance(inventory, dict) else None
-    for document in documents if isinstance(documents, list) else []:
-        if not isinstance(document, dict):
-            continue
+    for document in _inventory_documents(root):
         for file_record in document.get("files") or []:
             if isinstance(file_record, dict) and isinstance(
                 file_record.get("sha256"), str
             ):
                 held.setdefault(
                     file_record["sha256"],
-                    f"{document.get('inventory_id')} in data/document-inventory.yaml",
+                    f"{document.get('inventory_id')} in {INVENTORY_RELATIVE_PATH}",
                 )
-    for kind in (*SOURCE_KINDS, "fan"):
+    for kind in EVIDENCE_KINDS:
         directory = root / "data" / ENTITY_CONFIGS[kind].directory
         if not directory.is_dir():
             continue
@@ -669,7 +687,7 @@ def _held_evidence_hashes(root: Path) -> dict[str, str]:
             entity = load_yaml(path)
             if not isinstance(entity, dict):
                 continue
-            for file_record in _evidence_file_records(entity):
+            for file_record in evidence_file_records(entity):
                 if isinstance(file_record.get("sha256"), str):
                     held.setdefault(
                         file_record["sha256"], f"{entity.get('id')} ({path.name})"
@@ -722,12 +740,6 @@ def _resolve_change_set(
     seen_hashes: set[str] = set()
     for transfer in change_set.evidence:
         destination = root / transfer.destination
-        if not transfer.authorisation.strip():
-            problems.append(
-                f"{transfer.destination}: evidence transfer requires an owner "
-                "authorisation reference"
-            )
-            continue
         private = is_private_store_path(transfer.destination)
         if private and not (root / "private").is_dir():
             problems.append(
@@ -801,7 +813,7 @@ def _check_evidence_privacy(
     if not evidence:
         return
     try:
-        inventory = load_yaml(staging_root / "data" / "document-inventory.yaml")
+        inventory = load_yaml(staging_root / INVENTORY_RELATIVE_PATH)
     except (OSError, yaml.YAMLError) as exc:
         raise _stage_error(
             "evidence privacy", [f"cannot read the staged document inventory: {exc}"]
@@ -816,7 +828,7 @@ def _check_evidence_privacy(
             ):
                 inventoried[file_record["path"]].append(file_record)
     cited: set[str] = set()
-    for kind in (*SOURCE_KINDS, "fan"):
+    for kind in EVIDENCE_KINDS:
         for path in (staging_root / "data" / ENTITY_CONFIGS[kind].directory).glob(
             "*.yaml"
         ):
@@ -827,7 +839,7 @@ def _check_evidence_privacy(
             if isinstance(entity, dict):
                 cited.update(
                     file_record["path"]
-                    for file_record in _evidence_file_records(entity)
+                    for file_record in evidence_file_records(entity)
                     if isinstance(file_record.get("path"), str)
                 )
 
@@ -877,19 +889,7 @@ def _copy_tree(source: Path, destination: Path, *, hardlink: bool = False) -> No
 def _copy_new_file(source: Path, destination: Path) -> None:
     """Copy into a path that must not exist ('x' never writes through a link)."""
     with source.open("rb") as reader, destination.open("xb") as writer:
-        shutil.copyfileobj(reader, writer, 1024 * 1024)
-        writer.flush()
-        os.fsync(writer.fileno())
-
-
-def _new_warnings(
-    validation: ValidationResult, live_warnings: frozenset[str]
-) -> list[str]:
-    return [
-        issue.render()
-        for issue in validation.warnings
-        if issue.render() not in live_warnings
-    ]
+        _fsync_write(writer, reader)
 
 
 def _validate_prospective_promotion(
@@ -908,7 +908,8 @@ def _validate_prospective_promotion(
         staging_root = Path(temporary_name)
         try:
             _copy_tree(root / "data", staging_root / "data")
-            _copy_tree(root / "research", staging_root / "research")
+            # The staged validation reads only the drafts from research/.
+            _copy_tree(root / DRAFTS_RELATIVE_PATH, staging_root / DRAFTS_RELATIVE_PATH)
             _copy_tree(root / "evidence", staging_root / "evidence", hardlink=True)
             if any(is_private_store_path(t.destination) for t, _ in evidence):
                 # A staged private/ makes the validator check every privately held
@@ -919,18 +920,8 @@ def _validate_prospective_promotion(
                     hardlink=True,
                 )
             for identifier, _, config, _, _ in batch:
-                staging_draft = (
-                    staging_root
-                    / "research"
-                    / "entity-drafts"
-                    / f"{identifier}.yaml"
-                )
-                staging_target = (
-                    staging_root
-                    / "data"
-                    / config.directory
-                    / f"{identifier}.yaml"
-                )
+                staging_draft = _draft_path(staging_root, identifier)
+                staging_target = _live_path(staging_root, config, identifier)
                 staging_target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(staging_draft, staging_target)
                 staging_draft.unlink()
@@ -946,7 +937,7 @@ def _validate_prospective_promotion(
                         f"stage: evidence source {transfer.source} changed since "
                         "it was resolved"
                     )
-            (staging_root / "data" / "id-ledger.yaml").write_text(
+            (staging_root / LEDGER_RELATIVE_PATH).write_text(
                 yaml.safe_dump(updated_ledger, sort_keys=False, allow_unicode=True),
                 encoding="utf-8",
             )
@@ -958,34 +949,26 @@ def _validate_prospective_promotion(
         validation = validate_repository(
             staging_root, schema_dir=resolved_schema_dir
         )
-        if validation.errors:
-            details = "\n".join(issue.render() for issue in validation.errors[:20])
-            raise AllocationError(
-                "validate staged: prospective promotion is invalid; live data was "
-                "not changed"
-                + (f":\n{details}" if details else "")
-            )
-        introduced = _new_warnings(validation, live_warnings)
-        if introduced:
-            raise AllocationError(
-                "validate staged: "
-                + "; ".join(f"new warning introduced: {issue}" for issue in introduced)
-                + "; live data was not changed"
-            )
+        _raise_if_invalid(
+            validation,
+            "validate staged",
+            "prospective promotion is invalid",
+            "live data was not changed",
+            limit=20,
+            live_warnings=live_warnings,
+        )
         return tuple(issue.render() for issue in validation.warnings)
 
 
 def _write_durable(path: Path, content: bytes) -> None:
     with path.open("xb") as handle:
-        handle.write(content)
-        handle.flush()
-        os.fsync(handle.fileno())
+        _fsync_write(handle, content)
 
 
 def _prepare_transaction(
     root: Path,
     identifiers: list[str],
-    ledger_content: str | bytes,
+    ledger_content: bytes,
     *,
     label: str | None = None,
     replaced: tuple[tuple[Path, str], ...] = (),
@@ -1050,7 +1033,7 @@ def _prepare_transaction(
                 allow_unicode=True,
             ).encode("utf-8"),
         )
-        _write_durable(preparing_path / "id-ledger.yaml", _as_bytes(ledger_content))
+        _write_durable(preparing_path / "id-ledger.yaml", ledger_content)
         _write_durable(preparing_path / "created", b"")
         os.replace(preparing_path, transaction_path)
     finally:
@@ -1088,7 +1071,7 @@ def _apply_step(root: Path, transaction_path: Path, step: _Step) -> None:
     """Perform one live write. Every apply-stage write goes through here."""
     target = step.target
     if step.action == "replace":
-        _atomic_replace(target, step.content or b"")
+        atomic_write(target, step.content or b"")
         return
     if step.action == "remove":
         target.unlink()
@@ -1103,15 +1086,9 @@ def _apply_step(root: Path, transaction_path: Path, step: _Step) -> None:
         return
     if step.action != "copy-evidence":
         raise AllocationError(f"apply: unknown step {step.action!r}")
-    descriptor, temporary_name = tempfile.mkstemp(
-        dir=target.parent, prefix=f".{target.name}.", suffix=".tmp"
-    )
-    temporary_path = Path(temporary_name)
-    try:
-        with step.source.open("rb") as reader, os.fdopen(descriptor, "wb") as writer:
-            shutil.copyfileobj(reader, writer, 1024 * 1024)
-            writer.flush()
-            os.fsync(writer.fileno())
+    with step.source.open("rb") as reader, _durable_temp(
+        target, reader
+    ) as temporary_path:
         if sha256_file(temporary_path) != step.sha256:
             raise AllocationError(
                 f"apply: copied evidence from {step.source} does not match "
@@ -1123,8 +1100,6 @@ def _apply_step(root: Path, transaction_path: Path, step: _Step) -> None:
         except FileExistsError as exc:
             raise AllocationError(f"apply: refusing to overwrite {target}") from exc
         _record_created(root, transaction_path, target)
-    finally:
-        temporary_path.unlink(missing_ok=True)
     if sha256_file(target) != step.sha256:
         raise AllocationError(f"apply: {target} does not match sha256 {step.sha256}")
 
@@ -1161,7 +1136,7 @@ def _restore_file(root: Path, transaction_path: Path, entry: dict[str, Any]) -> 
     path.parent.mkdir(parents=True, exist_ok=True)
     if os.path.lexists(path) and not path.is_file():
         raise AllocationError(f"recover: cannot restore {entry['path']}: not a file")
-    _atomic_replace(path, original)
+    atomic_write(path, original)
     os.chmod(path, int(entry.get("mode", 0o644)))
 
 
@@ -1170,15 +1145,15 @@ def _rollback_legacy(
 ) -> tuple[str, ...]:
     """Roll back a version-1 journal, deleting only targets proven to be ours."""
     for identifier in identifiers:
-        resolved = _config_for_identifier(identifier)
+        resolved = config_for_identifier(identifier)
         if resolved is None:
             raise AllocationError(
                 f"recover: promotion recovery contains invalid identifier "
                 f"{identifier!r}"
             )
         _, config = resolved
-        draft_path = root / "research" / "entity-drafts" / f"{identifier}.yaml"
-        target_path = root / "data" / config.directory / f"{identifier}.yaml"
+        draft_path = _draft_path(root, identifier)
+        target_path = _live_path(root, config, identifier)
         if not draft_path.exists() and not target_path.exists():
             raise AllocationError(
                 f"recover: cannot recover {identifier}: both draft and live target "
@@ -1271,9 +1246,9 @@ def _rollback(
                     f"is kept at {transaction_path}"
                 )
 
-    ledger_path = root / "data" / "id-ledger.yaml"
+    ledger_path = root / LEDGER_RELATIVE_PATH
     if not ledger_path.is_file() or ledger_path.read_bytes() != ledger_content:
-        _atomic_replace(ledger_path, ledger_content)
+        atomic_write(ledger_path, ledger_content)
     shutil.rmtree(transaction_path)
     return restored, tuple(left_in_place)
 
@@ -1322,18 +1297,18 @@ def recover_promotion(root: Path) -> tuple[str, ...]:
 
 def _change_set_already_applied(root: Path, change_set: ChangeSet) -> bool:
     try:
-        ledger = load_yaml(root / "data" / "id-ledger.yaml")
+        ledger = load_yaml(root / LEDGER_RELATIVE_PATH)
     except (OSError, yaml.YAMLError):
         return False
     reserved = ledger.get("reserved_ids") if isinstance(ledger, dict) else None
     if not isinstance(reserved, dict):
         return False
     for identifier in change_set.promote:
-        resolved = _config_for_identifier(identifier)
+        resolved = config_for_identifier(identifier)
         if resolved is None:
             return False
         kind, config = resolved
-        target = root / "data" / config.directory / f"{identifier}.yaml"
+        target = _live_path(root, config, identifier)
         if not target.is_file() or identifier in (reserved.get(kind) or []):
             return False
     for replacement in change_set.replace:
@@ -1386,7 +1361,7 @@ def _run_transaction(
         if dry_run:
             return result
 
-        ledger_path = root / "data" / "id-ledger.yaml"
+        ledger_path = root / LEDGER_RELATIVE_PATH
         transaction_path = _prepare_transaction(
             root,
             list(change_set.promote),
@@ -1440,24 +1415,14 @@ def _run_transaction(
                     ),
                 )
                 _remove_promoted_drafts(root, transaction_path, plan.batch)
-            final_validation = validate_repository(root, schema_dir=schema_dir)
-            if final_validation.errors:
-                details = "\n".join(
-                    issue.render() for issue in final_validation.errors[:20]
-                )
-                raise AllocationError(
-                    "post-commit validation: repository validation failed; "
-                    "rolling back" + (f":\n{details}" if details else "")
-                )
-            introduced = _new_warnings(final_validation, live_warnings)
-            if introduced:
-                raise AllocationError(
-                    "post-commit validation: "
-                    + "; ".join(
-                        f"new warning introduced: {issue}" for issue in introduced
-                    )
-                    + "; rolling back"
-                )
+            _raise_if_invalid(
+                validate_repository(root, schema_dir=schema_dir),
+                "post-commit validation",
+                "repository validation failed",
+                "rolling back",
+                limit=20,
+                live_warnings=live_warnings,
+            )
         except BaseException:
             _rollback_transaction(root, transaction_path)
             raise

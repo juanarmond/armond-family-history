@@ -62,6 +62,11 @@ from typing import Any
 import yaml
 from jsonschema import Draft202012Validator
 
+if __package__:
+    from .validation.model import atomic_write, display_path, sha256_file
+else:
+    from validation.model import atomic_write, display_path, sha256_file
+
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_DIR = ROOT / "research" / "integration" / "schemas"
 MANIFEST_SCHEMA = "sync-manifest.v1.schema.json"
@@ -135,6 +140,7 @@ class Verified:
     source_dirty: bool | None
     total_files: int
     class_counts: dict[str, int]
+    hashes: dict[str, str]  # SHA-256 of each listed file, by path
 
 
 @dataclass
@@ -150,15 +156,6 @@ class IntakeResult:
 
 
 # --- hashing and paths -------------------------------------------------------
-
-
-def sha256_file(path: Path) -> str:
-    """Return the SHA-256 hex digest of a file's bytes."""
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1 << 20), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def content_digest(entries: Iterable[tuple[str, str]]) -> str:
@@ -222,8 +219,12 @@ def scan_tree(root: Path) -> set[str]:
     return files
 
 
-def _tree_hashes(root: Path) -> dict[str, str]:
-    """Map each entry under `root` to its SHA-256 (links marked, never followed)."""
+def _tree_hashes(root: Path, known: dict[str, str] | None = None) -> dict[str, str]:
+    """Map each entry under `root` to its SHA-256 (links marked, never followed).
+
+    `known` holds hashes already computed for files under `root`; they are not re-read.
+    """
+    known = known or {}
     hashes: dict[str, str] = {}
     for dirpath, dirnames, filenames in os.walk(root, followlinks=False):
         base = Path(dirpath)
@@ -233,20 +234,13 @@ def _tree_hashes(root: Path) -> dict[str, str]:
             if entry.is_symlink():
                 hashes[rel] = "symlink"
             elif entry.is_file():
-                hashes[rel] = sha256_file(entry)
+                hashes[rel] = known[rel] if rel in known else sha256_file(entry)
     return hashes
 
 
 def _under(root: Path, path: Path) -> Path:
     path = Path(path)
     return path if path.is_absolute() else root / path
-
-
-def _show(path: Path, root: Path) -> str:
-    try:
-        return path.resolve().relative_to(root.resolve()).as_posix()
-    except ValueError:
-        return str(path)
 
 
 def _remove(path: Path | None) -> None:
@@ -262,13 +256,6 @@ def _parse_time(value: object) -> datetime:
     """Parse an ISO-8601 timestamp (naive values are taken as UTC)."""
     moment = value if isinstance(value, datetime) else datetime.fromisoformat(str(value))
     return moment if moment.tzinfo else moment.replace(tzinfo=timezone.utc)
-
-
-def _write_atomic(path: Path, data: str | bytes) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_name(f".{path.name}.tmp-{os.getpid()}")
-    temporary.write_bytes(data.encode("utf-8") if isinstance(data, str) else data)
-    os.replace(temporary, path)
 
 
 # --- manifest verification -----------------------------------------------------
@@ -372,19 +359,18 @@ def verify_snapshot(snapshot: Path) -> Verified:
 
     hashes: dict[str, str] = {}
     for entry in entries:
-        target = snapshot / entry["path"]
-        if version == 1 and target.stat().st_size != entry["size"]:
-            raise TornHandoff(
-                f"size mismatch for {entry['path']} (manifest {entry['size']}, file {target.stat().st_size})"
-            )
-        hashes[entry["path"]] = sha256_file(target)
-        if entry["path"].endswith(".md"):
+        path = entry["path"]
+        data = (snapshot / path).read_bytes()
+        if version == 1 and len(data) != entry["size"]:
+            raise TornHandoff(f"size mismatch for {path} (manifest {entry['size']}, file {len(data)})")
+        hashes[path] = hashlib.sha256(data).hexdigest()
+        if path.endswith(".md"):
             try:
-                target.read_bytes().decode("utf-8")
+                data.decode("utf-8")
             except UnicodeDecodeError as exc:
-                raise InvalidHandoff(f"{entry['path']} is not valid UTF-8") from exc
-        if version == 1 and hashes[entry["path"]] != entry["sha256"]:
-            raise TornHandoff(f"sha256 mismatch for {entry['path']}")
+                raise InvalidHandoff(f"{path} is not valid UTF-8") from exc
+        if version == 1 and hashes[path] != entry["sha256"]:
+            raise TornHandoff(f"sha256 mismatch for {path}")
 
     indexes = {entry["path"] for entry in entries if entry.get("class") == "evidence_index"}
     indexes |= listed & {EVIDENCE_INDEX_NAME}
@@ -405,6 +391,7 @@ def verify_snapshot(snapshot: Path) -> Verified:
         source_dirty=manifest["source_dirty"] if version == 1 else None,
         total_files=len(paths),
         class_counts=dict(sorted(manifest["class_counts"].items())),
+        hashes=hashes,
     )
 
 
@@ -461,11 +448,14 @@ def _pinned(snapshots: Path) -> list[Path]:
     return [p for p in snapshots.iterdir() if p.is_dir() and not p.is_symlink() and SHA256_RE.fullmatch(p.name)]
 
 
-def _pin_snapshot(temporary: Path, final: Path) -> str | None:
-    """Move the verified copy to `final` (or discard it if identical); return a warning."""
+def _pin_snapshot(temporary: Path, final: Path, known: dict[str, str]) -> str | None:
+    """Move the verified copy to `final` (or discard it if identical); return a warning.
+
+    `known` holds the hashes verify_snapshot computed for `temporary`.
+    """
     warning = None
     if final.exists() or final.is_symlink():
-        if final.is_dir() and not final.is_symlink() and _tree_hashes(final) == _tree_hashes(temporary):
+        if final.is_dir() and not final.is_symlink() and _tree_hashes(final) == _tree_hashes(temporary, known):
             _remove(temporary)
         else:
             warning = f"WARNING: the pinned snapshot {final.name} differed from the verified copy; replaced it"
@@ -511,10 +501,29 @@ def read_log(path: Path) -> tuple[str, dict[str, Any]]:
     return "".join(header) or LOG_HEADER, data
 
 
+def last_accepted(generations: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """The most recent generation with status `accepted`, if any."""
+    return next((entry for entry in reversed(generations) if entry.get("status") == "accepted"), None)
+
+
+def latest_pinned_snapshot(repo_root: Path) -> Path | None:
+    """The pinned snapshot of the last accepted generation in the default intake log and
+    state under `repo_root`, if it is still on disk. An unreadable log means none."""
+    try:
+        _header, log = read_log(repo_root / INTAKE_LOG)
+    except (OSError, ValueError, LocalStateError):
+        return None
+    last = last_accepted(log["generations"])
+    if last is None:
+        return None
+    candidate = repo_root / DEFAULT_STATE / "snapshots" / last["content_digest"]
+    return candidate if candidate.is_dir() else None
+
+
 def write_log(path: Path, header: str, data: dict[str, Any]) -> None:
     """Write the intake log deterministically, keeping its header comment."""
     header = header if header.endswith("\n") else header + "\n"
-    _write_atomic(path, header + yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
+    atomic_write(path, header + yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
 
 
 def read_pin(path: Path) -> dict[str, Any] | None:
@@ -578,7 +587,7 @@ def run(
     messages: list[str] = []
 
     if not _has_handoff(drop):
-        notice = f"no retrieval handoff at {_show(drop, repo_root)}"
+        notice = f"no retrieval handoff at {display_path(drop, repo_root)}"
         if strict:
             return IntakeResult(EXIT_BLOCKED, "blocked", [f"BLOCKED: {notice}"])
         return IntakeResult(EXIT_OK, "absent", [f"INFO: {notice}; no intake was performed"])
@@ -586,14 +595,13 @@ def run(
     try:
         for target in (state, log_path, pin_path):
             if target.resolve().is_relative_to(drop.resolve()):
-                raise LocalStateError(f"{_show(target, repo_root)} lies inside the drop; the drop is never written")
+                raise LocalStateError(f"{display_path(target, repo_root)} lies inside the drop; the drop is never written")
         header, log = read_log(log_path)
         pin = read_pin(pin_path)
         generations = log["generations"]
         if not all(isinstance(entry, dict) for entry in generations):
             raise LocalStateError(f"malformed intake log {log_path}: every generation must be a mapping")
-        accepted = [entry for entry in generations if entry.get("status") == "accepted"]
-        last = accepted[-1] if accepted else None
+        last = last_accepted(generations)
         last_time = _parse_time(last["generated_at"]) if last else None
     except (LocalStateError, KeyError, ValueError) as exc:
         return IntakeResult(EXIT_INVALID, "invalid", [f"ERROR: local intake state: {exc}"])
@@ -668,19 +676,19 @@ def run(
             "accepted_at": moment.date().isoformat(),
             "accepted_from_digest": digest,
         }
-        _write_atomic(pin_path, json.dumps(new_pin, indent=2, ensure_ascii=False) + "\n")
-        _write_atomic(review_copy, intake_bytes)
+        atomic_write(pin_path, json.dumps(new_pin, indent=2, ensure_ascii=False) + "\n")
+        atomic_write(review_copy, intake_bytes)
         messages.append(f"INFO: accepted the new intake instructions ({intake_sha[:12]}…) and updated the pin")
     elif intake_sha is not None and not drift:
         if not review_copy.is_file() or sha256_file(review_copy) != intake_sha:
-            _write_atomic(review_copy, intake_bytes)  # the accepted text, kept for future drift diffs
+            atomic_write(review_copy, intake_bytes)  # the accepted text, kept for future drift diffs
 
     final = snapshots / digest
-    warning = _pin_snapshot(temporary, final)
+    warning = _pin_snapshot(temporary, final, verified.hashes)
     if warning:
         messages.append(warning)
     result.snapshot = final
-    shown = _show(final, repo_root)
+    shown = display_path(final, repo_root)
     ok_line = f"OK: pinned {digest} (contract v{version}, {verified.total_files} files) — read the handoff from {shown}"
 
     if replay:

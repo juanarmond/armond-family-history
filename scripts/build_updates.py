@@ -19,15 +19,17 @@ import glob
 import json
 import os
 import subprocess
+from pathlib import Path
 
-import yaml
+if __package__:
+    from .validation.model import is_withheld, living_ids, load_entity_dir, safe_load
+else:  # run as a script
+    from validation.model import is_withheld, living_ids, load_entity_dir, safe_load
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VIEWER = os.path.join(ROOT, "family-tree-viewer")
 CURATED = os.path.join(VIEWER, "updates.yaml")
 OUTPUT = os.path.join(VIEWER, "updates.json")
-
-SOURCE_ID_PREFIXES = ("CIV", "GOV", "PAR", "PRB", "NWS", "PUB", "REC")
 
 
 def git_add_dates(pathspec: str) -> dict[str, str]:
@@ -99,9 +101,9 @@ def git_public_dates(pathspec: str, add_dates: dict[str, str]) -> dict[str, str]
     return dates
 
 
-def load_yaml(path: str) -> dict:
+def read_yaml(path: str) -> dict:
     with open(path, encoding="utf-8") as fh:
-        return yaml.safe_load(fh) or {}
+        return safe_load(fh) or {}
 
 
 def check_curated(entries: list[dict], is_living, withheld_sources: set[str]) -> None:
@@ -126,20 +128,13 @@ def check_curated(entries: list[dict], is_living, withheld_sources: set[str]) ->
 
 
 def main() -> int:
-    people = {}
-    for path in glob.glob(os.path.join(ROOT, "data", "people", "*.yaml")):
-        data = load_yaml(path)
-        pid = data.get("id")
-        if pid:
-            people[pid] = data
-
-    def is_living(pid: str) -> bool:
-        # Fail closed: a modelled person not explicitly deceased counts as living.
-        return pid in people and people[pid].get("privacy") != "deceased"
+    people = load_entity_dir(Path(ROOT, "data", "people"))
+    # Fail closed: a modelled person not explicitly deceased counts as living.
+    living = living_ids(people)
 
     def subject_person(source: dict) -> str | None:
         for pid in source.get("linked_people") or []:
-            if pid in people and not is_living(pid):
+            if pid in people and pid not in living:
                 return pid
         return None
 
@@ -148,9 +143,9 @@ def main() -> int:
     auto: list[dict] = []
     withheld_sources: set[str] = set()
     for path in sorted(glob.glob(os.path.join(ROOT, "data", "sources", "*", "*.yaml"))):
-        source = load_yaml(path)
+        source = read_yaml(path)
         sid = source.get("id")
-        if sid and (source.get("withhold_from_site") is True or source.get("held_privately") is True):
+        if sid and is_withheld(source):
             withheld_sources.add(sid)
         if not sid or source.get("private"):
             continue  # never surface a private (living-adjacent) record
@@ -169,17 +164,18 @@ def main() -> int:
 
     # Curated editorial entries (milestones / corrections / portrait highlights). These take
     # precedence: if one references a source, drop the auto entry for that source (no dupes).
-    curated_doc = load_yaml(CURATED)
+    curated_doc = read_yaml(CURATED)
     curated = list(curated_doc.get("updates") or [])
-    curated_source_ids = set()
-    for entry in curated:
-        for token in [entry.get("primary")] + list(entry.get("links") or []):
-            if isinstance(token, str) and token.split("-")[0] in SOURCE_ID_PREFIXES:
-                curated_source_ids.add(token)
+    curated_refs = {
+        token
+        for entry in curated
+        for token in [entry.get("primary"), *(entry.get("links") or [])]
+        if isinstance(token, str)
+    }
     # Guard: never let a curated entry surface a living person or a withheld source.
-    check_curated(curated, is_living, withheld_sources)
+    check_curated(curated, lambda pid: pid in living, withheld_sources)
 
-    auto = [e for e in auto if e["primary"] not in curated_source_ids]
+    auto = [e for e in auto if e["primary"] not in curated_refs]
 
     merged = curated + auto
     # Newest first; stable so curated entries lead within a shared date.

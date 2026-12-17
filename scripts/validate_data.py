@@ -7,7 +7,7 @@ import argparse
 import json
 import sys
 from pathlib import Path
-from typing import Any, Mapping
+from typing import Any, Callable, Collection, Mapping
 
 try:
     import yaml
@@ -23,29 +23,29 @@ except ImportError as exc:  # pragma: no cover - exercised only before setup
     raise SystemExit(2) from exc
 
 if __package__:
-    from .validation.coverage import (
-        RECORD_COVERAGE_SCHEMA,
-        validate_record_coverage,
+    from .validation.coverage import RECORD_COVERAGE_SCHEMA, validate_record_coverage
+    from .validation.identifiers import (
+        ENTITY_CONFIGS,
+        config_for_identifier,
+        format_identifiers,
+        merged_sources,
+        parse_identifier,
+        unaccounted_numbers,
     )
     from .validation.inventory import (
         DOCUMENT_INVENTORY_SCHEMA,
         validate_document_inventory,
-    )
-    from .validation.identifiers import (
-        ENTITY_CONFIGS,
-        format_identifiers,
-        parse_identifier,
     )
     from .validation.model import (
         Issue,
         LoadedEntity,
         ValidationResult,
         display_path,
-        json_path,
+        load_ledger,
         load_yaml,
+        schema_issues,
     )
     from .validation.references import validate_references
-    from .validation.triage import TRIAGE_INDEX_SCHEMA, validate_triage_index
     from .validation.rules import (
         validate_date_ranges,
         validate_duplicate_identities,
@@ -56,30 +56,31 @@ if __package__:
         validate_place_hierarchy,
         validate_privacy,
     )
-else:
-    from validation.coverage import (
-        RECORD_COVERAGE_SCHEMA,
-        validate_record_coverage,
+    from .validation.triage import TRIAGE_INDEX_SCHEMA, validate_triage_index
+else:  # run as a script, or imported with scripts/ on sys.path
+    from validation.coverage import RECORD_COVERAGE_SCHEMA, validate_record_coverage
+    from validation.identifiers import (
+        ENTITY_CONFIGS,
+        config_for_identifier,
+        format_identifiers,
+        merged_sources,
+        parse_identifier,
+        unaccounted_numbers,
     )
     from validation.inventory import (
         DOCUMENT_INVENTORY_SCHEMA,
         validate_document_inventory,
-    )
-    from validation.identifiers import (
-        ENTITY_CONFIGS,
-        format_identifiers,
-        parse_identifier,
     )
     from validation.model import (
         Issue,
         LoadedEntity,
         ValidationResult,
         display_path,
-        json_path,
+        load_ledger,
         load_yaml,
+        schema_issues,
     )
     from validation.references import validate_references
-    from validation.triage import TRIAGE_INDEX_SCHEMA, validate_triage_index
     from validation.rules import (
         validate_date_ranges,
         validate_duplicate_identities,
@@ -90,6 +91,7 @@ else:
         validate_place_hierarchy,
         validate_privacy,
     )
+    from validation.triage import TRIAGE_INDEX_SCHEMA, validate_triage_index
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
@@ -114,41 +116,27 @@ def load_validators(
         resources.append((document["$id"], resource))
 
     registry = Registry().with_resources(resources)
+    # (validator name, schema file, label in the "unavailable" error)
+    required = [
+        (kind, config.schema_filename, "entity") for kind, config in ENTITY_CONFIGS.items()
+    ] + [
+        ("document_inventory", DOCUMENT_INVENTORY_SCHEMA, "document inventory"),
+        ("record_coverage", RECORD_COVERAGE_SCHEMA, "record coverage"),
+        ("triage_index", TRIAGE_INDEX_SCHEMA, "triage index"),
+    ]
     validators: dict[str, Draft202012Validator] = {}
-    for kind, config in ENTITY_CONFIGS.items():
-        document = schema_documents.get(config.schema_filename)
-        if document is None:
-            issues.append(
-                Issue(
-                    "error",
-                    display_path(schema_dir / config.schema_filename, root),
-                    "required entity schema is unavailable",
-                )
-            )
-            continue
-        validators[kind] = Draft202012Validator(
-            document,
-            registry=registry,
-            format_checker=FormatChecker(),
-        )
-    auxiliary_schemas = (
-        ("document_inventory", DOCUMENT_INVENTORY_SCHEMA),
-        ("record_coverage", RECORD_COVERAGE_SCHEMA),
-        ("triage_index", TRIAGE_INDEX_SCHEMA),
-    )
-    for validator_name, schema_filename in auxiliary_schemas:
+    for name, schema_filename, label in required:
         document = schema_documents.get(schema_filename)
         if document is None:
             issues.append(
                 Issue(
                     "error",
                     display_path(schema_dir / schema_filename, root),
-                    f"required {validator_name.replace('_', ' ')} schema is "
-                    "unavailable",
+                    f"required {label} schema is unavailable",
                 )
             )
             continue
-        validators[validator_name] = Draft202012Validator(
+        validators[name] = Draft202012Validator(
             document,
             registry=registry,
             format_checker=FormatChecker(),
@@ -200,20 +188,9 @@ def load_entities(
 
             validator = validators.get(kind)
             if validator is not None:
-                schema_errors = sorted(
-                    validator.iter_errors(raw),
-                    key=lambda error: tuple(str(part) for part in error.absolute_path),
-                )
-                for error in schema_errors:
-                    issues.append(
-                        Issue(
-                            "error",
-                            f"{location}:{json_path(error.absolute_path)}",
-                            error.message,
-                        )
-                    )
+                issues.extend(schema_issues(validator, raw, location))
 
-            loaded = LoadedEntity(kind, path, raw)
+            loaded = LoadedEntity(kind, path, raw, location)
             identifier = loaded.identifier
             if identifier is None:
                 continue
@@ -232,8 +209,7 @@ def load_entities(
                     Issue(
                         "error",
                         location,
-                        "duplicate entity ID also used by "
-                        f"{display_path(previous.path, root)}",
+                        f"duplicate entity ID also used by {previous.location}",
                     )
                 )
                 continue
@@ -250,17 +226,14 @@ def validate_id_ledger(
 ) -> None:
     path = root / "data" / "id-ledger.yaml"
     location = display_path(path, root)
-    try:
-        ledger = load_yaml(path)
-    except FileNotFoundError:
-        issues.append(Issue("error", location, "ID ledger is missing"))
-        return
-    except (OSError, yaml.YAMLError) as exc:
-        issues.append(Issue("error", location, f"invalid YAML: {exc}"))
-        return
-
-    if not isinstance(ledger, dict):
-        issues.append(Issue("error", location, "ID ledger must be a YAML mapping"))
+    ledger = load_ledger(
+        path,
+        location,
+        issues,
+        missing="ID ledger is missing",
+        not_mapping="ID ledger must be a YAML mapping",
+    )
+    if ledger is None:
         return
     if ledger.get("version") != 2:
         issues.append(Issue("error", location, "ID ledger version must be 2"))
@@ -278,6 +251,7 @@ def validate_id_ledger(
         return
 
     expected_kinds = set(ENTITY_CONFIGS)
+    parsed_sections: dict[str, dict[str, set[int]]] = {}
     for section_name, section in (
         ("reserved_ids", reserved_ids),
         ("retired_ids", retired_ids),
@@ -301,21 +275,14 @@ def validate_id_ledger(
                 )
             )
 
-    parsed_sections: dict[str, dict[str, set[int]]] = {
-        "reserved_ids": {},
-        "retired_ids": {},
-    }
-    for section_name, section in (
-        ("reserved_ids", reserved_ids),
-        ("retired_ids", retired_ids),
-    ):
+        parsed = parsed_sections[section_name] = {}
         for kind, config in ENTITY_CONFIGS.items():
             values = section.get(kind)
             if not isinstance(values, list):
                 issues.append(
                     Issue("error", location, f"{section_name}.{kind} must be a list")
                 )
-                parsed_sections[section_name][kind] = set()
+                parsed[kind] = set()
                 continue
             numbers: set[int] = set()
             seen: set[str] = set()
@@ -351,7 +318,7 @@ def validate_id_ledger(
                     )
                     continue
                 numbers.add(number)
-            parsed_sections[section_name][kind] = numbers
+            parsed[kind] = numbers
 
     # Account for each identifier under its prefix, not its directory: a reclassified
     # source keeps its ID in another category directory, and its number stays
@@ -385,10 +352,7 @@ def validate_id_ledger(
             )
 
         allocated = current_numbers | reserved_numbers | retired_numbers
-        expected_allocated = (
-            set(range(1, max(allocated) + 1)) if allocated else set()
-        )
-        unaccounted = expected_allocated - allocated
+        unaccounted = unaccounted_numbers(allocated)
         if unaccounted:
             issues.append(
                 Issue(
@@ -411,15 +375,7 @@ def validate_id_ledger(
     for draft_path in sorted(drafts_dir.glob("*.yaml")):
         identifier = draft_path.stem
         draft_location = display_path(draft_path, root)
-        config = next(
-            (
-                candidate
-                for candidate in ENTITY_CONFIGS.values()
-                if candidate.pattern.fullmatch(identifier)
-            ),
-            None,
-        )
-        if config is None:
+        if config_for_identifier(identifier) is None:
             issues.append(
                 Issue(
                     "error",
@@ -470,13 +426,7 @@ def validate_link_reciprocity(
     people = entities.get("people", {})
     families = entities.get("families", {})
     events = entities.get("events", {})
-    sources: dict[str, LoadedEntity] = {}
-    for kind, bucket in entities.items():
-        if kind not in {"people", "families", "events", "places", "fan"}:
-            sources.update(bucket)
-
-    def loc(entity: LoadedEntity) -> str:
-        return display_path(entity.path, root)
+    sources = merged_sources(entities)
 
     def id_list(data: dict[str, Any], field: str) -> list[str]:
         value = data.get(field)
@@ -491,91 +441,70 @@ def validate_link_reciprocity(
                     out.add(item["person_id"])
         return out
 
-    # person.family_ids <-> family.partners / family.children
-    for pid, person in people.items():
-        for fid in id_list(person.data, "family_ids"):
-            family = families.get(fid)
-            if family is None:
-                continue
-            if pid not in member_ids(family.data, "partners") | member_ids(
-                family.data, "children"
-            ):
-                issues.append(
-                    Issue(
-                        "error",
-                        loc(person),
-                        f"family_ids lists {fid}, but {fid} does not name {pid} "
-                        "as a partner or child (one-sided link)",
+    def check_pair(
+        left: Mapping[str, LoadedEntity],
+        left_links: Callable[[dict[str, Any]], Collection[str]],
+        right: Mapping[str, LoadedEntity],
+        right_links: Callable[[dict[str, Any]], Collection[str]],
+        forward: str,
+        backward: str,
+    ) -> None:
+        """Report each link that one side makes and the other does not return.
+        `forward` (reported on the left entity) and `backward` (on the right one)
+        are templates over {left} and {right}, the two IDs."""
+        for left_id, entity in left.items():
+            for right_id in left_links(entity.data):
+                other = right.get(right_id)
+                if other is not None and left_id not in right_links(other.data):
+                    issues.append(
+                        Issue(
+                            "error",
+                            entity.location,
+                            forward.format(left=left_id, right=right_id),
+                        )
                     )
-                )
-    for fid, family in families.items():
-        for pid in member_ids(family.data, "partners") | member_ids(
-            family.data, "children"
-        ):
-            person = people.get(pid)
-            if person is not None and fid not in id_list(person.data, "family_ids"):
-                issues.append(
-                    Issue(
-                        "error",
-                        loc(family),
-                        f"names {pid} as a partner/child, but {pid}.family_ids "
-                        f"omits {fid} (one-sided link)",
+        for right_id, entity in right.items():
+            for left_id in right_links(entity.data):
+                other = left.get(left_id)
+                if other is not None and right_id not in left_links(other.data):
+                    issues.append(
+                        Issue(
+                            "error",
+                            entity.location,
+                            backward.format(left=left_id, right=right_id),
+                        )
                     )
-                )
 
-    # person.event_ids <-> event.participants
-    for pid, person in people.items():
-        for eid in id_list(person.data, "event_ids"):
-            event = events.get(eid)
-            if event is None:
-                continue
-            if pid not in member_ids(event.data, "participants"):
-                issues.append(
-                    Issue(
-                        "error",
-                        loc(person),
-                        f"event_ids lists {eid}, but {eid} does not name {pid} "
-                        "as a participant (one-sided link)",
-                    )
-                )
-    for eid, event in events.items():
-        for pid in member_ids(event.data, "participants"):
-            person = people.get(pid)
-            if person is not None and eid not in id_list(person.data, "event_ids"):
-                issues.append(
-                    Issue(
-                        "error",
-                        loc(event),
-                        f"names {pid} as a participant, but {pid}.event_ids "
-                        f"omits {eid} (one-sided link)",
-                    )
-                )
-
-    # event.source_ids <-> source.linked_events
-    for eid, event in events.items():
-        for sid in id_list(event.data, "source_ids"):
-            source = sources.get(sid)
-            if source is not None and eid not in id_list(source.data, "linked_events"):
-                issues.append(
-                    Issue(
-                        "error",
-                        loc(event),
-                        f"source_ids lists {sid}, but {sid}.linked_events "
-                        f"omits {eid} (one-sided link)",
-                    )
-                )
-    for sid, source in sources.items():
-        for eid in id_list(source.data, "linked_events"):
-            event = events.get(eid)
-            if event is not None and sid not in id_list(event.data, "source_ids"):
-                issues.append(
-                    Issue(
-                        "error",
-                        loc(source),
-                        f"linked_events lists {eid}, but {eid}.source_ids "
-                        f"omits {sid} (one-sided link)",
-                    )
-                )
+    check_pair(
+        people,
+        lambda data: id_list(data, "family_ids"),
+        families,
+        lambda data: member_ids(data, "partners") | member_ids(data, "children"),
+        "family_ids lists {right}, but {right} does not name {left} as a partner or "
+        "child (one-sided link)",
+        "names {left} as a partner/child, but {left}.family_ids omits {right} "
+        "(one-sided link)",
+    )
+    check_pair(
+        people,
+        lambda data: id_list(data, "event_ids"),
+        events,
+        lambda data: member_ids(data, "participants"),
+        "event_ids lists {right}, but {right} does not name {left} as a participant "
+        "(one-sided link)",
+        "names {left} as a participant, but {left}.event_ids omits {right} "
+        "(one-sided link)",
+    )
+    check_pair(
+        events,
+        lambda data: id_list(data, "source_ids"),
+        sources,
+        lambda data: id_list(data, "linked_events"),
+        "source_ids lists {right}, but {right}.linked_events omits {left} "
+        "(one-sided link)",
+        "linked_events lists {left}, but {left}.source_ids omits {right} "
+        "(one-sided link)",
+    )
 
 
 def validate_repository(
@@ -587,15 +516,20 @@ def validate_repository(
     validators = load_validators(schema_dir, root, issues)
     entities, entity_count = load_entities(root, validators, issues)
 
+    # SHA-256 by resolved path, so a file both inventoried and cited is hashed once.
+    digests: dict[Path, str] = {}
+
     validate_id_ledger(root, entities, issues)
-    validate_document_inventory(
-        root, validators.get("document_inventory"), entities, issues
+    documents = validate_document_inventory(
+        root, validators.get("document_inventory"), entities, issues, digests=digests
     )
     validate_record_coverage(
         root, validators.get("record_coverage"), entities, issues
     )
     validate_references(root, entities, issues)
-    validate_triage_index(root, validators.get("triage_index"), entities, issues)
+    validate_triage_index(
+        root, validators.get("triage_index"), entities, issues, documents=documents
+    )
     validate_evidence_statuses(root, entities, issues)
     validate_date_ranges(root, entities, issues)
     validate_event_principals(root, entities, issues)
@@ -603,7 +537,7 @@ def validate_repository(
     validate_link_reciprocity(root, entities, issues)
     validate_duplicate_identities(root, entities, issues)
     validate_privacy(root, entities, issues)
-    validate_evidence_files(root, entities, issues)
+    validate_evidence_files(root, entities, issues, digests=digests)
     validate_place_hierarchy(root, entities, issues)
 
     severity_order = {"error": 0, "warning": 1}

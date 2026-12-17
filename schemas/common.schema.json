@@ -18,6 +18,26 @@
         }
       }
     },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "evidencePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(private/)?evidence/(?!.*\\.\\.).+$"
+    },
+    "evidencePage": {
+      "type": "object",
+      "description": "One evidence file: its path, SHA-256 checksum and, for a long PDF, the pages the public viewer shows.",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": { "$ref": "#/$defs/evidencePath" },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "show_pages": { "$ref": "#/$defs/showPages" }
+      }
+    },
     "personId": {
       "type": "string",
       "pattern": "^P-(?!0000$)[0-9]{4}$"
@@ -121,6 +141,16 @@
         "$ref": "#/$defs/note"
       }
     },
+    "isoDate": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9999
+    },
     "date": {
       "oneOf": [
         {
@@ -135,9 +165,7 @@
               "const": "exact"
             },
             "value": {
-              "type": "string",
-              "format": "date",
-              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              "$ref": "#/$defs/isoDate"
             },
             "original_text": {
               "type": "string",
@@ -158,9 +186,7 @@
               "const": "month"
             },
             "year": {
-              "type": "integer",
-              "minimum": 1,
-              "maximum": 9999
+              "$ref": "#/$defs/year"
             },
             "month": {
               "type": "integer",
@@ -185,9 +211,7 @@
               "const": "year"
             },
             "year": {
-              "type": "integer",
-              "minimum": 1,
-              "maximum": 9999
+              "$ref": "#/$defs/year"
             },
             "original_text": {
               "type": "string",
@@ -216,14 +240,10 @@
               "minLength": 1
             },
             "earliest": {
-              "type": "integer",
-              "minimum": 1,
-              "maximum": 9999
+              "$ref": "#/$defs/year"
             },
             "latest": {
-              "type": "integer",
-              "minimum": 1,
-              "maximum": 9999
+              "$ref": "#/$defs/year"
             },
             "calculation": {
               "type": "string",
@@ -249,14 +269,10 @@
               "minLength": 1
             },
             "earliest": {
-              "type": "integer",
-              "minimum": 1,
-              "maximum": 9999
+              "$ref": "#/$defs/year"
             },
             "latest": {
-              "type": "integer",
-              "minimum": 1,
-              "maximum": 9999
+              "$ref": "#/$defs/year"
             }
           }
         },

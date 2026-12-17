@@ -37,19 +37,43 @@ import re
 import unicodedata
 from datetime import date
 from pathlib import Path
+from typing import Any, Iterable, Mapping
 
-import yaml
+from validation.model import is_living, is_withheld, living_ids, load_entity_dir
 
 
-def load_entities(directory: Path) -> dict[str, dict]:
-    entities: dict[str, dict] = {}
-    if not directory.exists():
-        return entities
-    for path in sorted(directory.rglob("*.yaml")):
-        value = yaml.safe_load(path.read_text(encoding="utf-8"))
-        if isinstance(value, dict) and isinstance(value.get("id"), str):
-            entities[value["id"]] = value
-    return entities
+def load_kinds(data_root: Path, kinds: Iterable[str]) -> dict[str, dict[str, dict]]:
+    """Each kind's entities under ``data_root/<kind>/`` (subfolders included, so
+    ``sources`` merges every category folder), keyed by id in path order."""
+    return {kind: load_entity_dir(data_root / kind, recursive=True) for kind in kinds}
+
+
+# ---------- Publication rules shared with build_pages_site.py ----------
+
+
+def participant_ids(participants: object) -> list[str]:
+    """The person ids in a participants / partners / children list."""
+    return [
+        item["person_id"]
+        for item in participants or []
+        if isinstance(item, dict) and isinstance(item.get("person_id"), str)
+    ]
+
+
+def involves_living(participants: object, living: set[str]) -> bool:
+    """Whether a participants / partners list names a living person."""
+    return any(pid in living for pid in participant_ids(participants))
+
+
+def links_living(source: Mapping[str, Any], living: set[str]) -> bool:
+    """Whether a source's ``linked_people`` names a living person."""
+    return any(pid in living for pid in source.get("linked_people") or [])
+
+
+def source_is_public(source: Mapping[str, Any], living: set[str]) -> bool:
+    """A source published in full (scan and transcription): it names no living person
+    and is not withheld."""
+    return not links_living(source, living) and not is_withheld(source)
 
 
 def normalize_name(name: str) -> str:
@@ -88,8 +112,8 @@ def living_name_scrubber(people: dict[str, dict]):
     """
     names: set[str] = set()
     for person in people.values():
-        if person.get("privacy") == "deceased":
-            continue  # fail closed: "unknown" or unset counts as living
+        if not is_living(person):
+            continue
         variants = [v.get("value") for v in person.get("name_variants") or [] if isinstance(v, dict)]
         for name in [person.get("preferred_name"), *variants]:
             if isinstance(name, str) and len(name.split()) >= 2:
@@ -120,25 +144,26 @@ def date_value(date_field: object) -> str | None:
     return None
 
 
-def build(data_root: Path, output_dir: Path) -> dict[str, int]:
-    people = load_entities(data_root / "people")
-    families = load_entities(data_root / "families")
-    events = load_entities(data_root / "events")
-    sources = load_entities(data_root / "sources")
+KB_KINDS = ("people", "families", "events", "sources")
+
+
+def build(
+    data_root: Path,
+    output_dir: Path,
+    entities: Mapping[str, Mapping[str, dict]] | None = None,
+) -> dict[str, int]:
+    """Write the knowledge base into ``output_dir`` and return its counts.
+
+    ``entities`` (the raw KB_KINDS, as ``load_kinds`` returns them) spares a caller that
+    already holds them a second read of ``data_root``; they are never modified.
+    """
+    if entities is None:
+        entities = load_kinds(data_root, KB_KINDS)
+    people, families, events, sources = (entities[kind] for kind in KB_KINDS)
 
     # Fail closed: anyone not explicitly deceased counts as living.
-    living_ids = {pid for pid, p in people.items() if p.get("privacy") != "deceased"}
+    living = living_ids(people)
     scrub = living_name_scrubber(people)
-
-    def has_living(person_ids: object) -> bool:
-        return any(pid in living_ids for pid in (person_ids or []))
-
-    def participant_ids(participants: object) -> list[str]:
-        out: list[str] = []
-        for item in participants or []:
-            if isinstance(item, dict) and isinstance(item.get("person_id"), str):
-                out.append(item["person_id"])
-        return out
 
     # --- Public sources (exclude any that name a living person) ------------------
     # Tier A carries only a lightweight descriptor of each document (title, type,
@@ -150,12 +175,11 @@ def build(data_root: Path, output_dir: Path) -> dict[str, int]:
     person_source_ids: dict[str, list[str]] = {pid: [] for pid in people}
     skipped_sources = 0
     for sid, src in sources.items():
-        linked = src.get("linked_people") or []
-        if (has_living(linked) or src.get("withhold_from_site") is True
-                or src.get("held_privately") is True):
+        if not source_is_public(src, living):
             skipped_sources += 1
             continue
-        public_linked = [pid for pid in linked if pid not in living_ids]
+        linked = src.get("linked_people") or []
+        public_linked = [pid for pid in linked if pid not in living]
         source_tier_a[sid] = {
             "title": src.get("title"),
             "record_type": src.get("record_type"),
@@ -184,8 +208,7 @@ def build(data_root: Path, output_dir: Path) -> dict[str, int]:
     # --- Public events (drop any with a living participant) ----------------------
     public_events: dict[str, dict] = {}
     for eid, ev in events.items():
-        parts = participant_ids(ev.get("participants"))
-        if has_living(parts):
+        if involves_living(ev.get("participants"), living):
             continue
         public_events[eid] = {
             "type": ev.get("event_type"),
@@ -203,16 +226,8 @@ def build(data_root: Path, output_dir: Path) -> dict[str, int]:
     public_families: dict[str, dict] = {}
     for fid, fam in families.items():
         public_families[fid] = {
-            "partners": [
-                p["person_id"]
-                for p in fam.get("partners") or []
-                if isinstance(p, dict) and isinstance(p.get("person_id"), str)
-            ],
-            "children": [
-                c["person_id"]
-                for c in fam.get("children") or []
-                if isinstance(c, dict) and isinstance(c.get("person_id"), str)
-            ],
+            "partners": participant_ids(fam.get("partners")),
+            "children": participant_ids(fam.get("children")),
             "documented_children": [
                 {
                     "name": dc.get("name"),
@@ -228,7 +243,7 @@ def build(data_root: Path, output_dir: Path) -> dict[str, int]:
     tier_a_people: dict[str, dict] = {}
     tier_b: dict[str, dict] = {}
     for pid, person in people.items():
-        if pid in living_ids:
+        if pid in living:
             continue
         src_ids = person_source_ids.get(pid, [])
         tier_a_people[pid] = {
@@ -289,7 +304,7 @@ def build(data_root: Path, output_dir: Path) -> dict[str, int]:
                     tokens.setdefault(tok, set()).add(pid)
 
     for pid, person in people.items():
-        if pid in living_ids:
+        if pid in living:
             continue
         add_full(person.get("preferred_name"), pid)
         for nv in person.get("name_variants") or []:
@@ -343,7 +358,7 @@ def build(data_root: Path, output_dir: Path) -> dict[str, int]:
 
     return {
         "people": len(tier_a_people),
-        "living_excluded": len(living_ids),
+        "living_excluded": len(living),
         "sources": len(source_tier_a),
         "sources_skipped_living": skipped_sources,
         "families": len(public_families),

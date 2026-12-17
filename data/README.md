@@ -57,9 +57,9 @@ immutable: reclassifying a record moves its file but never renumbers it, so the
 
 To add a new source category, follow the pattern end to end:
 
-1. Add an `EntityConfig` in `scripts/validation/identifiers.py` (its prefix and
-   `sources/<category>/` directory, sharing `source.schema.json`) and list the
-   kind in `SOURCE_KINDS`.
+1. Add a `_config(...)` line to `ENTITY_CONFIGS` in
+   `scripts/validation/identifiers.py` (its `sources/<category>/` directory and
+   prefix; it shares `source.schema.json`, so `SOURCE_KINDS` picks it up).
 2. Add a reserved and a retired section for it in `data/id-ledger.yaml`.
 3. Add a `templates/entities/<singular>.yaml` with the `<PFX>-NNNN` placeholder.
 4. Add the prefix to `SOURCE_DIR` in `family-tree-viewer/data-loader.js`.

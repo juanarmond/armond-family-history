@@ -195,6 +195,6 @@ Canonical person-by-record actions and last-reviewed dates live in `data/record-
   secrets set); see `workers/family-notify/README.md`.
 - **Family branches + phone layout (viewer):** built 2026-10-09 — branch picker, share links,
   scoped search / home / What's new / story, bottom tab bar; see `family-tree-viewer/README.md`.
-- **Workers:** 2026-12-17 review fixes not deployed; personal answers need viewer tokens (family-assistant README).
+- **Workers:** 2026-12-17 review and simplify fixes not deployed; personal answers need viewer tokens (family-assistant README).
 - **Deferred until schema stability:** generated person pages.
 Completed engineering work is recorded only in `CHANGELOG.md`.

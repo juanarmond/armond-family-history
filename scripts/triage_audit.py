@@ -32,28 +32,21 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-import yaml
-
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from producer_scans import HashCache, ProducerUnavailable, producer_root, scan_files  # noqa: E402
+from validate_data import load_entities  # noqa: E402
+from validation import triage  # noqa: E402
+from validation.model import safe_load  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "data" / "triage-index.yaml"
 
 
 def held_hashes() -> set[str]:
-    held: set[str] = set()
-    for path in sorted((ROOT / "data" / "sources").glob("*/*.yaml")) + sorted((ROOT / "data" / "fan").glob("*.yaml")):
-        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
-        for ref in [data.get("digital_file"), *(data.get("additional_pages") or [])]:
-            if isinstance(ref, dict) and ref.get("sha256"):
-                held.add(ref["sha256"])
-    inventory = yaml.safe_load((ROOT / "data" / "document-inventory.yaml").read_text(encoding="utf-8")) or {}
-    for document in inventory.get("documents") or []:
-        for record_file in document.get("files") or []:
-            held.add(record_file["sha256"])
-    return held
+    """SHA-256s held as evidence by a source, FAN entity or inventory entry."""
+    entities, _ = load_entities(ROOT, {}, [])
+    return set(triage.held_hashes(ROOT, entities))
 
 
 def find_untriaged(scans: list[Path], triaged: set[str], held: set[str], cache: HashCache) -> list[Path]:
@@ -80,7 +73,7 @@ def main() -> int:
     if not INDEX.is_file():
         print(f"BLOCKED: the triage index {INDEX.relative_to(ROOT)} is missing.")
         return 2 if args.strict else 0
-    index = yaml.safe_load(INDEX.read_text(encoding="utf-8")) or {}
+    index = safe_load(INDEX.read_text(encoding="utf-8")) or {}
     entries = index.get("entries") or []
     totals = disposition_totals(entries)
     print(f"Triage index: {len(entries)} entries — "

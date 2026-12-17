@@ -9,18 +9,18 @@ gitignored intake state so repeated audits stay fast.
 
 from __future__ import annotations
 
-import hashlib
 import json
 import os
 from pathlib import Path
+
+from intake import DEFAULT_STATE, latest_pinned_snapshot
+from validation.model import sha256_file
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_PRODUCER = Path.home() / "Documents" / "meu" / "armond-genealogy-retrieval"
 SCAN_DIRS = ("research/evidence/images", "research/resources")
 SCAN_SUFFIXES = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".pdf"}
-CACHE = ROOT / "research" / ".intake" / "hash-cache.json"
-INTAKE_LOG = ROOT / "research" / "integration" / "intake-log.yaml"
-SNAPSHOTS = ROOT / "research" / ".intake" / "snapshots"
+CACHE = ROOT / DEFAULT_STATE / "hash-cache.json"
 
 
 class ProducerUnavailable(RuntimeError):
@@ -61,11 +61,7 @@ class HashCache:
         cached = self.data.get(key)
         if cached and cached["size"] == stat.st_size and cached["mtime_ns"] == stat.st_mtime_ns:
             return cached["sha256"]
-        digest = hashlib.sha256()
-        with file.open("rb") as handle:
-            for chunk in iter(lambda: handle.read(1 << 20), b""):
-                digest.update(chunk)
-        value = digest.hexdigest()
+        value = sha256_file(file)
         self.data[key] = {"size": stat.st_size, "mtime_ns": stat.st_mtime_ns, "sha256": value}
         self.dirty = True
         return value
@@ -101,14 +97,4 @@ def record_groups(producer: Path | None = None) -> dict[str, str]:
 
 def pinned_snapshot() -> Path | None:
     """The most recently accepted, pinned handoff snapshot (from ``make intake``), if any."""
-    try:
-        import yaml
-
-        log = yaml.safe_load(INTAKE_LOG.read_text(encoding="utf-8")) or {}
-    except (OSError, ValueError):
-        return None
-    for entry in reversed(log.get("generations") or []):
-        if entry.get("status") == "accepted":
-            candidate = SNAPSHOTS / entry["content_digest"]
-            return candidate if candidate.is_dir() else None
-    return None
+    return latest_pinned_snapshot(ROOT)

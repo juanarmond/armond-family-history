@@ -29,16 +29,15 @@ from __future__ import annotations
 
 import argparse
 import glob
-import hashlib
 import os
 import re
 import sys
-
-import yaml
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from producer_scans import HashCache, ProducerUnavailable, record_groups, scan_files  # noqa: E402
+from validation.model import evidence_file_records, safe_load  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE_GLOBS = [
@@ -50,17 +49,8 @@ IMAGE_RE = re.compile(r"\.(jpe?g|png|tiff?)$", re.IGNORECASE)
 PAGE_MARKER_RE = re.compile(r"[-_]p+p?[-_]?\d+(?:[-_]\d+)?(?=\.[^.]+$)", re.IGNORECASE)
 
 
-def sha256_of(path: str) -> str:
-    h = hashlib.sha256()
-    with open(path, "rb") as fh:
-        for chunk in iter(lambda: fh.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
-
-
 def base_name(filename: str) -> str:
-    stem = re.sub(r"\.[^.]+$", "", filename)
-    return PAGE_MARKER_RE.sub("", filename).rsplit(".", 1)[0] if PAGE_MARKER_RE.search(filename) else stem
+    return PAGE_MARKER_RE.sub("", filename).rsplit(".", 1)[0]
 
 
 def load_catalogue() -> tuple[dict[str, str], dict[str, int]]:
@@ -71,14 +61,9 @@ def load_catalogue() -> tuple[dict[str, str], dict[str, int]]:
     for pattern in SOURCE_GLOBS:
         for path in glob.glob(pattern):
             with open(path, encoding="utf-8") as fh:
-                data = yaml.safe_load(fh) or {}
+                data = safe_load(fh) or {}
             eid = data.get("id", os.path.basename(path))
-            refs = []
-            if isinstance(data.get("digital_file"), dict):
-                refs.append(data["digital_file"])
-            for extra in data.get("additional_pages") or []:
-                if isinstance(extra, dict):
-                    refs.append(extra)
+            refs = evidence_file_records(data)
             page_counts[eid] = page_counts.get(eid, 0) + len(refs)
             for ref in refs:
                 sha = ref.get("sha256")
@@ -94,7 +79,7 @@ def main() -> int:
     args = parser.parse_args()
 
     try:
-        drop_images = [str(p) for p in scan_files() if IMAGE_RE.search(p.name)]
+        drop_images = [p for p in scan_files() if IMAGE_RE.search(p.name)]
     except ProducerUnavailable as exc:
         print(f"BLOCKED: {exc} — an environment problem, not 'nothing to check'.")
         return 2 if args.strict else 0
@@ -108,17 +93,16 @@ def main() -> int:
     # Group pages per producer record (evidence index or records manifest); fall back to
     # the base name for files the producer has not grouped.
     groups = record_groups()
-    sets: dict[str, list[str]] = {}
+    sets: dict[str, list[Path]] = {}
     for path in drop_images:
-        name = os.path.basename(path)
-        sets.setdefault(groups.get(name) or base_name(name), []).append(path)
+        sets.setdefault(groups.get(path.name) or base_name(path.name), []).append(path)
 
     missing_pages = []   # (entity, base, [uncatalogued page paths], catalogued_count, total)
     uncatalogued_sets = []  # (base, count)
     for base, paths in sorted(sets.items()):
         if len(paths) < 2:
             continue  # single image: cannot detect a "missing sibling" this way
-        hashed = [(p, cache.sha256(__import__("pathlib").Path(p))) for p in sorted(paths)]
+        hashed = [(p, cache.sha256(p)) for p in sorted(paths, key=str)]
         cat = [(p, s) for p, s in hashed if s in catalogued]
         uncat = [p for p, s in hashed if s not in catalogued]
         if cat and uncat:

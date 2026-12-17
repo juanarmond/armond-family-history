@@ -29,11 +29,11 @@ from pathlib import Path
 from typing import Any
 
 if __package__:
-    from .validation.identifiers import ENTITY_CONFIGS, SOURCE_KINDS
-    from .validation.model import load_yaml
-else:  # pragma: no cover - exercised only when run as a script
-    from validation.identifiers import ENTITY_CONFIGS, SOURCE_KINDS
-    from validation.model import load_yaml
+    from .validation.identifiers import merged_sources
+    from .validation.model import is_living, load_entities, load_yaml
+else:  # run as a script, or imported with scripts/ on sys.path
+    from validation.identifiers import merged_sources
+    from validation.model import is_living, load_entities, load_yaml
 
 MONTHS = ["", "JAN", "FEB", "MAR", "APR", "MAY", "JUN",
           "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
@@ -169,20 +169,6 @@ def format_name(full_name: str) -> tuple[str, str, str]:
     return f"{given} /{surname}/", given, surname
 
 
-def load_entities(data_root: Path) -> dict[str, dict[str, dict]]:
-    entities: dict[str, dict[str, dict]] = {}
-    for kind, config in ENTITY_CONFIGS.items():
-        directory = data_root / config.directory
-        store: dict[str, dict] = {}
-        if directory.exists():
-            for path in sorted(directory.glob("*.yaml")):
-                data = load_yaml(path)
-                if isinstance(data, dict) and isinstance(data.get("id"), str):
-                    store[data["id"]] = data
-        entities[kind] = store
-    return entities
-
-
 def load_private_originals(data_root: Path) -> dict[str, dict]:
     """Full originals of the privately held source records, keyed by ID.
 
@@ -216,9 +202,7 @@ class GedcomBuilder:
         self.families = entities["families"]
         self.events = entities["events"]
         self.places = entities["places"]
-        self.sources: dict[str, dict] = {}
-        for kind in SOURCE_KINDS:
-            self.sources.update(entities[kind])
+        self.sources: dict[str, dict] = merged_sources(entities)
         self.sources.update(load_private_originals(data_root))
         self.version = version
         self.include_hypotheses = include_hypotheses
@@ -276,6 +260,15 @@ class GedcomBuilder:
             return
         self.emit(level, "NOTE", cleaned)
         self.cite(level + 1, source_ids)
+
+    def emit_name(self, level: int, full_name: str) -> None:
+        """A NAME line with its GIVN and SURN parts."""
+        name_value, given, surname = format_name(full_name)
+        self.emit(level, "NAME", name_value)
+        if given:
+            self.emit(level + 1, "GIVN", given)
+        if surname:
+            self.emit(level + 1, "SURN", surname)
 
     def emit_date(self, level: int, date_obj: Any) -> None:
         value, phrase = format_date(date_obj)
@@ -373,12 +366,7 @@ class GedcomBuilder:
         person = self.people[person_id]
         self.lines.append(f"0 @{xref(person_id)}@ INDI")
 
-        name_value, given, surname = format_name(person.get("preferred_name", ""))
-        self.emit(1, "NAME", name_value)
-        if given:
-            self.emit(2, "GIVN", given)
-        if surname:
-            self.emit(2, "SURN", surname)
+        self.emit_name(1, person.get("preferred_name", ""))
         for variant in person.get("name_variants", []):
             value = _clean(variant.get("value"))
             if not value or value == _clean(person.get("preferred_name", "")):
@@ -390,7 +378,7 @@ class GedcomBuilder:
 
         self.emit(1, "SEX", SEX_TAG.get(person.get("sex", "unknown"), "U"))
         # RESN is a truthful standard marker, not redaction: nothing is hidden.
-        if person.get("privacy") in ("living", "unknown"):
+        if is_living(person):
             self.resn_privacy(1)
 
         self.emit_person_events(person_id)
@@ -463,12 +451,7 @@ class GedcomBuilder:
             for index, documented in enumerate(family.get("documented_children", []), 1):
                 child_xref = self.documented_child_xref(family_id, index)
                 self.lines.append(f"0 @{child_xref}@ INDI")
-                name_value, given, surname = format_name(documented.get("name", ""))
-                self.emit(1, "NAME", name_value)
-                if given:
-                    self.emit(2, "GIVN", given)
-                if surname:
-                    self.emit(2, "SURN", surname)
+                self.emit_name(1, documented.get("name", ""))
                 self.emit(1, "SEX", "U")
                 self.pointer(1, "FAMC", family_id)
                 marker = "Documented child, not individually modelled."
@@ -760,7 +743,8 @@ def write_gedzip(
                 continue
             source_file = repo_root / path
             if source_file.is_file():
-                archive.write(source_file, arcname=path)
+                # Scans are already compressed: store them rather than deflate them again.
+                archive.write(source_file, arcname=path, compress_type=zipfile.ZIP_STORED)
                 bundled.add(path)
             else:
                 missing.append(path)

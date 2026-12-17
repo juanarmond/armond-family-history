@@ -11,53 +11,45 @@ from typing import Any
 import yaml
 
 from scripts.validate_data import ValidationResult, validate_repository
+from scripts.validation.identifiers import ENTITY_CONFIGS
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_DIR = PROJECT_ROOT / "schemas"
+EMPTY_LEDGERS = {
+    "data/document-inventory.yaml": {"version": 1, "documents": []},
+    "data/record-coverage.yaml": {
+        "version": 1,
+        "scope": "deceased-direct-ancestors",
+        "people": [],
+    },
+}
+
+
+def empty_id_ledger() -> dict[str, Any]:
+    """An ID ledger with nothing reserved or retired."""
+    return {
+        "version": 2,
+        "reserved_ids": {kind: [] for kind in ENTITY_CONFIGS},
+        "retired_ids": {kind: [] for kind in ENTITY_CONFIGS},
+    }
 
 
 class RepositoryFixture:
-    def __init__(self) -> None:
+    """A synthetic repository; `seed=False` leaves it without entities."""
+
+    def __init__(self, *, seed: bool = True) -> None:
         self.temporary_directory = tempfile.TemporaryDirectory()
         self.root = Path(self.temporary_directory.name)
-        for directory in (
-            "people", "families", "events", "places", "sources/civil", "fan",
-        ):
-            (self.root / "data" / directory).mkdir(parents=True, exist_ok=True)
-        self.documents = self._base_documents()
-        self.ledger = {
-            "version": 2,
-            "reserved_ids": {
-                "people": [],
-                "families": [],
-                "events": [],
-                "places": [],
-                "civil": [],
-                "government": [],
-                "parish": [],
-                "probate": [],
-                "newspapers": [],
-                "publications": [],
-                "family-recollection": [],
-                "fan": [],
-            },
-            "retired_ids": {
-                "people": [],
-                "families": [],
-                "events": [],
-                "places": [],
-                "civil": [],
-                "government": [],
-                "parish": [],
-                "probate": [],
-                "newspapers": [],
-                "publications": [],
-                "family-recollection": [],
-                "fan": [],
-            },
-        }
-        self.write_all()
+        self.documents: dict[str, dict[str, dict[str, Any]]] = {}
+        if seed:
+            for directory in (
+                "people", "families", "events", "places", "sources/civil", "fan",
+            ):
+                (self.root / "data" / directory).mkdir(parents=True, exist_ok=True)
+            self.documents = self._base_documents()
+        self.ledger = empty_id_ledger()
+        self.rewrite()
 
     def cleanup(self) -> None:
         self.temporary_directory.cleanup()
@@ -183,45 +175,17 @@ class RepositoryFixture:
             encoding="utf-8",
         )
 
-    def write_all(self) -> None:
-        for kind, documents in self.documents.items():
-            for identifier, document in documents.items():
-                subdir = "sources/civil" if kind == "sources" else kind
-                self.write_yaml(f"data/{subdir}/{identifier}.yaml", document)
-        self.write_yaml("data/id-ledger.yaml", self.ledger)
-        self.write_yaml(
-            "data/document-inventory.yaml", {"version": 1, "documents": []}
-        )
-        self.write_yaml(
-            "data/record-coverage.yaml",
-            {
-                "version": 1,
-                "scope": "deceased-direct-ancestors",
-                "people": [],
-            },
-        )
-
     def rewrite(self) -> None:
+        """Write the entities and the ID ledger; add empty inventory and coverage
+        ledgers where none exist."""
         for kind, documents in self.documents.items():
             for identifier, document in documents.items():
                 subdir = "sources/civil" if kind == "sources" else kind
                 self.write_yaml(f"data/{subdir}/{identifier}.yaml", document)
         self.write_yaml("data/id-ledger.yaml", self.ledger)
-        inventory_path = self.root / "data/document-inventory.yaml"
-        if not inventory_path.exists():
-            self.write_yaml(
-                "data/document-inventory.yaml", {"version": 1, "documents": []}
-            )
-        coverage_path = self.root / "data/record-coverage.yaml"
-        if not coverage_path.exists():
-            self.write_yaml(
-                "data/record-coverage.yaml",
-                {
-                    "version": 1,
-                    "scope": "deceased-direct-ancestors",
-                    "people": [],
-                },
-            )
+        for relative_path, value in EMPTY_LEDGERS.items():
+            if not (self.root / relative_path).exists():
+                self.write_yaml(relative_path, value)
 
     def validate(self) -> ValidationResult:
         return validate_repository(self.root, schema_dir=SCHEMA_DIR)

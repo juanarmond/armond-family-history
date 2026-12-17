@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://armond-family-history.local/schemas/triage-index.schema.json",
+  "$id": "https://armond-family-history.invalid/schemas/triage-index.schema.json",
   "title": "Public triage index",
   "description": "One value-gate disposition per producer file, keyed by SHA-256 (content identity, so a renamed file keeps its disposition). Public: it carries no record content, names, reasons or notes; the narrative detail is in the private repository (private/triage/).",
   "type": "object",
@@ -16,7 +16,7 @@
         "additionalProperties": false,
         "required": ["sha256", "size", "media_type", "producer_path", "disposition", "target_ids", "decided", "source"],
         "properties": {
-          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "sha256": { "$ref": "common.schema.json#/$defs/sha256" },
           "size": { "type": ["integer", "null"], "minimum": 0 },
           "media_type": { "type": "string", "minLength": 3 },
           "producer_path": {
@@ -46,7 +46,13 @@
           },
           "target_ids": {
             "type": "array",
-            "items": { "type": "string", "pattern": "^(CIV|GOV|PAR|PRB|NWS|PUB|REC|FAN|DOC)-[0-9]{4}$" },
+            "items": {
+              "anyOf": [
+                { "$ref": "common.schema.json#/$defs/sourceId" },
+                { "$ref": "common.schema.json#/$defs/fanId" },
+                { "$ref": "document-inventory.schema.json#/$defs/documentId" }
+              ]
+            },
             "uniqueItems": true
           },
           "decided": { "type": ["string", "null"], "format": "date" },

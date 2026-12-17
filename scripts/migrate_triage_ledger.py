@@ -23,24 +23,31 @@ from __future__ import annotations
 
 import argparse
 import fnmatch
-import hashlib
 import json
 import mimetypes
 import re
+import sys
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from producer_scans import DEFAULT_PRODUCER, SCAN_DIRS, HashCache, scan_files  # noqa: E402
+from validate_data import load_entities  # noqa: E402
+from validation.identifiers import DOCUMENT_PREFIX, ENTITY_CONFIGS, EVIDENCE_KINDS  # noqa: E402
+from validation.model import evidence_file_records, is_declared_living, safe_load  # noqa: E402
+from validation.triage import _inventory_documents, held_hashes  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
-PRODUCER = Path.home() / "Documents" / "meu" / "armond-genealogy-retrieval"
 LEDGER = ROOT / "private" / "triage" / "from-retrieval-triage-ledger.md"
 REPORT = ROOT / "private" / "triage" / "migration-report-2026-10-11.md"
 INDEX = ROOT / "data" / "triage-index.yaml"
-SCAN_DIRS = ("research/evidence/images", "research/resources")
-SCAN_SUFFIXES = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".pdf"}
-ENTITY_ID = re.compile(r"\b(?:CIV|GOV|PAR|PRB|NWS|PUB|REC|FAN|DOC)-\d{4}\b")
+# Source, FAN and document-inventory IDs.
+ID_PREFIXES = (*(ENTITY_CONFIGS[kind].prefix for kind in EVIDENCE_KINDS), DOCUMENT_PREFIX)
+ENTITY_ID = re.compile(r"\b(?:" + "|".join(ID_PREFIXES) + r")-\d{4}\b")
 DATE = re.compile(r"\b(20\d\d-\d\d-\d\d)\b")
 MIGRATION_SOURCE = "ledger-migration-2026-10-11"
 
@@ -74,23 +81,14 @@ def classify(text: str) -> str:
     return "unclassified"
 
 
-def sha256_file(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1 << 20), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
-
-
 def producer_catalog(producer: Path) -> dict[str, Path]:
-    files: dict[str, Path] = {}
+    """Filename → path of each producer scan; the first path in sorted order wins a shared name."""
     for rel in SCAN_DIRS:
-        base = producer / rel
-        if not base.is_dir():
-            raise SystemExit(f"BLOCKED: producer scans not readable at {base}")
-        for path in base.rglob("*"):
-            if path.is_file() and not path.is_symlink() and path.suffix.lower() in SCAN_SUFFIXES:
-                files.setdefault(path.name, path)
+        if not (producer / rel).is_dir():
+            raise SystemExit(f"BLOCKED: producer scans not readable at {producer / rel}")
+    files: dict[str, Path] = {}
+    for path in scan_files(producer):
+        files.setdefault(path.name, path)
     return files
 
 
@@ -109,20 +107,23 @@ def manifest_records(producer: Path) -> tuple[dict[str, list[str]], dict[str, st
     return pages_by_ark, alias_to_name
 
 
-def expand_key(key: str, names: list[str]) -> list[str]:
-    """Resolve a ledger key cell to concrete producer filenames."""
+def expand_key(key: str, stem_of: dict[str, str], stems: dict[str, str]) -> list[str]:
+    """Resolve a ledger key cell to concrete producer filenames.
+
+    `stem_of` maps each producer filename, in sorted order, to its stem; `stems` maps a
+    stem back to its filename.
+    """
     found: list[str] = []
     tokens = re.findall(r"`([^`]+)`", key) or [key]
-    stems = {Path(n).stem: n for n in names}
     for token in tokens:
         token = token.strip().rstrip(".,;")
         if not token:
             continue
         if any(ch in token for ch in "*?{"):
             pattern = re.sub(r"\{[^}]*\}", "*", token)
-            found += [n for n in names if fnmatch.fnmatch(n, pattern) or fnmatch.fnmatch(Path(n).stem, pattern)]
+            found += [n for n, stem in stem_of.items() if fnmatch.fnmatch(n, pattern) or fnmatch.fnmatch(stem, pattern)]
             continue
-        if token in names:
+        if token in stem_of:
             found.append(token)
             continue
         if token in stems:
@@ -139,7 +140,7 @@ def expand_key(key: str, names: list[str]) -> list[str]:
                 if stem in stems:
                     found.append(stems[stem])
             continue
-        prefix = [n for n in names if Path(n).stem.startswith(token + "-p") or Path(n).stem == token]
+        prefix = [n for n, stem in stem_of.items() if stem.startswith(token + "-p") or stem == token]
         if prefix:
             found += prefix
     seen: set[str] = set()
@@ -149,36 +150,31 @@ def expand_key(key: str, names: list[str]) -> list[str]:
 def living_name_tokens(root: Path) -> list[str]:
     tokens = []
     for path in (root / "data" / "people").glob("*.yaml"):
-        person = yaml.safe_load(path.read_text(encoding="utf-8"))
-        if person.get("privacy") == "living":
+        person = safe_load(path.read_text(encoding="utf-8"))
+        if is_declared_living(person):
             parts = [p.lower() for p in person["preferred_name"].split()]
             tokens += ["-".join(parts[:2]), parts[0] + "-" + parts[-1]]
     return tokens
 
 
-def consumer_holdings(root: Path) -> tuple[dict[str, set[str]], dict[str, list[tuple[str, int]]]]:
-    """SHA-256 → IDs holding that file, and ID → its files (path, size) in page order."""
-    held: dict[str, set[str]] = defaultdict(set)
-    files_of: dict[str, list[tuple[str, int]]] = {}
-    for path in sorted((root / "data" / "sources").glob("*/*.yaml")) + sorted((root / "data" / "fan").glob("*.yaml")):
-        record = yaml.safe_load(path.read_text(encoding="utf-8"))
-        refs = [r for r in [record.get("digital_file"), *(record.get("additional_pages") or [])] if isinstance(r, dict)]
-        files_of[record["id"]] = [(r["sha256"], r["path"]) for r in refs if r.get("sha256")]
-        for digest, _ in files_of[record["id"]]:
-            held[digest].add(record["id"])
-    inventory = yaml.safe_load((root / "data" / "document-inventory.yaml").read_text(encoding="utf-8"))
-    for document in inventory["documents"]:
-        for record_file in document.get("files") or []:
-            held[record_file["sha256"]].add(document.get("proposed_source_id") or document["inventory_id"])
+def consumer_holdings(root: Path) -> tuple[dict[str, set[str]], dict[str, list[tuple[str, str]]]]:
+    """SHA-256 → IDs holding that file, and ID → its files (sha256, path) in page order."""
+    entities, _ = load_entities(root, {}, [])
+    files_of: dict[str, list[tuple[str, str]]] = {}
+    for kind in EVIDENCE_KINDS:
+        for entity_id, entity in entities[kind].items():
+            refs = evidence_file_records(entity.data)
+            files_of[entity_id] = [(r["sha256"], r["path"]) for r in refs if r.get("sha256")]
+    for document in _inventory_documents(root):
         files_of.setdefault(document["inventory_id"], [(f["sha256"], f["path"]) for f in document.get("files") or []])
-    return held, files_of
+    return held_hashes(root, entities), files_of
 
 
 def foreign_entry_count(index: Path) -> int:
     """Entries of an existing index that this migration did not write (value gate, backfills)."""
     if not index.is_file():
         return 0
-    document = yaml.safe_load(index.read_text(encoding="utf-8"))
+    document = safe_load(index.read_text(encoding="utf-8"))
     entries = document.get("entries") if isinstance(document, dict) else None
     return sum(
         1
@@ -209,7 +205,7 @@ def parse_ledger(text: str) -> list[dict]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--ledger", type=Path, default=LEDGER)
-    parser.add_argument("--producer", type=Path, default=PRODUCER)
+    parser.add_argument("--producer", type=Path, default=DEFAULT_PRODUCER)
     parser.add_argument("--index", type=Path, default=INDEX)
     parser.add_argument("--report", type=Path, default=REPORT)
     parser.add_argument("--force", action="store_true",
@@ -225,10 +221,11 @@ def main(argv: list[str] | None = None) -> int:
 
     rows = parse_ledger(args.ledger.read_text(encoding="utf-8"))
     catalog = producer_catalog(args.producer)
-    names = sorted(catalog)
+    stem_of = {name: Path(name).stem for name in sorted(catalog)}
+    stems = {stem: name for name, stem in stem_of.items()}
     pages_by_ark, alias_to_name = manifest_records(args.producer)
     living = living_name_tokens(ROOT)
-    hashes: dict[str, str] = {}
+    cache = HashCache()
     held, files_of = consumer_holdings(ROOT)
     overrides: list[str] = []
 
@@ -238,7 +235,7 @@ def main(argv: list[str] | None = None) -> int:
     for row in rows:
         disposition = classify(row["disposition_text"] + " " + row["note"])
         targets = sorted(set(ENTITY_ID.findall(row["disposition_text"] + " " + row["note"])))
-        files = expand_key(row["key"], names)
+        files = expand_key(row["key"], stem_of, stems)
         ark = re.search(r"3:1:[0-9A-Z]{4}-[0-9A-Z]{3,4}-[0-9A-Z]{2,4}(?:-[0-9A-Z]{1,4})?", row["key"])
         if not files and ark and ark.group(0) in pages_by_ark:
             files = [n for n in pages_by_ark[ark.group(0)] if n in catalog]
@@ -278,7 +275,7 @@ def main(argv: list[str] | None = None) -> int:
             continue
         for name in files:
             path = catalog[name]
-            digest = hashes.get(name) or hashes.setdefault(name, sha256_file(path))
+            digest = cache.sha256(path)
             rel = path.relative_to(args.producer / "research").as_posix()
             entry = entries.setdefault(digest, {
                 "sha256": digest,
@@ -297,6 +294,7 @@ def main(argv: list[str] | None = None) -> int:
             if when and (entry["decided"] is None or when.group(1) > entry["decided"]):
                 entry["decided"] = when.group(1)
             report.append(f"| {row['line']} | {digest[:12]} | {disposition} |")
+    cache.save()
 
     # Holdings outrank free text: a file held as evidence is promoted (or FAN context),
     # and the IDs holding it are its targets. The ledger wording stays in the private report.

@@ -3,26 +3,22 @@
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Any, Mapping
+from typing import Mapping
 
-import yaml
 from jsonschema import Draft202012Validator
 
-from .identifiers import SOURCE_KINDS
-from .model import Issue, LoadedEntity, display_path, json_path, load_yaml
+from .identifiers import merged_sources
+from .model import (
+    Issue,
+    LoadedEntity,
+    display_path,
+    is_declared_living,
+    load_ledger,
+    schema_issues,
+)
 
 
 RECORD_COVERAGE_SCHEMA = "record-coverage.schema.json"
-
-
-def _resolve_source(
-    entities: Mapping[str, Mapping[str, LoadedEntity]], source_id: str
-) -> LoadedEntity | None:
-    for kind in SOURCE_KINDS:
-        found = entities[kind].get(source_id)
-        if found is not None:
-            return found
-    return None
 
 
 def validate_record_coverage(
@@ -33,38 +29,22 @@ def validate_record_coverage(
 ) -> None:
     path = root / "data" / "record-coverage.yaml"
     location = display_path(path, root)
-    try:
-        coverage = load_yaml(path)
-    except FileNotFoundError:
-        issues.append(Issue("error", location, "record coverage ledger is missing"))
+    coverage = load_ledger(
+        path,
+        location,
+        issues,
+        missing="record coverage ledger is missing",
+        not_mapping="record coverage must be a YAML mapping",
+    )
+    if coverage is None:
         return
-    except (OSError, yaml.YAMLError) as exc:
-        issues.append(Issue("error", location, f"invalid YAML: {exc}"))
-        return
-
-    if not isinstance(coverage, dict):
-        issues.append(
-            Issue("error", location, "record coverage must be a YAML mapping")
-        )
-        return
-
     if validator is not None:
-        schema_errors = sorted(
-            validator.iter_errors(coverage),
-            key=lambda error: tuple(str(part) for part in error.absolute_path),
-        )
-        for error in schema_errors:
-            issues.append(
-                Issue(
-                    "error",
-                    f"{location}:{json_path(error.absolute_path)}",
-                    error.message,
-                )
-            )
+        issues.extend(schema_issues(validator, coverage, location))
 
     people = coverage.get("people")
     if not isinstance(people, list):
         return
+    sources = merged_sources(entities)
 
     seen_people: set[str] = set()
     for person_index, person_coverage in enumerate(people):
@@ -93,7 +73,7 @@ def validate_record_coverage(
                     f"record coverage person {person_id} does not resolve",
                 )
             )
-        elif person.data.get("privacy") == "living":
+        elif is_declared_living(person.data):
             issues.append(
                 Issue(
                     "error",
@@ -128,7 +108,7 @@ def validate_record_coverage(
             for source_index, source_id in enumerate(source_ids):
                 if not isinstance(source_id, str):
                     continue
-                source = _resolve_source(entities, source_id)
+                source = sources.get(source_id)
                 source_location = (
                     f"{record_location}.source_ids[{source_index}]"
                 )

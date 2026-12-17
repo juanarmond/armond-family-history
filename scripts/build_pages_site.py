@@ -55,7 +55,15 @@ import pypdfium2 as pdfium
 from PIL import Image
 import yaml
 
-from build_knowledge_base import build as build_knowledge_base, living_name_scrubber
+from build_knowledge_base import (
+    build as build_knowledge_base,
+    involves_living,
+    links_living,
+    living_name_scrubber,
+    load_kinds,
+    source_is_public,
+)
+from validation.model import SAFE_DUMPER, evidence_file_records, is_withheld, living_ids
 
 ROOT = Path.cwd()
 VIEWER = ROOT / "family-tree-viewer"
@@ -86,38 +94,29 @@ PUBLIC_FAN_FIELDS = (
 )
 
 
-def load_entities(directory: Path) -> dict[str, dict]:
-    """Load every ``*.yaml`` under ``directory`` (recursively) keyed by id."""
-    entities: dict[str, dict] = {}
-    if not directory.exists():
-        return entities
-    for path in sorted(directory.rglob("*.yaml")):
-        value = yaml.safe_load(path.read_text(encoding="utf-8"))
-        if isinstance(value, dict) and isinstance(value.get("id"), str):
-            entities[value["id"]] = value
-    return entities
-
-
 def source_subpaths() -> dict[str, str]:
     """Map each source id to its category subfolder under ``data/sources``.
 
     Mirrors the on-disk layout, which the viewer fetches by category, so a new
-    source category ships correctly without editing this script.
+    source category ships correctly without editing this script. The validator
+    enforces that a file is named after its id.
     """
-    mapping: dict[str, str] = {}
     sources_root = DATA / "sources"
-    if sources_root.exists():
-        for path in sources_root.rglob("*.yaml"):
-            value = yaml.safe_load(path.read_text(encoding="utf-8"))
-            if isinstance(value, dict) and isinstance(value.get("id"), str):
-                mapping[value["id"]] = path.parent.relative_to(sources_root).as_posix()
-    return mapping
+    return {
+        path.stem: path.parent.relative_to(sources_root).as_posix()
+        for path in sources_root.rglob("*.yaml")
+    }
 
 
-def withheld(record: dict) -> bool:
-    """A record kept off the site's evidence layer: ``withhold_from_site``, or held in the
-    private store (``held_privately``), whatever its other flags say."""
-    return record.get("withhold_from_site") is True or record.get("held_privately") is True
+def scan_paths(record: dict) -> list[str]:
+    """Every evidence image the record ships: the primary scan PLUS each continuation
+    page. Omitting additional_pages leaves multi-page documents broken in the deployed
+    viewer — only page 1 (digital_file) would resolve."""
+    return [
+        ref["path"]
+        for ref in evidence_file_records(record)
+        if isinstance(ref.get("path"), str) and ref["path"].startswith("evidence/")
+    ]
 
 
 def reduce_record(record: dict, fields: tuple[str, ...]) -> dict:
@@ -148,6 +147,33 @@ def render_tiff(path: str) -> list[dict]:
     return [{"path": rel, "page": 1}]
 
 
+def render_pdf(record_id: str, path: str, ref: dict) -> list[dict]:
+    """JPEGs of a multi-page PDF's pages (or of its ``show_pages``), written beside it in the site."""
+    pdf = pdfium.PdfDocument(ROOT / path)
+    try:
+        total = len(pdf)
+        wanted = ref.get("show_pages") or (
+            [{"page": number} for number in range(1, total + 1)] if total > 1 else []
+        )
+        if total > MAX_PAGES_WITHOUT_LIST and not ref.get("show_pages"):
+            raise SystemExit(f"{record_id}: {path} has {total} pages; list the pages to show in show_pages")
+        rendered = []
+        for spec in wanted:
+            number = spec["page"]
+            if number > total:
+                raise SystemExit(f"{record_id}: show_pages asks for page {number} of a {total}-page PDF")
+            page = pdf[number - 1]
+            image = page.render(scale=PAGE_WIDTH / page.get_width()).to_pil().convert("RGB")
+            rel = f"{path[:-4]}-page-{number:04d}.jpg"
+            (OUTPUT / rel).parent.mkdir(parents=True, exist_ok=True)
+            # Progressive: a slow connection shows the whole page at once, then sharpens it.
+            image.save(OUTPUT / rel, "JPEG", quality=80, optimize=True, progressive=True)
+            rendered.append({"path": rel, "page": number, **{k: spec[k] for k in ("label", "label_pt") if k in spec}})
+    finally:
+        pdf.close()
+    return rendered
+
+
 def render_pdf_pages(record: dict) -> tuple[dict, int]:
     """Return the record with its multi-page PDFs and its TIFFs rendered, and how many images were drawn.
 
@@ -164,41 +190,15 @@ def render_pdf_pages(record: dict) -> tuple[dict, int]:
             continue
         if path.lower().endswith((".tif", ".tiff")):
             rendered = render_tiff(path)
-            drawn += 1
-            if out is record:
-                out = copy.deepcopy(record)
-            (out[key] if index is None else out[key][index])["rendered_pages"] = rendered
+        elif path.lower().endswith(".pdf"):
+            rendered = render_pdf(record["id"], path, ref)
+        else:
             continue
-        if not path.lower().endswith(".pdf"):
-            continue
-        pdf = pdfium.PdfDocument(ROOT / path)
-        try:
-            total = len(pdf)
-            wanted = ref.get("show_pages") or (
-                [{"page": number} for number in range(1, total + 1)] if total > 1 else []
-            )
-            if total > MAX_PAGES_WITHOUT_LIST and not ref.get("show_pages"):
-                raise SystemExit(f"{record['id']}: {path} has {total} pages; list the pages to show in show_pages")
-            rendered = []
-            for spec in wanted:
-                number = spec["page"]
-                if number > total:
-                    raise SystemExit(f"{record['id']}: show_pages asks for page {number} of a {total}-page PDF")
-                page = pdf[number - 1]
-                image = page.render(scale=PAGE_WIDTH / page.get_width()).to_pil().convert("RGB")
-                rel = f"{path[:-4]}-page-{number:04d}.jpg"
-                (OUTPUT / rel).parent.mkdir(parents=True, exist_ok=True)
-                # Progressive: a slow connection shows the whole page at once, then sharpens it.
-                image.save(OUTPUT / rel, "JPEG", quality=80, optimize=True, progressive=True)
-                rendered.append({"path": rel, "page": number, **{k: spec[k] for k in ("label", "label_pt") if k in spec}})
-                drawn += 1
-        finally:
-            pdf.close()
         if rendered:
             if out is record:
                 out = copy.deepcopy(record)
-            target = out[key] if index is None else out[key][index]
-            target["rendered_pages"] = rendered
+            (out[key] if index is None else out[key][index])["rendered_pages"] = rendered
+            drawn += len(rendered)
     return out, drawn
 
 
@@ -219,27 +219,22 @@ def main() -> None:
     )
     (OUTPUT / ".nojekyll").write_text("", encoding="utf-8")
 
-    people = load_entities(DATA / "people")
-    families = load_entities(DATA / "families")
-    events = load_entities(DATA / "events")
-    places = load_entities(DATA / "places")
-    sources = load_entities(DATA / "sources")
-    fan = load_entities(DATA / "fan")
+    loaded = load_kinds(DATA, ("people", "families", "events", "places", "sources", "fan"))
+    people = loaded["people"]
+    families = loaded["families"]
+    events = loaded["events"]
+    places = loaded["places"]
+    sources = loaded["sources"]
+    fan = loaded["fan"]
 
     # Fail closed: anyone not explicitly deceased ("living", "unknown" or unset) is
     # treated as living.
-    living_ids = {pid for pid, p in people.items() if p.get("privacy") != "deceased"}
-
-    def involves_living(participants: object) -> bool:
-        return any(
-            isinstance(item, dict) and item.get("person_id") in living_ids
-            for item in (participants or [])
-        )
+    living = living_ids(people)
 
     # People: deceased verbatim; living reduced to a structural stub.
     public_people: dict[str, dict] = {}
     for pid, person in people.items():
-        if pid in living_ids:
+        if pid in living:
             public_people[pid] = {
                 "schema_version": person.get("schema_version", 1),
                 "id": pid,
@@ -254,68 +249,58 @@ def main() -> None:
     public_events = {
         eid: event
         for eid, event in events.items()
-        if not involves_living(event.get("participants"))
+        if not involves_living(event.get("participants"), living)
     }
 
     # Evidence scans to publish (repository-relative paths). Only the scans of
     # deceased-only records are deployed; living people's own documents are withheld.
     evidence_to_copy: set[str] = set()
+    rendered_pages = 0
 
-    def scan_paths(record: dict) -> list[str]:
-        # Every evidence image the record ships: the primary scan PLUS each
-        # continuation page. Omitting additional_pages leaves multi-page documents
-        # broken in the deployed viewer — only page 1 (digital_file) would resolve.
-        refs = [record.get("digital_file"), *(record.get("additional_pages") or [])]
-        out: list[str] = []
-        for ref in refs:
-            path = ref.get("path") if isinstance(ref, dict) else None
-            if isinstance(path, str) and path.startswith("evidence/"):
-                out.append(path)
-        return out
+    def publish(record: dict) -> dict:
+        """A publishable record verbatim, its PDFs and TIFFs rendered and its scans queued."""
+        nonlocal rendered_pages
+        published, drawn = render_pdf_pages(record)
+        rendered_pages += drawn
+        evidence_to_copy.update(scan_paths(record))
+        return published
 
     # Sources: a record about only deceased people is published verbatim (its scan
     # and transcription included); a record involving any living person (the owner's
     # own documents) is reduced to display metadata, with no scan or transcription.
     public_sources: dict[str, dict] = {}
-    rendered_pages = 0
     for sid, source in sources.items():
-        living_linked = any(pid in living_ids for pid in source.get("linked_people", []) or [])
-        if living_linked or withheld(source):
-            reduced = reduce_record(source, PUBLIC_SOURCE_FIELDS)
-            if living_linked:
-                reduced.pop("event_date", None)  # a living person's own date stays private
-            reduced["linked_people"] = [
-                pid for pid in source.get("linked_people", []) if pid not in living_ids
-            ]
-            public_sources[sid] = reduced
-        else:
-            public_sources[sid], drawn = render_pdf_pages(source)
-            rendered_pages += drawn
-            evidence_to_copy.update(scan_paths(source))
+        if source_is_public(source, living):
+            public_sources[sid] = publish(source)
+            continue
+        reduced = reduce_record(source, PUBLIC_SOURCE_FIELDS)
+        if links_living(source, living):
+            reduced.pop("event_date", None)  # a living person's own date stays private
+        reduced["linked_people"] = [
+            pid for pid in source.get("linked_people", []) if pid not in living
+        ]
+        public_sources[sid] = reduced
 
     # FAN references: same rule. All are third-party (deceased) records, so they are
     # published verbatim with their scans unless one ever names a living participant.
     public_fan: dict[str, dict] = {}
     for fid, ref in fan.items():
-        living_part = involves_living(ref.get("participants"))
-        if living_part or withheld(ref):
-            reduced = reduce_record(ref, PUBLIC_FAN_FIELDS)
-            reduced["participants"] = [
-                {k: v for k, v in item.items() if k in ("person_id", "role", "note")}
-                for item in ref.get("participants", [])
-                if isinstance(item, dict) and item.get("person_id") not in living_ids
-            ]
-            public_fan[fid] = reduced
-        else:
-            public_fan[fid], drawn = render_pdf_pages(ref)
-            rendered_pages += drawn
-            evidence_to_copy.update(scan_paths(ref))
+        if not involves_living(ref.get("participants"), living) and not is_withheld(ref):
+            public_fan[fid] = publish(ref)
+            continue
+        reduced = reduce_record(ref, PUBLIC_FAN_FIELDS)
+        reduced["participants"] = [
+            {k: v for k, v in item.items() if k in ("person_id", "role", "note")}
+            for item in ref.get("participants", [])
+            if isinstance(item, dict) and item.get("person_id") not in living
+        ]
+        public_fan[fid] = reduced
 
     # Families: structural and verbatim, except that a family whose partners include a
     # living person loses its notes — they describe the living couple.
     public_families: dict[str, dict] = {}
     for fid, family in families.items():
-        if involves_living(family.get("partners")):
+        if involves_living(family.get("partners"), living):
             family = {key: value for key, value in family.items() if key != "notes"}
         public_families[fid] = family
 
@@ -343,7 +328,7 @@ def main() -> None:
                 target = OUTPUT / "data" / kind
             target.mkdir(parents=True, exist_ok=True)
             (target / f"{entity_id}.yaml").write_text(
-                yaml.safe_dump(scrub(entity), allow_unicode=True, sort_keys=False, width=100),
+                yaml.dump(scrub(entity), Dumper=SAFE_DUMPER, allow_unicode=True, sort_keys=False, width=100),
                 encoding="utf-8",
             )
 
@@ -353,13 +338,14 @@ def main() -> None:
     )
 
     # Regenerate the AI-assistant knowledge base fresh into the deployed site, so the
-    # family-assistant Worker always fetches current data. Applies the same living-person
-    # privacy filter as this build (it reads data/ independently). The committed viewer
-    # dir's kb/ is gitignored, so any stale local copy copied above is overwritten here.
+    # family-assistant Worker always fetches current data. It applies the same
+    # living-person privacy rules as this build to the raw entities loaded above. The
+    # committed viewer dir's kb/ is gitignored, so any stale local copy copied above is
+    # overwritten here.
     kb_out = OUTPUT / "kb"
     if kb_out.exists():
         shutil.rmtree(kb_out)
-    kb_stats = build_knowledge_base(DATA, kb_out)
+    kb_stats = build_knowledge_base(DATA, kb_out, loaded)
 
     # Deploy the evidence scans for the publishable (deceased-only) records,
     # preserving their repository-relative paths so evidenceHref resolves.

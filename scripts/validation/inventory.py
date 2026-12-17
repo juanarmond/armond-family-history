@@ -2,23 +2,27 @@
 
 from __future__ import annotations
 
-import re
 from collections import defaultdict
 from pathlib import Path
 from typing import Any, Mapping
 
-import yaml
 from jsonschema import Draft202012Validator
 
-from .identifiers import SOURCE_KINDS
+from .identifiers import (
+    DOCUMENT_ID_PATTERN,
+    DOCUMENT_PREFIX,
+    format_identifier,
+    merged_sources,
+    parse_number,
+    unaccounted_numbers,
+)
 from .model import (
     Issue,
     LoadedEntity,
+    check_repository_file,
     display_path,
-    json_path,
-    private_store_absent,
-    load_yaml,
-    sha256_file,
+    load_ledger,
+    schema_issues,
 )
 
 
@@ -109,50 +113,55 @@ def image_dimensions(path: Path, media_type: str) -> tuple[int, int] | None:
     return None
 
 
+def document_entries(inventory: object) -> list[dict[str, Any]]:
+    """The mapping entries of a parsed inventory's `documents` list, or none."""
+    if not isinstance(inventory, dict) or not isinstance(inventory.get("documents"), list):
+        return []
+    return [document for document in inventory["documents"] if isinstance(document, dict)]
+
+
+def file_hashes(document: Mapping[str, Any]) -> set[str]:
+    """The SHA-256 of each of a document's files."""
+    files = document.get("files")
+    if not isinstance(files, list):
+        return set()
+    return {
+        file_record["sha256"]
+        for file_record in files
+        if isinstance(file_record, dict) and isinstance(file_record.get("sha256"), str)
+    }
+
+
 def validate_document_inventory(
     root: Path,
     validator: Draft202012Validator | None,
     entities: Mapping[str, Mapping[str, LoadedEntity]],
     issues: list[Issue],
-) -> None:
+    *,
+    digests: dict[Path, str] | None = None,
+) -> list[dict[str, Any]]:
+    """Validate data/document-inventory.yaml. Returns its document entries (none when
+    it cannot be read), so later checks need not parse it again."""
+    digests = {} if digests is None else digests
     path = root / "data" / "document-inventory.yaml"
     location = display_path(path, root)
-    try:
-        inventory = load_yaml(path)
-    except FileNotFoundError:
-        issues.append(Issue("error", location, "document inventory is missing"))
-        return
-    except (OSError, yaml.YAMLError) as exc:
-        issues.append(Issue("error", location, f"invalid YAML: {exc}"))
-        return
-
-    if not isinstance(inventory, dict):
-        issues.append(
-            Issue("error", location, "document inventory must be a YAML mapping")
-        )
-        return
-
+    inventory = load_ledger(
+        path,
+        location,
+        issues,
+        missing="document inventory is missing",
+        not_mapping="document inventory must be a YAML mapping",
+    )
+    if inventory is None:
+        return []
     if validator is not None:
-        schema_errors = sorted(
-            validator.iter_errors(inventory),
-            key=lambda error: tuple(str(part) for part in error.absolute_path),
-        )
-        for error in schema_errors:
-            issues.append(
-                Issue(
-                    "error",
-                    f"{location}:{json_path(error.absolute_path)}",
-                    error.message,
-                )
-            )
+        issues.extend(schema_issues(validator, inventory, location))
 
     documents = inventory.get("documents")
     if not isinstance(documents, list):
-        return
+        return []
 
-    source_entities: dict[str, LoadedEntity] = {}
-    for kind in SOURCE_KINDS:
-        source_entities.update(entities[kind])
+    source_entities = merged_sources(entities)
 
     by_id: dict[str, tuple[int, dict[str, Any]]] = {}
     file_owners: dict[str, str] = {}
@@ -166,9 +175,9 @@ def validate_document_inventory(
         document_location = f"{location}:$.documents[{index}]"
         inventory_id = document.get("inventory_id")
         if isinstance(inventory_id, str):
-            match = re.fullmatch(r"DOC-(?!0000$)([0-9]{4})", inventory_id)
-            if match:
-                inventory_numbers.add(int(match.group(1)))
+            number = parse_number(inventory_id, DOCUMENT_ID_PATTERN)
+            if number is not None:
+                inventory_numbers.add(number)
             if inventory_id in by_id:
                 issues.append(
                     Issue(
@@ -229,36 +238,18 @@ def validate_document_inventory(
                     )
                 elif isinstance(inventory_id, str):
                     file_owners[relative_path] = inventory_id
-                candidate = (root / relative_path).resolve()
-                try:
-                    candidate.relative_to(root.resolve())
-                except ValueError:
-                    issues.append(
-                        Issue(
-                            "error",
-                            f"{file_location}.path",
-                            "inventory path escapes the repository",
-                        )
-                    )
+                candidate = check_repository_file(
+                    root,
+                    relative_path,
+                    expected_hash,
+                    file_location,
+                    issues,
+                    path_noun="inventory",
+                    file_noun="inventoried",
+                    digests=digests,
+                )
+                if candidate is None:
                     continue
-                if not candidate.is_file():
-                    if not private_store_absent(root, relative_path):
-                        issues.append(
-                            Issue(
-                                "error",
-                                f"{file_location}.path",
-                                f"inventoried file does not exist: {relative_path}",
-                            )
-                        )
-                elif isinstance(expected_hash, str):
-                    if sha256_file(candidate) != expected_hash:
-                        issues.append(
-                            Issue(
-                                "error",
-                                f"{file_location}.sha256",
-                                f"checksum does not match {relative_path}",
-                            )
-                        )
                 if (
                     candidate.is_file()
                     and isinstance(media_type, str)
@@ -294,23 +285,19 @@ def validate_document_inventory(
                 inventory_file_keys.add((relative_path, expected_hash))
 
         transfer = document.get("transfer")
-        if isinstance(transfer, dict) and isinstance(
-            transfer.get("producer_sha256"), str
+        if (
+            isinstance(transfer, dict)
+            and isinstance(transfer.get("producer_sha256"), str)
+            and transfer["producer_sha256"] not in file_hashes(document)
         ):
-            file_hashes = {
-                file_record.get("sha256")
-                for file_record in files
-                if isinstance(file_record, dict)
-            }
-            if transfer["producer_sha256"] not in file_hashes:
-                issues.append(
-                    Issue(
-                        "error",
-                        f"{document_location}.transfer.producer_sha256",
-                        "transfer producer_sha256 matches none of this "
-                        "document's files[].sha256",
-                    )
+            issues.append(
+                Issue(
+                    "error",
+                    f"{document_location}.transfer.producer_sha256",
+                    "transfer producer_sha256 matches none of this "
+                    "document's files[].sha256",
                 )
+            )
 
         if (
             document.get("status") == "catalogued"
@@ -344,13 +331,8 @@ def validate_document_inventory(
                     )
 
         if document.get("status") in {"reviewed", "catalogued"}:
-            missing_preservation = [
-                file_index
-                for file_index, file_record in enumerate(files)
-                if isinstance(file_record, dict)
-                and not isinstance(file_record.get("preservation"), dict)
-            ]
-            if missing_preservation:
+            retained = [record for record in files if isinstance(record, dict)]
+            if any(not isinstance(record.get("preservation"), dict) for record in retained):
                 issues.append(
                     Issue(
                         "error",
@@ -359,13 +341,7 @@ def validate_document_inventory(
                         "metadata for every retained file",
                     )
                 )
-            pending = [
-                file_index
-                for file_index, file_record in enumerate(files)
-                if isinstance(file_record, dict)
-                and file_record.get("privacy_review") != "cleared"
-            ]
-            if pending:
+            if any(record.get("privacy_review") != "cleared" for record in retained):
                 issues.append(
                     Issue(
                         "error",
@@ -374,16 +350,12 @@ def validate_document_inventory(
                         "file to have privacy_review 'cleared'",
                     )
                 )
-            lower_resolution = [
-                file_index
-                for file_index, file_record in enumerate(files)
-                if isinstance(file_record, dict)
-                and file_record.get("role") in {"primary", "continuation"}
-                and isinstance(file_record.get("preservation"), dict)
-                and file_record["preservation"].get("resolution_status")
-                == "working-copy"
-            ]
-            if lower_resolution:
+            if any(
+                record.get("role") in {"primary", "continuation"}
+                and isinstance(record.get("preservation"), dict)
+                and record["preservation"].get("resolution_status") == "working-copy"
+                for record in retained
+            ):
                 issues.append(
                     Issue(
                         "error",
@@ -393,20 +365,18 @@ def validate_document_inventory(
                     )
                 )
 
-    if inventory_numbers:
-        expected_numbers = set(range(1, max(inventory_numbers) + 1))
-        missing_numbers = expected_numbers - inventory_numbers
-        if missing_numbers:
-            labels = ", ".join(
-                f"DOC-{number:04d}" for number in sorted(missing_numbers)
+    missing_numbers = unaccounted_numbers(inventory_numbers)
+    if missing_numbers:
+        labels = ", ".join(
+            format_identifier(number, DOCUMENT_PREFIX) for number in sorted(missing_numbers)
+        )
+        issues.append(
+            Issue(
+                "error",
+                f"{location}:$.documents",
+                f"inventory sequence has unaccounted identifiers: {labels}",
             )
-            issues.append(
-                Issue(
-                    "error",
-                    f"{location}:$.documents",
-                    f"inventory sequence has unaccounted identifiers: {labels}",
-                )
-            )
+        )
 
     for inventory_id, (index, document) in by_id.items():
         duplicate_of = document.get("duplicate_of")
@@ -429,29 +399,15 @@ def validate_document_inventory(
                     f"duplicate target {duplicate_of} does not resolve",
                 )
             )
-        else:
-            own_hashes = {
-                file_record.get("sha256")
-                for file_record in document.get("files", [])
-                if isinstance(file_record, dict)
-                and isinstance(file_record.get("sha256"), str)
-            }
-            target_document = by_id[duplicate_of][1]
-            target_hashes = {
-                file_record.get("sha256")
-                for file_record in target_document.get("files", [])
-                if isinstance(file_record, dict)
-                and isinstance(file_record.get("sha256"), str)
-            }
-            if own_hashes.isdisjoint(target_hashes):
-                issues.append(
-                    Issue(
-                        "error",
-                        f"{document_location}.duplicate_of",
-                        f"duplicate {inventory_id} shares no file checksum with "
-                        f"{duplicate_of}",
-                    )
+        elif file_hashes(document).isdisjoint(file_hashes(by_id[duplicate_of][1])):
+            issues.append(
+                Issue(
+                    "error",
+                    f"{document_location}.duplicate_of",
+                    f"duplicate {inventory_id} shares no file checksum with "
+                    f"{duplicate_of}",
                 )
+            )
 
     for checksum, owners in hash_owners.items():
         if len(owners) < 2:
@@ -470,3 +426,5 @@ def validate_document_inventory(
                     f"and explicit duplicate_of links: {', '.join(sorted(owners))}",
                 )
             )
+
+    return document_entries(inventory)

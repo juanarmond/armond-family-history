@@ -9,8 +9,16 @@ from typing import Any, Mapping
 import yaml
 from jsonschema import Draft202012Validator
 
-from .identifiers import SOURCE_KINDS
-from .model import Issue, LoadedEntity, display_path, json_path, load_yaml
+from .identifiers import EVIDENCE_KINDS
+from .inventory import document_entries
+from .model import (
+    Issue,
+    LoadedEntity,
+    display_path,
+    evidence_file_records,
+    load_yaml,
+    schema_issues,
+)
 
 TRIAGE_INDEX_SCHEMA = "triage-index.schema.json"
 HELD_DISPOSITIONS = {"promoted", "fan", "duplicate"}
@@ -29,24 +37,25 @@ def _inventory_documents(root: Path) -> list[dict[str, Any]]:
         inventory = load_yaml(inventory_path)
     except (OSError, yaml.YAMLError):
         return []
-    if not isinstance(inventory, dict) or not isinstance(inventory.get("documents"), list):
-        return []
-    return [document for document in inventory["documents"] if isinstance(document, dict)]
+    return document_entries(inventory)
 
 
 def held_hashes(
-    root: Path, entities: Mapping[str, Mapping[str, LoadedEntity]]
+    root: Path,
+    entities: Mapping[str, Mapping[str, LoadedEntity]],
+    documents: list[dict[str, Any]] | None = None,
 ) -> dict[str, set[str]]:
-    """SHA-256 → the IDs whose evidence (or inventory entry) holds that file."""
+    """SHA-256 → the IDs whose evidence (or inventory entry) holds that file.
+    `documents` are the inventory's entries when the caller has already read them."""
+    if documents is None:
+        documents = _inventory_documents(root)
     held: dict[str, set[str]] = defaultdict(set)
-    kinds = [*SOURCE_KINDS, "fan"]
-    for kind in kinds:
+    for kind in EVIDENCE_KINDS:
         for entity_id, entity in entities.get(kind, {}).items():
-            data = entity.data
-            for ref in [data.get("digital_file"), *(data.get("additional_pages") or [])]:
-                if isinstance(ref, dict) and isinstance(ref.get("sha256"), str):
-                    held[ref["sha256"]].add(entity_id)
-    for document in _inventory_documents(root):
+            for record in evidence_file_records(entity.data):
+                if isinstance(record.get("sha256"), str):
+                    held[record["sha256"]].add(entity_id)
+    for document in documents:
         owner = document.get("proposed_source_id") or document.get("inventory_id")
         files = document.get("files")
         for record_file in files if isinstance(files, list) else []:
@@ -60,6 +69,7 @@ def validate_triage_index(
     validator: Draft202012Validator | None,
     entities: Mapping[str, Mapping[str, LoadedEntity]],
     issues: list[Issue],
+    documents: list[dict[str, Any]] | None = None,
 ) -> None:
     path = root / "data" / "triage-index.yaml"
     if not path.is_file():
@@ -71,14 +81,16 @@ def validate_triage_index(
         issues.append(Issue("error", location, f"invalid YAML: {exc}"))
         return
     if validator is not None:
-        for error in sorted(validator.iter_errors(document), key=lambda e: list(e.absolute_path)):
-            issues.append(Issue("error", f"{location}:{json_path(error.absolute_path)}", error.message))
-        if not validator.is_valid(document):
+        schema_errors = schema_issues(validator, document, location)
+        if schema_errors:
+            issues.extend(schema_errors)
             return
 
-    known_ids = {entity_id for kind in [*SOURCE_KINDS, "fan"] for entity_id in entities.get(kind, {})}
-    known_ids |= {d.get("inventory_id") for d in _inventory_documents(root)}
-    held = held_hashes(root, entities)
+    if documents is None:
+        documents = _inventory_documents(root)
+    known_ids = {entity_id for kind in EVIDENCE_KINDS for entity_id in entities.get(kind, {})}
+    known_ids |= {d.get("inventory_id") for d in documents}
+    held = held_hashes(root, entities, documents)
 
     seen: dict[str, int] = {}
     previous = ""

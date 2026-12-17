@@ -18,6 +18,7 @@ check; ``--strict`` then fails rather than reporting a silent pass.
 from __future__ import annotations
 
 import argparse
+import codecs
 import re
 import subprocess
 import sys
@@ -26,6 +27,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TERMS = ROOT / "private" / "redaction-terms.txt"
 SITE = ROOT / "_site"
+# read_text decodes this much first, so a binary file (a scan) is rejected without
+# reading the rest of it.
+TEXT_PROBE_BYTES = 64 * 1024
 
 
 def load_terms(path: Path) -> list[tuple[int, str]]:
@@ -75,10 +79,15 @@ def normalise(text: str) -> str:
 
 
 def read_text(path: Path) -> str | None:
+    """A file's normalised text; None when it is not UTF-8 text or cannot be read."""
+    decoder = codecs.getincrementaldecoder("utf-8")()
     try:
-        return normalise(path.read_text(encoding="utf-8"))
+        with path.open("rb") as handle:
+            text = decoder.decode(handle.read(TEXT_PROBE_BYTES))
+            text += decoder.decode(handle.read(), final=True)
     except (UnicodeDecodeError, OSError):
         return None
+    return normalise(text)
 
 
 def term_pattern(term: str) -> re.Pattern[str]:

@@ -29,18 +29,18 @@ import re
 import sys
 import unicodedata
 
-import yaml
-
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PEOPLE_DIR = os.path.join(ROOT, "data", "people")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+from intake import DEFAULT_DROP  # noqa: E402
 from producer_scans import pinned_snapshot  # noqa: E402
+from validation.model import is_declared_living, safe_load  # noqa: E402
 
 # Read the pinned, verified snapshot from `make intake` when there is one; otherwise the
 # live drop (which a sync may be rewriting). Profiles are under findings/profiles/.
 _SNAPSHOT = pinned_snapshot()
-DROP_ROOT = str(_SNAPSHOT) if _SNAPSHOT else os.path.join(ROOT, "research", "from-retrieval")
+DROP_ROOT = str(_SNAPSHOT) if _SNAPSHOT else os.path.join(ROOT, DEFAULT_DROP)
 FINDINGS_DIR = os.path.join(DROP_ROOT, "findings", "profiles")
 
 
@@ -59,13 +59,14 @@ def load_findings() -> dict[str, set[str]]:
     return files
 
 
-def best_match(name_tokens: set[str], findings: dict[str, set[str]]):
+def best_match(name_tokens: set[str], findings: dict[str, set[str]]) -> str | None:
+    """The findings file sharing the most name tokens (at least two), if any."""
     best, best_overlap = None, 0
     for path, tokens in findings.items():
         overlap = len(name_tokens & tokens)
         if overlap > best_overlap:
             best, best_overlap = path, overlap
-    return (best, best_overlap) if best_overlap >= 2 else (None, best_overlap)
+    return best if best_overlap >= 2 else None
 
 
 def main() -> int:
@@ -82,8 +83,9 @@ def main() -> int:
     flagged: list[tuple[str, str, str, str]] = []  # (pid, name, reason, hint)
 
     for pf in sorted(glob.glob(os.path.join(PEOPLE_DIR, "*.yaml"))):
-        person = yaml.safe_load(open(pf, encoding="utf-8"))
-        if not isinstance(person, dict) or person.get("privacy") == "living":
+        with open(pf, encoding="utf-8") as fh:
+            person = safe_load(fh)
+        if not isinstance(person, dict) or is_declared_living(person):
             continue
         pid, name = person.get("id", "?"), person.get("preferred_name", "")
         en = person.get("profile") or ""
@@ -93,7 +95,7 @@ def main() -> int:
             continue
         if not pt:
             flagged.append((pid, name, "no PT profile (bilingual gap)", ""))
-        match, _ = best_match(norm_tokens(name), findings)
+        match = best_match(norm_tokens(name), findings)
         if match:
             fc = len(open(match, encoding="utf-8").read())
             ratio = fc / max(len(en), 1)

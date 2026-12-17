@@ -32,8 +32,11 @@ from __future__ import annotations
 import argparse
 import glob
 import os
+import sys
 
-import yaml
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from validation.model import is_declared_living, safe_load  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PEOPLE_DIR = os.path.join(ROOT, "data", "people")
@@ -94,7 +97,7 @@ def classify(person: dict) -> str:
 
 def load(path: str) -> dict:
     with open(path, encoding="utf-8") as fh:
-        return yaml.safe_load(fh)
+        return safe_load(fh)
 
 
 def main() -> int:
@@ -145,7 +148,7 @@ def main() -> int:
         person = people.get(pid)
         if not person:
             continue  # documented-only participant, not a modelled node
-        if person.get("privacy") == "living":
+        if is_declared_living(person):
             continue  # never model living people's parents from this signal
         name = person.get("preferred_name") or person.get("name") or pid
         kind = classify(person)

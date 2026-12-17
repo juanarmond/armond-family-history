@@ -273,8 +273,9 @@ reads it as deliberate rather than missing.
   also lives in the source's `record_category` field (the single source of
   truth), so reclassifying moves the files but never changes the ID. Adding a
   new source category must follow the documented pattern — new prefix +
-  `data/sources/<category>/` + `EntityConfig` + `SOURCE_KINDS` entry + ledger
-  section + template + viewer `SOURCE_DIR` entry; see `data/README.md`.
+  `data/sources/<category>/` + `EntityConfig` (`SOURCE_KINDS` derives from it) +
+  ledger section + template + viewer `SOURCE_DIR` entry + schema `sourceId`
+  prefix; see `data/README.md`.
 
 ## Completion protocol — Definition of Done
 

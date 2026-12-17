@@ -3,7 +3,6 @@ from __future__ import annotations
 import copy
 import os
 import shutil
-import tempfile
 import unittest
 from pathlib import Path
 from typing import Any
@@ -26,53 +25,11 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_DIR = PROJECT_ROOT / "schemas"
 
 
-class AllocationFixture:
+class AllocationFixture(RepositoryFixture):
+    """A repository with no entities yet, plus the person template."""
+
     def __init__(self) -> None:
-        self.temporary_directory = tempfile.TemporaryDirectory()
-        self.root = Path(self.temporary_directory.name)
-        self.ledger: dict[str, Any] = {
-            "version": 2,
-            "reserved_ids": {
-                "people": [],
-                "families": [],
-                "events": [],
-                "places": [],
-                "civil": [],
-                "government": [],
-                "parish": [],
-                "probate": [],
-                "newspapers": [],
-                "publications": [],
-                "family-recollection": [],
-                "fan": [],
-            },
-            "retired_ids": {
-                "people": [],
-                "families": [],
-                "events": [],
-                "places": [],
-                "civil": [],
-                "government": [],
-                "parish": [],
-                "probate": [],
-                "newspapers": [],
-                "publications": [],
-                "family-recollection": [],
-                "fan": [],
-            },
-        }
-        self.write_yaml("data/id-ledger.yaml", self.ledger)
-        self.write_yaml(
-            "data/document-inventory.yaml", {"version": 1, "documents": []}
-        )
-        self.write_yaml(
-            "data/record-coverage.yaml",
-            {
-                "version": 1,
-                "scope": "deceased-direct-ancestors",
-                "people": [],
-            },
-        )
+        super().__init__(seed=False)
         self.write_yaml(
             "templates/entities/person.yaml",
             {
@@ -81,17 +38,6 @@ class AllocationFixture:
                 "preferred_name": "",
                 "privacy": "unknown",
             },
-        )
-
-    def cleanup(self) -> None:
-        self.temporary_directory.cleanup()
-
-    def write_yaml(self, relative_path: str, value: Any) -> None:
-        path = self.root / relative_path
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(
-            yaml.safe_dump(value, sort_keys=False, allow_unicode=True),
-            encoding="utf-8",
         )
 
     def read_ledger(self) -> dict[str, Any]:
