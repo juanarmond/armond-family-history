@@ -158,6 +158,41 @@
     "profile_pt": {
       "type": "string",
       "minLength": 1
+    },
+    "deliberate_omissions": {
+      "type": "array",
+      "description": "Fields or links left unset on purpose, each with its reason, so audits read the omission as deliberate instead of matching phrases in the notes (e.g. a subject of a held vital record whose named parents are not modelled).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "field",
+          "reason"
+        ],
+        "properties": {
+          "field": {
+            "type": "string",
+            "enum": [
+              "parents",
+              "birth",
+              "death",
+              "spouse",
+              "children",
+              "nationality",
+              "occupation",
+              "other"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason_pt": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
     }
   }
 }

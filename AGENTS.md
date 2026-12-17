@@ -191,7 +191,9 @@ follow the per-field **person completeness checklist** in
   Run `uv run --frozen make ancestors-audit` to catch the gap: it flags any subject
   of a held vital record that still lacks a parentage family. When a note already
   records the parents as unlocated, lead-only, or absent from the record, keep that
-  note so the audit reads the omission as deliberate.
+  note so the audit reads the omission as deliberate — or, for new work, declare it in the
+  person's `deliberate_omissions` field (`data/README.md`, checklist item 10), which the
+  audit reads first.
 - Extract every attribute a record **states** about a modelled person and cite the
   record at that assertion: `nationality` (a stated *nacionalidade*, or a stated
   foreign *naturalidade* such as "natural de Portugal / Suíça"), `occupations`,

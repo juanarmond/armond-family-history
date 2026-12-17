@@ -76,8 +76,8 @@ _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives
   was declined, but a €2 order (Requisição nº101) was delivered 2026-09-25 to the retrieval side (C-005).
 - **Scans held in the retrieval repo, not yet authorised:** the handoff never carries images; they are
   read by path, each promotion owner-authorised (AGENTS.md intake block). The canonical list is the
-  `candidate-for-promotion` entries of `data/triage-index.yaml` (narrative in the private ledger);
-  first the 1892 Aurora birth (record-coverage P-0016; conflict 16).
+  `candidate-for-promotion` entries of `data/triage-index.yaml`, counted and listed by
+  `uv run --frozen python scripts/triage_audit.py --candidates` (narrative in the private ledger).
 - **FamilySearch restricted images:** `004640627` and `004640632` open only from images 54 and 6;
   earlier images need authorised FS Center/Library access.
 - **Authorisation-gated:** archive enquiries, paid certificates and parish/conservatory requests

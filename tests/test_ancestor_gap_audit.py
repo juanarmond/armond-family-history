@@ -1,0 +1,30 @@
+"""The ancestor-gap audit reads declared omissions before its legacy phrase fallback."""
+
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+
+from ancestor_gap_audit import classify  # noqa: E402
+
+
+class ClassifyTest(unittest.TestCase):
+    def test_declared_parents_omission_is_acknowledged_without_any_phrase(self) -> None:
+        person = {"id": "P-9001", "notes": [{"text": "Nothing here."}],
+                  "deliberate_omissions": [{"field": "parents", "reason": "off every modelled line"}]}
+        self.assertEqual(classify(person), "declared")
+
+    def test_other_declared_fields_do_not_acknowledge_parents(self) -> None:
+        person = {"id": "P-9002", "deliberate_omissions": [{"field": "death", "reason": "not evidenced"}]}
+        self.assertEqual(classify(person), "review")
+
+    def test_legacy_note_phrase_still_acknowledges(self) -> None:
+        person = {"id": "P-9003", "notes": [{"text": "Parents not located in the register."}]}
+        self.assertEqual(classify(person), "phrase")
+
+
+if __name__ == "__main__":
+    unittest.main()

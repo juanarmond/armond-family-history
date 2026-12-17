@@ -236,3 +236,9 @@ not established"). For each `P-NNNN`:
    `source_ids`.
 9. **notes** — record conflicts, variant spellings, the basis for any inferred
    field, and the next research action.
+10. **deliberate_omissions** — when a field or link is left unset on purpose
+    (for example, a record names the subject's parents but they are not modelled),
+    add an entry with `field` (parents, birth, death, spouse, children,
+    nationality, occupation or other) and `reason` (and `reason_pt`). The
+    ancestors audit reads this first; its phrase-matching of notes is only a
+    fallback for older records.

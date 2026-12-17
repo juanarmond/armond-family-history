@@ -5,6 +5,13 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — Structured deliberate omissions (2026-12-17)
+
+- `deliberate_omissions` (optional) on persons: a field left unset on purpose, with its reason (EN/PT). The ancestors
+  audit reads it first and labels each acknowledged person "declared" or "note phrase"; the phrase list stays as a
+  fallback for older records. Tests added; documented in `data/README.md` (checklist item 10) and AGENTS.md. P-0151 is
+  the first person to use it.
+
 ### Added — Place PL-0010, São Sebastião (Terceira) (2026-12-17)
 
 - The ten São Sebastião events of the Terceira trunk now carry `place_id: PL-0010` (their place_text kept), and the

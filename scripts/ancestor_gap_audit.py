@@ -11,6 +11,11 @@ birth/baptism/death (as `principal`) or marriage (as `spouse`) event yet has NO
 parentage family, so a reviewer can open the cited record and, if it names the
 parents, model them.
 
+A person whose `deliberate_omissions` declares the field "parents" is acknowledged
+first, on that structured statement. The substring list below is a fallback for older
+records that only say so in a note; it can be silenced by an unrelated phrase, so new
+omissions should use the field.
+
 It is ADVISORY, not a hard rule: a death act does not always name parents, and many
 people are genuinely top-of-line (their parents appear only in a *descendant's*
 record, or only as an un-promoted published-genealogy / collaborative-tree lead —
@@ -69,6 +74,15 @@ ACKNOWLEDGED = (
 )
 
 
+def classify(person: dict) -> str:
+    """'declared' (structured deliberate_omissions), 'phrase' (legacy note match) or 'review'."""
+    for omission in person.get("deliberate_omissions") or []:
+        if isinstance(omission, dict) and omission.get("field") == "parents":
+            return "declared"
+    blob = yaml.safe_dump(person, allow_unicode=True).lower()
+    return "phrase" if any(k in blob for k in ACKNOWLEDGED) else "review"
+
+
 def load(path: str) -> dict:
     with open(path, encoding="utf-8") as fh:
         return yaml.safe_load(fh)
@@ -125,9 +139,12 @@ def main() -> int:
         if person.get("privacy") == "living":
             continue  # never model living people's parents from this signal
         name = person.get("preferred_name") or person.get("name") or pid
-        blob = yaml.safe_dump(person, allow_unicode=True).lower()
-        bucket = acknowledged if any(k in blob for k in ACKNOWLEDGED) else review
-        bucket.append((pid, name, sorted(events)))
+        kind = classify(person)
+        if kind == "review":
+            review.append((pid, name, sorted(events)))
+        else:
+            label = "declared" if kind == "declared" else "note phrase"
+            acknowledged.append((pid, f"{name}  [{label}]", sorted(events)))
 
     def show(items: list, header: str) -> None:
         if not items:
@@ -151,8 +168,9 @@ def main() -> int:
     )
     show(
         acknowledged,
-        "Acknowledged (a note already flags the parents as unlocated / lead-only / not "
-        "named in the record) — no action unless a new record changes that:",
+        "Acknowledged (declared in deliberate_omissions, or a note flags the parents as "
+        "unlocated / lead-only / not named in the record) — no action unless a new record "
+        "changes that:",
     )
     if not total:
         print("  none — every subject of a held vital record has their named parents modelled.")
