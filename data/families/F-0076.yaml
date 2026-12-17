@@ -1,0 +1,61 @@
+schema_version: 1
+id: F-0076
+partners:
+- person_id: P-0131
+  role: spouse
+- person_id: P-0151
+  role: spouse
+partner_relationship:
+  status: confirmed
+  source_ids:
+  - PAR-0137
+  - PAR-0100
+  - PUB-0005
+  notes:
+  - text: >-
+      Gaspar de Souto Maior (P-0131) × Maria Mendes Borba (P-0151), married 8 February 1694 in
+      the Matriz of São Sebastião (E-0152). Confirmed by the original marriage act, PAR-0137
+      ("Gaspar de Souto Ma-/jor viuvo de D. Margarida Com Maria Mendes Borba"), and by his own
+      death act of 2 December 1727, "Gaspar de Souto Cazado Com Maria Mendes" (PAR-0100), which
+      shows the marriage lasting until his death. Mendes Forjaz Vol. IX (PUB-0005, p.261)
+      corroborates the date and calls her "Maria Mendes de Borba".
+    text_pt: >-
+      Gaspar de Souto Maior (P-0131) × Maria Mendes Borba (P-0151), casados a 8 de fevereiro de
+      1694 na Matriz de São Sebastião (E-0152). Confirmado pelo assento original de casamento,
+      PAR-0137 ("Gaspar de Souto Ma-/jor viuvo de D. Margarida Com Maria Mendes Borba"), e pelo
+      próprio assento de óbito dele, de 2 de dezembro de 1727, "Gaspar de Souto Cazado Com Maria
+      Mendes" (PAR-0100), que mostra o casamento a durar até à morte dele. O Vol. IX de Mendes
+      Forjaz (PUB-0005, p.261) corrobora a data e chama-lhe "Maria Mendes de Borba".
+children: []
+documented_children: []
+event_ids:
+- E-0152
+notes:
+- text: >-
+    His second marriage, after the death of his first wife Margarida (P-0136, family F-0069) in
+    April 1693 (E-0151); the 1694 act calls him "viuvo de D. Margarida".
+  text_pt: >-
+    O segundo casamento dele, depois da morte da primeira mulher, Margarida (P-0136, família
+    F-0069), em abril de 1693 (E-0151); o assento de 1694 chama-lhe "viuvo de D. Margarida".
+- text: >-
+    Children — none recorded, deliberately. Mendes Forjaz Vol. IX (PUB-0005, p.261) lists three
+    children of this marriage baptised at São Sebastião: Maria (16.2.1698), António (4.6.1700)
+    and Lourença (17.8.1701) [COMPILED]. No baptism of any of them is held (the retrieval side
+    sampled 1695–1705 without finding them, not exhaustively), so, as for F-0069, none is listed
+    as a child or documented child; that is intentional, not a gap for an audit to fill.
+  text_pt: >-
+    Filhos — nenhum registado, de propósito. O Vol. IX de Mendes Forjaz (PUB-0005, p.261) lista
+    três filhos deste casamento baptizados em São Sebastião: Maria (16.2.1698), António
+    (4.6.1700) e Lourença (17.8.1701) [COMPILED]. Não há baptismo guardado de nenhum deles (a
+    pesquisa de recuperação percorreu amostras de 1695–1705 sem os achar, não exaustivamente),
+    pelo que, tal como na F-0069, nenhum é listado como filho nem como filho documentado; é
+    intencional, não lacuna a preencher por uma auditoria.
+- text: >-
+    Terceira trunk, outside the owner's proven ancestry. Family tradition derives the Ferreira
+    Armonde of Barbacena from Gaspar's FIRST marriage (F-0069), not from this one; this couple
+    is modelled because the act of their marriage is held and names a modelled person.
+  text_pt: >-
+    Tronco da Terceira, fora da ascendência provada do proprietário. A tradição familiar faz
+    descender os Ferreira Armonde de Barbacena do PRIMEIRO casamento de Gaspar (F-0069), não
+    deste; este casal é modelado porque o assento do casamento está guardado e nomeia uma pessoa
+    modelada.

@@ -8323,3 +8323,85 @@ documents:
     authorisation: 'owner 2026-10-12: ''please start your work'' (cycle 2026-10-12 promotion
       checklists)'
     transferred_at: "2026-10-12"
+- inventory_id: DOC-0173
+  status: catalogued
+  added_date: "2026-12-17"
+  apparent_record_type: Catholic parish death register (original), São Sebastião, Terceira — open-CDN
+    copy, two-page spread
+  apparent_people:
+  - D. Margarida (P-0136, deceased)
+  - G.par de Souto M[…]or (P-0131, husband)
+  apparent_event: death
+  image_quality: low-resolution
+  provenance: >-
+    Culturacores open digital archive (DRaC – BPARAH), São Sebastião death book
+    TER-AH-SAOSEBASTIAO-O-1642-1696, image p.0080. Authorised by the owner for promotion on
+    2026-12-17; read in place at ~/Documents/meu/armond-genealogy-retrieval/research/evidence/images/rec-armond-margarida-candeias-death-terceira-1693-culturacores.jpg
+    and copied byte-for-byte (SHA-256 verified). The open CDN master
+    TER-AH-SAOSEBASTIAO-O-1642-1696_0080.jpg, fetched directly the same day, has the same SHA-256.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0136-death-margarida-1693-saosebastiao-terceira.jpg
+    sha256: 1d810a72be3fb4e6bf5ffebf15952e6a95895bfb303dbb559ccf9ba66586ddd3
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1299
+      pixel_height: 944
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0136
+  notes:
+  - Reduced resolution (1299×944 for two pages), the most the open CDN serves; a 300-dpi master can be
+    ordered from BPAR Angra.
+  transfer:
+    producer_path: evidence/images/rec-armond-margarida-candeias-death-terceira-1693-culturacores.jpg
+    producer_sha256: 1d810a72be3fb4e6bf5ffebf15952e6a95895bfb303dbb559ccf9ba66586ddd3
+    handoff_digest: 8f74dcc07218132b5f75a06122005d957345daa1985ba70e0e8bac30143e820c
+    resolution: reduced-res
+    authorisation: "owner 2026-12-17: 'take STATUS §0's ungated items: Margarida's 1693 death; Gaspar's 1694 marriage' (session resume instruction, step 3)"
+    transferred_at: "2026-12-17"
+- inventory_id: DOC-0174
+  status: catalogued
+  added_date: "2026-12-17"
+  apparent_record_type: Catholic parish marriage register (original), São Sebastião, Terceira — open-CDN
+    copy, two-page spread
+  apparent_people:
+  - Gaspar de Souto Major (P-0131, groom, widower of D. Margarida P-0136)
+  - Maria Mendes Borba (P-0151, bride)
+  - her parents (not modelled)
+  apparent_event: marriage
+  image_quality: low-resolution
+  provenance: >-
+    Culturacores open digital archive (DRaC – BPARAH), São Sebastião marriage book
+    TER-AH-SAOSEBASTIAO-C-1673-1766, image p.0044 per the retrieval side. Authorised by the owner
+    for promotion on 2026-12-17; read in place at ~/Documents/meu/armond-genealogy-retrieval/research/evidence/images/rec-armond-gaspar-mariaborba-marriage-terceira-1694-culturacores.jpg
+    and copied byte-for-byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0137-marriage-gaspar-de-souto-maior-maria-mendes-borba-1694-saosebastiao-terceira.jpg
+    sha256: b249221997530b161b7bd1c10a896e94e217bd4eb0f9fad89799f1df54caa877
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1299
+      pixel_height: 974
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0137
+  notes:
+  - Reduced resolution (1299×974 for two pages), the most the open CDN serves; a 300-dpi master can be
+    ordered from BPAR Angra.
+  transfer:
+    producer_path: evidence/images/rec-armond-gaspar-mariaborba-marriage-terceira-1694-culturacores.jpg
+    producer_sha256: b249221997530b161b7bd1c10a896e94e217bd4eb0f9fad89799f1df54caa877
+    handoff_digest: 8f74dcc07218132b5f75a06122005d957345daa1985ba70e0e8bac30143e820c
+    resolution: reduced-res
+    authorisation: "owner 2026-12-17: 'take STATUS §0's ungated items: Margarida's 1693 death; Gaspar's 1694 marriage' (session resume instruction, step 3)"
+    transferred_at: "2026-12-17"

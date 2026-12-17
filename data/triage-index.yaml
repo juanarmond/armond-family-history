@@ -948,10 +948,12 @@ entries:
   size: 377164
   media_type: image/jpeg
   producer_path: evidence/images/rec-armond-margarida-candeias-death-terceira-1693-culturacores.jpg
-  disposition: fan
-  target_ids: []
-  decided: '2026-08-01'
-  source: ledger-migration-2026-10-11
+  disposition: promoted
+  target_ids:
+  - PAR-0136
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'take STATUS §0's ungated items: Margarida's 1693 death; Gaspar's 1694 marriage' (session resume instruction, step 3)"
+  source: value-gate-2026-12-17
 - sha256: 1ddb6277f43f526925ac11b66726c852ee48613cbfe25e84326a3ef99df7cb44
   size: 1819480
   media_type: image/jpeg
@@ -5648,10 +5650,12 @@ entries:
   size: 488458
   media_type: image/jpeg
   producer_path: evidence/images/rec-armond-gaspar-mariaborba-marriage-terceira-1694-culturacores.jpg
-  disposition: reviewed
-  target_ids: []
-  decided: '2026-08-10'
-  source: ledger-migration-2026-10-11
+  disposition: promoted
+  target_ids:
+  - PAR-0137
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'take STATUS §0's ungated items: Margarida's 1693 death; Gaspar's 1694 marriage' (session resume instruction, step 3)"
+  source: value-gate-2026-12-17
 - sha256: b2565cda822537d1a919908b27896ef8828f602e769910a2d8686297197c54b5
   size: 836333
   media_type: image/jpeg

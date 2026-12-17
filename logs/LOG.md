@@ -5,6 +5,32 @@ sessions. Detailed reproducible notes live under `logs/` using
 `YYYY-MM-DD-short-question.md`. Later corrections must identify the earlier
 entry they amend; they must not erase it.
 
+## 2026-12-17 — Terceira: Margarida's 1693 death and Gaspar's 1694 marriage catalogued; the 1694 witnesses tested
+
+Research question: do the witnesses of Gaspar de Souto Maior's 1694 remarriage settle whether the Manuel baptised in
+1661 (PAR-0105) is the "Alferes Manoel Machado Ermonde" of a collaborative-tree profile? Answer: no.
+- `make intake`: no-op. The drop is still generation `8f74dcc0…` (2026-10-13); the producer's later work (to
+  2026-11-24) has not been synced.
+- Two producer scans, both already value-gated on the producer side (plan items A4, A6), read on the images with
+  enlarged crops and promoted on the owner's instruction of 2026-12-17: PAR-0136, the São Sebastião death entry of "D.
+  Margarida … m.er de G.par de Souto M[…]or", April 1693 (O-1642-1696 p.0080; byte-identical to the open CDN master,
+  checked by direct download), and PAR-0137, "Gaspar de Souto Ma-/jor viuvo de D. Margarida" × "Maria Mendes Borba", 8
+  February 1694 (C-1673-1766 p.0044). New: E-0151, E-0152, P-0151 (Maria Mendes Borba), F-0076.
+- Death-day: the register's word reads "treze" [uncertain]; "nove"/"dezanove" do not fit its visible ending, so
+  Lacerda's 9 April 1693 (PUB-0002 n. 74) and the producer's "9 or 19" are not supported. E-0151 is dated to the month.
+- Maria's father: the act's "B[…] [Vier.a] Borba" favours Vol. IX's "Bartolomeu Vieira de Borba" over the producer's
+  "Brás Gil de Borba", but the forename is unread. Her parents are not modelled (off every modelled line), with the
+  reason in P-0151.
+- The witnesses: the Alferes [B.do] Jozé [P.es] Borges, "M.el Machado Armonde", the Alferes Ant.º Cardozo M.do, Manoel
+  [Rod.es] [Tag.te], the Alferes Ant.º Fr[…], [Lb.ro] Bras [Vier.a] Borba. Manoel Machado Armonde carries both surnames
+  of Margarida's parents but has no title, age, parents or kinship in the act (the "o Alf.e" at the end of his line
+  belongs to the next witness). Negative for the question; identity stays OPEN. Next test: the marriage of Manoel
+  Machado de Armende × Maria Pacheca (children at Fonte do Bastardo, 1687–91), which should name his parents.
+- Blocked: a 300-dpi BPAR scan of C-1673-1766 p.0036 (and pp. 0044, O-1642-1696 p.0080) is a paid order; the owner
+  declined BPAR's €6 high-resolution offer in 2026-09, so it needs a fresh go-ahead.
+- Profiles synced (P-0131, P-0136, EN/PT), Family Story corrected (both marriages now from the original acts), one
+  What's-new entry. `make check` green (0 errors, 0 warnings).
+
 ## 2026-12-03 — Intake of the 2026-10-13 handoff; value gate of two new producer scans and the Itaboraí set
 
 No promotion; nothing needed the owner's authorisation.

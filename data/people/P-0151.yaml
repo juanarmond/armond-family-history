@@ -1,0 +1,233 @@
+schema_version: 1
+id: P-0151
+preferred_name: Maria Mendes Borba
+privacy: deceased
+sex: female
+nationality: Portuguese
+name_variants:
+- value: Maria Mendes Borba
+  type: source
+  source_ids:
+  - PAR-0137
+  note: >-
+    Her marriage act, 8 February 1694: "Com Maria Mendes Borba f.a de B[…] [Vier.a] Borba, e de
+    sua m.er Ireia Mendes".
+- value: Maria Mendes
+  type: source
+  source_ids:
+  - PAR-0100
+  note: >-
+    Her husband's death act, 2 December 1727: "Gaspar de Souto Cazado Com Maria Mendes".
+- value: Maria Mendes de Borba
+  type: source
+  source_ids:
+  - PUB-0005
+  note: >-
+    Mendes Forjaz, Genealogias da Ilha Terceira, Vol. IX, SOUTO-MAIOR § 1º, p.261: Gaspar de
+    Souto-Maior "C. 2ª vez em S. Sebastião a 8.2.1694 com Maria Mendes de Borba, filha de
+    Bartolomeu Vieira de Borba e de Iria Mendes".
+event_ids:
+- E-0152
+family_ids:
+- F-0076
+connection: >-
+  Not an ancestor of the archive's owner on any line: she is the second wife of Gaspar de Souto
+  Maior (P-0131), and the family tradition that links Gaspar to the Ferreira Armonde of Barbacena
+  runs through his first marriage, to Margarida (P-0136).
+connection_pt: >-
+  Não é antepassada do proprietário do arquivo em nenhuma linha: é a segunda mulher de Gaspar de
+  Souto Maior (P-0131), e a tradição familiar que liga Gaspar aos Ferreira Armonde de Barbacena
+  passa pelo primeiro casamento dele, com Margarida (P-0136).
+notes:
+- text: >-
+    Created 2026-12-17 from her original marriage act of 8 February 1694 at São Sebastião
+    (PAR-0137, E-0152), in which Gaspar de Souto Maior (P-0131), "viuvo de D. Margarida", married
+    "Maria Mendes Borba"; his death act of 1727 still calls him "cazado com Maria Mendes"
+    (PAR-0100). Family F-0076.
+  text_pt: >-
+    Criada a 2026-12-17 a partir do assento original do casamento dela, de 8 de fevereiro de 1694
+    em São Sebastião (PAR-0137, E-0152), em que Gaspar de Souto Maior (P-0131), "viuvo de D.
+    Margarida", casou com "Maria Mendes Borba"; o assento de óbito dele, de 1727, ainda lhe chama
+    "cazado com Maria Mendes" (PAR-0100). Família F-0076.
+- text: >-
+    Parents not modelled, deliberately. The 1694 act names them: her father as "B[…]
+    [Vier.a] Borba" — an abbreviated forename beginning "B" that is not read, and a middle word
+    read "Vier.a" (Vieira) [uncertain] — and her mother as "Ireia Mendes". Mendes Forjaz Vol. IX
+    (PUB-0005) prints "Bartolomeu Vieira de Borba e … Iria Mendes" [COMPILED]; the retrieval side
+    read "Brás Gil de Borba" and "D. Iria/Inês Mendes" on the same image [LEAD]. They are not
+    minted as person nodes because she lies off every modelled line (no child of hers is
+    modelled, and the Barbacena tradition descends from Gaspar's first marriage) and the
+    father's forename is unresolved; a 300-dpi scan of C-1673-1766 p.0044 from BPAR would settle
+    it. An intentional omission, not a gap for an audit to fill.
+  text_pt: >-
+    Pais não modelados, de propósito. O assento de 1694 nomeia-os: o pai como "B[…] [Vier.a]
+    Borba" — um prenome abreviado começado por "B" que não se lê, e uma palavra do meio lida
+    "Vier.a" (Vieira) [incerto] — e a mãe como "Ireia Mendes". O Vol. IX de Mendes Forjaz
+    (PUB-0005) imprime "Bartolomeu Vieira de Borba e … Iria Mendes" [COMPILED]; a pesquisa de
+    recuperação leu "Brás Gil de Borba" e "D. Iria/Inês Mendes" na mesma imagem [LEAD]. Não são
+    criados como pessoas porque ela fica fora de todas as linhas modeladas (nenhum filho dela está
+    modelado, e a tradição de Barbacena descende do primeiro casamento de Gaspar) e o prenome do
+    pai está por resolver; uma digitalização a 300 dpi de C-1673-1766, p.0044, pedida ao BPAR,
+    resolveria a questão. Omissão intencional, não lacuna a preencher por uma auditoria.
+- text: >-
+    Baptism, residence, death. The act says she was baptised "na Igreja de N. S. da Pena Lugar
+    d[as Fontinhas]" (the place word uncertain) and that the parties were all parishioners of
+    the São Sebastião Matriz. No baptism is held, so no birth or baptism event exists. Her death
+    is not evidenced: in December 1727 Gaspar died "cazado com Maria Mendes", not as a widower,
+    so she was probably still living then [INFERRED]. Vol. IX's footnote 10 calls her a sister
+    of Domingos Mendes de Borba, who married D. Maria das Candeias of the Drummond family
+    [COMPILED].
+  text_pt: >-
+    Baptismo, residência, morte. O assento diz que foi baptizada "na Igreja de N. S. da Pena
+    Lugar d[as Fontinhas]" (a palavra do lugar incerta) e que as partes eram todas fregueses da
+    Matriz de São Sebastião. Não há baptismo guardado, pelo que não existe evento de nascimento
+    nem de baptismo. A morte não está comprovada: em dezembro de 1727 Gaspar morreu "cazado com
+    Maria Mendes", e não viúvo, pelo que ela ainda viveria então [INFERRED]. A nota 10 do Vol. IX
+    chama-lhe irmã de Domingos Mendes de Borba, casado com D. Maria das Candeias, da família
+    Drummond [COMPILED].
+- text: >-
+    Nationality Portuguese: a parishioner of São Sebastião, Terceira, baptised in an island
+    church, in Portuguese Crown territory; the act states no nationality. As for P-0131 and
+    P-0136, island people are recorded as Portuguese, not separately "Azorean". No occupation is
+    stated.
+  text_pt: >-
+    Nacionalidade portuguesa: freguesa de São Sebastião, Terceira, baptizada numa igreja da ilha,
+    em território da Coroa portuguesa; o assento não declara nacionalidade. Tal como para o
+    P-0131 e a P-0136, a gente das ilhas é registada como portuguesa, e não à parte como
+    "açoriana". Não se declara ofício.
+profile: >-
+  ## Interesting facts
+
+
+  - **[PROVEN]** She married a widower: the cura wrote the groom as "Gaspar de Souto Major viuvo de D. Margarida", ten months after Margarida's death in April 1693.
+
+
+  - **[PROVEN]** The marriage lasted thirty-three years: when Gaspar died on 2 December 1727, the death act still called him "cazado com Maria Mendes".
+
+
+  - **[PROVEN]** Among the witnesses at her wedding stood a "M.el Machado Armonde" — a man bearing both surnames of her husband's first wife's parents.
+
+
+  ## Identity
+
+
+  **Maria Mendes Borba** — married Gaspar de Souto Maior (P-0131) at São Sebastião, Terceira, on 8 February 1694 **[PROVEN, PAR-0137]**; daughter of "B[…] [Vieira] Borba" and "Ireia Mendes" **[PROVEN that the act names them; the father's forename unread]**; baptised in the church of N. S. da Pena **[PROVEN]**, at a place read "Fontinhas" **[uncertain]**.
+
+
+  - **Names in the records:** "Maria Mendes Borba" (1694); "Maria Mendes" (1727); "Maria Mendes de Borba" (Vol. IX) **[COMPILED]**.
+
+
+  - **Parents:** the act's "B[…] [Vier.a] Borba" and "Ireia Mendes"; Vol. IX's "Bartolomeu Vieira de Borba" and "Iria Mendes" **[COMPILED]**. Not modelled.
+
+
+  - **Children:** three per Vol. IX — Maria (1698), António (1700), Lourença (1701), baptised at São Sebastião **[COMPILED]**. None is modelled.
+
+
+  - **Nationality:** Portuguese (the Azores were Crown territory).
+
+
+  **Position in the tree.** She is not an ancestor of the archive's owner. She is in the tree as the second wife of Gaspar de Souto Maior, whose first marriage is the one family tradition links to the Ferreira Armonde of Barbacena.
+
+
+  ## Evidence standing
+
+
+  - **Marriage (E-0152) [PROVEN].** The original act is held; Vol. IX gives the same date.
+
+
+  - **Living in 1727 [INFERRED].** Gaspar's death act calls him married to her, not widowed.
+
+
+  ## Open questions
+
+
+  - **Her father's forename.** "Bartolomeu" (Vol. IX) or "Brás" (the retrieval side's reading)? The abbreviation on the held copy is not legible; a 300-dpi scan of C-1673-1766 p.0044 from BPAR would settle it.
+
+
+  - **Where was she baptised?** The church is "N. S. da Pena"; the place after "Lugar" is read "Fontinhas" without certainty.
+
+
+  ## Sources held (this repository)
+
+
+  - **PAR-0137** — her marriage, São Sebastião, 8 February 1694 (C-1673-1766 p.0044, right-hand page, first entry); names her parents, her husband as Margarida's widower, and the witnesses. Reduced-resolution open-CDN copy. *Primary.*
+
+
+  - **PAR-0100** — her husband's death, 2 December 1727: "cazado com Maria Mendes". *Primary.*
+
+
+  - **PUB-0005** — Mendes Forjaz, *Genealogias da Ilha Terceira*, Vol. IX, p.261: her marriage, parents and three children. *Secondary, compiled.*
+
+
+  ## Where to go today
+
+
+  - **Igreja Matriz de São Sebastião, São Sebastião, Angra do Heroísmo, Terceira** — where she married in 1694, a parishioner of the Matriz. [RESOLVED — parish] · [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20Matriz%20de%20S%C3%A3o%20Sebasti%C3%A3o%2C%20Terceira%2C%20A%C3%A7ores)
+profile_pt: >-
+  ## Fatos interessantes
+
+
+  - **[PROVEN]** Casou com um viúvo: o cura escreveu o noivo como "Gaspar de Souto Major viuvo de D. Margarida", dez meses depois da morte de Margarida, em abril de 1693.
+
+
+  - **[PROVEN]** O casamento durou trinta e três anos: quando Gaspar morreu, a 2 de dezembro de 1727, o assento de óbito ainda lhe chamava "cazado com Maria Mendes".
+
+
+  - **[PROVEN]** Entre as testemunhas do casamento estava um "M.el Machado Armonde" — um homem com os dois apelidos dos pais da primeira mulher do marido.
+
+
+  ## Identidade
+
+
+  **Maria Mendes Borba** — casou com Gaspar de Souto Maior (P-0131) em São Sebastião, Terceira, a 8 de fevereiro de 1694 **[PROVEN, PAR-0137]**; filha de "B[…] [Vieira] Borba" e de "Ireia Mendes" **[PROVEN que o assento os nomeia; o prenome do pai não se lê]**; baptizada na igreja de N. S. da Pena **[PROVEN]**, num lugar lido "Fontinhas" **[incerto]**.
+
+
+  - **Nomes nos registos:** "Maria Mendes Borba" (1694); "Maria Mendes" (1727); "Maria Mendes de Borba" (Vol. IX) **[COMPILED]**.
+
+
+  - **Pais:** o "B[…] [Vier.a] Borba" e a "Ireia Mendes" do assento; o "Bartolomeu Vieira de Borba" e a "Iria Mendes" do Vol. IX **[COMPILED]**. Não modelados.
+
+
+  - **Filhos:** três segundo o Vol. IX — Maria (1698), António (1700), Lourença (1701), baptizados em São Sebastião **[COMPILED]**. Nenhum está modelado.
+
+
+  - **Nacionalidade:** portuguesa (os Açores eram território da Coroa).
+
+
+  **Posição na árvore.** Não é antepassada do proprietário do arquivo. Está na árvore como segunda mulher de Gaspar de Souto Maior, cujo primeiro casamento é o que a tradição familiar liga aos Ferreira Armonde de Barbacena.
+
+
+  ## Situação da evidência
+
+
+  - **Casamento (E-0152) [PROVEN].** O assento original está guardado; o Vol. IX dá a mesma data.
+
+
+  - **Viva em 1727 [INFERRED].** O assento de óbito de Gaspar diz-o casado com ela, não viúvo.
+
+
+  ## Questões em aberto
+
+
+  - **O prenome do pai.** "Bartolomeu" (Vol. IX) ou "Brás" (leitura da pesquisa de recuperação)? A abreviatura não se lê na cópia guardada; uma digitalização a 300 dpi de C-1673-1766, p.0044, pedida ao BPAR, resolveria a questão.
+
+
+  - **Onde foi baptizada?** A igreja é a de "N. S. da Pena"; o lugar a seguir a "Lugar" lê-se "Fontinhas" sem certeza.
+
+
+  ## Fontes disponíveis (neste repositório)
+
+
+  - **PAR-0137** — o casamento, São Sebastião, 8 de fevereiro de 1694 (C-1673-1766, p.0044, página direita, primeiro assento); nomeia os pais dela, o marido como viúvo de Margarida, e as testemunhas. Cópia de resolução reduzida do CDN aberto. *Primária.*
+
+
+  - **PAR-0100** — o óbito do marido, 2 de dezembro de 1727: "cazado com Maria Mendes". *Primária.*
+
+
+  - **PUB-0005** — Mendes Forjaz, *Genealogias da Ilha Terceira*, Vol. IX, p.261: o casamento, os pais e três filhos. *Secundária, compilada.*
+
+
+  ## Onde ir hoje
+
+
+  - **Igreja Matriz de São Sebastião, São Sebastião, Angra do Heroísmo, Terceira** — onde casou em 1694, freguesa da Matriz. [RESOLVIDO — freguesia] · [Mapa](https://www.google.com/maps/search/?api=1&query=Igreja%20Matriz%20de%20S%C3%A3o%20Sebasti%C3%A3o%2C%20Terceira%2C%20A%C3%A7ores)

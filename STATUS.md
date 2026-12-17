@@ -27,13 +27,13 @@ per-task authorisation, and works the ungated items of §0.
 
 ## Next steps
 
-_Resume checkpoint refreshed 2026-12-03._ Ordered queue; per-record detail lives in
+_Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives in
 `data/record-coverage.yaml`, archive replies in `logs/correspondence-log.md`.
 
-0. **Next:** promote the Itaboraí Lemos/Campello set if authorised (11 producer scans, Procopio's 1840 baptism among
-   them; value-gated 2026-12-03, private ledger); Margarida's 1693 death; Gaspar's 1694 marriage, whose witnesses may
-   settle whether the 1661 Manuel (PAR-0105) is the Alferes Manoel Machado Ermonde (open); Muriaé 1905 images 682/688
-   (retrieval must fetch them); a 300-dpi BPAR C-1673-1766 p.0036 for the 1690 bride's surname.
+0. **Next:** promote the Itaboraí Lemos/Campello set if authorised (11 scans, private ledger 2026-12-03); Muriaé 1905
+   images 682/688 (retrieval); a paid 300-dpi BPAR order (owner's go-ahead) for C-1673-1766 pp.0036/0044 and
+   O-1642-1696 p.0080; the Manoel Machado de Armende × Maria Pacheca marriage, the next test of PAR-0105's identity
+   (the 1694 witness list did not settle it — LOG 2026-12-17).
 
 1. **PRIMARY OPEN PROBLEM — Simplício José Ferreira Armond (P-0016): father unknown.** Modelled only as Eliza's
    husband (union F-0006), a child in no family, but the gap is well-bounded. _Ruled out (sourced):_ not the

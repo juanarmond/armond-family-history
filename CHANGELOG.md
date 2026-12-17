@@ -5,6 +5,22 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — Terceira: Margarida's 1693 death and Gaspar's 1694 second marriage (2026-12-17)
+
+- Sources PAR-0136 (São Sebastião deaths O-1642-1696 p.0080: D. Margarida, wife of Gaspar de Souto M[…]or, April
+  1693) and PAR-0137 (São Sebastião marriages C-1673-1766 p.0044: Gaspar de Souto Major, widower of D. Margarida, ×
+  Maria Mendes Borba, 8 February 1694), promoted on the owner's instruction of 2026-12-17 through one change set;
+  evidence copies and inventory entries DOC-0173/DOC-0174 with transfer provenance.
+- New events E-0151 (Margarida's death, dated to the month; the day reads 13 [uncertain], so Lacerda's 9 April is
+  not supported) and E-0152 (the 1694 marriage); new person P-0151 (Maria Mendes Borba, parents named but not
+  modelled, with the reason) and family F-0076.
+- P-0131, P-0136 (EN/PT profiles, notes, name variants), F-0069, F-0068, PAR-0105, PAR-0100, PUB-0005 and the P-0016
+  trunk-window note updated; superseded statements kept with dated brackets.
+- The 1694 witness "M.el Machado Armonde" does not settle whether the 1661 Manuel (PAR-0105) is the "Alferes Manoel
+  Machado Ermonde": no title, age, parents or kinship. Identity stays open.
+- Family Story (EN/PT): both Terceira marriages are now from the original acts. What's new: one editorial entry.
+  updates.json and entity-index.json regenerated.
+
 ### Changed — Intake of the 2026-10-13 handoff; STATUS refreshed (2026-12-03)
 
 - Intake log: generation `8f74dcc0…` accepted. It is an echo of the 2026-10-12 re-reads, with no drift.

@@ -1,0 +1,47 @@
+schema_version: 1
+id: E-0152
+event_type: marriage
+date:
+  kind: exact
+  value: "1694-02-08"
+  original_text: >-
+    Em os oito dias do Mes de Fever.º de mil seis centos noventa, e quatro annos
+place_text: Matriz of São Sebastião, Terceira, Azores
+participants:
+- person_id: P-0131
+  role: spouse
+- person_id: P-0151
+  role: spouse
+status: confirmed
+source_ids:
+- PAR-0137
+- PUB-0005
+notes:
+- text: >-
+    Second marriage of Gaspar de Souto Maior (P-0131), to Maria Mendes Borba (P-0151), on 8
+    February 1694 in the Matriz of São Sebastião, from the original act (PAR-0137, São Sebastião
+    marriages C-1673-1766, image p.0044, right-hand page, first entry): "celebrei in facie
+    Eccl.ae a Gaspar de Souto Ma-/jor viuvo de D. Margarida Com Maria Mendes Borba f.a de B[…]
+    [Vier.a] Borba, e de sua m.er Ireia Mendes todos freguezes desta d.a Matrix". Mendes Forjaz
+    Vol. IX (PUB-0005, p.261) gives the same date: "C. 2ª vez em S. Sebastião a 8.2.1694 com
+    Maria Mendes de Borba".
+  text_pt: >-
+    Segundo casamento de Gaspar de Souto Maior (P-0131), com Maria Mendes Borba (P-0151), a 8 de
+    fevereiro de 1694 na Matriz de São Sebastião, pelo assento original (PAR-0137, casamentos de
+    São Sebastião C-1673-1766, imagem p.0044, página direita, primeiro assento): "celebrei in
+    facie Eccl.ae a Gaspar de Souto Ma-/jor viuvo de D. Margarida Com Maria Mendes Borba f.a de
+    B[…] [Vier.a] Borba, e de sua m.er Ireia Mendes todos freguezes desta d.a Matrix". O Vol. IX
+    de Mendes Forjaz (PUB-0005, p.261) dá a mesma data: "C. 2ª vez em S. Sebastião a 8.2.1694
+    com Maria Mendes de Borba".
+- text: >-
+    Status confirmed. The act is primary and direct for the marriage and its date. The groom is
+    identified as Margarida's widower: she is P-0136, whom he married in 1690 (PAR-0104) and who
+    died in April 1693 (PAR-0136); and his death act of 1727 calls him "cazado com Maria Mendes"
+    (PAR-0100). The bride's parents are named in the act but not modelled (see P-0151), so they
+    are not participants.
+  text_pt: >-
+    Estatuto confirmado. O assento é primário e directo para o casamento e a data. O noivo é
+    identificado como viúvo de Margarida: ela é a P-0136, com quem casou em 1690 (PAR-0104) e que
+    morreu em abril de 1693 (PAR-0136); e o assento de óbito dele, de 1727, chama-lhe "cazado com
+    Maria Mendes" (PAR-0100). Os pais da noiva são nomeados no assento, mas não modelados (ver
+    P-0151), pelo que não são participantes.

@@ -16,9 +16,15 @@ name_variants:
   type: source
   source_ids:
   - PAR-0104
+  - PAR-0136
+  - PAR-0137
   note: >-
     Her marriage act: "Com D. Margarida", followed by an abbreviated surname read "M.da"
     [uncertain on the reduced-resolution copy], "f.a de Fr.co Fer.a de Ermonde" (2 October 1690).
+    [Added 2026-12-17:] Her death entry, margin "D. Marga/rida M[…]" and body "faleceo D.
+    Margarida M[…] m.er de G.par de Souto" (April 1693, the surname again an unread abbreviation;
+    PAR-0136), and her widower's remarriage, "Gaspar de Souto Ma-/jor viuvo de D. Margarida"
+    (8 February 1694, PAR-0137).
 - value: D. Margarida Machado
   type: source
   source_ids:
@@ -46,6 +52,7 @@ name_variants:
 event_ids:
 - E-0139
 - E-0138
+- E-0151
 family_ids:
 - F-0068
 - F-0069
@@ -65,13 +72,20 @@ notes:
     Manoel Machado Ermonde" her brother. That identity is unresolved. The Manuel baptised in
     1661 (PAR-0105) is recorded only as a documented child of F-0068, and the baptism is not
     attributed to the Alferes. Do not carry that attribution into this profile when syncing
-    it from the research profiles.
+    it from the research profiles. [2026-12-17:] Her widower's remarriage of 8 February 1694
+    (PAR-0137) names a witness "M.el Machado Armonde", with no title, age, parents or kinship.
+    The name joins her parents' two surnames and fits a brother [INFERRED], but the act does not
+    identify him with the 1661 Manuel; the identity stays open.
   text_pt: >-
     Identidade EM ABERTO (proprietário, 2026-10-11): os perfis de pesquisa do lado da
     recuperação chamam ao "Alferes Manoel Machado Ermonde" irmão dela. Essa identidade não
     está resolvida. O Manuel baptizado em 1661 (PAR-0105) fica registado só como filho
     documentado da F-0068, e o baptismo não é atribuído ao Alferes. Não levar essa
-    atribuição para este perfil ao sincronizá-lo com os perfis de pesquisa.
+    atribuição para este perfil ao sincronizá-lo com os perfis de pesquisa. [2026-12-17:] O novo
+    casamento do viúvo dela, a 8 de fevereiro de 1694 (PAR-0137), nomeia uma testemunha "M.el
+    Machado Armonde", sem título, idade, pais nem parentesco. O nome junta os dois apelidos dos
+    pais dela e condiz com um irmão [INFERRED], mas o assento não o identifica com o Manuel de
+    1661; a identidade continua em aberto.
 - text: >-
     Created 2026-10-10 from two original São Sebastião acts: her baptism on 29 May 1667,
     daughter of Fr.co Fer.a Ermonde and D. Anna M.da (PAR-0103, E-0139), and her marriage on 2
@@ -120,13 +134,20 @@ notes:
     Sebastião book O-1642-1696, p.0080, "faleceu D. Margarida, m.er de Gaspar de Souto", April
     1693 (the day read 9 or 19); Lacerda's footnote 74 gives 9 April 1693 [LEAD]. The image is
     not held here, so no death event exists — an intentional omission, not a gap for an audit to
-    fill.
+    fill. [Superseded 2026-12-17: the death entry is now held as PAR-0136 and modelled as event
+    E-0151, dated to April 1693. On the held copy the day word reads "treze" (13) [uncertain];
+    "nove" and "dezanove" do not fit its visible ending, so Lacerda's 9 April is not supported by
+    the register and is kept only as a variant.]
   text_pt: >-
     Morte deliberadamente NÃO modelada. A pesquisa de recuperação refere o assento de óbito dela
     no livro de São Sebastião O-1642-1696, p.0080, "faleceu D. Margarida, m.er de Gaspar de
     Souto", em abril de 1693 (o dia lido 9 ou 19); a nota 74 de Lacerda dá 9 de abril de 1693
     [LEAD]. A imagem não está guardada aqui, pelo que não existe evento de óbito — omissão
-    intencional, não lacuna a preencher por uma auditoria.
+    intencional, não lacuna a preencher por uma auditoria. [Substituído em 2026-12-17: o assento
+    de óbito está agora guardado como PAR-0136 e modelado como evento E-0151, datado de abril de
+    1693. Na cópia guardada a palavra do dia lê-se "treze" (13) [incerto]; "nove" e "dezanove"
+    não condizem com o fim visível dela, pelo que os 9 de abril de Lacerda não têm apoio no
+    registo e ficam só como variante.]
 - text: >-
     Children — none modelled; see F-0069. Vol. IX sends the issue of the marriage to DRUMMOND §
     3º, not held [COMPILED]; Lacerda makes Francisco Ferreira Armonde (d. 1751) and his brother
@@ -165,7 +186,10 @@ profile: >-
   - **[LEAD]** Lacerda's thesis dates the baptism of the will's "Margarida das Candeyas" to 29 May 1667 at São Sebastião — exactly the day of her held baptism.
 
 
-  - **[LEAD]** She died in April 1693, after less than three years of marriage, according to the retrieval side's reading of her death act and to Lacerda.
+  - **[PROVEN]** She died in April 1693, two and a half years after her wedding — "faleceo D. Margarida … m.er de G.par de Souto", buried in the Matriz (PAR-0136). The day reads "treze" **[uncertain]**, not the 9 April of Lacerda's thesis.
+
+
+  - **[PROVEN]** Ten months later her widower remarried: "Gaspar de Souto Major viuvo de D. Margarida" (8 February 1694, PAR-0137). Among the witnesses stood a "M.el Machado Armonde", a name made of her parents' two surnames **[INFERRED — the act states no kinship]**.
 
 
   ## Identity
@@ -177,10 +201,10 @@ profile: >-
   - **Names in the records:** "Margarida" (1667); "D. Margarida" with an abbreviated surname read "M.da" **[uncertain]** (1690); "D. Margarida Machado" (Vol. IX) **[COMPILED]**; "Margarida das Candeyas" (the 1751 will, quoted) and "Margarida das Candeyas Machado" (Luz, via Lacerda) **[LEAD]**. Only "Margarida" is written out in a held record; the display name joins the other forms.
 
 
-  - **Brother:** Manuel, baptised 27 December 1661, "filho de Fr.co Fer.ra e de sua mulher Dona Anna M.da" — very probably her full brother **[strong identification, PAR-0105]**.
+  - **Brother:** Manuel, baptised 27 December 1661, "filho de Fr.co Fer.ra e de sua mulher Dona Anna M.da" — very probably her full brother **[strong identification, PAR-0105]**. Whether he is the "M.el Machado Armonde" who witnessed her widower's remarriage in 1694 (PAR-0137) is open: that act names no kinship.
 
 
-  - **Death:** April 1693, São Sebastião **[LEAD]**. Not modelled.
+  - **Death:** April 1693, São Sebastião, buried in the Matriz **[PROVEN, PAR-0136, E-0151]**; the day reads 13 **[uncertain]**.
 
 
   - **Children:** per Lacerda, Francisco Ferreira Armonde (d. 1751) and his brother Antônio **[LEAD]**; Vol. IX sends the issue to the Drummond family **[COMPILED, not held]**. None is modelled.
@@ -210,7 +234,7 @@ profile: >-
   - **= the will's "Margarida das Candeyas" [LEAD].** Rests on the will as quoted in a thesis and on a mailing-list post whose baptism date matches hers.
 
 
-  - **Death [LEAD].** Reported, not held.
+  - **Death (E-0151) [PROVEN].** Her original death entry is held (PAR-0136). It names her by her husband, "m.er de G.par de Souto", and her widower's remarriage as "viuvo de D. Margarida" (PAR-0137) confirms whose death it is. Dated to the month: the day word is faded on the reduced-resolution copy.
 
 
   ## Open questions
@@ -228,7 +252,7 @@ profile: >-
   - **Where does "das Candeias" come from?** It is in neither held act. Luz calls her mother "Maria das Candeyas", and Vol. IX note 10 names a D. Maria das Candeias of the Drummond family **[INFERRED — a name that ran in the family]**.
 
 
-  - **Her death act.** São Sebastião O-1642-1696 p.0080 — catalogue it to date her death.
+  - **The day of her death, and her surname.** Her death entry is held (PAR-0136), but on the reduced-resolution copy the day word (read "treze") and her abbreviated surname are faded; a 300-dpi scan of O-1642-1696 p.0080 from BPAR would read both.
 
 
   ## Sources held (this repository)
@@ -238,6 +262,12 @@ profile: >-
 
 
   - **PAR-0104** — her marriage, 2 October 1690 (C-1673-1766 p.0036, left page, first entry); names both parties' parents. Reduced-resolution open-CDN copy; three surnames and the church's qualifier uncertain. *Primary.*
+
+
+  - **PAR-0136** — her death, April 1693 (O-1642-1696 p.0080, right page, second entry): "D. Margarida … m.er de G.par de Souto". Reduced-resolution open-CDN copy; the day and her surname uncertain. *Primary.*
+
+
+  - **PAR-0137** — her widower's second marriage, 8 February 1694 (C-1673-1766 p.0044): "Gaspar de Souto Ma-/jor viuvo de D. Margarida". *Primary; context for her death.*
 
 
   - **PAR-0105** — the baptism of Manuel, 27 December 1661, very probably her brother. BPAR 300-dpi scan. *Primary; context for her family.*
@@ -258,7 +288,7 @@ profile: >-
   - **Nossa Senhora da Graça** — the church of her wedding; whether a parish ermida of São Sebastião or the Convento da Graça at Angra (Vol. IX) is open. [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Nossa%20Senhora%20da%20Gra%C3%A7a%2C%20S%C3%A3o%20Sebasti%C3%A3o%2C%20Terceira)
 
 
-  - **Biblioteca Pública e Arquivo Regional de Angra do Heroísmo (BPAR)** — holds the original books: B-1611-1687 (her baptism), C-1673-1766 (her marriage, worth ordering at 300 dpi) and O-1642-1696 (her death, not yet held here). · [Maps](https://www.google.com/maps/search/?api=1&query=Biblioteca%20P%C3%BAblica%20e%20Arquivo%20Regional%20de%20Angra%20do%20Hero%C3%ADsmo)
+  - **Biblioteca Pública e Arquivo Regional de Angra do Heroísmo (BPAR)** — holds the original books: B-1611-1687 (her baptism), C-1673-1766 (her marriage, worth ordering at 300 dpi) and O-1642-1696 (her death, held here only as a reduced-resolution copy, also worth ordering at 300 dpi). · [Maps](https://www.google.com/maps/search/?api=1&query=Biblioteca%20P%C3%BAblica%20e%20Arquivo%20Regional%20de%20Angra%20do%20Hero%C3%ADsmo))
 profile_pt: >-
   ## Fatos interessantes
 
@@ -278,7 +308,10 @@ profile_pt: >-
   - **[LEAD]** A tese de Lacerda data o baptismo da "Margarida das Candeyas" do testamento de 29 de maio de 1667 em São Sebastião — exactamente o dia do baptismo guardado.
 
 
-  - **[LEAD]** Morreu em abril de 1693, com menos de três anos de casada, segundo a leitura do assento de óbito pela pesquisa de recuperação e segundo Lacerda.
+  - **[PROVEN]** Morreu em abril de 1693, dois anos e meio depois do casamento — "faleceo D. Margarida … m.er de G.par de Souto", sepultada na Matriz (PAR-0136). O dia lê-se "treze" **[incerto]**, e não os 9 de abril da tese de Lacerda.
+
+
+  - **[PROVEN]** Dez meses depois o viúvo voltou a casar: "Gaspar de Souto Major viuvo de D. Margarida" (8 de fevereiro de 1694, PAR-0137). Entre as testemunhas estava um "M.el Machado Armonde", nome feito dos dois apelidos dos pais dela **[INFERRED — o assento não declara parentesco]**.
 
 
   ## Identidade
@@ -290,10 +323,10 @@ profile_pt: >-
   - **Nomes nos registos:** "Margarida" (1667); "D. Margarida" com um apelido abreviado lido "M.da" **[incerto]** (1690); "D. Margarida Machado" (Vol. IX) **[COMPILED]**; "Margarida das Candeyas" (o testamento de 1751, citado) e "Margarida das Candeyas Machado" (Luz, via Lacerda) **[LEAD]**. Só "Margarida" está escrito por extenso num registo guardado; o nome de apresentação junta as outras formas.
 
 
-  - **Irmão:** Manuel, baptizado a 27 de dezembro de 1661, "filho de Fr.co Fer.ra e de sua mulher Dona Anna M.da" — muito provavelmente irmão inteiro dela **[identificação forte, PAR-0105]**.
+  - **Irmão:** Manuel, baptizado a 27 de dezembro de 1661, "filho de Fr.co Fer.ra e de sua mulher Dona Anna M.da" — muito provavelmente irmão inteiro dela **[identificação forte, PAR-0105]**. Se é ele o "M.el Machado Armonde" que testemunhou o novo casamento do viúvo dela em 1694 (PAR-0137) está em aberto: esse assento não declara parentesco.
 
 
-  - **Morte:** abril de 1693, São Sebastião **[LEAD]**. Não modelada.
+  - **Morte:** abril de 1693, São Sebastião, sepultada na Matriz **[PROVEN, PAR-0136, E-0151]**; o dia lê-se 13 **[incerto]**.
 
 
   - **Filhos:** segundo Lacerda, Francisco Ferreira Armonde (f. 1751) e o irmão Antônio **[LEAD]**; o Vol. IX remete a geração para a família Drummond **[COMPILED, não guardado]**. Nenhum está modelado.
@@ -323,7 +356,7 @@ profile_pt: >-
   - **= a "Margarida das Candeyas" do testamento [LEAD].** Assenta no testamento citado numa tese e numa mensagem de lista de discussão cuja data de baptismo coincide com a dela.
 
 
-  - **Morte [LEAD].** Referida, não guardada.
+  - **Morte (E-0151) [PROVEN].** O assento original de óbito está guardado (PAR-0136). Nomeia-a pelo marido, "m.er de G.par de Souto", e o novo casamento do viúvo como "viuvo de D. Margarida" (PAR-0137) confirma de quem é o óbito. Datado ao mês: a palavra do dia está desmaiada na cópia de resolução reduzida.
 
 
   ## Questões em aberto
@@ -341,7 +374,7 @@ profile_pt: >-
   - **Donde vem "das Candeias"?** Não está em nenhum dos assentos guardados. Luz chama à mãe "Maria das Candeyas", e a nota 10 do Vol. IX nomeia uma D. Maria das Candeias da família Drummond **[INFERRED — um nome que corria na família]**.
 
 
-  - **O assento de óbito.** São Sebastião O-1642-1696, p.0080 — catalogá-lo para datar a morte.
+  - **O dia da morte e o apelido.** O assento de óbito está guardado (PAR-0136), mas na cópia de resolução reduzida a palavra do dia (lida "treze") e o apelido abreviado estão desmaiados; uma digitalização a 300 dpi de O-1642-1696, p.0080, pedida ao BPAR, leria os dois.
 
 
   ## Fontes disponíveis (neste repositório)
@@ -351,6 +384,12 @@ profile_pt: >-
 
 
   - **PAR-0104** — o casamento, 2 de outubro de 1690 (C-1673-1766, p.0036, página esquerda, primeiro assento); nomeia os pais das duas partes. Cópia de resolução reduzida do CDN aberto; três apelidos e o qualificativo da igreja incertos. *Primária.*
+
+
+  - **PAR-0136** — o óbito, abril de 1693 (O-1642-1696, p.0080, página direita, segundo assento): "D. Margarida … m.er de G.par de Souto". Cópia de resolução reduzida do CDN aberto; o dia e o apelido incertos. *Primária.*
+
+
+  - **PAR-0137** — o segundo casamento do viúvo, 8 de fevereiro de 1694 (C-1673-1766, p.0044): "Gaspar de Souto Ma-/jor viuvo de D. Margarida". *Primária; contexto da morte dela.*
 
 
   - **PAR-0105** — o baptismo de Manuel, 27 de dezembro de 1661, muito provavelmente irmão dela. Digitalização a 300 dpi do BPAR. *Primária; contexto da família.*
@@ -371,4 +410,4 @@ profile_pt: >-
   - **Nossa Senhora da Graça** — a igreja do casamento; está em aberto se era uma ermida da freguesia de São Sebastião ou o Convento da Graça, em Angra (Vol. IX). [APROX] · [Mapa](https://www.google.com/maps/search/?api=1&query=Nossa%20Senhora%20da%20Gra%C3%A7a%2C%20S%C3%A3o%20Sebasti%C3%A3o%2C%20Terceira)
 
 
-  - **Biblioteca Pública e Arquivo Regional de Angra do Heroísmo (BPAR)** — guarda os livros originais: B-1611-1687 (o baptismo), C-1673-1766 (o casamento, que vale a pena pedir a 300 dpi) e O-1642-1696 (o óbito, ainda não guardado aqui). · [Mapa](https://www.google.com/maps/search/?api=1&query=Biblioteca%20P%C3%BAblica%20e%20Arquivo%20Regional%20de%20Angra%20do%20Hero%C3%ADsmo)
+  - **Biblioteca Pública e Arquivo Regional de Angra do Heroísmo (BPAR)** — guarda os livros originais: B-1611-1687 (o baptismo), C-1673-1766 (o casamento, que vale a pena pedir a 300 dpi) e O-1642-1696 (o óbito, guardado aqui só em cópia de resolução reduzida, que também vale a pena pedir a 300 dpi). · [Mapa](https://www.google.com/maps/search/?api=1&query=Biblioteca%20P%C3%BAblica%20e%20Arquivo%20Regional%20de%20Angra%20do%20Hero%C3%ADsmo)
