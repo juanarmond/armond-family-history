@@ -305,7 +305,6 @@ const STRINGS = {
     "badge.source.other": "{n} sources",
     "badge.conflict": "Conflict",
     "badge.private": "Private",
-    "tree.generationStop": "Generation limit reached",
     "tree.unknownAncestor": "Unknown",
     "tree.expand": "Show earlier generations of this line",
     "tree.collapse": "Hide this line",
@@ -411,7 +410,6 @@ const STRINGS = {
     "rel.notProven": "Family tradition — not a proven ancestor",
     "mobile.fullDetails": "Full details",
     "mobile.back": "Back",
-    "mobile.help": "Help",
     "mobile.tapHint": "Tap a name to move through the tree",
     "subject.owner": "the archive's owner",
     "control.families": "Families",
@@ -757,7 +755,6 @@ const STRINGS = {
     "badge.source.other": "{n} fontes",
     "badge.conflict": "Conflito",
     "badge.private": "Privado",
-    "tree.generationStop": "Limite de gerações atingido",
     "tree.unknownAncestor": "Desconhecido",
     "tree.expand": "Mostrar gerações anteriores desta linha",
     "tree.collapse": "Ocultar esta linha",
@@ -863,7 +860,6 @@ const STRINGS = {
     "rel.notProven": "Tradição de família — antepassado não provado",
     "mobile.fullDetails": "Ver detalhes",
     "mobile.back": "Voltar",
-    "mobile.help": "Ajuda",
     "mobile.tapHint": "Toque num nome para percorrer a árvore",
     "subject.owner": "o dono do arquivo",
     "control.families": "Famílias",
@@ -1054,7 +1050,12 @@ export function createI18n(locale) {
     return vocab[key] ?? VOCAB.en[key] ?? humanise(value);
   };
 
-  return { locale: loc, t, tn, label };
+  // contentLang: the "en"/"pt" suffix content fields and the Workers use; intlLocale: the
+  // tag Intl date formatting uses.
+  const contentLang = loc === "pt-BR" ? "pt" : "en";
+  const intlLocale = loc === "pt-BR" ? "pt-BR" : "en-GB";
+
+  return { locale: loc, t, tn, label, contentLang, intlLocale };
 }
 
 export { STRINGS, VOCAB };

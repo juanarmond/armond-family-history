@@ -20,12 +20,27 @@ export const BRANCHES = [
   { key: "bohrer", rootId: "P-0007", label: "Bohrer", colour: "#8c4a5a", river: 4, side: "maternal" },
 ];
 
+// The publication rule, fail-closed (as scripts/validation/model.py is_living): anyone not
+// recorded as deceased is treated as living. Works on raw and projected people alike.
+export const isLiving = (person) => person?.privacy !== "deceased";
+
+// A relationship the viewer draws: every status except "rejected" (the one rule for which
+// parent, partner or marriage links are shown).
+export const isVisibleRelationship = (relationship) => relationship?.status !== "rejected";
+
 // A person's parents on every link that is not rejected (each parent once).
 export const visibleParents = (parentsByChild, personId) => [...new Set(
   (parentsByChild[personId] || [])
-    .filter((relationship) => relationship.status !== "rejected")
+    .filter(isVisibleRelationship)
     .map((relationship) => relationship.parentId),
 )];
+
+// The branches whose grandparent is a visible parent of `parentId`: for the subject's father or
+// mother, the branches on that side.
+export const branchesThroughParent = (parentsByChild, parentId, config = BRANCHES) => {
+  const parents = visibleParents(parentsByChild, parentId);
+  return config.filter((branch) => parents.includes(branch.rootId));
+};
 
 // The year a structured date can honestly show, read only from its structured fields — never
 // from its free text, which may quote a rejected lead or another record's date ("the secondary
@@ -102,9 +117,10 @@ const NOT_SURNAMES = new Set([
   "eugenia", "clara", "angelica", "caroline", "margaretha", "francisca", "luiza", "thereza", "tereza",
 ]);
 
-const fold = (text) => text.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+// Accent- and case-folded text, for name matching.
+export const fold = (text) => text.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
-export function nameTokens(name) {
+function nameTokens(name) {
   return String(name || "")
     .replace(/\(.*?\)|\[.*?\]/g, " ")
     .split(/\s+/)
@@ -124,11 +140,11 @@ function tailTokens(name) {
 }
 
 // The set of surname keys known to the archive, built from every person's name.
-export function surnameVocabulary(people) {
+function surnameVocabulary(people) {
   const givenNames = new Set();
   const lastWords = new Set();
   for (const person of Object.values(people)) {
-    if (person.privacy === "living") continue;
+    if (isLiving(person)) continue;
     const tokens = nameTokens(person.name);
     if (tokens[0]) givenNames.add(fold(tokens[0]));
     const tail = tailTokens(person.name);
@@ -148,7 +164,7 @@ export function surnameIndex(people, ids, vocabulary = surnameVocabulary(people)
   const groups = new Map();
   for (const id of ids) {
     const person = people[id];
-    if (!person || person.privacy === "living") continue;
+    if (!person || isLiving(person)) continue;
     const seen = new Set();
     for (const token of tailTokens(person.name)) {
       const key = surnameKey(token);
@@ -180,8 +196,8 @@ export function computeBranches({ people, parentsByChild, sources = {} }, config
   // A branch's side is the subject's parent it descends through — found from the tree alone,
   // since the public site withholds a living parent's sex.
   const subjectParents = visibleParents(parentsByChild, SUBJECT_ID);
-  const sideParentOf = (rootId) =>
-    subjectParents.find((id) => visibleParents(parentsByChild, id).includes(rootId)) || null;
+  const sideParentOf = (branch) =>
+    subjectParents.find((id) => branchesThroughParent(parentsByChild, id, config).includes(branch)) || null;
   const vocabulary = surnameVocabulary(people);
   const list = [];
   const personBranches = {};
@@ -214,7 +230,7 @@ export function computeBranches({ people, parentsByChild, sources = {} }, config
     list.push({
       ...branch,
       name: people[branch.rootId].name,
-      sideParentId: sideParentOf(branch.rootId),
+      sideParentId: sideParentOf(branch),
       members: [...members].sort(),
       earliestYear: years.length ? Math.min(...years) : null,
     });
@@ -319,13 +335,25 @@ export function entryBranches(entry, info, sources = {}) {
 
 export const keysInScope = (keys, scope) => !scope.size || !keys.size || [...keys].some((key) => scope.has(key));
 
-export const entryInScope = (entry, info, scope, sources) =>
-  keysInScope(entryBranches(entry, info, sources), scope);
-
 // Curated entries (milestones, corrections, new people) drive the unread badge — the same rule
 // that sends a notification. Routine document additions never count.
 export const isCurated = (entry) => Boolean(entry) && (entry.kind || "document") !== "document";
 export const updateKey = (entry) => `${entry.date || ""}|${entry.title || ""}`;
+// The feed's order: newest first (a copy; the input is left as it was).
+export const sortUpdates = (list) =>
+  [...list].sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+
+// ---------- Device settings (localStorage keys) ----------
+// Shared with design/mockups/capture.mjs, which seeds them for the screenshots.
+export const LANG_STORAGE_KEY = "armond-viewer-lang";
+// Set once the first-run guide has been shown, so it never auto-opens again (the
+// "? Help" button always reopens it on demand). Bump the suffix to re-introduce it.
+export const GUIDE_STORAGE_KEY = "armond-viewer-guide-seen-v1";
+// The family branches a viewer chose ("all" or e.g. "muniz,bohrer"); absent until the
+// first-visit picker has been answered.
+export const BRANCH_STORAGE_KEY = "armond-viewer-branches";
+// The curated What's new entries this device has already seen, for the unread badge.
+export const UPDATES_SEEN_KEY = "armond-updates-seen-v1";
 
 // ---------- Family Story ----------
 // The story is written as four "## RIVER …" chapters (in Portuguese "## RIO …"). For a scoped

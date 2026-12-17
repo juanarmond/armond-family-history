@@ -14,9 +14,9 @@ import {
   computeBranches,
   dateYear,
   entryBranches,
-  entryInScope,
   inScope,
   isCurated,
+  keysInScope,
   normaliseScope,
   parseScope,
   reorderStory,
@@ -133,9 +133,10 @@ test("an update belongs to the branches of the people and records it links", () 
   const sources = { "CIV-1": { linkedPeople: ["P-0015", "P-0001"] } };
   assert.deepEqual([...entryBranches({ links: ["P-0004"] }, info, sources)], ["armond"]);
   assert.deepEqual([...entryBranches({ primary: "CIV-1" }, info, sources)], ["bohrer"]);
-  assert.ok(entryInScope({ primary: "CIV-1" }, info, new Set(["bohrer"]), sources));
-  assert.ok(!entryInScope({ links: ["P-0004"] }, info, new Set(["bohrer"]), sources));
-  assert.ok(entryInScope({ title: "A site-wide note" }, info, new Set(["bohrer"]), sources), "no branch means every scope");
+  const inBohrer = (entry) => keysInScope(entryBranches(entry, info, sources), new Set(["bohrer"]));
+  assert.ok(inBohrer({ primary: "CIV-1" }));
+  assert.ok(!inBohrer({ links: ["P-0004"] }));
+  assert.ok(inBohrer({ title: "A site-wide note" }), "no branch means every scope");
 });
 
 test("only curated entries count as news, keyed by date and title", () => {

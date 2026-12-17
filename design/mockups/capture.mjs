@@ -14,7 +14,15 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { isCurated, updateKey } from "../../family-tree-viewer/branches.js";
+import {
+  BRANCH_STORAGE_KEY,
+  GUIDE_STORAGE_KEY,
+  isCurated,
+  LANG_STORAGE_KEY,
+  sortUpdates,
+  updateKey,
+  UPDATES_SEEN_KEY,
+} from "../../family-tree-viewer/branches.js";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.resolve(HERE, "../../_site");
@@ -97,8 +105,7 @@ const type = async (text) => {
 const scroll = async (selector, top) => { await evaluate(`(document.querySelector(${JSON.stringify(selector)}) || document.scrollingElement).scrollTop = ${top}`); await sleep(300); };
 
 // The newest curated What's new entries are left unread, so the badge and NEW marks show.
-const feed = JSON.parse(fs.readFileSync(path.join(SITE, "updates.json"), "utf8")).updates
-  .slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+const feed = sortUpdates(JSON.parse(fs.readFileSync(path.join(SITE, "updates.json"), "utf8")).updates);
 const seenKeys = feed.filter(isCurated).map(updateKey).slice(6);
 
 let device = "mobile";
@@ -118,9 +125,9 @@ let loads = 0;
 async function open({ branch = "all", lang = "en", guideSeen = true, hash = "" } = {}) {
   await send("Page.navigate", { url: `${BASE}/terms.html` });
   await sleep(600);
-  const storage = { "armond-viewer-lang": lang, "armond-updates-seen-v1": JSON.stringify(seenKeys) };
-  if (branch !== null) storage["armond-viewer-branches"] = branch;
-  if (guideSeen) storage["armond-viewer-guide-seen-v1"] = "1";
+  const storage = { [LANG_STORAGE_KEY]: lang, [UPDATES_SEEN_KEY]: JSON.stringify(seenKeys) };
+  if (branch !== null) storage[BRANCH_STORAGE_KEY] = branch;
+  if (guideSeen) storage[GUIDE_STORAGE_KEY] = "1";
   await evaluate(`localStorage.clear(); Object.entries(${JSON.stringify(storage)}).forEach(([k, v]) => localStorage.setItem(k, v));`);
   loads += 1;
   await send("Page.navigate", { url: `${BASE}/index.html?load=${loads}${hash ? `#${hash}` : ""}` });

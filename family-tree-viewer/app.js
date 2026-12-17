@@ -1,14 +1,20 @@
 import { createI18n, resolveLocale, SUPPORTED_LOCALES } from "./i18n.js";
-import { load as parseYaml } from "./vendor/js-yaml.mjs";
+import { fetchYaml, SOURCE_PREFIXES } from "./data-loader.js";
 import {
+  BRANCH_STORAGE_KEY,
   branchSides,
   chosenBranches,
   computeBranches,
   dateYear,
   entryBranches,
+  fold,
+  GUIDE_STORAGE_KEY,
   inScope,
   isCurated,
+  isLiving,
+  isVisibleRelationship,
   keysInScope,
+  LANG_STORAGE_KEY,
   normaliseScope,
   parseScope,
   reorderStory,
@@ -16,21 +22,13 @@ import {
   scopeSize,
   serialiseScope,
   shareSummary,
+  sortUpdates,
   surnameIndex,
   SUBJECT_ID,
   updateKey,
+  UPDATES_SEEN_KEY,
   visibleParents,
 } from "./branches.js";
-
-const LANG_STORAGE_KEY = "armond-viewer-lang";
-// Set once the first-run guide has been shown, so it never auto-opens again (the
-// "? Help" button always reopens it on demand). Bump the suffix to re-introduce it.
-const GUIDE_STORAGE_KEY = "armond-viewer-guide-seen-v1";
-// The family branches a viewer chose ("all" or e.g. "muniz,bohrer"); absent until the
-// first-visit picker has been answered.
-const BRANCH_STORAGE_KEY = "armond-viewer-branches";
-// The curated What's new entries this device has already seen, for the unread badge.
-const UPDATES_SEEN_KEY = "armond-updates-seen-v1";
 
 // Live visitor greeting ("you're visiting from <flag> <country> · you are
 // visitor #N"). Powered by a small Cloudflare Worker + KV the owner deploys (see
@@ -64,16 +62,14 @@ const NOTIFY_API = "https://family-notify.juan-armond.workers.dev";
 const VIEWER_KEY_PARAM = (() => {
   try { return new URLSearchParams(location.search).get("viewer") || ""; } catch { return ""; }
 })();
-function getViewerKey() { return VIEWER_KEY_PARAM; }
 
 const state = {
   data: null,
-  rootId: "P-0001",
+  rootId: SUBJECT_ID,
   generations: 4,
   // Persons whose ancestry visibility is flipped from the generation-limit default by a card's
   // +/- toggle: a shallow branch collapsed shut, or a deep branch opened past the base limit.
   toggled: new Set(),
-  visibleNodes: 0,
   zoom: 1,
   autoFit: true,
   selected: null,
@@ -307,7 +303,7 @@ function lifespan(person) {
   const birthYear = yearFromEvent(ownEvent(person, "birth")) || yearFromEvent(ownEvent(person, "baptism"));
   const deathYear = yearFromEvent(ownEvent(person, "death")) || yearFromEvent(ownEvent(person, "burial"));
   if (birthYear || deathYear) return `${birthYear || "?"}–${deathYear || ""}`;
-  return person.privacy === "living" ? t("lifespan.living") : t("lifespan.unknown");
+  return isLiving(person) ? t("lifespan.living") : t("lifespan.unknown");
 }
 
 function primaryPlace(person) {
@@ -324,12 +320,6 @@ function primaryPlace(person) {
   return localePlace(preferred?.place?.name) || t("place.unknown");
 }
 
-// Rejected parentage edges are never drawn; every other status renders (with its
-// own styling). There is no user toggle — the tree shows what has been modelled.
-function relationshipVisible(relationship) {
-  return relationship.status !== "rejected";
-}
-
 const firstName = (name) => String(name || "").split(" ")[0];
 
 // ---------- Small shared helpers ----------
@@ -340,10 +330,27 @@ function storageSet(key, value) {
   try { localStorage.setItem(key, value); } catch { /* storage unavailable */ }
 }
 const isStandalone = () => window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const isShown = (element) => Boolean(element) && !element.hidden;
 // Give focus back to whatever had it before a layer opened.
 function restoreFocus() {
   if (lastFocused && lastFocused.isConnected && typeof lastFocused.focus === "function") lastFocused.focus();
   lastFocused = null;
+}
+// Show a layer and its backdrop. What had focus is remembered for restoreFocus when the layer
+// opens (with `always`, on every call), unless focus is already inside it. Returns whether the
+// layer was hidden.
+function showPanel(panel, backdrop, { always = false } = {}) {
+  const opening = panel.hidden;
+  if ((opening || always) && !panel.contains(document.activeElement)) lastFocused = document.activeElement;
+  panel.hidden = false;
+  backdrop.hidden = false;
+  return opening;
+}
+// Hide a layer and its backdrop, then give focus back unless `restore` is false.
+function hidePanel(panel, backdrop, { restore = true } = {}) {
+  panel.hidden = true;
+  backdrop.hidden = true;
+  if (restore) restoreFocus();
 }
 // A URL's address part from its parameters, keeping commas readable (#branch=muniz,bohrer).
 const toHash = (params) => `#${params.toString().replace(/%2C/g, ",")}`;
@@ -364,12 +371,53 @@ function segmented(options, className = "segmented", ariaLabel = "") {
   }
   return group;
 }
+// An element with an optional class and text.
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+// A type="button" button with an optional label, class and click handler.
+function button(label, className, onClick) {
+  const node = document.createElement("button");
+  node.type = "button";
+  if (className) node.className = className;
+  if (label !== undefined) node.textContent = label;
+  if (onClick) node.addEventListener("click", onClick);
+  return node;
+}
+// The note an empty list shows instead.
+const emptyNote = (text, className = "empty-note") => el("p", className, text);
+// The male, female or other variant, by recorded sex.
+const bySex = (sex, male, female, other) => (sex === "male" ? male : sex === "female" ? female : other);
+const nameWithLifespan = (relative) => (relative.lifespan ? `${relative.name} (${relative.lifespan})` : relative.name);
+// Up to n of the items, in random order (a Fisher–Yates shuffle of a copy).
+function shuffledSample(items, n) {
+  const pool = [...items];
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  return pool.slice(0, n);
+}
+// POST a JSON body. With `timeout` (ms) the request is aborted (an AbortError) once that long has
+// passed, reading the reply included.
+function postJson(url, body, { timeout } = {}) {
+  const init = { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) };
+  if (timeout) {
+    const controller = new AbortController();
+    setTimeout(() => controller.abort(), timeout);
+    init.signal = controller.signal;
+  }
+  return fetch(url, init);
+}
 
 // Who "Relationship to …" refers to. The subject is living, so the public site withholds
 // their name; say "the archive's owner" rather than print the placeholder.
 function subjectLabel() {
   const subject = state.data?.people?.[SUBJECT_ID];
-  return subject && subject.privacy !== "living" ? firstName(subject.name) : t("subject.owner");
+  return subject && !isLiving(subject) ? firstName(subject.name) : t("subject.owner");
 }
 
 // ---------- Family branches ----------
@@ -414,10 +462,7 @@ function branchTagsFor(keys) {
 const branchTags = (personId) => branchTagsFor(state.branches?.personBranches[personId] || []);
 
 function createBadge(label, className = "") {
-  const badge = document.createElement("span");
-  badge.className = `badge ${className}`.trim();
-  badge.textContent = label;
-  return badge;
+  return el("span", `badge ${className}`.trim(), label);
 }
 
 function createPersonCard(person, relationship, options = {}) {
@@ -428,28 +473,18 @@ function createPersonCard(person, relationship, options = {}) {
   button.style.setProperty("--edge", statusColours[status] || statusColours.unknown);
   button.setAttribute("aria-label", t("card.aria", { name: person.name }));
 
-  const avatar = document.createElement("span");
-  avatar.className = "avatar";
-  avatar.textContent = initials(person.name);
+  const avatar = el("span", "avatar", initials(person.name));
 
   const main = document.createElement("span");
-  const name = document.createElement("strong");
-  name.className = "person-name";
-  name.textContent = person.name;
+  const name = el("strong", "person-name", person.name);
   const flag = nationalityFlag(person.nationality);
   if (flag) name.append(" ", flag);
-  const years = document.createElement("span");
-  years.className = "person-years";
-  years.textContent = lifespan(person);
-  const place = document.createElement("span");
-  place.className = "person-place";
-  place.textContent = primaryPlace(person);
+  const years = el("span", "person-years", lifespan(person));
+  const place = el("span", "person-place", primaryPlace(person));
   main.append(name, years, place);
   // Fall back to a text label only for a recorded nationality that has no flag.
   if (person.nationality && !flag) {
-    const nationality = document.createElement("span");
-    nationality.className = "person-nationality";
-    nationality.textContent = person.nationality;
+    const nationality = el("span", "person-nationality", person.nationality);
     main.append(nationality);
   }
 
@@ -462,7 +497,7 @@ function createPersonCard(person, relationship, options = {}) {
     meta.append(createBadge(t("badge.conflict"), "conflict"));
   }
   if (person.sourceCount) meta.append(createBadge(tn("badge.source", person.sourceCount, { n: person.sourceCount })));
-  if (person.privacy === "living") meta.append(createBadge(t("badge.private")));
+  if (isLiving(person)) meta.append(createBadge(t("badge.private")));
 
   button.append(avatar, main, meta);
   button.title = t("card.title");
@@ -488,16 +523,23 @@ function createMarriageBadge(marriage) {
   return badge;
 }
 
+// Start the view again from a root: the phone's focused person (null shows the home screen), a
+// fresh back stack, no per-card expand/collapse (it belonged to the previous root), auto-fit, and
+// the root picker in step.
+function resetNavigation(rootId, focusId = null) {
+  state.rootId = rootId;
+  state.focusId = focusId;
+  state.focusHistory = [];
+  state.toggled.clear();
+  state.autoFit = true;
+  if (elements.rootSelect) elements.rootSelect.value = rootId;
+}
+
 function setRoot(personId) {
   if (!state.data.people[personId]) return;
   // Dismiss any open detail sheet — it was showing the previous person.
-  if (elements.detailsPanel && !elements.detailsPanel.hidden) closeDetails();
-  state.rootId = personId;
-  state.focusId = personId;
-  state.focusHistory = [];
-  state.toggled.clear(); // per-card expand/collapse belongs to the previous root
-  state.autoFit = true;
-  if (elements.rootSelect) elements.rootSelect.value = personId;
+  closeDetailsIfOpen();
+  resetNavigation(personId, personId);
   renderActive();
   scrollFocusIntoView();
   syncHash();
@@ -519,7 +561,6 @@ function collectAhnentafel(rootId, maxGen) {
   function walk(personId, k, gen, relationship, path) {
     const person = state.data.people[personId];
     if (!person) return;
-    state.visibleNodes += 1;
     const entry = { personId, k, gen, relationship, repeated: globalSeen.has(personId) && gen > 0 };
     nodes.push(entry);
     if (entry.repeated || path.has(personId)) return; // pedigree collapse / cycle guard
@@ -527,7 +568,7 @@ function collectAhnentafel(rootId, maxGen) {
 
     const sexOrder = { male: 0, female: 1, unknown: 2 };
     const parents = (state.data.parentsByChild[personId] || [])
-      .filter(relationshipVisible)
+      .filter(isVisibleRelationship)
       .sort((a, b) => {
         const sa = sexOrder[state.data.people[a.parentId]?.sex] ?? 2;
         const sb = sexOrder[state.data.people[b.parentId]?.sex] ?? 2;
@@ -592,26 +633,22 @@ function assignColumns(presentKeys) {
 // limit; collapse hides it again. Per-line, so one deep branch opens without widening the rest.
 function createBranchToggle(personId, mode) {
   const collapse = mode === "collapse";
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = `pedigree-toggle pedigree-toggle-${collapse ? "collapse" : "expand"}`;
-  button.textContent = collapse ? "−" : "+";
+  const toggle = button(collapse ? "−" : "+", `pedigree-toggle pedigree-toggle-${collapse ? "collapse" : "expand"}`);
   const label = collapse ? t("tree.collapse") : t("tree.expand");
-  button.title = label;
-  button.setAttribute("aria-label", label);
-  button.addEventListener("click", (event) => {
+  toggle.title = label;
+  toggle.setAttribute("aria-label", label);
+  toggle.addEventListener("click", (event) => {
     event.stopPropagation();
     // Flip this person's ancestry visibility relative to the generation-limit default.
     if (state.toggled.has(personId)) state.toggled.delete(personId);
     else state.toggled.add(personId);
     renderTree();
   });
-  return button;
+  return toggle;
 }
 
 function renderTree() {
   if (!state.data) return;
-  state.visibleNodes = 0;
   elements.tree.replaceChildren();
   elements.tree.classList.add("pedigree-grid");
 
@@ -659,10 +696,7 @@ function renderTree() {
   for (const slot of unknowns) {
     const cell = placeCell(slot.k, slot.gen);
     cell.classList.add("is-unknown");
-    const placeholder = document.createElement("div");
-    placeholder.className = "pedigree-unknown";
-    placeholder.textContent = t("tree.unknownAncestor");
-    cell.append(placeholder);
+    cell.append(el("div", "pedigree-unknown", t("tree.unknownAncestor")));
     grid.append(cell);
   }
 
@@ -671,7 +705,7 @@ function renderTree() {
   grid.append(svg);
 
   elements.tree.append(grid);
-  elements.visibleCount.textContent = String(state.visibleNodes);
+  elements.visibleCount.textContent = String(nodes.length);
   drawPedigreeLines(grid, svg, nodes);
   refreshZoom();
 }
@@ -789,7 +823,7 @@ function setZoom(nextZoom, anchor) {
   const ay = anchor ? anchor.y : viewport.clientHeight / 2;
   const fracX = (viewport.scrollLeft + ax) / Math.max(1, w * previous);
   const fracY = (viewport.scrollTop + ay) / Math.max(1, h * previous);
-  state.zoom = clamp(nextZoom, computeFitZoom(), MAX_ZOOM);
+  state.zoom = nextZoom;
   applyZoom();
   viewport.scrollLeft = fracX * w * state.zoom - ax;
   viewport.scrollTop = fracY * h * state.zoom - ay;
@@ -824,11 +858,8 @@ function syncHash() {
   if (next !== location.hash) history.replaceState(null, "", next);
 }
 
-function populatePersonSelect(query = "") {
-  const normalised = query.trim().toLocaleLowerCase();
-  const people = Object.values(state.data.people)
-    .filter((person) => !normalised || person.name.toLocaleLowerCase().includes(normalised))
-    .sort((a, b) => a.name.localeCompare(b.name));
+function populatePersonSelect() {
+  const people = Object.values(state.data.people).sort((a, b) => a.name.localeCompare(b.name));
 
   elements.rootSelect.replaceChildren();
   for (const person of people) {
@@ -902,12 +933,7 @@ function renderSearchResults(query) {
   const matches = (showAll ? everyone : scoped).slice(0, 12);
 
   if (state.scope.size) box.append(scopeSwitch(scoped.length, everyone.length, showAll, "search.everyone", setSearchAll));
-  if (!matches.length) {
-    const empty = document.createElement("p");
-    empty.className = "search-empty";
-    empty.textContent = t("search.noneHere", { families: scopeLabel() });
-    box.append(empty);
-  }
+  if (!matches.length) box.append(el("p", "search-empty", t("search.noneHere", { families: scopeLabel() })));
   for (const person of matches) {
     const item = document.createElement("button");
     item.type = "button";
@@ -916,7 +942,7 @@ function renderSearchResults(query) {
     fillPersonRow(item, {
       name: person.name,
       flag: nationalityFlag(person.nationality),
-      sub: person.privacy === "living" ? "" : lifespan(person),
+      sub: isLiving(person) ? "" : lifespan(person),
       tags: branchTags(person.id),
     });
     item.addEventListener("click", () => selectSearchResult(person.id));
@@ -924,12 +950,7 @@ function renderSearchResults(query) {
   }
   const elsewhere = everyone.length - scoped.length;
   if (state.scope.size && !showAll && elsewhere > 0) {
-    const more = document.createElement("button");
-    more.type = "button";
-    more.className = "search-more";
-    more.textContent = `${tn("search.more", elsewhere, { n: elsewhere })} — ${t("search.showThem")}`;
-    more.addEventListener("click", () => setSearchAll(true));
-    box.append(more);
+    box.append(button(`${tn("search.more", elsewhere, { n: elsewhere })} — ${t("search.showThem")}`, "search-more", () => setSearchAll(true)));
   }
   box.hidden = false;
   elements.search.setAttribute("aria-expanded", "true");
@@ -963,12 +984,11 @@ function renderVisitorWelcome() {
   if (!el || !state.visitor || !state.visitor.number) return;
   const { number, country } = state.visitor;
   const code = /^[A-Za-z]{2}$/.test(country || "") ? country.toUpperCase() : null;
-  const localeTag = state.locale === "pt-BR" ? "pt-BR" : "en";
   let countryName = code;
   try {
-    if (code) countryName = new Intl.DisplayNames([localeTag], { type: "region" }).of(code) || code;
+    if (code) countryName = new Intl.DisplayNames([state.locale], { type: "region" }).of(code) || code;
   } catch { /* Intl.DisplayNames unavailable — fall back to the code */ }
-  const numberText = new Intl.NumberFormat(localeTag).format(number);
+  const numberText = new Intl.NumberFormat(state.locale).format(number);
 
   // Two clauses wrapped in .visitor-part spans so narrow screens can stack them
   // onto their own centred lines (CSS) instead of wrapping mid-phrase.
@@ -1004,8 +1024,7 @@ function renderVisitorWelcome() {
 
 async function initVisitorWelcome() {
   if (!VISITOR_API || !elements.visitorWelcome) return;
-  let stored = null;
-  stored = storageGet(VISITOR_NUM_KEY);
+  const stored = storageGet(VISITOR_NUM_KEY);
   const endpoint = VISITOR_API + (stored ? "" : "?new=1");
   try {
     const res = await fetch(endpoint, { cache: "no-store" });
@@ -1022,38 +1041,35 @@ async function initVisitorWelcome() {
 }
 
 function setLocale(locale) {
-  const next = SUPPORTED_LOCALES.includes(locale) ? locale : "en";
-  state.locale = next;
-  i18n = createI18n(next);
-  storageSet(LANG_STORAGE_KEY, next);
-  if (elements.languageSelect) elements.languageSelect.value = next;
+  i18n = createI18n(locale);
+  state.locale = i18n.locale;
+  storageSet(LANG_STORAGE_KEY, state.locale);
+  if (elements.languageSelect) elements.languageSelect.value = state.locale;
   applyStaticTranslations();
   renderVisitorWelcome();
   renderBranchChips();
   updateSearchPlaceholder();
   syncLanguageSwitches();
-  if (elements.branchPanel && !elements.branchPanel.hidden) renderBranchPanel();
-  if (elements.guidePanel && !elements.guidePanel.hidden) renderGuide();
-  if (elements.storyPanel && !elements.storyPanel.hidden) openStory();
-  if (elements.updatesPanel && !elements.updatesPanel.hidden) openUpdates();
+  if (isShown(elements.branchPanel)) renderBranchPanel();
+  if (isShown(elements.guidePanel)) renderGuide();
+  if (isShown(elements.storyPanel)) openStory();
+  if (isShown(elements.updatesPanel)) openUpdates();
   refreshPushLanguage();
   // Re-localise the assistant's empty-state (its dynamic chat bubbles are left as-is), and
   // reload the AI-generated suggestions in the new language.
   assistantSuggestPool = null;
   loadAssistantSuggestions();
-  if (elements.assistantPanel && !elements.assistantPanel.hidden
-      && elements.assistantLog.querySelector(".assistant-empty")) renderAssistantIntro();
+  if (isShown(elements.assistantPanel) && elements.assistantLog.querySelector(".assistant-empty")) renderAssistantIntro();
   if (state.data) {
     renderActive();
-    if (state.selected && !elements.detailsPanel.hidden) openDetails(state.selected);
+    if (state.selected && isShown(elements.detailsPanel)) openDetails(state.selected);
   }
   syncHash();
 }
 
 function resolveInitialLocale(hashLang) {
   if (hashLang && SUPPORTED_LOCALES.includes(hashLang)) return hashLang;
-  let stored = null;
-  stored = storageGet(LANG_STORAGE_KEY);
+  const stored = storageGet(LANG_STORAGE_KEY);
   if (stored && SUPPORTED_LOCALES.includes(stored)) return stored;
   const nav = typeof navigator !== "undefined"
     ? (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language])
@@ -1095,7 +1111,7 @@ function biographyParagraph(person) {
   const bio = person.biography;
   if (!bio) return null;
   const sex = bio.sex || "unknown";
-  const pronoun = sex === "male" ? t("bio.pronMale") : sex === "female" ? t("bio.pronFemale") : person.name;
+  const pronoun = bySex(sex, t("bio.pronMale"), t("bio.pronFemale"), person.name);
   let leadUsed = false;
   const subject = () => {
     if (!leadUsed) { leadUsed = true; return person.name; }
@@ -1107,7 +1123,7 @@ function biographyParagraph(person) {
     sentences.push(t("bio.sparse", { name: person.name }));
   } else {
     if (bio.birth) {
-      const key = sex === "male" ? "bio.sonOf" : sex === "female" ? "bio.daughterOf" : "bio.childOf";
+      const key = bySex(sex, "bio.sonOf", "bio.daughterOf", "bio.childOf");
       const parents = bio.birth.parents.length ? t(key, { parents: joinAnd(bio.birth.parents) }) : "";
       sentences.push(t("bio.born", {
         subject: subject(),
@@ -1117,7 +1133,7 @@ function biographyParagraph(person) {
       }));
       if (bio.birth.emigratedToBrazil) sentences.push(t("bio.emigrated", { subject: subject() }));
     } else if (bio.parentsOnly && bio.children.length) {
-      const key = sex === "male" ? "bio.parentOfFather" : sex === "female" ? "bio.parentOfMother" : "bio.parentOfParent";
+      const key = bySex(sex, "bio.parentOfFather", "bio.parentOfMother", "bio.parentOfParent");
       sentences.push(t(key, { subject: subject(), names: joinAnd(bio.children) }));
     }
     for (const marriage of bio.marriages) {
@@ -1148,10 +1164,7 @@ function biographyParagraph(person) {
   }
 
   if (!sentences.length) return null;
-  const p = document.createElement("p");
-  p.className = "biography";
-  p.textContent = sentences.join(" ");
-  return p;
+  return el("p", "biography", sentences.join(" "));
 }
 
 // A concise kinship term for the subject → person path (ancestor paths only get
@@ -1160,7 +1173,7 @@ function relationshipTerm(person) {
   const rel = person.lineage?.relationship;
   if (!rel) return null;
   if (rel.kind !== "ancestor") return t("rel.related");
-  const pick = (m, f, n) => t(person.sex === "male" ? m : person.sex === "female" ? f : n);
+  const pick = (m, f, n) => t(bySex(person.sex, m, f, n));
   let term;
   if (rel.degree === 1) term = pick("rel.father", "rel.mother", "rel.parentNeutral");
   else if (rel.degree === 2) term = pick("rel.grandfather", "rel.grandmother", "rel.grandparentNeutral");
@@ -1180,33 +1193,18 @@ function relationshipContent(person) {
   const wrap = document.createElement("div");
   wrap.className = "relationship";
   const term = relationshipTerm(person);
-  if (term) {
-    const label = document.createElement("p");
-    label.className = "relationship-term";
-    label.textContent = term;
-    wrap.append(label);
-  }
+  if (term) wrap.append(el("p", "relationship-term", term));
   const chain = document.createElement("p");
   chain.className = "relationship-chain";
   lineage.ids.forEach((id, index) => {
-    if (index > 0) {
-      const arrow = document.createElement("span");
-      arrow.className = "relationship-arrow";
-      arrow.textContent = "→";
-      chain.append(arrow);
-    }
+    if (index > 0) chain.append(el("span", "relationship-arrow", "→"));
     const name = state.data.people[id]?.name || id;
     if (index === lineage.ids.length - 1) {
       const current = document.createElement("strong");
       current.textContent = name;
       chain.append(current);
     } else {
-      const link = document.createElement("button");
-      link.type = "button";
-      link.className = "relationship-link";
-      link.textContent = name;
-      link.addEventListener("click", () => openDetails(id));
-      chain.append(link);
+      chain.append(button(name, "relationship-link", () => openDetails(id)));
     }
   });
   wrap.append(chain);
@@ -1223,12 +1221,7 @@ function section(title, content) {
 }
 
 function list(items, emptyText) {
-  if (!items.length) {
-    const empty = document.createElement("p");
-    empty.className = "empty-note";
-    empty.textContent = emptyText;
-    return empty;
-  }
+  if (!items.length) return emptyNote(emptyText);
   const ul = document.createElement("ul");
   ul.className = "detail-list";
   for (const item of items) {
@@ -1243,11 +1236,9 @@ function list(items, emptyText) {
   return ul;
 }
 
-function fileLinkLabel(href) {
-  const ext = href.split("?")[0].split(".").pop().toLowerCase();
-  if (ext === "pdf") return t("file.viewDocument");
-  if (["jpg", "jpeg", "png", "tif", "tiff", "gif", "webp"].includes(ext)) return t("file.viewImage");
-  return t("file.viewFile");
+// The link text for a record's file, by the kind data-loader read from its extension.
+function fileLinkLabel(fileType) {
+  return t({ pdf: "file.viewDocument", image: "file.viewImage" }[fileType] || "file.viewFile");
 }
 
 // Only a web address or a published evidence file (evidenceHref's "../evidence/…" or, on the
@@ -1275,6 +1266,24 @@ function closeReader() {
   syncHeader();
 }
 
+// The assistant pill's chat glyph, copied for another button or the chat's empty state.
+function fabIconClone() {
+  const icon = document.querySelector("#assistant-fab .assistant-fab-icon");
+  return icon ? icon.cloneNode(true) : null;
+}
+
+// A layer header's "Ask AI" button: it closes its own layer, then opens the chat. Null while
+// the assistant is off.
+function askAiButton(className, closeSelf) {
+  if (!ASSISTANT_API) return null;
+  const ask = button("", `${className} panel-ai-btn`, () => { closeSelf(); openAssistant(); });
+  ask.setAttribute("aria-label", t("assistant.fab"));
+  ask.title = t("assistant.fab");
+  const glyph = fabIconClone();
+  if (glyph) ask.append(glyph);
+  return ask;
+}
+
 // The "Portrait / Retrato" layer: opened from the "More details" link inside the
 // biography. It docks as its OWN panel at the right edge and pushes the details panel
 // left, so both stay visible side by side (no modal overlay / no dimming).
@@ -1294,35 +1303,16 @@ function openPortrait(person) {
 
   const header = document.createElement("div");
   header.className = "portrait-panel-header";
-  const heading = document.createElement("div");
-  heading.className = "portrait-panel-heading";
-  heading.textContent = `${t("detail.portrait")} — ${person.name}`;
-  const helpBtn = document.createElement("button");
-  helpBtn.type = "button";
-  helpBtn.className = "portrait-close portrait-help";
-  helpBtn.textContent = "?";
+  const heading = el("div", "portrait-panel-heading", `${t("detail.portrait")} — ${person.name}`);
+  const helpBtn = button("?", "portrait-close portrait-help", () => openGuide("portrait"));
   helpBtn.setAttribute("aria-label", t("guide.portrait.button"));
   helpBtn.title = t("guide.portrait.button");
-  helpBtn.addEventListener("click", () => openGuide("portrait"));
-  const closeBtn = document.createElement("button");
-  closeBtn.type = "button";
-  closeBtn.className = "portrait-close";
-  closeBtn.textContent = "×";
+  const closeBtn = button("×", "portrait-close", closePortrait);
   closeBtn.setAttribute("aria-label", t("reader.close"));
-  closeBtn.addEventListener("click", closePortrait);
   const actions = document.createElement("div");
   actions.className = "portrait-panel-actions desktop-only";
-  if (ASSISTANT_API) {
-    const askAiBtn = document.createElement("button");
-    askAiBtn.type = "button";
-    askAiBtn.className = "portrait-close portrait-help panel-ai-btn";
-    askAiBtn.setAttribute("aria-label", t("assistant.fab"));
-    askAiBtn.title = t("assistant.fab");
-    const fabIcon = document.querySelector("#assistant-fab .assistant-fab-icon");
-    if (fabIcon) askAiBtn.appendChild(fabIcon.cloneNode(true));
-    askAiBtn.addEventListener("click", () => { closePortrait(); openAssistant(); });
-    actions.append(askAiBtn);
-  }
+  const askAi = askAiButton("portrait-close portrait-help", closePortrait);
+  if (askAi) actions.append(askAi);
   actions.append(helpBtn, closeBtn);
   header.append(heading, actions);
 
@@ -1348,10 +1338,7 @@ function renderTranscript(container, text) {
     if (match.index > last) {
       container.appendChild(document.createTextNode(text.slice(last, match.index)));
     }
-    const span = document.createElement("span");
-    span.className = "txn-gap";
-    span.textContent = match[0];
-    container.appendChild(span);
+    container.appendChild(el("span", "txn-gap", match[0]));
     last = match.index + match[0].length;
   }
   if (last < text.length) container.appendChild(document.createTextNode(text.slice(last)));
@@ -1389,10 +1376,7 @@ function renderPortrait(container, text) {
         em.textContent = m[4];
         parent.appendChild(em);
       } else {
-        const span = document.createElement("span");
-        span.className = "tier tier-" + m[5].toLowerCase();
-        span.textContent = m[0];
-        parent.appendChild(span);
+        parent.appendChild(el("span", "tier tier-" + m[5].toLowerCase(), m[0]));
       }
       last = m.index + m[0].length;
     }
@@ -1447,11 +1431,7 @@ function scanImage(url, className, eager = true) {
       img.src = fresh();
       return;
     }
-    const retry = document.createElement("button");
-    retry.type = "button";
-    retry.className = "reader-page-retry";
-    retry.textContent = t("reader.pageFailed");
-    retry.addEventListener("click", (event) => {
+    const retry = button(t("reader.pageFailed"), "reader-page-retry", (event) => {
       event.stopPropagation();
       retry.remove();
       img.hidden = false;
@@ -1473,7 +1453,7 @@ function imagePane(src) {
   let scale = 1;
   let tx = 0;
   let ty = 0;
-  const clampScale = (value) => Math.min(12, Math.max(0.4, value));
+  const clampScale = (value) => clamp(value, 0.4, 12);
   const apply = () => {
     img.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
   };
@@ -1557,9 +1537,7 @@ function pagesGallery(pages, label) {
   pages.forEach((page, index) => {
     const fig = document.createElement("figure");
     fig.className = "reader-page";
-    const cap = document.createElement("figcaption");
-    cap.className = "reader-page-label";
-    cap.textContent = localeText(page.label, page.labelPt) || t("reader.page", { n: index + 1, total: pages.length });
+    const cap = el("figcaption", "reader-page-label", localeText(page.label, page.labelPt) || t("reader.page", { n: index + 1, total: pages.length }));
     fig.appendChild(cap);
     if (page.fileType === "pdf") {
       const frame = document.createElement("iframe");
@@ -1588,15 +1566,20 @@ function pagesGallery(pages, label) {
   return wrap;
 }
 
+// Whether a record has a published scan for the reader: a page, or its file, that is an image or
+// a PDF.
+function readerHasScan(source) {
+  const pages = Array.isArray(source.pages) ? source.pages : [];
+  return pages.some((page) => page?.url && page.fileType !== "other")
+    || Boolean(source.file && source.fileType !== "other");
+}
+
 // Whether the reader has anything to show for a record: a published scan, or a transcript or
 // abstract to read. A record the site reduces (it names a living person, or is held privately)
 // has neither, so links to it do not open the reader.
 function readerHasContent(source) {
   if (!source) return false;
-  const pages = Array.isArray(source.pages) ? source.pages : [];
-  const scan = pages.some((page) => page?.url && page.fileType !== "other")
-    || Boolean(source.file && source.fileType !== "other");
-  return scan || Boolean(source.transcription || source.abstract);
+  return readerHasScan(source) || Boolean(source.transcription || source.abstract);
 }
 
 // The split "facsimile + transcript" reading view.
@@ -1613,33 +1596,16 @@ function openReader(source) {
   const dialog = document.createElement("div");
   dialog.className = "reader-dialog";
 
+  const title = localeText(source.title, source.titlePt) || source.id;
   const header = document.createElement("div");
   header.className = "reader-header";
-  const heading = document.createElement("div");
-  heading.className = "reader-heading";
-  const hid = document.createElement("span");
-  hid.className = "source-id";
-  hid.textContent = source.id;
-  heading.append(hid, document.createTextNode(localeText(source.title, source.titlePt) || source.id));
-  const closeBtn = document.createElement("button");
-  closeBtn.type = "button";
-  closeBtn.className = "reader-close";
-  closeBtn.textContent = "✕";
+  const heading = recordTitle(source, "reader-heading");
+  const closeBtn = button("✕", "reader-close", closeReader);
   closeBtn.setAttribute("aria-label", t("reader.close"));
-  closeBtn.addEventListener("click", closeReader);
   const headerBtns = document.createElement("div");
   headerBtns.className = "reader-header-btns desktop-only";
-  if (ASSISTANT_API) {
-    const readerAskAi = document.createElement("button");
-    readerAskAi.type = "button";
-    readerAskAi.className = "reader-close reader-ask-ai panel-ai-btn";
-    readerAskAi.setAttribute("aria-label", t("assistant.fab"));
-    readerAskAi.title = t("assistant.fab");
-    const fabIcon = document.querySelector("#assistant-fab .assistant-fab-icon");
-    if (fabIcon) readerAskAi.appendChild(fabIcon.cloneNode(true));
-    readerAskAi.addEventListener("click", () => { closeReader(); openAssistant(); });
-    headerBtns.append(readerAskAi);
-  }
+  const askAi = askAiButton("reader-close reader-ask-ai", closeReader);
+  if (askAi) headerBtns.append(askAi);
   headerBtns.append(closeBtn);
   header.append(heading, headerBtns);
 
@@ -1653,7 +1619,7 @@ function openReader(source) {
   let leftPane = null;
   let hintKey = "reader.zoomHint";
   if (pages.length > 1) {
-    leftPane = pagesGallery(pages, localeText(source.title, source.titlePt) || source.id);
+    leftPane = pagesGallery(pages, title);
     hintKey = "reader.galleryHint";
   } else if (!single || single.fileType === "other") {
     hintKey = "reader.noScan";
@@ -1661,7 +1627,7 @@ function openReader(source) {
     leftPane = document.createElement("iframe");
     leftPane.className = "reader-pdf";
     leftPane.src = single.url;
-    leftPane.title = localeText(source.title, source.titlePt) || source.id;
+    leftPane.title = title;
     hintKey = null;
   } else {
     leftPane = imagePane(single.url);
@@ -1671,14 +1637,8 @@ function openReader(source) {
   right.className = "reader-transcript-pane";
   const toggle = document.createElement("div");
   toggle.className = "reader-toggle";
-  const txnBtn = document.createElement("button");
-  txnBtn.type = "button";
-  txnBtn.className = "reader-tab";
-  txnBtn.textContent = t("reader.transcription");
-  const absBtn = document.createElement("button");
-  absBtn.type = "button";
-  absBtn.className = "reader-tab";
-  absBtn.textContent = t("reader.abstract");
+  const txnBtn = button(t("reader.transcription"), "reader-tab");
+  const absBtn = button(t("reader.abstract"), "reader-tab");
   const textEl = document.createElement("div");
   textEl.className = "reader-transcript";
   const showTxn = () => {
@@ -1703,33 +1663,35 @@ function openReader(source) {
 
   body.append(...[leftPane, right].filter(Boolean));
   dialog.append(header, body);
-  if (hintKey) {
-    const hint = document.createElement("div");
-    hint.className = "reader-hint";
-    hint.textContent = t(hintKey);
-    dialog.append(hint);
-  }
+  if (hintKey) dialog.append(el("div", "reader-hint", t(hintKey)));
   overlay.appendChild(dialog);
   document.body.appendChild(overlay);
   syncHeader();
 }
 
 function readerOpenButton(source) {
-  const button = document.createElement("button");
-  button.type = "button";
-  button.className = "source-link reader-open";
-  button.textContent = t("reader.open");
-  button.addEventListener("click", () => openReader(source));
-  return button;
+  return button(t("reader.open"), "source-link reader-open", () => openReader(source));
+}
+
+// A record's heading: its ID chip, then its title in the active language.
+function recordTitle(record, className = "source-title") {
+  const title = el("div", className);
+  title.append(el("span", "source-id", record.id), document.createTextNode(localeText(record.title, record.titlePt) || record.id));
+  return title;
+}
+
+// A record's links: the reader (when a scan is published), the file itself, and the record's
+// page in its archive.
+function recordActions(record) {
+  const actions = el("div", "source-actions");
+  if (readerHasScan(record)) actions.append(readerOpenButton(record));
+  if (record.file) actions.append(externalLink(record.file, fileLinkLabel(record.fileType)));
+  if (record.url) actions.append(externalLink(record.url, t("source.recordLink"), "external"));
+  return actions;
 }
 
 function sourceList(sources) {
-  if (!sources.length) {
-    const empty = document.createElement("p");
-    empty.className = "empty-note";
-    empty.textContent = t("empty.sources");
-    return empty;
-  }
+  if (!sources.length) return emptyNote(t("empty.sources"));
 
   // `person.sources` already arrives ordered by the owner-defined FONTES rule
   // (data-loader.js): the person's OWN records first, by vital type (birth/baptism →
@@ -1737,7 +1699,6 @@ function sourceList(sources) {
   // other context last. Render in that order — do NOT re-sort by record type here, or a
   // certificate that merely mentions the person (e.g. a child's birth record) would jump
   // ahead of their own marriage and death records.
-  const sorted = sources;
 
   // Sub-group headings, driven by the explicit `group` label the data-loader
   // attaches to each source (own / mention / context). Only shown when the
@@ -1748,14 +1709,14 @@ function sourceList(sources) {
     mention: t("source.group.mention"),
     context: t("source.group.context"),
   };
-  const groupsPresent = new Set(sorted.map((source) => source.group).filter(Boolean));
+  const groupsPresent = new Set(sources.map((source) => source.group).filter(Boolean));
   const showGroupHeaders = groupsPresent.size > 1;
   let lastGroup = null;
 
   const ul = document.createElement("ul");
   ul.className = "source-list";
 
-  for (const source of sorted) {
+  for (const source of sources) {
     if (showGroupHeaders && source.group && source.group !== lastGroup) {
       lastGroup = source.group;
       const groupHeader = document.createElement("li");
@@ -1768,51 +1729,22 @@ function sourceList(sources) {
     const li = document.createElement("li");
     li.className = source.uncertain ? "source-item source-flagged" : "source-item";
 
-    const title = document.createElement("div");
-    title.className = "source-title";
-    const id = document.createElement("span");
-    id.className = "source-id";
-    id.textContent = source.id;
-    title.append(id, document.createTextNode(localeText(source.title, source.titlePt) || source.id));
-
     const metaBits = [
       source.recordCategory && vocab("recordCategory", source.recordCategory),
       source.sourceForm && vocab("sourceForm", source.sourceForm),
       source.quality && vocab("quality", source.quality),
     ].filter(Boolean);
-    const meta = document.createElement("div");
-    meta.className = "source-meta";
-    meta.textContent = metaBits.join(" · ");
 
-    const actions = document.createElement("div");
-    actions.className = "source-actions";
-    if (source.file && source.fileType !== "other") actions.append(readerOpenButton(source));
-    if (source.file) actions.append(externalLink(source.file, fileLinkLabel(source.file)));
-    if (source.url) actions.append(externalLink(source.url, t("source.recordLink"), "external"));
-    if (!source.file && !source.url) {
-      const none = document.createElement("span");
-      none.className = "source-none";
-      none.textContent = t("source.noFile");
-      actions.append(none);
-    }
+    const actions = recordActions(source);
+    if (!source.file && !source.url) actions.append(el("span", "source-none", t("source.noFile")));
     if (source.uncertain) actions.append(createBadge(t("source.uncertain"), "conflict"));
     if (source.involvesLiving) actions.append(createBadge(t("badge.private")));
 
-    const nodes = [title];
-    if (metaBits.length) nodes.push(meta);
+    const nodes = [recordTitle(source)];
+    if (metaBits.length) nodes.push(el("div", "source-meta", metaBits.join(" · ")));
     nodes.push(actions);
-    if (source.abstract) {
-      const abstract = document.createElement("p");
-      abstract.className = "source-abstract";
-      abstract.textContent = localeText(source.abstract, source.abstractPt);
-      nodes.push(abstract);
-    }
-    if (source.limitation) {
-      const limitation = document.createElement("p");
-      limitation.className = "source-limitation";
-      limitation.textContent = `⚠ ${source.limitation}`;
-      nodes.push(limitation);
-    }
+    if (source.abstract) nodes.push(el("p", "source-abstract", localeText(source.abstract, source.abstractPt)));
+    if (source.limitation) nodes.push(el("p", "source-limitation", `⚠ ${source.limitation}`));
 
     li.append(...nodes);
     ul.append(li);
@@ -1822,12 +1754,7 @@ function sourceList(sources) {
 }
 
 function fanList(refs) {
-  if (!refs.length) {
-    const empty = document.createElement("p");
-    empty.className = "empty-note";
-    empty.textContent = t("empty.fan");
-    return empty;
-  }
+  if (!refs.length) return emptyNote(t("empty.fan"));
 
   const ul = document.createElement("ul");
   ul.className = "source-list";
@@ -1836,30 +1763,15 @@ function fanList(refs) {
     const li = document.createElement("li");
     li.className = "source-item";
 
-    const title = document.createElement("div");
-    title.className = "source-title";
-    const id = document.createElement("span");
-    id.className = "source-id";
-    id.textContent = ref.id;
-    title.append(id, document.createTextNode(localeText(ref.title, ref.titlePt) || ref.id));
-
     const metaBits = [
       ref.role,
       ref.recordCategory && vocab("recordCategory", ref.recordCategory),
       localePlace(ref.place),
     ].filter(Boolean);
-    const meta = document.createElement("div");
-    meta.className = "source-meta";
-    meta.textContent = metaBits.join(" · ");
+    const actions = recordActions(ref);
 
-    const actions = document.createElement("div");
-    actions.className = "source-actions";
-    if (ref.file && ref.fileType !== "other") actions.append(readerOpenButton(ref));
-    if (ref.file) actions.append(externalLink(ref.file, fileLinkLabel(ref.file)));
-    if (ref.url) actions.append(externalLink(ref.url, t("source.recordLink"), "external"));
-
-    const nodes = [title];
-    if (metaBits.length) nodes.push(meta);
+    const nodes = [recordTitle(ref)];
+    if (metaBits.length) nodes.push(el("div", "source-meta", metaBits.join(" · ")));
     if (actions.childElementCount) nodes.push(actions);
 
     li.append(...nodes);
@@ -1881,24 +1793,14 @@ function openDetails(personId) {
   if (tags) elements.detailsLifespan.append(" ", tags);
   elements.detailsContent.replaceChildren();
 
-  if (person.hasConflict) {
-    const caution = document.createElement("p");
-    caution.className = "detail-caution";
-    caution.textContent = t("detail.caution");
-    elements.detailsContent.append(caution);
-  }
+  if (person.hasConflict) elements.detailsContent.append(el("p", "detail-caution", t("detail.caution")));
 
   const bio = biographyParagraph(person);
   let moreWrap = null;
   if (localeText(person.profile, person.profilePt)) {
     moreWrap = document.createElement("div");
     moreWrap.className = "portrait-more";
-    const moreBtn = document.createElement("button");
-    moreBtn.type = "button";
-    moreBtn.className = "portrait-more-btn";
-    moreBtn.textContent = t("detail.moreDetails");
-    moreBtn.addEventListener("click", () => openPortrait(person));
-    moreWrap.appendChild(moreBtn);
+    moreWrap.appendChild(button(t("detail.moreDetails"), "portrait-more-btn", () => openPortrait(person)));
   }
   if (bio) {
     // The "More details" link lives INSIDE the Biography section (above its rule).
@@ -1914,9 +1816,7 @@ function openDetails(personId) {
   if (relationship) {
     elements.detailsContent.append(section(t("detail.relationship", { name: subjectLabel() }), relationship));
   } else if (person.connection) {
-    const note = document.createElement("p");
-    note.className = "relationship-connection";
-    note.textContent = localeText(person.connection, person.connectionPt);
+    const note = el("p", "relationship-connection", localeText(person.connection, person.connectionPt));
     elements.detailsContent.append(section(t("detail.connection", { name: subjectLabel() }), note));
   }
 
@@ -1951,19 +1851,17 @@ function openDetails(personId) {
   elements.detailsContent.append(section(t("detail.events"), list(eventItems, t("empty.events"))));
 
   const parentItems = (state.data.parentsByChild[personId] || [])
-    .filter(relationshipVisible)
+    .filter(isVisibleRelationship)
     .map((relationship) => {
       const parent = state.data.people[relationship.parentId];
       return `${parent?.name || relationship.parentId} — ${vocab("status", relationship.status)}`;
     });
   elements.detailsContent.append(section(t("detail.parents"), list(parentItems, t("empty.parents"))));
 
-  const siblingItems = (person.siblings || []).map((sib) =>
-    sib.lifespan ? `${sib.name} (${sib.lifespan})` : sib.name,
-  );
+  const siblingItems = (person.siblings || []).map(nameWithLifespan);
   elements.detailsContent.append(section(t("detail.siblings"), list(siblingItems, t("empty.siblings"))));
 
-  if (person.privacy !== "living") {
+  if (!isLiving(person)) {
     const marriageItems = person.spouses.map((spouse) => {
       const bits = [];
       const year = spouse.marriage ? yearFromEvent({ date: spouse.marriage.date }) : null;
@@ -1974,9 +1872,7 @@ function openDetails(personId) {
     });
     elements.detailsContent.append(section(t("detail.marriages"), list(marriageItems, t("empty.partners"))));
 
-    const childItems = (person.children || []).map((child) =>
-      child.lifespan ? `${child.name} (${child.lifespan})` : child.name,
-    );
+    const childItems = (person.children || []).map(nameWithLifespan);
     elements.detailsContent.append(section(t("detail.children"), list(childItems, t("empty.children"))));
 
     const occupationItems = person.occupations.map((occupation) => {
@@ -1994,24 +1890,13 @@ function openDetails(personId) {
       section(t("detail.notes"), list((person.notes || []).map((note) => localeText(note)), t("empty.notes"))),
     );
   } else {
-    const privacy = document.createElement("p");
-    privacy.className = "empty-note";
-    privacy.textContent = t("detail.livingMinimised");
-    elements.detailsContent.append(section(t("detail.privacy"), privacy));
+    elements.detailsContent.append(section(t("detail.privacy"), emptyNote(t("detail.livingMinimised"))));
 
-    const storyLink = document.createElement("button");
-    storyLink.type = "button";
-    storyLink.className = "story-link";
-    storyLink.textContent = t("detail.readStory");
-    storyLink.addEventListener("click", () => { closeDetails(); openStory(); });
+    const storyLink = button(t("detail.readStory"), "story-link", () => { closeDetails(); openStory(); });
     elements.detailsContent.append(section(t("control.story"), storyLink));
   }
 
-  if (!elements.detailsPanel.contains(document.activeElement)) {
-    lastFocused = document.activeElement;
-  }
-  elements.detailsPanel.hidden = false;
-  elements.backdrop.hidden = false;
+  showPanel(elements.detailsPanel, elements.backdrop, { always: true });
   elements.closeDetails.focus();
   state.selected = personId;
   syncHash();
@@ -2022,28 +1907,20 @@ function openDetails(personId) {
 // repo-standard YAML with its paragraph breaks and wraps preserved, and rendered
 // with the same light-markdown renderer as the portraits. Fetched once, cached.
 let storyDoc = null;
-async function loadStory(locale) {
-  if (!storyDoc) {
-    const response = await fetch("./family-story.yaml", { cache: "no-store" });
-    if (!response.ok) throw new Error(String(response.status));
-    storyDoc = parseYaml(await response.text());
-  }
-  return storyDoc[locale === "pt-BR" ? "pt" : "en"] || storyDoc.en || "";
+// The story in a content language ("en" / "pt"), falling back to English.
+async function loadStory(lang) {
+  if (!storyDoc) storyDoc = await fetchYaml("./family-story.yaml");
+  return storyDoc[lang] || storyDoc.en || "";
 }
 
 async function openStory() {
   if (!elements.storyPanel) return;
   closeUpdates();
-  const opening = elements.storyPanel.hidden;
-  elements.storyPanel.hidden = false;
-  elements.storyBackdrop.hidden = false;
-  if (opening && !elements.storyPanel.contains(document.activeElement)) {
-    lastFocused = document.activeElement;
-  }
+  const opening = showPanel(elements.storyPanel, elements.storyBackdrop);
   elements.storyContent.textContent = t("story.loading");
   if (opening) elements.closeStory.focus();
   try {
-    const text = await loadStory(state.locale);
+    const text = await loadStory(i18n.contentLang);
     // The story is written as four rivers; a reader following some families gets theirs first.
     const rivers = state.scope.size && !state.storyFullOrder ? scopeBranches().map((branch) => branch.river) : [];
     renderPortrait(elements.storyContent, rivers.length ? reorderStory(text, rivers) : text);
@@ -2062,11 +1939,8 @@ function storyScopeNote() {
     text.textContent = t("story.scopedNote", { families: scopeLabel() });
     note.append(text);
   }
-  const toggle = document.createElement("button");
-  toggle.type = "button";
-  toggle.className = "update-chip";
-  toggle.textContent = state.storyFullOrder ? t("story.scopedOrder", { families: scopeLabel() }) : t("story.fullOrder");
-  toggle.addEventListener("click", () => {
+  const label = state.storyFullOrder ? t("story.scopedOrder", { families: scopeLabel() }) : t("story.fullOrder");
+  const toggle = button(label, "update-chip", () => {
     state.storyFullOrder = !state.storyFullOrder;
     openStory().then(() => { elements.storyPanel.scrollTop = 0; });
   });
@@ -2076,9 +1950,7 @@ function storyScopeNote() {
 
 function closeStory() {
   if (!elements.storyPanel) return;
-  elements.storyPanel.hidden = true;
-  elements.storyBackdrop.hidden = true;
-  restoreFocus();
+  hidePanel(elements.storyPanel, elements.storyBackdrop);
 }
 
 // AI family-history assistant — a chat overlay backed by the family-assistant Worker
@@ -2094,24 +1966,18 @@ let assistantSuggestPool = null;
 
 function openAssistant() {
   if (!elements.assistantPanel) return;
-  const opening = elements.assistantPanel.hidden;
-  if (opening && !elements.assistantPanel.contains(document.activeElement)) {
-    lastFocused = document.activeElement;
-  }
-  // Close the sibling reading panels (the guide layers above and is left alone).
-  if (elements.storyPanel) { elements.storyPanel.hidden = true; elements.storyBackdrop.hidden = true; }
-  if (elements.updatesPanel) { elements.updatesPanel.hidden = true; elements.updatesBackdrop.hidden = true; }
-  elements.assistantPanel.hidden = false;
-  elements.assistantBackdrop.hidden = false;
+  const opening = showPanel(elements.assistantPanel, elements.assistantBackdrop);
+  // Close the sibling reading panels without giving focus back (the guide layers above and is
+  // left alone).
+  if (elements.storyPanel) hidePanel(elements.storyPanel, elements.storyBackdrop, { restore: false });
+  if (elements.updatesPanel) hidePanel(elements.updatesPanel, elements.updatesBackdrop, { restore: false });
   if (!elements.assistantLog.querySelector(".assistant-msg")) renderAssistantIntro();
   if (opening && elements.assistantInput) elements.assistantInput.focus();
 }
 
 function closeAssistant() {
   if (!elements.assistantPanel) return;
-  elements.assistantPanel.hidden = true;
-  elements.assistantBackdrop.hidden = true;
-  restoreFocus();
+  hidePanel(elements.assistantPanel, elements.assistantBackdrop);
 }
 
 // Build a pool of context-specific questions when a person's details panel is open.
@@ -2121,7 +1987,7 @@ function personContextQuestions(person) {
   const personFirst = firstName(person.name);
   const rootPerson = state.data?.people[state.rootId];
   // A living root's name is withheld on the public site — no "related to Private?" question.
-  const rootFirst = rootPerson && rootPerson.id !== person.id && rootPerson.privacy !== "living"
+  const rootFirst = rootPerson && rootPerson.id !== person.id && !isLiving(rootPerson)
     ? firstName(rootPerson.name)
     : null;
   const repl = (key, extra) => t(key, extra ? { name: personFirst, root: extra } : { name: personFirst });
@@ -2137,12 +2003,7 @@ function personContextQuestions(person) {
   if ((person.sources || []).length) pool.push(repl("assistant.ctx.documents"));
   if (person.profile || person.profilePt) pool.push(repl("assistant.ctx.portrait"));
   pool.push(repl("assistant.ctx.origin"));
-
-  for (let i = pool.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [pool[i], pool[j]] = [pool[j], pool[i]];
-  }
-  return pool.slice(0, 6);
+  return shuffledSample(pool, 6);
 }
 
 // The empty-state: a one-line prompt plus a few tappable example questions.
@@ -2158,29 +2019,20 @@ function renderAssistantIntro() {
   // Emblem — reuse the "Ask" pill's chat glyph so the empty state feels part of the brand.
   const icon = document.createElement("div");
   icon.className = "assistant-empty-icon";
-  const fabIcon = document.querySelector("#assistant-fab .assistant-fab-icon");
-  if (fabIcon) icon.appendChild(fabIcon.cloneNode(true));
+  const glyph = fabIconClone();
+  if (glyph) icon.appendChild(glyph);
   wrap.append(icon);
 
   // Context: if a person panel is open alongside the assistant, tailor everything to them.
-  const ctxPerson = (state.selected && elements.detailsPanel && !elements.detailsPanel.hidden)
-    ? state.data?.people[state.selected]
-    : null;
-  const ctxFirst = ctxPerson ? ctxPerson.name.split(" ")[0] : null;
+  const ctxPerson = state.selected && isShown(elements.detailsPanel) ? state.data?.people[state.selected] : null;
+  const ctxFirst = ctxPerson ? firstName(ctxPerson.name) : null;
 
-  const intro = document.createElement("p");
-  intro.className = "assistant-empty-lead";
-  intro.textContent = ctxPerson
+  wrap.append(el("p", "assistant-empty-lead", ctxPerson
     ? t("assistant.ctx.intro", { name: ctxFirst })
-    : t("assistant.intro");
-  wrap.append(intro);
-
-  const label = document.createElement("p");
-  label.className = "assistant-empty-label";
-  label.textContent = ctxPerson
+    : t("assistant.intro")));
+  wrap.append(el("p", "assistant-empty-label", ctxPerson
     ? t("assistant.ctx.label", { name: ctxFirst })
-    : t("assistant.suggestLabel");
-  wrap.append(label);
+    : t("assistant.suggestLabel")));
 
   const suggest = document.createElement("div");
   suggest.className = "assistant-suggest";
@@ -2191,26 +2043,16 @@ function renderAssistantIntro() {
   } else {
     // Prefer the AI-generated pool fetched from the Worker (fresh per data version); fall back
     // to the curated 12. Show 6 at random, so each fresh page/open surfaces a new set.
-    items = (assistantSuggestPool && assistantSuggestPool.length >= 6)
-      ? [...assistantSuggestPool]
-      : Array.from({ length: 12 }, (_, i) => t(`assistant.q${i + 1}`));
-    for (let i = items.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [items[i], items[j]] = [items[j], items[i]];
-    }
-    items = items.slice(0, 6);
+    items = shuffledSample((assistantSuggestPool && assistantSuggestPool.length >= 6)
+      ? assistantSuggestPool
+      : Array.from({ length: 12 }, (_, i) => t(`assistant.q${i + 1}`)), 6);
   }
 
   for (const q of items) {
-    const b = document.createElement("button");
-    b.type = "button";
-    b.className = "assistant-suggest-item";
-    b.textContent = q;
-    b.addEventListener("click", () => {
+    suggest.append(button(q, "assistant-suggest-item", () => {
       elements.assistantInput.value = q;
       submitAssistant();
-    });
-    suggest.append(b);
+    }));
   }
   wrap.append(suggest);
   log.append(wrap);
@@ -2221,20 +2063,15 @@ function renderAssistantIntro() {
 // failure the curated 12 in i18n remain the fallback.
 async function loadAssistantSuggestions() {
   if (!ASSISTANT_API) return;
-  const lang = state.locale === "pt-BR" ? "pt" : "en";
+  const lang = i18n.contentLang;
   try {
-    const res = await fetch(`${ASSISTANT_API}/suggest`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ lang }),
-    });
+    const res = await postJson(`${ASSISTANT_API}/suggest`, { lang });
     if (!res.ok) return;
     const data = await res.json();
     if (Array.isArray(data.questions) && data.questions.length >= 6) {
       assistantSuggestPool = data.questions;
       // If the empty state is on screen right now, refresh it with the richer pool.
-      if (elements.assistantPanel && !elements.assistantPanel.hidden
-          && elements.assistantLog && elements.assistantLog.querySelector(".assistant-empty")) {
+      if (isShown(elements.assistantPanel) && elements.assistantLog && elements.assistantLog.querySelector(".assistant-empty")) {
         renderAssistantIntro();
       }
     }
@@ -2242,12 +2079,10 @@ async function loadAssistantSuggestions() {
 }
 
 function appendAssistantMessage(role, text) {
-  const el = document.createElement("div");
-  el.className = `assistant-msg ${role}`;
-  el.textContent = text || "";
-  elements.assistantLog.append(el);
+  const message = el("div", `assistant-msg ${role}`, text || "");
+  elements.assistantLog.append(message);
   elements.assistantLog.scrollTop = elements.assistantLog.scrollHeight;
-  return el;
+  return message;
 }
 
 function setAssistantBusy(busy) {
@@ -2285,17 +2120,10 @@ async function submitAssistant() {
   bot.classList.add("pending");
   elements.assistantLog.scrollTop = elements.assistantLog.scrollHeight;
 
-  // Hard client timeout so the UI can never appear frozen: if the Worker or model stalls,
-  // abort and tell the user to retry rather than spinning forever.
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 40000);
   try {
-    const res = await fetch(ASSISTANT_API, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ question, lang: state.locale === "pt-BR" ? "pt" : "en", viewer: getViewerKey() }),
-      signal: controller.signal,
-    });
+    // Hard client timeout so the UI can never appear frozen: if the Worker or model stalls,
+    // abort and tell the user to retry rather than spinning forever.
+    const res = await postJson(ASSISTANT_API, { question, lang: i18n.contentLang, viewer: VIEWER_KEY_PARAM }, { timeout: 40000 });
     const data = await res.json().catch(() => ({}));
     bot.classList.remove("pending");
     if (res.ok && data.answer && data.answer.trim()) {
@@ -2314,34 +2142,49 @@ async function submitAssistant() {
     bot.classList.add("error");
     bot.textContent = err && err.name === "AbortError" ? t("assistant.timeout") : t("assistant.error");
   } finally {
-    clearTimeout(timeout);
     setAssistantBusy(false);
     elements.assistantLog.scrollTop = elements.assistantLog.scrollHeight;
-    if (elements.assistantPanel && !elements.assistantPanel.hidden) elements.assistantInput.focus();
+    if (isShown(elements.assistantPanel)) elements.assistantInput.focus();
   }
 }
 
-// Resolve an entity id mentioned in an answer to a navigation action, or null if it
-// cannot be routed (an event/family id, or a private/absent entity). Clicking closes the
-// assistant and opens the target; reopening the "Ask" pill restores the conversation.
-function resolveAssistantLink(id) {
-  if (/^P-\d{3,4}$/.test(id)) {
-    const person = state.data && state.data.people && state.data.people[id];
-    if (!person) return null;
-    return () => { returnToAssistant = true; closeAssistant(); openDetails(id); };
+// Entity IDs the viewer can open: people, and records of every source category.
+const SOURCE_PREFIX = `(?:${SOURCE_PREFIXES.join("|")})`;
+const PERSON_ID_RE = /^P-\d+$/;
+const SOURCE_ID_RE = new RegExp(`^${SOURCE_PREFIX}-\\d+$`);
+
+// What an entity id opens: { person } or { source }, or null when it cannot be routed (a
+// family/event id, an entity absent under the privacy filter, or a record held privately,
+// which the site reduces to its title and so has nothing to open).
+function entityTarget(id) {
+  if (PERSON_ID_RE.test(id)) {
+    const person = state.data?.people?.[id];
+    return person ? { person } : null;
   }
-  if (/^(?:CIV|GOV|PAR|PRB|NWS|PUB|REC)-\d{3,4}$/.test(id)) {
-    const source = state.data && state.data.sources && state.data.sources[id];
-    // A record held privately (reduced on the site to its title) has nothing to open.
-    if (!readerHasContent(source)) return null;
-    return () => { returnToAssistant = true; closeAssistant(); openReader(source); };
+  if (SOURCE_ID_RE.test(id)) {
+    const source = state.data?.sources?.[id];
+    return readerHasContent(source) ? { source } : null;
   }
   return null;
 }
 
+// Resolve an entity id mentioned in an answer to a navigation action, or null if it
+// cannot be routed. Clicking closes the assistant and opens the target; reopening the
+// "Ask" pill restores the conversation.
+function resolveAssistantLink(id) {
+  const target = entityTarget(id);
+  if (!target) return null;
+  return () => {
+    returnToAssistant = true;
+    closeAssistant();
+    if (target.person) openDetails(id);
+    else openReader(target.source);
+  };
+}
+
 // Normalize a name for matching: strip accents, lowercase, collapse whitespace.
 function normAssistName(s) {
-  return s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
+  return fold(s).replace(/\s+/g, " ").trim();
 }
 
 // Lazily build a preferred-name → person-id map from the loaded tree (deceased only),
@@ -2353,7 +2196,7 @@ function getAssistantNameMap() {
   assistantNameMap = new Map();
   const people = (state.data && state.data.people) || {};
   for (const [id, p] of Object.entries(people)) {
-    if (!p || !p.name || p.privacy === "living") continue;
+    if (!p || !p.name || isLiving(p)) continue;
     const key = normAssistName(p.name);
     if (key && !assistantNameMap.has(key)) assistantNameMap.set(key, id);
   }
@@ -2366,17 +2209,15 @@ function linkifyAssistantNames(root) {
   for (const el of root.querySelectorAll("strong, em")) {
     if (el.closest("button, a")) continue;
     const id = map.get(normAssistName(el.textContent || ""));
-    if (!id) continue;
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "assistant-ref assistant-ref-name";
-    btn.addEventListener("click", () => { returnToAssistant = true; closeAssistant(); openDetails(id); });
+    const open = id && resolveAssistantLink(id);
+    if (!open) continue;
+    const btn = button("", "assistant-ref assistant-ref-name", open);
     el.parentNode.replaceChild(btn, el);
     btn.appendChild(el); // keep the original bold/italic styling inside the link
   }
 }
 
-const ASSISTANT_ID_RE = /\b(P-\d{3,4}|(?:CIV|GOV|PAR|PRB|NWS|PUB|REC)-\d{3,4})\b/g;
+const ASSISTANT_ID_RE = new RegExp(`\\b(P-\\d{3,4}|${SOURCE_PREFIX}-\\d{3,4})\\b`, "g");
 
 // Walk the rendered answer's text nodes and turn each navigable entity id into a
 // clickable link, leaving unroutable ids (events, families, absent people) as plain text.
@@ -2397,12 +2238,7 @@ function linkifyAssistant(root) {
       if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
       const open = resolveAssistantLink(m[1]);
       if (open) {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "assistant-ref";
-        btn.textContent = m[1];
-        btn.addEventListener("click", open);
-        frag.appendChild(btn);
+        frag.appendChild(button(m[1], "assistant-ref", open));
       } else {
         frag.appendChild(document.createTextNode(m[0]));
       }
@@ -2430,13 +2266,7 @@ function guideStep(num, title, body) {
   chip.textContent = String(num);
   const text = document.createElement("div");
   text.className = "guide-step-text";
-  const h = document.createElement("p");
-  h.className = "guide-step-title";
-  h.textContent = title;
-  const p = document.createElement("p");
-  p.className = "guide-step-body";
-  p.textContent = body;
-  text.append(h, p);
+  text.append(el("p", "guide-step-title", title), el("p", "guide-step-body", body));
   step.append(chip, text);
   return step;
 }
@@ -2457,13 +2287,7 @@ function setGuideHead(eyebrow, title, subtitle) {
 function guideDef(label, body) {
   const row = document.createElement("div");
   row.className = "guide-def";
-  const l = document.createElement("p");
-  l.className = "guide-def-label";
-  l.textContent = label;
-  const b = document.createElement("p");
-  b.className = "guide-def-body";
-  b.textContent = body;
-  row.append(l, b);
+  row.append(el("p", "guide-def-label", label), el("p", "guide-def-body", body));
   return row;
 }
 
@@ -2488,10 +2312,7 @@ function guideDefWithGroups(label, intro, groups) {
 // The navigation guide — how to move around the tree (layout-aware).
 function renderGuideNav(container, name) {
   const mobile = isMobile();
-  const intro = document.createElement("p");
-  intro.className = "guide-intro";
-  intro.textContent = t("guide.intro");
-  container.append(intro);
+  container.append(guideIntro("guide.intro"));
 
   const steps = document.createElement("div");
   steps.className = "guide-steps";
@@ -2554,11 +2375,7 @@ function renderGuideNav(container, name) {
 
   // Installing as an app: one line here; the steps live in "How the app works" (one place to keep).
   if (!isStandalone()) {
-    const more = document.createElement("button");
-    more.type = "button";
-    more.className = "update-chip";
-    more.textContent = `${t("guide.install.more")} ›`;
-    more.addEventListener("click", () => openGuide("start"));
+    const more = button(`${t("guide.install.more")} ›`, "update-chip", () => openGuide("start"));
     const installBox = guideBox(t("guide.install.title"), guideRow(t("guide.install.short")), more);
     installBox.classList.add("guide-install-tip");
     container.append(installBox);
@@ -2569,14 +2386,7 @@ function renderGuideNav(container, name) {
 // its notation (evidence tags, source codes). Kept balanced: a short intro + a few
 // rows, not a manual.
 function renderGuidePortrait(container) {
-  const intro = document.createElement("p");
-  intro.className = "guide-intro";
-  intro.textContent = t("guide.portrait.intro");
-  container.append(intro);
-
-  const defs = document.createElement("div");
-  defs.className = "guide-defs";
-  defs.append(
+  container.append(guideIntro("guide.portrait.intro"), guideDefs(
     guideDefWithGroups(t("guide.portrait.tags.label"), t("guide.portrait.tags.body"), [
       ["[PROVEN]", t("guide.portrait.tag.proven")],
       ["[STRONG-EVIDENCE]", t("guide.portrait.tag.strong")],
@@ -2602,20 +2412,12 @@ function renderGuidePortrait(container) {
       ["[DOCUMENTED]", t("guide.portrait.loc.documented")],
     ]),
     guideDef(t("guide.portrait.vs.label"), t("guide.portrait.vs.body")),
-  );
-  container.append(defs);
+  ));
 }
 
 // The "About this card" help — names each section of the open person panel.
 function renderGuideCard(container, name) {
-  const intro = document.createElement("p");
-  intro.className = "guide-intro";
-  intro.textContent = t("guide.card.intro");
-  container.append(intro);
-
-  const defs = document.createElement("div");
-  defs.className = "guide-defs";
-  defs.append(
+  container.append(guideIntro("guide.card.intro"), guideDefs(
     guideDef(t("guide.card.head.label"), t("guide.card.head.body")),
     guideDef(t("guide.card.bio.label"), t("guide.card.bio.body")),
     guideDef(t("guide.card.rel.label"), t("guide.card.rel.body", { name })),
@@ -2630,8 +2432,7 @@ function renderGuideCard(container, name) {
     ]),
     guideDef(t("guide.card.fan.label"), t("guide.card.fan.body")),
     guideDef(t("guide.card.caution.label"), t("guide.card.caution.body")),
-  );
-  container.append(defs);
+  ));
 }
 
 // The help behind the family question's "?": the layout in a minute, then how to install the
@@ -2652,9 +2453,7 @@ function renderGuideStart(container) {
   const android = ["guide.start.android.label", ["guide.start.android.1", "guide.start.android.2", "guide.start.android.3", "guide.start.android.4"]];
   const onAndroid = /android/i.test(navigator.userAgent || "");
   for (const [labelKey, stepKeys] of onAndroid ? [android, ios] : [ios, android]) {
-    const heading = document.createElement("h4");
-    heading.className = "guide-install-platform";
-    heading.textContent = t(labelKey);
+    const heading = el("h4", "guide-install-platform", t(labelKey));
     const steps = document.createElement("ol");
     steps.className = "guide-install-steps";
     for (const key of stepKeys) {
@@ -2671,39 +2470,37 @@ function renderGuideStart(container) {
 function guideBox(title, ...rows) {
   const box = document.createElement("div");
   box.className = "guide-legend";
-  const heading = document.createElement("p");
-  heading.className = "guide-legend-title";
-  heading.textContent = title;
-  box.append(heading, ...rows);
+  box.append(el("p", "guide-legend-title", title), ...rows);
   return box;
 }
 
 function guideRow(text, className = "guide-legend-row") {
-  const row = document.createElement("p");
-  row.className = className;
-  row.textContent = text;
-  return row;
+  return el("p", className, text);
+}
+
+// A help topic's opening line, then its term → explanation rows.
+function guideIntro(key) {
+  return el("p", "guide-intro", t(key));
+}
+function guideDefs(...rows) {
+  const defs = document.createElement("div");
+  defs.className = "guide-defs";
+  defs.append(...rows);
+  return defs;
 }
 
 // Simple intro + term/explanation list, shared by the panel-help topics.
 function renderGuideDefs(container, introKey, rows) {
-  const intro = document.createElement("p");
-  intro.className = "guide-intro";
-  intro.textContent = t(introKey);
-  container.append(intro);
-  const defs = document.createElement("div");
-  defs.className = "guide-defs";
-  for (const [labelKey, bodyKey] of rows) defs.append(guideDef(t(labelKey), t(bodyKey)));
-  container.append(defs);
+  container.append(guideIntro(introKey), guideDefs(...rows.map(([labelKey, bodyKey]) => guideDef(t(labelKey), t(bodyKey)))));
 }
 
 // Every help topic: how to render it. Its heading comes from guide.<topic>.eyebrow/title/subtitle
 // (the navigation guide uses plain guide.*). openGuide accepts exactly these topics.
 const GUIDES = {
-  nav: (container, name) => renderGuideNav(container, name),
-  start: (container) => renderGuideStart(container),
-  card: (container, name) => renderGuideCard(container, name),
-  portrait: (container) => renderGuidePortrait(container),
+  nav: renderGuideNav,
+  start: renderGuideStart,
+  card: renderGuideCard,
+  portrait: renderGuidePortrait,
   updates: (container) => renderGuideDefs(container, "guide.updates.intro", [
     ["guide.updates.what.label", "guide.updates.what.body"],
     ["guide.updates.families.label", "guide.updates.families.body"],
@@ -2735,12 +2532,7 @@ function renderGuide() {
   setGuideHead(t(`${prefix}.eyebrow`), t(`${prefix}.title`), t(`${prefix}.subtitle`));
   GUIDES[guideTopic](container, subjectLabel());
 
-  const gotit = document.createElement("button");
-  gotit.type = "button";
-  gotit.className = "guide-gotit";
-  gotit.textContent = t("guide.gotit");
-  gotit.addEventListener("click", closeGuide);
-  container.append(gotit);
+  container.append(button(t("guide.gotit"), "guide-gotit", closeGuide));
 }
 
 // Show the floating "?" only on the bare tree/focus view — hide it whenever any
@@ -2795,13 +2587,8 @@ function openGuide(topic = "nav") {
   guideTopic = topic in GUIDES ? topic : "nav";
   // The guide layers above every panel (z30), so it does NOT close the panel it is
   // explaining — "About what's new"/"About this story" sit over their own panel.
-  const opening = elements.guidePanel.hidden;
-  if (opening && !elements.guidePanel.contains(document.activeElement)) {
-    lastFocused = document.activeElement;
-  }
+  const opening = showPanel(elements.guidePanel, elements.guideBackdrop);
   renderGuide();
-  elements.guidePanel.hidden = false;
-  elements.guideBackdrop.hidden = false;
   if (opening) {
     elements.guideContent.scrollTop = 0;
     elements.closeGuide.focus();
@@ -2812,8 +2599,8 @@ function openGuide(topic = "nav") {
 
 function closeGuide() {
   if (!elements.guidePanel) return;
-  elements.guidePanel.hidden = true;
-  elements.guideBackdrop.hidden = true;
+  hidePanel(elements.guidePanel, elements.guideBackdrop, { restore: false });
+  // The floating buttons come back first, so focus can return to one of them.
   syncChrome();
   restoreFocus();
 }
@@ -2838,13 +2625,8 @@ function loadUpdates() {
       const jsonResp = await fetch("./updates.json", { cache: "no-cache" });
       if (jsonResp.ok) doc = await jsonResp.json();
     } catch { /* fall back to YAML */ }
-    if (!doc) {
-      const yamlResp = await fetch("./updates.yaml", { cache: "no-cache" });
-      if (!yamlResp.ok) throw new Error(String(yamlResp.status));
-      doc = parseYaml(await yamlResp.text());
-    }
-    const list = Array.isArray(doc?.updates) ? doc.updates.slice() : [];
-    return list.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+    if (!doc) doc = await fetchYaml("./updates.yaml", { cache: "no-cache" });
+    return sortUpdates(Array.isArray(doc?.updates) ? doc.updates : []);
   })().catch((error) => {
     updatesPromise = null; // try again next time
     throw error;
@@ -2852,51 +2634,47 @@ function loadUpdates() {
   return updatesPromise;
 }
 
-function monthLabel(iso) {
+// One date formatter per language and kind ("month" or "day"), built when first needed.
+const dateFormats = new Map();
+function dateFormat(kind) {
+  const key = `${i18n.intlLocale}|${kind}`;
+  if (!dateFormats.has(key)) {
+    dateFormats.set(key, new Intl.DateTimeFormat(i18n.intlLocale, {
+      year: "numeric", month: "long", ...(kind === "day" ? { day: "numeric" } : {}), timeZone: "UTC",
+    }));
+  }
+  return dateFormats.get(key);
+}
+
+// An ISO date as "May 2026" or, withDay, "12 May 2026" in the active language; `fallback` when
+// its year and month (and day) cannot be read. Without the day only the first two parts count.
+function formatIsoDate(iso, withDay, fallback) {
   const parts = String(iso).split("-").map(Number);
-  if (parts.length < 2 || parts.slice(0, 2).some(Number.isNaN)) return "";
+  const read = withDay ? parts : parts.slice(0, 2);
+  if (read.length < (withDay ? 3 : 2) || read.some(Number.isNaN)) return fallback;
   try {
-    return new Intl.DateTimeFormat(state.locale === "pt-BR" ? "pt-BR" : "en-GB", {
-      year: "numeric", month: "long", timeZone: "UTC",
-    }).format(new Date(Date.UTC(parts[0], parts[1] - 1, 1)));
+    return dateFormat(withDay ? "day" : "month").format(new Date(Date.UTC(parts[0], parts[1] - 1, withDay ? parts[2] : 1)));
   } catch {
-    return "";
+    return fallback;
   }
 }
 
-function formatUpdateDate(iso) {
-  if (typeof iso !== "string") return "";
-  const parts = iso.split("-").map(Number);
-  if (parts.length < 3 || parts.some(Number.isNaN)) return iso;
-  try {
-    return new Intl.DateTimeFormat(state.locale === "pt-BR" ? "pt-BR" : "en-GB", {
-      year: "numeric", month: "long", day: "numeric", timeZone: "UTC",
-    }).format(new Date(Date.UTC(parts[0], parts[1] - 1, parts[2])));
-  } catch {
-    return iso;
-  }
-}
+const monthLabel = (iso) => formatIsoDate(iso, false, "");
+const formatUpdateDate = (iso) => (typeof iso === "string" ? formatIsoDate(iso, true, iso) : "");
 
-const UPDATE_SOURCE_RE = /^(CIV|GOV|PAR|PRB|NWS|PUB|REC)-\d+$/;
-
-// Resolve an update link id to { label, open } or null when it cannot be routed
-// (a family/event id, or an entity absent under the privacy filter). P-#### opens the
-// person panel; a source id opens the record reader.
+// Resolve an update link id to { label, open } or null when it cannot be routed (see
+// entityTarget). A person opens the person panel; a record opens the reader on top of the feed
+// (z-index 1000), so closing it reveals the feed.
 function resolveUpdateLink(id) {
-  if (/^P-\d+$/.test(id)) {
-    const person = state.data && state.data.people && state.data.people[id];
-    if (!person) return null;
+  const target = entityTarget(id);
+  if (target?.person) {
     return {
-      label: person.name || id,
+      label: target.person.name || id,
       open: () => { returnToUpdates = true; closeUpdates(); openDetails(id); },
     };
   }
-  if (UPDATE_SOURCE_RE.test(id)) {
-    const source = state.data && state.data.sources && state.data.sources[id];
-    // A record held privately (reduced on the site to its title) has nothing to open.
-    if (!readerHasContent(source)) return null;
-    // Open the record reader on top of the feed (z-index 1000); closing it reveals the feed.
-    return { label: localeText(source.title, source.titlePt) || id, open: () => openReader(source) };
+  if (target?.source) {
+    return { label: localeText(target.source.title, target.source.titlePt) || id, open: () => openReader(target.source) };
   }
   return null;
 }
@@ -2967,10 +2745,7 @@ function renderUpdates(container, entries, unseen = new Set()) {
     if (!state.updatesAll) entries = scoped;
   }
   if (!entries.length) {
-    const empty = document.createElement("p");
-    empty.className = "empty-note";
-    empty.textContent = t("updates.empty");
-    container.appendChild(empty);
+    container.appendChild(emptyNote(t("updates.empty")));
     return;
   }
   let currentMonth = null;
@@ -2978,10 +2753,7 @@ function renderUpdates(container, entries, unseen = new Set()) {
     const month = String(entry.date || "").slice(0, 7);
     if (month && month !== currentMonth) {
       currentMonth = month;
-      const heading = document.createElement("h3");
-      heading.className = "update-month";
-      heading.textContent = monthLabel(entry.date);
-      container.appendChild(heading);
+      container.appendChild(el("h3", "update-month", monthLabel(entry.date)));
     }
 
     const item = document.createElement("article");
@@ -2989,20 +2761,13 @@ function renderUpdates(container, entries, unseen = new Set()) {
 
     const meta = document.createElement("div");
     meta.className = "update-meta";
-    const kind = document.createElement("span");
     const kindName = entry.kind || "document";
-    kind.className = `update-kind update-kind--${kindName}`;
-    kind.textContent = t(`updates.kind.${kindName}`);
+    const kind = el("span", `update-kind update-kind--${kindName}`, t(`updates.kind.${kindName}`));
     const date = document.createElement("time");
     date.className = "update-date";
     if (typeof entry.date === "string") date.dateTime = entry.date;
     date.textContent = formatUpdateDate(entry.date);
-    if (unseen.has(updateKey(entry))) {
-      const fresh = document.createElement("span");
-      fresh.className = "update-new";
-      fresh.textContent = t("updates.new");
-      meta.append(fresh);
-    }
+    if (unseen.has(updateKey(entry))) meta.append(el("span", "update-new", t("updates.new")));
     meta.append(kind, date);
     const keys = state.branches ? entryKeys(entry) : new Set();
     const tags = branchTagsFor(state.branches ? state.branches.list.map((branch) => branch.key).filter((key) => keys.has(key)) : []);
@@ -3012,17 +2777,9 @@ function renderUpdates(container, entries, unseen = new Set()) {
     // reader or the person panel); otherwise it is plain text.
     const titleText = localeText(entry.title, entry.title_pt) || "";
     const primary = entry.primary ? resolveUpdateLink(entry.primary) : null;
-    let title;
-    if (primary) {
-      title = document.createElement("button");
-      title.type = "button";
-      title.className = "update-title update-title-link";
-      title.addEventListener("click", primary.open);
-    } else {
-      title = document.createElement("p");
-      title.className = "update-title";
-    }
-    title.textContent = titleText;
+    const title = primary
+      ? button(titleText, "update-title update-title-link", primary.open)
+      : el("p", "update-title", titleText);
 
     item.append(meta, title);
 
@@ -3033,14 +2790,7 @@ function renderUpdates(container, entries, unseen = new Set()) {
     if (chips.length) {
       const links = document.createElement("div");
       links.className = "update-links";
-      for (const chip of chips) {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "update-chip";
-        btn.textContent = chip.label;
-        btn.addEventListener("click", chip.open);
-        links.appendChild(btn);
-      }
+      for (const chip of chips) links.appendChild(button(chip.label, "update-chip", chip.open));
       item.appendChild(links);
     }
     container.appendChild(item);
@@ -3096,11 +2846,7 @@ async function currentPushSubscription() {
 }
 
 async function postSubscription(subscription) {
-  const response = await fetch(`${NOTIFY_API}/subscribe`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ subscription: subscription.toJSON(), lang: state.locale }),
-  });
+  const response = await postJson(`${NOTIFY_API}/subscribe`, { subscription: subscription.toJSON(), lang: state.locale });
   if (!response.ok) throw new Error(String(response.status));
   storageSet(NOTIFY_SYNC_KEY, new Date().toISOString().slice(0, 10));
 }
@@ -3108,8 +2854,7 @@ async function postSubscription(subscription) {
 // Re-send this device's subscription at most once a day (an idempotent save), so a device the
 // Worker has dropped or lost — or one the browser replaced — quietly recovers.
 async function resyncSubscription(subscription) {
-  let last = "";
-  last = storageGet(NOTIFY_SYNC_KEY) || "";
+  const last = storageGet(NOTIFY_SYNC_KEY) || "";
   if (last === new Date().toISOString().slice(0, 10)) return;
   try { await postSubscription(subscription); } catch { /* try again on another day */ }
 }
@@ -3133,11 +2878,7 @@ async function disableNotifications() {
   const subscription = await currentPushSubscription();
   if (!subscription) return;
   try {
-    await fetch(`${NOTIFY_API}/unsubscribe`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ endpoint: subscription.endpoint }),
-    });
+    await postJson(`${NOTIFY_API}/unsubscribe`, { endpoint: subscription.endpoint });
   } finally {
     await subscription.unsubscribe();
   }
@@ -3206,12 +2947,7 @@ async function openUpdates() {
   if (!elements.updatesPanel) return;
   closeStory();
   closeDetails();
-  const opening = elements.updatesPanel.hidden;
-  elements.updatesPanel.hidden = false;
-  elements.updatesBackdrop.hidden = false;
-  if (opening && !elements.updatesPanel.contains(document.activeElement)) {
-    lastFocused = document.activeElement;
-  }
+  const opening = showPanel(elements.updatesPanel, elements.updatesBackdrop);
   elements.updatesContent.textContent = t("updates.loading");
   renderNotifyBar();
   if (opening) elements.closeUpdates.focus();
@@ -3229,22 +2965,22 @@ async function openUpdates() {
 }
 
 function closeUpdates() {
-  if (!elements.updatesPanel || elements.updatesPanel.hidden) return;
+  if (!isShown(elements.updatesPanel)) return;
   openUpdatesUnseen = null;
-  elements.updatesPanel.hidden = true;
-  elements.updatesBackdrop.hidden = true;
-  restoreFocus();
+  hidePanel(elements.updatesPanel, elements.updatesBackdrop);
 }
 
 function closeDetails() {
   closePortrait();
-  elements.detailsPanel.hidden = true;
-  elements.backdrop.hidden = true;
+  hidePanel(elements.detailsPanel, elements.backdrop);
   state.selected = null;
   syncHash();
-  restoreFocus();
   if (returnToUpdates) { returnToUpdates = false; openUpdates(); }
   if (returnToAssistant) { returnToAssistant = false; openAssistant(); }
+}
+
+function closeDetailsIfOpen() {
+  if (isShown(elements.detailsPanel)) closeDetails();
 }
 
 // ---------- Mobile focus view ----------
@@ -3263,10 +2999,7 @@ function fillPersonRow(row, { name, flag, sub, tags, chevron }) {
   // Each line is its own flex row, so the name line gives up only the flag's width.
   const top = document.createElement("span");
   top.className = "pg-line";
-  const label = document.createElement("span");
-  label.className = "pg-name";
-  label.textContent = name;
-  top.append(label);
+  top.append(el("span", "pg-name", name));
   if (flag) {
     flag.classList.add("pg-flag");
     top.append(flag);
@@ -3275,10 +3008,7 @@ function fillPersonRow(row, { name, flag, sub, tags, chevron }) {
   if (sub || tags) {
     const bottom = document.createElement("span");
     bottom.className = "pg-line pg-sub-line";
-    const years = document.createElement("span");
-    years.className = "pg-sub";
-    years.textContent = sub || "";
-    bottom.append(years);
+    bottom.append(el("span", "pg-sub", sub || ""));
     if (tags) {
       tags.classList.add("pg-tags");
       bottom.append(tags);
@@ -3324,17 +3054,13 @@ function mobileList(rows, extraClass = "") {
 }
 
 function mobileSection(title, rows, emptyText) {
-  if (rows.length) return mobileBlock(title, mobileList(rows));
-  const empty = document.createElement("p");
-  empty.className = "mobile-empty";
-  empty.textContent = emptyText;
-  return mobileBlock(title, empty);
+  return mobileBlock(title, rows.length ? mobileList(rows) : emptyNote(emptyText, "mobile-empty"));
 }
 
 function focusPerson(personId) {
   if (!state.data?.people[personId] || personId === state.focusId) return;
   // Dismiss any open detail sheet — it was showing the previous person.
-  if (elements.detailsPanel && !elements.detailsPanel.hidden) closeDetails();
+  closeDetailsIfOpen();
   state.focusHistory.push(state.focusId);
   state.focusId = personId;
   renderMobileFocus();
@@ -3350,7 +3076,7 @@ function focusBack() {
 
 // Back to the home screen of the chosen families.
 function showHome() {
-  if (elements.detailsPanel && !elements.detailsPanel.hidden) closeDetails();
+  closeDetailsIfOpen();
   state.focusId = null;
   state.focusHistory = [];
   state.homeView = null;
@@ -3370,10 +3096,7 @@ function showHomeView(view) {
 function mobileBlock(title, content) {
   const section = document.createElement("section");
   section.className = "mobile-section";
-  const heading = document.createElement("h3");
-  heading.className = "mobile-section-title";
-  heading.textContent = title;
-  section.append(heading, content);
+  section.append(el("h3", "mobile-section-title", title), content);
   return section;
 }
 
@@ -3389,15 +3112,8 @@ function scopedSurnames() {
 }
 
 function surnameChip(entry, onClick) {
-  const chip = document.createElement("button");
-  chip.type = "button";
-  chip.className = "surname-chip";
-  chip.textContent = entry.label;
-  const count = document.createElement("span");
-  count.className = "surname-chip-count";
-  count.textContent = String(entry.ids.length);
-  chip.append(count);
-  chip.addEventListener("click", onClick);
+  const chip = button(entry.label, "surname-chip", onClick);
+  chip.append(el("span", "surname-chip-count", String(entry.ids.length)));
   return chip;
 }
 
@@ -3412,12 +3128,7 @@ function renderMobileHome(container) {
     mobileRelationRow(branch.rootId, people[branch.rootId].name, null, { tags: true, colour: branch.colour })), "home-roots");
   if (scoped && chosen.length === 2) {
     const spouse = (people[chosen[0].rootId].spouses || []).find((entry) => entry.id === chosen[1].rootId);
-    if (spouse?.marriage?.date) {
-      const married = document.createElement("p");
-      married.className = "home-married";
-      married.textContent = `${t("home.married")}${bioWhen(spouse.marriage.date)}`;
-      roots.append(married);
-    }
+    if (spouse?.marriage?.date) roots.append(el("p", "home-married", `${t("home.married")}${bioWhen(spouse.marriage.date)}`));
   }
   const title = !scoped ? t("home.fourRivers") : chosen.length === 1 ? t("home.single") : t("home.meet");
   container.append(mobileBlock(title, roots));
@@ -3428,24 +3139,14 @@ function renderMobileHome(container) {
     container.append(mobileSection(chosen.length === 1 ? t("detail.parents") : t("home.parents"), rows, t("empty.parents")));
   }
 
-  const browse = document.createElement("button");
-  browse.type = "button";
-  browse.className = "home-browse";
-  browse.textContent = t("home.browseTree");
-  browse.addEventListener("click", () => focusPerson(scoped ? chosen[0].rootId : SUBJECT_ID));
-  container.append(browse);
+  container.append(button(t("home.browseTree"), "home-browse", () => focusPerson(scoped ? chosen[0].rootId : SUBJECT_ID)));
 
   const index = scopedSurnames();
   if (index.length) {
     const chips = document.createElement("div");
     chips.className = "surname-chips";
     for (const entry of index.slice(0, 8)) chips.append(surnameChip(entry, () => showHomeView(`surname:${entry.key}`)));
-    const all = document.createElement("button");
-    all.type = "button";
-    all.className = "surname-chip surname-chip-all";
-    all.textContent = `${t("home.allSurnames")} ›`;
-    all.addEventListener("click", () => showHomeView("surnames"));
-    chips.append(all);
+    chips.append(button(`${t("home.allSurnames")} ›`, "surname-chip surname-chip-all", () => showHomeView("surnames")));
     container.append(mobileBlock(t("home.surnames"), chips));
   }
 }
@@ -3468,10 +3169,7 @@ function renderSurnameView(container) {
     if (!byLetter.has(letter)) byLetter.set(letter, []);
     byLetter.get(letter).push(entry);
   }
-  const title = document.createElement("h2");
-  title.className = "mobile-screen-title";
-  title.textContent = t("home.surnameTitle", { families: scopeLabel() });
-  container.append(title);
+  container.append(el("h2", "mobile-screen-title", t("home.surnameTitle", { families: scopeLabel() })));
   for (const [letter, entries] of byLetter) {
     const chips = document.createElement("div");
     chips.className = "surname-chips";
@@ -3495,19 +3193,12 @@ function renderMobileFocus() {
 
   const head = document.createElement("div");
   head.className = "mobile-focus-head";
-  const title = document.createElement("h2");
-  title.className = "mobile-focus-name";
-  title.textContent = person.name;
+  const title = el("h2", "mobile-focus-name", person.name);
   const flag = nationalityFlag(person.nationality);
   if (flag) title.append(" ", flag);
   head.append(title);
   const years = lifespan(person);
-  if (years) {
-    const yearsLine = document.createElement("p");
-    yearsLine.className = "mobile-focus-years";
-    yearsLine.textContent = years;
-    head.append(yearsLine);
-  }
+  if (years) head.append(el("p", "mobile-focus-years", years));
   const tags = branchTags(person.id);
   if (tags) {
     const line = document.createElement("p");
@@ -3517,22 +3208,11 @@ function renderMobileFocus() {
   }
   const relTerm = relationshipTerm(person);
   if (relTerm && person.id !== SUBJECT_ID) {
-    const chip = document.createElement("p");
-    chip.className = "mobile-focus-rel";
-    chip.textContent = `${t("detail.relationship", { name: subjectLabel() })}: ${relTerm}`;
-    head.append(chip);
+    head.append(el("p", "mobile-focus-rel", `${t("detail.relationship", { name: subjectLabel() })}: ${relTerm}`));
   } else if (person.connection) {
-    const chip = document.createElement("p");
-    chip.className = "mobile-focus-rel";
-    chip.textContent = t("rel.notProven");
-    head.append(chip);
+    head.append(el("p", "mobile-focus-rel", t("rel.notProven")));
   }
-  const detailsButton = document.createElement("button");
-  detailsButton.type = "button";
-  detailsButton.className = "mobile-details-btn";
-  detailsButton.textContent = `${t("mobile.fullDetails")} ›`;
-  detailsButton.addEventListener("click", () => openDetails(person.id));
-  head.append(detailsButton);
+  head.append(button(`${t("mobile.fullDetails")} ›`, "mobile-details-btn", () => openDetails(person.id)));
   container.append(head);
 
   const parentIds = visibleParents(state.data.parentsByChild, person.id);
@@ -3550,10 +3230,7 @@ function renderMobileFocus() {
   const siblingRows = (person.siblings || []).map((sibling) => mobileRelationRow(sibling.id, sibling.name));
   container.append(mobileSection(t("detail.siblings"), siblingRows, t("empty.siblings")));
 
-  const hint = document.createElement("p");
-  hint.className = "mobile-hint";
-  hint.textContent = t("mobile.tapHint");
-  container.append(hint);
+  container.append(el("p", "mobile-hint", t("mobile.tapHint")));
 }
 
 // On a navigation (tapping a relation, searching, re-rooting), bring the focus
@@ -3592,9 +3269,7 @@ function renderBranchChips() {
   if (!state.branches) return;
   const chip = elements.branchChip;
   if (!chip) return;
-  const label = document.createElement("span");
-  label.className = "branch-chip-label";
-  label.textContent = scopeLabel();
+  const label = el("span", "branch-chip-label", scopeLabel());
   const caret = document.createElement("span");
   caret.className = "branch-chip-caret";
   caret.setAttribute("aria-hidden", "true");
@@ -3618,20 +3293,15 @@ function applyScope(scope) {
   state.searchAll = false;
   state.updatesAll = false;
   state.storyFullOrder = false;
-  state.rootId = scopeRoot(state.branches, state.scope);
-  state.focusId = null;
-  state.focusHistory = [];
+  resetNavigation(scopeRoot(state.branches, state.scope));
   state.homeView = null;
-  state.toggled.clear();
-  state.autoFit = true;
-  if (elements.rootSelect) elements.rootSelect.value = state.rootId;
   renderBranchChips();
   updateSearchPlaceholder();
   hideSearchResults();
   renderActive();
   refreshUpdatesBadge();
-  if (elements.updatesPanel && !elements.updatesPanel.hidden) openUpdates();
-  if (elements.storyPanel && !elements.storyPanel.hidden) openStory();
+  if (isShown(elements.updatesPanel)) openUpdates();
+  if (isShown(elements.storyPanel)) openStory();
   syncHash();
 }
 
@@ -3697,20 +3367,9 @@ function branchOption(key, title, subtitle, colourKeys, pressed) {
   }
   const body = document.createElement("span");
   body.className = "branch-option-body";
-  const heading = document.createElement("span");
-  heading.className = "branch-option-title";
-  heading.textContent = title;
-  const sub = document.createElement("span");
-  sub.className = "branch-option-sub";
-  sub.textContent = subtitle;
-  body.append(heading, sub);
+  body.append(el("span", "branch-option-title", title), el("span", "branch-option-sub", subtitle));
   const branch = state.branches.byKey[key];
-  if (welcome && branch?.surnames.length) {
-    const surnames = document.createElement("span");
-    surnames.className = "branch-option-surnames";
-    surnames.textContent = branch.surnames.join(" · ");
-    body.append(surnames);
-  }
+  if (welcome && branch?.surnames.length) body.append(el("span", "branch-option-surnames", branch.surnames.join(" · ")));
   if (welcome && key === "all") body.append(branchDots(colourKeys));
   const mark = document.createElement("span");
   mark.className = welcome ? "branch-check" : "branch-switch";
@@ -3735,33 +3394,22 @@ function renderBranchPanel() {
   title.id = "branch-title";
   title.className = "story-title";
   title.textContent = welcome ? t("branch.welcomeTitle") : t("branch.sheetTitle");
-  const lede = document.createElement("p");
-  lede.className = "branch-lede";
-  lede.textContent = welcome ? t("branch.welcomeLede") : t("branch.sheetLede");
+  const lede = el("p", "branch-lede", welcome ? t("branch.welcomeLede") : t("branch.sheetLede"));
   head.append(title, lede);
   if (welcome) {
     // Help and language come first on the first page a visitor sees.
     const actions = document.createElement("div");
     actions.className = "branch-head-actions desktop-only";
-    const help = document.createElement("button");
-    help.type = "button";
-    help.className = "round-help";
-    help.textContent = "?";
+    const help = button("?", "round-help", () => openGuide("start"));
     help.setAttribute("aria-label", t("guide.start.button"));
     help.title = t("guide.start.button");
-    help.addEventListener("click", () => openGuide("start"));
     actions.append(help, languageSwitch());
     head.prepend(actions);
   }
   panel.append(head);
 
   panel.append(branchOption("all", t("branch.everything"), t("branch.everythingSub", { n: total }), allKeys, branchDraft.size === 0));
-  if (welcome) {
-    const or = document.createElement("p");
-    or.className = "branch-or";
-    or.textContent = t("branch.or");
-    panel.append(or);
-  }
+  if (welcome) panel.append(el("p", "branch-or", t("branch.or")));
   for (const side of branchSides(state.branches)) {
     const group = side.branches;
     const sideHead = document.createElement("div");
@@ -3769,19 +3417,11 @@ function renderBranchPanel() {
     const label = document.createElement("h3");
     label.textContent = side.parentId ? t("branch.side", { label: group[0].label }) : t("branch.otherSide");
     if (group.length === 2) {
-      const couple = document.createElement("span");
-      couple.className = "branch-side-couple";
-      couple.textContent = t("branch.couple", { a: firstName(group[0].name), b: firstName(group[1].name) });
-      label.append(" ", couple);
+      label.append(" ", el("span", "branch-side-couple", t("branch.couple", { a: firstName(group[0].name), b: firstName(group[1].name) })));
     }
     sideHead.append(label);
     if (group.length > 1) {
-      const both = document.createElement("button");
-      both.type = "button";
-      both.className = "branch-both";
-      both.textContent = t("branch.selectBoth");
-      both.addEventListener("click", () => setBranchDraft(new Set(group.map((branch) => branch.key)), group[0].key));
-      sideHead.append(both);
+      sideHead.append(button(t("branch.selectBoth"), "branch-both", () => setBranchDraft(new Set(group.map((branch) => branch.key)), group[0].key)));
     }
     panel.append(sideHead);
     for (const branch of group) {
@@ -3797,41 +3437,24 @@ function renderBranchPanel() {
   const footer = document.createElement("div");
   footer.className = "branch-footer";
   if (welcome) {
-    const cta = document.createElement("button");
-    cta.type = "button";
-    cta.className = "branch-cta";
-    cta.textContent = branchDraft.size
+    const cta = button(branchDraft.size
       ? t("branch.explore", { families: scopeLabel(branchDraft), n: scopeSize(state.branches, branchDraft) })
-      : t("branch.exploreAll", { n: total });
-    cta.addEventListener("click", closeBranchPanel);
-    const hint = document.createElement("p");
-    hint.className = "branch-hint";
-    hint.textContent = t("branch.welcomeHint");
-    footer.append(cta, hint);
+      : t("branch.exploreAll", { n: total }), "branch-cta", closeBranchPanel);
+    footer.append(cta, el("p", "branch-hint", t("branch.welcomeHint")));
     // Android offers an install prompt; iPhone users get the steps in the guide instead.
     if (deferredInstallPrompt) {
-      const install = document.createElement("button");
-      install.type = "button";
-      install.className = "branch-install";
-      install.textContent = `📲 ${t("install.fab")}`;
-      install.addEventListener("click", () => promptInstall().then(() => install.remove()));
+      const install = button(`📲 ${t("install.fab")}`, "branch-install", () => promptInstall().then(() => install.remove()));
       footer.append(install);
     }
   } else {
     const share = document.createElement("div");
     share.className = "branch-share";
-    const shareTitle = document.createElement("p");
-    shareTitle.className = "branch-share-title";
-    shareTitle.textContent = t("branch.share");
+    const shareTitle = el("p", "branch-share-title", t("branch.share"));
     const url = document.createElement("code");
     url.textContent = shareUrl();
     const actions = document.createElement("div");
     actions.className = "branch-share-actions";
-    const copy = document.createElement("button");
-    copy.type = "button";
-    copy.className = "update-chip";
-    copy.textContent = t("branch.copy");
-    copy.addEventListener("click", async () => {
+    const copy = button(t("branch.copy"), "update-chip", async () => {
       try {
         await navigator.clipboard.writeText(shareUrl());
         copy.textContent = t("branch.copied");
@@ -3843,34 +3466,22 @@ function renderBranchPanel() {
     share.append(shareTitle);
     // Where the browser can share, Send… adds the message — and only there is it previewed.
     if (navigator.share) {
-      const message = document.createElement("p");
-      message.className = "branch-share-message";
-      message.textContent = shareMessage();
+      const message = el("p", "branch-share-message", shareMessage());
       share.append(message);
-      const send = document.createElement("button");
-      send.type = "button";
-      send.className = "update-chip";
-      send.textContent = t("branch.send");
-      send.addEventListener("click", () => {
+      actions.append(button(t("branch.send"), "update-chip", () => {
         navigator.share({ title: t("page.title"), text: message.textContent, url: shareUrl() }).catch(() => { /* dismissed */ });
-      });
-      actions.append(send);
+      }));
     }
     share.append(url, actions);
-    const done = document.createElement("button");
-    done.type = "button";
-    done.className = "branch-cta";
-    done.textContent = t("branch.done");
-    done.addEventListener("click", closeBranchPanel);
-    footer.append(share, done);
+    footer.append(share, button(t("branch.done"), "branch-cta", closeBranchPanel));
   }
   panel.append(footer);
 }
 
 // EN | PT at the top of the family question, so the language is set before anything else.
 function languageSwitch() {
-  return segmented([["en", "EN"], ["pt-BR", "PT"]].map(([code, label]) => (
-    { label, lang: code, pressed: state.locale === code, onPick: () => setLocale(code) }
+  return segmented(SUPPORTED_LOCALES.map((code) => (
+    { label: code.slice(0, 2).toUpperCase(), lang: code, pressed: state.locale === code, onPick: () => setLocale(code) }
   )), "segmented branch-lang", t("control.language"));
 }
 
@@ -3886,23 +3497,19 @@ function openBranchPanel(mode = "switch") {
   if (!state.branches || !elements.branchPanel) return;
   branchPanelMode = mode;
   branchDraft = new Set(state.scope);
-  if (!elements.branchPanel.contains(document.activeElement)) lastFocused = document.activeElement;
+  showPanel(elements.branchPanel, elements.branchBackdrop, { always: true });
   elements.branchPanel.classList.toggle("is-welcome", mode === "welcome");
   renderBranchPanel();
-  elements.branchPanel.hidden = false;
-  elements.branchBackdrop.hidden = false;
   elements.branchPanel.scrollTop = 0;
   elements.branchContent.querySelector("[aria-pressed='true']")?.focus();
 }
 
 // Closing the welcome question applies its choice (Everything unless changed).
 function closeBranchPanel() {
-  if (!elements.branchPanel || elements.branchPanel.hidden) return;
+  if (!isShown(elements.branchPanel)) return;
   const welcome = branchPanelMode === "welcome";
   if (welcome) applyScope(branchDraft);
-  elements.branchPanel.hidden = true;
-  elements.branchBackdrop.hidden = true;
-  restoreFocus();
+  hidePanel(elements.branchPanel, elements.branchBackdrop);
   if (welcome && afterBranchWelcome) {
     const next = afterBranchWelcome;
     afterBranchWelcome = null;
@@ -3915,7 +3522,6 @@ function closeBranchPanel() {
 // phone's ? and the tab bar all read this list, so a new screen is added here once.
 //   deeper — ‹ Back replaces the logo and title; help — the guide topic its ? opens;
 //   tab — which bottom tab it belongs to.
-const isShown = (element) => Boolean(element) && !element.hidden;
 const LAYERS = [
   { name: "reader", isOpen: () => Boolean(document.querySelector(".reader-overlay")), close: () => closeReader(), deeper: true },
   { name: "guide", isOpen: () => isShown(elements.guidePanel), close: () => closeGuide(), deeper: true },
@@ -3975,7 +3581,7 @@ function openTab(name) {
   returnToUpdates = false;
   returnToAssistant = false;
   if (document.querySelector(".reader-overlay")) closeReader();
-  if (elements.guidePanel && !elements.guidePanel.hidden) closeGuide();
+  if (isShown(elements.guidePanel)) closeGuide();
   if (name !== "family") closePortrait();
   if (name !== "assistant") closeAssistant();
   if (name !== "story") closeStory();
@@ -3984,7 +3590,7 @@ function openTab(name) {
   else if (name === "story") openStory();
   else if (name === "assistant") openAssistant();
   else if (current === "family") {
-    if (!elements.detailsPanel.hidden) closeDetails();
+    if (isShown(elements.detailsPanel)) closeDetails();
     else showHome();
   }
 }
@@ -4093,17 +3699,12 @@ function bindEvents() {
   });
 
   elements.reset.addEventListener("click", () => {
-    state.rootId = scopeRoot(state.branches, state.scope);
-    state.focusId = null;
+    resetNavigation(scopeRoot(state.branches, state.scope));
     state.homeView = null;
-    state.focusHistory = [];
-    state.toggled.clear(); // per-card expand/collapse overrides go too
     state.generations = 4;
-    state.autoFit = true;
     elements.generationLimit.value = "4";
     elements.search.value = "";
     populatePersonSelect();
-    elements.rootSelect.value = state.rootId;
     renderActive();
     syncHash();
   });
@@ -4204,16 +3805,16 @@ async function initialise() {
   loadAssistantSuggestions();
   loadUpdates().catch(() => { /* the badge and the panel retry */ });
   try {
-    const response = await fetch("/api/tree", { cache: "no-store" });
-    if (!response.ok) throw new Error(t("error.httpStatus", { status: response.status }));
-    state.data = await response.json();
+    // static-api.js started loading the tree before this module ran.
+    state.data = await window.__treePromise.catch(() => {
+      throw new Error(t("error.httpStatus", { status: 500 }));
+    });
     state.branches = computeBranches(state.data);
 
     // The families to show: a shared link's choice (remembered from then on), else this
     // device's earlier choice. Nothing chosen yet means the first-visit question.
     const hash = readHash();
-    let storedScope = null;
-    storedScope = storageGet(BRANCH_STORAGE_KEY);
+    const storedScope = storageGet(BRANCH_STORAGE_KEY);
     const scopeFromLink = hash.branch !== null;
     state.scope = parseScope(scopeFromLink ? hash.branch : storedScope || "", state.branches);
     if (scopeFromLink) saveScope();
@@ -4241,7 +3842,7 @@ async function initialise() {
     // Re-render the updates panel if it was opened before entity data finished loading
     // (common on slow connections or when the user taps "What's new" immediately on
     // PWA launch — chips resolve only once state.data is populated).
-    if (elements.updatesPanel && !elements.updatesPanel.hidden) openUpdates();
+    if (isShown(elements.updatesPanel)) openUpdates();
     if (hash.sel && state.data.people[hash.sel]) openDetails(hash.sel);
     else syncHash();
     // Opened from a "What's new" notification: show the feed, then drop the flag so a
@@ -4256,8 +3857,7 @@ async function initialise() {
     // First visit: open the guide once so a newcomer is oriented before exploring.
     // Skipped when arriving on a deep link (a shared person/record) — they came for
     // that, not the tour — and never again after it has been seen.
-    let guideSeen = true;
-    guideSeen = Boolean(storageGet(GUIDE_STORAGE_KEY));
+    const guideSeen = Boolean(storageGet(GUIDE_STORAGE_KEY));
     const showGuide = !guideSeen && !hash.sel;
     // The families question comes first; the guide (if still unseen) follows it.
     if (askForFamilies) {

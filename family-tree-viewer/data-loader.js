@@ -1,14 +1,16 @@
 import { load as parseYaml } from "./vendor/js-yaml.mjs";
-import { BRANCHES, dateYear, SUBJECT_ID, visibleParents } from "./branches.js";
+import {
+  branchesThroughParent,
+  dateYear,
+  isLiving,
+  isVisibleRelationship,
+  SUBJECT_ID,
+  visibleParents,
+  yearOfDate,
+} from "./branches.js";
 
-const ENTITY_TYPES = {
-  people: { directory: "people" },
-  families: { directory: "families" },
-  events: { directory: "events" },
-  places: { directory: "places" },
-  sources: { directory: "sources" },
-  fan: { directory: "fan" },
-};
+// Each kind lives in data/<kind>/ (sources one level deeper, by category).
+const ENTITY_KINDS = ["people", "families", "events", "places", "sources", "fan"];
 
 const DATA_ROOT = "../data";
 // evidence/ lives at the repository root; the viewer is one level below it. The
@@ -28,18 +30,22 @@ const SOURCE_DIR = {
   PUB: "publications",
   REC: "family-recollection",
 };
+// Every source ID prefix the viewer can route (links, the assistant, What's new, the guide).
+export const SOURCE_PREFIXES = Object.keys(SOURCE_DIR);
 
-function entityPath(kind, directory, id) {
+function entityPath(kind, id) {
   if (kind === "sources") {
     const sub = SOURCE_DIR[id.slice(0, 3)];
     if (!sub) throw new Error(`Unknown source category for ${id}`);
     return `${DATA_ROOT}/sources/${sub}/${id}.yaml`;
   }
-  return `${DATA_ROOT}/${directory}/${id}.yaml`;
+  return `${DATA_ROOT}/${kind}/${id}.yaml`;
 }
 
-async function fetchYaml(path) {
-  const response = await fetch(path, { cache: "no-store" });
+// A YAML mapping (null for any other document). `cache` is the fetch cache mode; the default
+// "no-cache" still revalidates every request, so an unchanged file costs a 304, not a download.
+export async function fetchYaml(path, { cache = "no-cache" } = {}) {
+  const response = await fetch(path, { cache });
   if (!response.ok) {
     throw new Error(`Unable to read ${path}: HTTP ${response.status}`);
   }
@@ -48,7 +54,7 @@ async function fetchYaml(path) {
 }
 
 async function loadEntityIndex() {
-  const response = await fetch(INDEX_PATH, { cache: "no-store" });
+  const response = await fetch(INDEX_PATH, { cache: "no-cache" });
   if (!response.ok) {
     throw new Error(`Unable to read ${INDEX_PATH}: HTTP ${response.status}`);
   }
@@ -59,8 +65,7 @@ async function loadEntityIndex() {
   return index;
 }
 
-async function loadEntityType(kind, { directory }) {
-  const index = await loadEntityIndex();
+async function loadEntityType(kind, index) {
   const ids = index[kind];
   if (!Array.isArray(ids)) {
     throw new Error(`The entity index does not contain a valid ${kind} list.`);
@@ -68,7 +73,7 @@ async function loadEntityType(kind, { directory }) {
 
   const entries = await Promise.all(
     ids.map(async (id) => {
-      const entity = await fetchYaml(entityPath(kind, directory, id));
+      const entity = await fetchYaml(entityPath(kind, id));
       if (!entity || entity.id !== id) {
         throw new Error(`Entity ${id} is missing or does not match its indexed identifier.`);
       }
@@ -88,6 +93,13 @@ export function evidenceHref(path) {
   return `${EVIDENCE_ROOT}/${clean}`;
 }
 
+// A trimmed, non-empty string, or null.
+const trimmedText = (value) => (typeof value === "string" && value.trim() ? value.trim() : null);
+// The string entries of an ID list (an absent list has none).
+const stringIds = (list) => (list || []).filter((id) => typeof id === "string");
+// The person IDs of a family's partners.
+const partnerIdsOf = (family) => stringIds((family.partners || []).map((partner) => partner?.person_id));
+
 // Project research notes as bilingual pairs { en, pt }. `text` is the English
 // base (always present); `text_pt` is the optional Portuguese translation. The
 // viewer resolves which to show from the active locale. A bare string note (or a
@@ -97,13 +109,7 @@ function noteTexts(notes) {
   return notes
     .map((note) => {
       if (typeof note === "string") return { en: note.trim(), pt: null };
-      if (note && typeof note.text === "string") {
-        const pt =
-          typeof note.text_pt === "string" && note.text_pt.trim()
-            ? note.text_pt.trim()
-            : null;
-        return { en: note.text.trim(), pt };
-      }
+      if (note && typeof note.text === "string") return { en: note.text.trim(), pt: trimmedText(note.text_pt) };
       return { en: "", pt: null };
     })
     .filter((note) => note.en);
@@ -111,24 +117,58 @@ function noteTexts(notes) {
 
 function sourceIdsFromPerson(person) {
   const ids = new Set();
-  for (const variant of person.name_variants || []) {
-    for (const id of variant?.source_ids || []) if (typeof id === "string") ids.add(id);
-  }
-  for (const occupation of person.occupations || []) {
-    for (const id of occupation?.source_ids || []) if (typeof id === "string") ids.add(id);
-  }
-  for (const note of person.notes || []) {
-    for (const id of note?.source_ids || []) if (typeof id === "string") ids.add(id);
+  for (const entry of [...(person.name_variants || []), ...(person.occupations || []), ...(person.notes || [])]) {
+    for (const id of stringIds(entry?.source_ids)) ids.add(id);
   }
   return ids;
 }
 
 export async function loadTreeData() {
+  const index = await loadEntityIndex();
   const [people, families, events, places, sources, fan] = await Promise.all(
-    Object.entries(ENTITY_TYPES).map(([kind, config]) => loadEntityType(kind, config)),
+    ENTITY_KINDS.map((kind) => loadEntityType(kind, index)),
   );
   return projectTreeData({ people, families, events, places, sources, fan });
 }
+
+// ---------- Source ordering ----------
+// The vital event types in life order. A person's own records rank by it (0–4; any other event
+// type 5), and a source's vital rank is its 1-based position (birth 1 · baptism 2 · marriage 3 ·
+// death 4 · burial 5; any other event type 6).
+const VITAL_ORDER = ["birth", "baptism", "marriage", "death", "burial"];
+const vitalRank = (type) => VITAL_ORDER.indexOf(type) + 1 || 6;
+// Every vital but marriage has exactly one subject: its principal.
+const SINGLE_SUBJECT_VITALS = new Set(VITAL_ORDER.filter((type) => type !== "marriage"));
+// A source's vital rank inferred from its record type/title, tried in VITAL_ORDER. Used so a
+// vital certificate with NO modelled event of its own — e.g. a collateral child's birth/death
+// record that only names the person as a parent — still sorts by its life-event type instead of
+// dropping to the bottom of the "mentions" group.
+const VITAL_KEYWORDS = {
+  birth: /(birth|nascimento|nascid|\bnasc)/i,
+  baptism: /(bapti|batism|baptis|christen)/i,
+  marriage: /(marriage|casamento|matrim|wedding|banns|proclama|cons[óo]rcio)/i,
+  death: /(death|[óo]bito|falec|defun)/i,
+  burial: /(burial|sepult|enterr|funeral)/i,
+};
+const vitalFromText = (source) => {
+  const text = `${source.record_type || ""} ${source.title || ""} ${source.title_pt || ""}`;
+  const type = VITAL_ORDER.find((vital) => VITAL_KEYWORDS[vital].test(text));
+  return type ? vitalRank(type) : null;
+};
+// The year a source sorts by within its rank: a date's earliest year (a "before" date gives none).
+const sortYear = (date) => (date?.kind === "before" ? null : yearOfDate(date));
+// The vital certificates: civil and parish registrations.
+const VITAL_CATS = new Set(["civil_registration", "parish_register"]);
+// Ordering of the "context" group (records neither about the person's own life nor
+// vital certificates that merely mention them): closest-to-a-life-event first (probate/
+// inventory), then the civic/administrative layer, then press / compilations /
+// family recollection last.
+const CONTEXT_RANK = {
+  court_or_probate: 1, government_record: 2, official_index: 3, census: 4,
+  military: 5, immigration: 6, naturalisation: 6, cemetery: 7, institutional_record: 8,
+  newspaper: 9, published_genealogy: 10, collaborative_tree: 11, family_recollection: 12,
+  other: 13,
+};
 
 // Pure projection from parsed entities to the viewer's presentation model.
 // Side-effect free (no fetch, no DOM) so it can be unit-tested under Node.
@@ -137,6 +177,7 @@ export function projectTreeData({ people, families, events, places, sources, fan
   const personSourceIds = {};
   const personSourceRank = {};
   const parentsByChild = {};
+  const eventViews = {};
 
   for (const personId of Object.keys(people)) {
     personEvents[personId] = [];
@@ -158,8 +199,9 @@ export function projectTreeData({ people, families, events, places, sources, fan
       date: event.date || null,
       place: placeName ? { id: event.place_id || null, name: placeName } : null,
       status: event.status || "unknown",
-      sourceIds: (event.source_ids || []).filter((value) => typeof value === "string"),
+      sourceIds: stringIds(event.source_ids),
     };
+    eventViews[eventId] = eventView;
 
     for (const participant of event.participants || []) {
       const personId = participant?.person_id;
@@ -178,21 +220,16 @@ export function projectTreeData({ people, families, events, places, sources, fan
       // principal. A spouse's role in one — e.g. the widow named in her late husband's death —
       // is context (its source stays linked to her above), and must NOT appear as her own
       // event, or she reads as having died (or been born) twice.
-      const singleSubjectVital =
-        event.event_type === "death" ||
-        event.event_type === "birth" ||
-        event.event_type === "baptism" ||
-        event.event_type === "burial";
       const isOwn =
         role === "principal" ||
-        ((role === "spouse" || role === "partner") && !singleSubjectVital);
+        ((role === "spouse" || role === "partner") && !SINGLE_SUBJECT_VITALS.has(event.event_type));
       if (isOwn) {
         personEvents[personId].push({ ...eventView, role });
         // Per-person source ordering: a person's OWN vital records (birth/baptism,
         // marriage, death) rank first, by vital type. Every other record — one that
         // only mentions them (a child's or relative's event) — falls back in the
         // sort to the source's own vital rank + 10.
-        const typeRank = { birth: 0, baptism: 1, marriage: 2, death: 3, burial: 4 }[event.event_type] ?? 5;
+        const typeRank = vitalRank(event.event_type) - 1;
         const rankMap = (personSourceRank[personId] ||= {});
         for (const sourceId of eventView.sourceIds) {
           if (typeRank < (rankMap[sourceId] ?? 999)) rankMap[sourceId] = typeRank;
@@ -212,14 +249,8 @@ export function projectTreeData({ people, families, events, places, sources, fan
         for (const relationship of relationships) {
           const parentId = relationship?.parent_id;
           if (!parentId) continue;
-          const sourceIds = (relationship.source_ids || []).filter((id) => typeof id === "string");
-          parentsByChild[childId].push({
-            familyId,
-            parentId,
-            type: relationship.relationship_type || "unknown",
-            status: relationship.status || "unknown",
-            sourceIds,
-          });
+          parentsByChild[childId].push({ familyId, parentId, status: relationship.status || "unknown" });
+          const sourceIds = stringIds(relationship.source_ids);
           if (personSourceIds[parentId]) {
             for (const sourceId of sourceIds) personSourceIds[parentId].add(sourceId);
           }
@@ -228,15 +259,8 @@ export function projectTreeData({ people, families, events, places, sources, fan
           }
         }
       } else {
-        const sourceIds = (child.source_ids || []).filter((id) => typeof id === "string");
         for (const parentId of child.parent_ids || []) {
-          parentsByChild[childId].push({
-            familyId,
-            parentId,
-            type: "unknown",
-            status: child.status || "unknown",
-            sourceIds,
-          });
+          parentsByChild[childId].push({ familyId, parentId, status: child.status || "unknown" });
         }
       }
     }
@@ -244,15 +268,13 @@ export function projectTreeData({ people, families, events, places, sources, fan
 
   // Marriage events by family, and each person's spouses, so the viewer can
   // present couples rather than a bare pedigree of individuals.
-  const marriageEvents = Object.values(events).filter((event) => event.event_type === "marriage");
+  const marriageIds = Object.keys(events).filter((eventId) => events[eventId].event_type === "marriage");
   const marriageByFamily = {};
   const spousesByPerson = {};
   for (const personId of Object.keys(people)) spousesByPerson[personId] = [];
 
   for (const [familyId, family] of Object.entries(families)) {
-    const partnerIds = (family.partners || [])
-      .map((partner) => partner?.person_id)
-      .filter((id) => typeof id === "string");
+    const partnerIds = partnerIdsOf(family);
 
     for (const partnerId of partnerIds) {
       if (!spousesByPerson[partnerId]) continue;
@@ -262,20 +284,15 @@ export function projectTreeData({ people, families, events, places, sources, fan
     }
 
     if (partnerIds.length < 2) continue;
-    const marriage = marriageEvents.find((event) => {
-      const spouseIds = (event.participants || [])
+    const marriageId = marriageIds.find((eventId) => {
+      const spouseIds = (events[eventId].participants || [])
         .filter((participant) => participant?.role === "spouse")
         .map((participant) => participant.person_id);
       return spouseIds.length >= 2 && partnerIds.every((id) => spouseIds.includes(id));
     });
+    const marriage = eventViews[marriageId];
     if (marriage) {
-      const place = marriage.place_id ? places[marriage.place_id] : null;
-      marriageByFamily[familyId] = {
-        date: marriage.date || null,
-        place: place?.preferred_name || marriage.place_text || null,
-        status: marriage.status || "unknown",
-        sourceIds: (marriage.source_ids || []).filter((id) => typeof id === "string"),
-      };
+      marriageByFamily[familyId] = { date: marriage.date, place: marriage.place?.name || null, status: marriage.status };
     }
   }
 
@@ -293,7 +310,6 @@ export function projectTreeData({ people, families, events, places, sources, fan
   // ("." would otherwise sort after "-").
   const naturalPageKey = (p) =>
     (typeof p === "string" ? p : "").replace(/\.[^./]+$/, "").replace(/\d+/g, (n) => n.padStart(6, "0"));
-  const pageLabel = (value) => (typeof value === "string" && value.trim() ? value.trim() : null);
   // A record's pages in reading order. The site build renders a multi-page PDF into page
   // images (`rendered_pages`; iOS draws only a PDF's first page), each with an optional
   // caption ("p. 312"); the local viewer, reading the repository directly, keeps the PDF.
@@ -308,98 +324,57 @@ export function projectTreeData({ people, families, events, places, sources, fan
         return rendered.map((page) => ({
           url: evidenceHref(page.path),
           fileType: "image",
-          label: pageLabel(page.label),
-          labelPt: pageLabel(page.label_pt),
+          label: trimmedText(page.label),
+          labelPt: trimmedText(page.label_pt),
         }));
       })
       .filter((page) => page.url);
+  // The reader-facing fields a source and a FAN reference share; `rawPath` is the file the
+  // record's download link offers.
+  const recordView = (id, record, rawPath) => ({
+    id,
+    title: record.title || id,
+    titlePt: trimmedText(record.title_pt),
+    recordCategory: typeof record.record_category === "string" ? record.record_category : null,
+    transcription: trimmedText(record.transcription),
+    transcriptionPt: trimmedText(record.transcription_pt),
+    abstract: trimmedText(record.abstract),
+    abstractPt: trimmedText(record.abstract_pt),
+    file: evidenceHref(rawPath),
+    fileType: fileKind(rawPath),
+    pages: pagesOf(record),
+    url: trimmedText(record.repository?.url),
+  });
   // A source is flagged as an "uncertain reading" only when a CORE genealogical
   // fact could not be read — recorded explicitly per source as
   // `reading_reliability: partial`. Peripheral gap markers (a witness's bairro, an
   // attesting doctor's initial, an ID digit, a spelling variant) stay inline in the
   // transcript but do NOT brand the whole record; those sources are `complete`.
   const sourceView = Object.fromEntries(
-    Object.entries(sources).map(([sourceId, source]) => {
-      const rawPath = source.digital_file?.path || source.repository?.repository_path || null;
-      const url = source.repository?.url;
-      const limitation = source.reliability?.limitations;
-      return [sourceId, {
-        id: sourceId,
-        title: source.title || sourceId,
-        titlePt:
-          typeof source.title_pt === "string" && source.title_pt.trim()
-            ? source.title_pt.trim()
-            : null,
-        recordType: source.record_type || "Source",
-        recordCategory: typeof source.record_category === "string" ? source.record_category : null,
-        sourceForm: typeof source.source_form === "string" ? source.source_form : null,
-        quality: typeof source.information_quality === "string" ? source.information_quality : null,
-        limitation: typeof limitation === "string" && limitation.trim() ? limitation.trim() : null,
-        private: Boolean(source.private),
-        involvesLiving: (source.linked_people || []).some(
-          (pid) => (people[pid]?.privacy) === "living",
-        ),
-        // Who the record is about — lets the viewer file a "What's new" document under a
-        // family branch.
-        linkedPeople: (source.linked_people || []).filter((pid) => typeof pid === "string" && people[pid]),
-        uncertain: source.reading_reliability === "partial",
-        transcription:
-          typeof source.transcription === "string" && source.transcription.trim()
-            ? source.transcription.trim()
-            : null,
-        transcriptionPt:
-          typeof source.transcription_pt === "string" && source.transcription_pt.trim()
-            ? source.transcription_pt.trim()
-            : null,
-        abstract:
-          typeof source.abstract === "string" && source.abstract.trim()
-            ? source.abstract.trim()
-            : null,
-        abstractPt:
-          typeof source.abstract_pt === "string" && source.abstract_pt.trim()
-            ? source.abstract_pt.trim()
-            : null,
-        file: evidenceHref(rawPath),
-        fileType: fileKind(rawPath),
-        pages: pagesOf(source),
-        url: typeof url === "string" && url.trim() ? url.trim() : null,
-      }];
-    }),
+    Object.entries(sources).map(([sourceId, source]) => [sourceId, {
+      ...recordView(sourceId, source, source.digital_file?.path || source.repository?.repository_path || null),
+      sourceForm: typeof source.source_form === "string" ? source.source_form : null,
+      quality: typeof source.information_quality === "string" ? source.information_quality : null,
+      limitation: trimmedText(source.reliability?.limitations),
+      involvesLiving: (source.linked_people || []).some((pid) => isLiving(people[pid])),
+      // Who the record is about — lets the viewer file a "What's new" document under a
+      // family branch.
+      linkedPeople: (source.linked_people || []).filter((pid) => typeof pid === "string" && people[pid]),
+      uncertain: source.reading_reliability === "partial",
+    }]),
   );
 
   // FAN / context references: records where a person appears only in a
   // functional role (witness, appraiser, creditor, attorney, party, co-owner).
   // Projected per person from each reference's participants.
-  const trimmedText = (value) =>
-    typeof value === "string" && value.trim() ? value.trim() : null;
   const fanByPerson = {};
   const fanView = Object.fromEntries(
     Object.entries(fan).map(([fanId, ref]) => {
-      const view = {
-        id: fanId,
-        title: ref.title || fanId,
-        titlePt: trimmedText(ref.title_pt),
-        recordType: ref.record_type || "Reference",
-        recordCategory: typeof ref.record_category === "string" ? ref.record_category : null,
-        date: ref.event_date || null,
-        place: trimmedText(ref.event_place_text),
-        transcription: trimmedText(ref.transcription),
-        transcriptionPt: trimmedText(ref.transcription_pt),
-        abstract: trimmedText(ref.abstract),
-        abstractPt: trimmedText(ref.abstract_pt),
-        file: evidenceHref(ref.digital_file?.path || null),
-        fileType: fileKind(ref.digital_file?.path || null),
-        pages: pagesOf(ref),
-        url: trimmedText(ref.repository?.url),
-      };
+      const view = { ...recordView(fanId, ref, ref.digital_file?.path || null), place: trimmedText(ref.event_place_text) };
       for (const participant of ref.participants || []) {
         const personId = participant?.person_id;
         if (!personId) continue;
-        (fanByPerson[personId] ||= []).push({
-          ...view,
-          role: trimmedText(participant.role),
-          note: trimmedText(participant.note),
-        });
+        (fanByPerson[personId] ||= []).push({ ...view, role: trimmedText(participant.role) });
       }
       return [fanId, view];
     }),
@@ -417,12 +392,8 @@ export function projectTreeData({ people, families, events, places, sources, fan
     childrenByPerson[personId] = [];
   }
   for (const family of Object.values(families)) {
-    const partnerIds = (family.partners || [])
-      .map((partner) => partner?.person_id)
-      .filter((id) => typeof id === "string");
-    const modelledChildIds = (family.children || [])
-      .map((child) => child?.person_id)
-      .filter((id) => typeof id === "string");
+    const partnerIds = partnerIdsOf(family);
+    const modelledChildIds = stringIds((family.children || []).map((child) => child?.person_id));
     const documented = (family.documented_children || [])
       .filter((entry) => entry && typeof entry.name === "string" && entry.name.trim())
       .map((entry) => ({
@@ -430,13 +401,13 @@ export function projectTreeData({ people, families, events, places, sources, fan
         name: entry.name.trim(),
         lifespan: trimmedText(entry.lifespan),
         note: trimmedText(entry.note),
-        sourceIds: (entry.source_ids || []).filter((id) => typeof id === "string"),
+        sourceIds: stringIds(entry.source_ids),
       }));
     // The family's child roster: deceased modelled children plus documented ones.
     const childRoster = [];
     for (const childId of modelledChildIds) {
       const child = people[childId];
-      if (!child || (child.privacy || "unknown") !== "deceased") continue;
+      if (!child || isLiving(child)) continue;
       childRoster.push({ type: "person", id: childId, name: child.preferred_name || childId });
     }
     for (const entry of documented) childRoster.push({ ...entry });
@@ -458,79 +429,26 @@ export function projectTreeData({ people, families, events, places, sources, fan
   // Life-event ordering for a person's sources: rank by the earliest life event
   // the source documents (birth → baptism → marriage → death → burial → other
   // direct), then supporting/contextual records last; ties broken by year then ID.
-  const EVENT_RANK = {
-    birth: 1, baptism: 2, marriage: 3, death: 4, burial: 5,
-    residence: 6, immigration: 6, naturalisation: 6, occupation: 6, probate: 6, other: 6,
-  };
-  const CATEGORY_RANK = {
-    cemetery: 5, census: 6, court_or_probate: 6, government_record: 6,
-    official_index: 6, immigration: 6, naturalisation: 6, military: 6,
-    institutional_record: 6, other: 6,
-    newspaper: 7, published_genealogy: 7, collaborative_tree: 7, family_recollection: 7,
-  };
-  // Ordering of the "context" group (records neither about the person's own life nor
-  // vital certificates that merely mention them): closest-to-a-life-event first (probate/
-  // inventory), then the civic/administrative layer, then press / compilations /
-  // family recollection last.
-  const CONTEXT_RANK = {
-    court_or_probate: 1, government_record: 2, official_index: 3, census: 4,
-    military: 5, immigration: 6, naturalisation: 6, cemetery: 7, institutional_record: 8,
-    newspaper: 9, published_genealogy: 10, collaborative_tree: 11, family_recollection: 12,
-    other: 13,
-  };
-  // A source's vital rank inferred from its record type/title (birth 1 · baptism 2 ·
-  // marriage 3 · death 4 · burial 5). Used so a vital certificate with NO modelled event
-  // of its own — e.g. a collateral child's birth/death record that only names the person
-  // as a parent — still sorts by its life-event type instead of dropping to the bottom of
-  // the "mentions" group.
-  const VITAL_KEYWORDS = [
-    [1, /(birth|nascimento|nascid|\bnasc)/i],
-    [2, /(bapti|batism|baptis|christen)/i],
-    [3, /(marriage|casamento|matrim|wedding|banns|proclama|cons[óo]rcio)/i],
-    [4, /(death|[óo]bito|falec|defun)/i],
-    [5, /(burial|sepult|enterr|funeral)/i],
-  ];
-  const vitalFromText = (source) => {
-    const text = `${source.record_type || ""} ${source.title || ""} ${source.title_pt || ""}`;
-    for (const [rank, re] of VITAL_KEYWORDS) if (re.test(text)) return rank;
-    return null;
-  };
-  const yearOf = (date) => {
-    if (!date || typeof date !== "object") return null;
-    if (date.kind === "exact" && typeof date.value === "string") return Number(date.value.slice(0, 4));
-    if ((date.kind === "month" || date.kind === "year") && date.year) return Number(date.year);
-    if (date.earliest) return Number(date.earliest);
-    return null;
-  };
   const eventsBySource = {};
   for (const event of Object.values(events)) {
-    for (const sid of event.source_ids || []) {
-      if (typeof sid === "string") (eventsBySource[sid] ||= []).push(event);
-    }
+    for (const sid of stringIds(event.source_ids)) (eventsBySource[sid] ||= []).push(event);
   }
   const sourceRank = {};
   const sourceYear = {};
   for (const [sid, source] of Object.entries(sources)) {
+    const linked = eventsBySource[sid] || [];
     let year = null;
-    for (const event of eventsBySource[sid] || []) {
-      const y = yearOf(event.date);
+    for (const event of linked) {
+      const y = sortYear(event.date);
       if (y && (year === null || y < year)) year = y;
     }
     // Rank a source by its OWN record type first (what certificate it IS — birth /
     // baptism / marriage / death), so a death cert linked to a corroborating birth
     // event, or a baptism modelled internally as a "birth" event, still sorts by the
     // certificate itself rather than by the minimum rank of its linked events. Fall
-    // back to the linked events, then the record category.
-    let rank = vitalFromText(source);
-    if (rank === null) {
-      for (const event of eventsBySource[sid] || []) {
-        const r = EVENT_RANK[event.event_type] ?? 6;
-        if (rank === null || r < rank) rank = r;
-      }
-    }
-    if (rank === null) rank = CATEGORY_RANK[source.record_category] ?? 6;
-    if (year === null) year = yearOf(source.event_date) ?? yearOf(source.registration_date);
-    sourceRank[sid] = rank;
+    // back to the linked events, then 6 (no vital type).
+    sourceRank[sid] = vitalFromText(source) ?? Math.min(6, ...linked.map((event) => vitalRank(event.event_type)));
+    if (year === null) year = sortYear(source.event_date) ?? sortYear(source.registration_date);
     sourceYear[sid] = year ?? 9999;
   }
 
@@ -544,7 +462,7 @@ export function projectTreeData({ people, families, events, places, sources, fan
   // can render a narrative that never drifts from the data and never fabricates.
   // A year comes only from a date's structured fields (see dateYear): the free text of
   // an unknown date may quote a rejected lead or another record's year.
-  const yearOfDate = (d) => dateYear(d)?.year ?? null;
+  const shownYear = (d) => dateYear(d)?.year ?? null;
   const isBrazil = (place) => typeof place === "string" && /brazil|brasil/i.test(place);
   const isCertainKind = (d) => d && (d.kind === "exact" || d.kind === "month" || d.kind === "year");
 
@@ -559,7 +477,7 @@ export function projectTreeData({ people, families, events, places, sources, fan
   // A rejected parentage edge is kept for the record but never joins two people.
   for (const [childId, parentRels] of Object.entries(parentsByChild)) {
     for (const rel of parentRels) {
-      if (rel.status === "rejected") continue;
+      if (!isVisibleRelationship(rel)) continue;
       addEdge(childId, rel.parentId, "parent"); // child → parent
       addEdge(rel.parentId, childId, "child"); // parent → child
     }
@@ -588,16 +506,12 @@ export function projectTreeData({ people, families, events, places, sources, fan
   // living parents' sex, so it cannot be read from them; a parent's recorded sex is only the
   // fallback for a tree without those branches.
   const sideOf = (parentId) => {
-    const grandparents = visibleParents(parentsByChild, parentId);
-    const sides = new Set(
-      BRANCHES.filter((branch) => branch.side && grandparents.includes(branch.rootId)).map((branch) => branch.side),
-    );
+    const sides = new Set(branchesThroughParent(parentsByChild, parentId).map((branch) => branch.side).filter(Boolean));
     if (sides.size === 1) return [...sides][0];
     if (sides.size > 1) return null;
     const sex = people[parentId]?.sex;
     return sex === "male" ? "paternal" : sex === "female" ? "maternal" : null;
   };
-  const trimmed = (value) => (typeof value === "string" && value.trim() ? value.trim() : null);
   const lineageOf = (targetId) => {
     if (targetId === SUBJECT_ID || !(targetId in pred)) return null;
     const rev = [];
@@ -629,14 +543,6 @@ export function projectTreeData({ people, families, events, places, sources, fan
     const burialOwn = principal(["burial"]);
     const birthEv = birthOwn || baptismOwn;
     const deathEv = deathOwn || burialOwn;
-    const parents = [
-      ...new Set(
-        (parentsByChild[personId] || [])
-          .filter((p) => p.status !== "rejected")
-          .map((p) => people[p.parentId]?.preferred_name)
-          .filter(Boolean),
-      ),
-    ];
     const marriages = (spousesByPerson[personId] || [])
       .map((s) => {
         const m = marriageByFamily[s.familyId] || null;
@@ -662,9 +568,8 @@ export function projectTreeData({ people, families, events, places, sources, fan
       birth = {
         date: birthEv.date || null,
         place,
-        parents,
+        parents: [...new Set(visibleParents(parentsByChild, personId).map((id) => people[id]?.preferred_name).filter(Boolean))],
         emigratedToBrazil,
-        fromBaptism: birthEv.type === "baptism",
       };
     }
     let death = null;
@@ -672,11 +577,11 @@ export function projectTreeData({ people, families, events, places, sources, fan
       // The age at death, from the first event of each pair whose date gives a year: a birth
       // dated only in free text falls back to the baptism (and a death to the burial), which
       // makes the age approximate.
-      const withYear = (...candidates) => candidates.find((e) => e && yearOfDate(e.date) !== null) || null;
+      const withYear = (...candidates) => candidates.find((e) => e && shownYear(e.date) !== null) || null;
       const fromEv = withYear(birthOwn, baptismOwn);
       const toEv = withYear(deathOwn, burialOwn);
-      const by = fromEv ? yearOfDate(fromEv.date) : null;
-      const dy = toEv ? yearOfDate(toEv.date) : null;
+      const by = fromEv ? shownYear(fromEv.date) : null;
+      const dy = toEv ? shownYear(toEv.date) : null;
       let age = null;
       if (by && dy && dy >= by && dy - by < 120) {
         const exact = fromEv === birthEv && toEv === deathEv && isCertainKind(fromEv.date) && isCertainKind(toEv.date);
@@ -687,7 +592,7 @@ export function projectTreeData({ people, families, events, places, sources, fan
 
     const empty =
       !birth && !death && marriages.length === 0 && children.length === 0 && occupations.length === 0;
-    if (empty) return { sparse: true, parents };
+    if (empty) return { sparse: true };
     return {
       sex: person.sex || "unknown",
       birth,
@@ -701,111 +606,125 @@ export function projectTreeData({ people, families, events, places, sources, fan
     };
   };
 
+  // FONTES ordering rule (owner-defined): a person's OWN records first
+  // (birth/baptism, then marriage, then death), then the birth/baptism/marriage/
+  // death certificates (civil/parish) that only MENTION them (e.g. a child's),
+  // and finally everything else — probate, published genealogy (PUB), government
+  // (GOV), newspaper, … that is not the person's own record — LAST.
+  //   0–4    own record, by vital type (birth/baptism, marriage, death)
+  //   11–16  a civil/parish vital certificate that only mentions them, by vital type
+  //   30     non-vital context not about the person (probate, PUB, GOV, press, …)
+  // `ownRank` is the person's own-record rank by source (personSourceRank).
+  const orderRank = (ownRank, sid) => {
+    if (ownRank[sid] !== undefined) return ownRank[sid];               // own: birth/baptism→marriage→death→burial
+    const cat = (sources[sid] || {}).record_category;
+    if (VITAL_CATS.has(cat)) return 10 + (sourceRank[sid] ?? 6);       // mention: by vital type (same order)
+    return 30 + (CONTEXT_RANK[cat] ?? 20);                             // context: probate → civic → press → recollection
+  };
+  // The three FONTES tiers, exposed as an explicit per-person label so the
+  // viewer can head each group without re-deriving the rank logic:
+  //   own      → the person's OWN records         (rank 0–4)
+  //   mention  → vital certificates that only NAME them (rank 11–16)
+  //   context  → everything else, not about them   (rank 30)
+  const groupOf = (rank) => (rank < 10 ? "own" : rank < 30 ? "mention" : "context");
+
   const peopleView = {};
 
   for (const [personId, person] of Object.entries(people)) {
-    const privacy = person.privacy || "unknown";
-    const living = privacy === "living";
-    const variants = (person.name_variants || [])
-      .map((variant) => variant?.value)
-      .filter((value) => typeof value === "string");
-    const notes = living ? [] : noteTexts(person.notes || []);
+    const identity = {
+      id: personId,
+      name: person.preferred_name || personId,
+      privacy: person.privacy || "unknown",
+      sex: person.sex || "unknown",
+    };
+    const nationality = trimmedText(person.nationality);
+
+    if (isLiving(person)) {
+      // A living person is an explicit allow-list: who they are, their nationality and how
+      // many records mention them. Every list is empty and every narrative field null, so a
+      // field added to the full view below stays withheld from the living by default.
+      peopleView[personId] = {
+        ...identity,
+        biography: null,
+        lineage: null,
+        connection: null,
+        connectionPt: null,
+        nationality,
+        nameVariants: [],
+        events: [],
+        sourceCount: personSourceIds[personId].size,
+        sources: [],
+        spouses: [],
+        occupations: [],
+        notes: [],
+        profile: null,
+        profilePt: null,
+        siblings: [],
+        children: [],
+        fanReferences: [],
+        hasConflict: false,
+      };
+      continue;
+    }
+
     const ownRank = personSourceRank[personId] || {};
-    // FONTES ordering rule (owner-defined): a person's OWN records first
-    // (birth/baptism, then marriage, then death), then the birth/baptism/marriage/
-    // death certificates (civil/parish) that only MENTION them (e.g. a child's),
-    // and finally everything else — probate, published genealogy (PUB), government
-    // (GOV), newspaper, … that is not the person's own record — LAST.
-    //   0–4    own record, by vital type (birth/baptism, marriage, death)
-    //   11–16  a civil/parish vital certificate that only mentions them, by vital type
-    //   30     non-vital context not about the person (probate, PUB, GOV, press, …)
-    const VITAL_CATS = new Set(["civil_registration", "parish_register"]);
-    const orderRank = (sid) => {
-      if (ownRank[sid] !== undefined) return ownRank[sid];               // own: birth/baptism→marriage→death→burial
-      const cat = (sources[sid] || {}).record_category;
-      if (VITAL_CATS.has(cat)) return 10 + (sourceRank[sid] ?? 6);       // mention: by vital type (same order)
-      return 30 + (CONTEXT_RANK[cat] ?? 20);                             // context: probate → civic → press → recollection
-    };
-    // The three FONTES tiers, exposed as an explicit per-person label so the
-    // viewer can head each group without re-deriving the rank logic:
-    //   own      → the person's OWN records         (rank 0–4)
-    //   mention  → vital certificates that only NAME them (rank 11–16)
-    //   context  → everything else, not about them   (rank 30)
-    const groupOf = (sid) => {
-      const r = orderRank(sid);
-      if (r < 10) return "own";
-      if (r < 30) return "mention";
-      return "context";
-    };
-    const sourceIds = [...(personSourceIds[personId] || [])].sort(
+    const rank = new Map([...personSourceIds[personId]].map((sid) => [sid, orderRank(ownRank, sid)]));
+    const sourceIds = [...rank.keys()].sort(
       (a, b) =>
-        orderRank(a) - orderRank(b) ||
+        rank.get(a) - rank.get(b) ||
         (sourceYear[a] ?? 9999) - (sourceYear[b] ?? 9999) ||
         a.localeCompare(b),
     );
+    const notes = noteTexts(person.notes || []);
     const conflictText = notes
       .map((note) => `${note.en} ${note.pt || ""}`)
       .join(" ")
       .toLocaleLowerCase();
-    const personSources = living
-      ? []
-      : sourceIds
-          .map((id) => (sourceView[id] ? { ...sourceView[id], group: groupOf(id) } : null))
-          .filter(Boolean);
+    const lineage = lineageOf(personId);
+    // Only for someone the tree does not connect to the subject: how they are said to
+    // connect (a family tradition or a hypothesis), shown instead of a relationship.
+    const showConnection = personId !== SUBJECT_ID && !lineage;
 
     peopleView[personId] = {
-      id: personId,
-      name: person.preferred_name || personId,
-      privacy,
-      sex: person.sex || "unknown",
-      biography: living ? null : buildBiography(personId),
-      lineage: living ? null : lineageOf(personId),
-      // Only for someone the tree does not connect to the subject: how they are said to
-      // connect (a family tradition or a hypothesis), shown instead of a relationship.
-      connection: living || personId === SUBJECT_ID || lineageOf(personId) ? null : trimmed(person.connection),
-      connectionPt: living || personId === SUBJECT_ID || lineageOf(personId) ? null : trimmed(person.connection_pt),
-      nationality: typeof person.nationality === "string" && person.nationality.trim()
-        ? person.nationality.trim()
-        : null,
-      nameVariants: living ? [] : variants,
-      events: living
-        ? []
-        : [...(personEvents[personId] || [])].sort((a, b) =>
-            `${a.type}${JSON.stringify(a.date)}`.localeCompare(`${b.type}${JSON.stringify(b.date)}`),
-          ),
+      ...identity,
+      biography: buildBiography(personId),
+      lineage,
+      connection: showConnection ? trimmedText(person.connection) : null,
+      connectionPt: showConnection ? trimmedText(person.connection_pt) : null,
+      nationality,
+      nameVariants: (person.name_variants || [])
+        .map((variant) => variant?.value)
+        .filter((value) => typeof value === "string"),
+      events: [...personEvents[personId]].sort((a, b) =>
+        `${a.type}${JSON.stringify(a.date)}`.localeCompare(`${b.type}${JSON.stringify(b.date)}`),
+      ),
       sourceCount: sourceIds.length,
-      sources: personSources,
-      spouses: living ? [] : (spousesByPerson[personId] || []).map((entry) => ({
+      sources: sourceIds
+        .filter((id) => sourceView[id])
+        .map((id) => ({ ...sourceView[id], group: groupOf(rank.get(id)) })),
+      spouses: spousesByPerson[personId].map((entry) => ({
         id: entry.spouseId,
         name: people[entry.spouseId]?.preferred_name || entry.spouseId,
         marriage: marriageByFamily[entry.familyId] || null,
       })),
-      occupations: living ? [] : (person.occupations || [])
+      occupations: (person.occupations || [])
         .filter((occupation) => occupation && typeof occupation.value === "string" && occupation.value.trim())
         .map((occupation) => ({
           value: occupation.value.trim(),
-          note: typeof occupation.note === "string" && occupation.note.trim() ? occupation.note.trim() : null,
-          sourceIds: (occupation.source_ids || []).filter((id) => typeof id === "string"),
+          note: trimmedText(occupation.note),
+          sourceIds: stringIds(occupation.source_ids),
         })),
       notes,
-      profile: living || typeof person.profile !== "string" || !person.profile.trim()
-        ? null
-        : person.profile.trim(),
-      profilePt: living || typeof person.profile_pt !== "string" || !person.profile_pt.trim()
-        ? null
-        : person.profile_pt.trim(),
-      siblings: living ? [] : (siblingsByPerson[personId] || []),
-      children: living ? [] : (childrenByPerson[personId] || []),
-      fanReferences: living
-        ? []
-        : (fanByPerson[personId] || []).slice().sort((a, b) => a.id.localeCompare(b.id)),
-      hasConflict:
-        conflictTerms.some((term) => conflictText.includes(term)),
+      profile: trimmedText(person.profile),
+      profilePt: trimmedText(person.profile_pt),
+      siblings: siblingsByPerson[personId],
+      children: childrenByPerson[personId],
+      fanReferences: (fanByPerson[personId] || []).slice().sort((a, b) => a.id.localeCompare(b.id)),
+      hasConflict: conflictTerms.some((term) => conflictText.includes(term)),
     };
   }
 
   return {
-    schemaVersion: 1,
     people: peopleView,
     parentsByChild,
     marriageByFamily,
