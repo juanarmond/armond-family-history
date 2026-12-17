@@ -5,6 +5,13 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Fixed — Review of the Terceira change (2026-12-17)
+
+- E-0137 (Gaspar's 1727 death) now lists P-0151 as spouse, with the reciprocal event on P-0151.
+- Family Story (EN/PT): Margarida's death and the 1694 marriage are in two different books, not "the same register".
+- P-0131, P-0151 and F-0076: the 33-year marriage and the witness's surnames are tagged as inferences, not [PROVEN].
+- P-0131, P-0136: a stray ")" after the BPAR map link in the English profiles removed.
+
 ### Changed — Triage backlog cleared (2026-12-17)
 
 - Triage index: 282 producer scans gain a disposition (value-gate-2026-12-17): 45 candidate-for-promotion, 76
