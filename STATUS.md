@@ -80,7 +80,7 @@ _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives
   read by path, each promotion owner-authorised (AGENTS.md intake block). Pending: Jacob Borer's
   Beinwil baptism, the two BPARPD Muniz inventários (1819, 1867), the AMAP São Paio baptisms, the
   Terceira A2–A4/A6 primaries, and documents naming P-0008, P-0019, P-0032, P-0056 and P-0021
-  (triage ledger, 2026-10-10). Backlog: 280 producer scans have no disposition (`make triage-audit`), many filed under modelled people's names (Muniz, Engracio).
+  (triage ledger, 2026-10-10). Backlog cleared 2026-12-17: 45 candidates for promotion await authorisation (private ledger), first the 1892 Aurora birth (record-coverage P-0016; conflict 16).
 - **FamilySearch restricted images:** `004640627` and `004640632` open only from images 54 and 6;
   earlier images need authorised FS Center/Library access.
 - **Authorisation-gated:** archive enquiries, paid certificates and parish/conservatory requests

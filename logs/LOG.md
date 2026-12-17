@@ -5,6 +5,29 @@ sessions. Detailed reproducible notes live under `logs/` using
 `YYYY-MM-DD-short-question.md`. Later corrections must identify the earlier
 entry they amend; they must not erase it.
 
+## 2026-12-17 (b) — Triage backlog cleared: 282 producer scans value-gated in seven parallel passes
+
+No promotion. Seven subagents on disjoint file sets read every scan on the image and proposed dispositions; the lead
+researcher validated the outputs (282 entries, batch order, controlled vocabulary, existing target IDs), spot-checked the
+most consequential reading, and merged them into `data/triage-index.yaml`; `make triage-audit` now reports 0 untriaged.
+Counts: 45 candidate-for-promotion, 76 reviewed-lead, 95 reviewed, 38 duplicate, 12 namesake, 10 bounded-negative, 5 fan,
+1 noise. Readings and the ranked candidate lists are in the private ledger.
+- **Central gap (P-0016):** Aurora's civil birth, Boa Família, 1892 (a reprographic inteiro-teor copy of the book page),
+  re-read here: Simplício "commerciante, de quarenta annos, natural de Thebas"; Eliza "natural de Thebas"; the registrant,
+  Venancio José Ferreira Armond, is their son ("sua mãe"); grandparents "por parte Paterna de José Cezario de Toledo e
+  Blandina Maria de Jesus e por parte materna de Francisco Leocadio de Toledo e Maria Joaquina de Jesus" — the reverse of
+  F-0026 on the paternal side, bearing on conflict 16. Recorded in record-coverage P-0016; not promoted.
+- **Other leading candidates:** the 1867 Povoação inventory of Manoel Moniz Bettencourt (P-0042); the 1800 marriage of
+  P-0084 × P-0085 (four new ancestors named); the 1883 death of P-0047 and the 1876 death of P-0048 (parents named); an 1847
+  Mãe de Deus baptism that may be P-0019's own (conflict with PAR-0022, unresolved); Jacob Bohrer's (P-0050) 1801 Beinwil
+  baptism; the 1827 and 1832 Nova Friburgo deaths of P-0072 and P-0073 (would restore E-0066/E-0067 from hypothesis);
+  Gloria Lacerda de Azevedo's 1960 death (a third daughter of P-0038 × P-0039).
+- **Corrections flagged, not applied:** GOV-0007's lot-73 transcription; P-0067's 1737 baptism day (20, not 30 March);
+  the Mathilde death citation (PRB-0006 folio 6v, not held); FAN-0011's date; FAN-0012's "Euchario Alves Godinho".
+- **Bounded negatives:** Cantoni's Bom Jesus do Rio Pardo indexes (1851 voters, 1863–64 lists) have no Simplício or
+  Armond form — weak for P-0016, who was probably too young to vote; the 25 Juiz de Fora 1831 pages (= GOV-0012) have no
+  Armond.
+
 ## 2026-12-17 — Terceira: Margarida's 1693 death and Gaspar's 1694 marriage catalogued; the 1694 witnesses tested
 
 Research question: do the witnesses of Gaspar de Souto Maior's 1694 remarriage settle whether the Manuel baptised in

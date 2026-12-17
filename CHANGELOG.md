@@ -5,6 +5,14 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Triage backlog cleared (2026-12-17)
+
+- Triage index: 282 producer scans gain a disposition (value-gate-2026-12-17): 45 candidate-for-promotion, 76
+  reviewed-lead, 95 reviewed, 38 duplicate, 12 namesake, 10 bounded-negative, 5 fan, 1 noise. `make triage-audit`
+  reports 0 untriaged. Narrative in the private ledger; nothing promoted.
+- record-coverage P-0016: the 1892 Aurora civil birth (candidate) recorded as a lead bearing on conflict 16.
+- STATUS: backlog blocker replaced by the candidate count.
+
 ### Added — Terceira: Margarida's 1693 death and Gaspar's 1694 second marriage (2026-12-17)
 
 - Sources PAR-0136 (São Sebastião deaths O-1642-1696 p.0080: D. Margarida, wife of Gaspar de Souto M[…]or, April
