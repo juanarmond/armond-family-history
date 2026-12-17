@@ -29,9 +29,11 @@ França (`1:1:7M1H-FCZM`), Liliosa Clara dos Santos (`1:1:WFWV-5K6Z`) and
 Liliosa Cavalcanti dos Santos. Fuzzy searches produced unrelated Armond, Paz
 and spouse-name results.
 
-The record `1:1:6VJG-SQ1N`, indexed with the malformed name "Liliosa Saz
-Armonde", is a mention in Sonia Maria Armond de Oliveira's birth record. It is
-not Liliosa's own death record.
+One record, indexed with the malformed name "Liliosa Saz Armonde", is a mention
+in the birth record of a probably living relative. It is not Liliosa's own death
+record. [Redacted 2026-12-17 under the privacy policy: the relative's name and
+the record identifier are withheld here; the identifier is kept in the retrieval
+side's FHC playbook, item 16.]
 
 An exact full-text name hit led to a March 1973 Guanabara government
 driver-dossier index, not a death record. The original image directly names

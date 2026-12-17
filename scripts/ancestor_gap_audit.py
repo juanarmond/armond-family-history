@@ -79,7 +79,10 @@ def classify(person: dict) -> str:
     for omission in person.get("deliberate_omissions") or []:
         if isinstance(omission, dict) and omission.get("field") == "parents":
             return "declared"
-    blob = yaml.safe_dump(person, allow_unicode=True).lower()
+    # Match phrases in the notes only: a reason given for another declared field (say, a death
+    # "not located") must not silently acknowledge the parents.
+    legacy = {key: value for key, value in person.items() if key != "deliberate_omissions"}
+    blob = yaml.safe_dump(legacy, allow_unicode=True).lower()
     return "phrase" if any(k in blob for k in ACKNOWLEDGED) else "review"
 
 

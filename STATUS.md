@@ -47,7 +47,8 @@ _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives
 2. **Aristão & Liliosa (external agent):** Aristão's baptism (film 004640627 img 54) and his
    marriage to Liliosa (film 004640632 img 6); Liliosa's own records (her 1946 Eugenópolis
    óbito naming her parents; Barra Mansa 1946 civil-death index); Maria Aparecida's daughter's Rio
-   birth registration (index `1:1:6VJG-SQ1N`, DGS 104753572 img 141, FHC playbook item 16), proving
+   birth registration (identifiers in the retrieval side's FHC playbook, item 16, not here: the
+   subject is possibly living), proving
    Maria Aparecida a daughter of the couple (coverage P-0009). Value-gate and catalogue.
 3. **P-0016 nearer leads (2026-10-10):** the 1905 "natural de Barbacena" moves his baptism search to Barbacena (six
    Simplício baptisms 1840–56 there, none Armond; a stated age decides); the Tombos "Simplicio José Ferreira" is the

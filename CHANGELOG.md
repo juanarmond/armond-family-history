@@ -5,6 +5,15 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Fixed — Code review of the unpushed branch (2026-12-17)
+
+- `ancestor_gap_audit.py`: the phrase fallback no longer searches `deliberate_omissions` reasons, so a declared
+  omission of another field cannot silence a parentage gap (regression test added).
+- Privacy: a FamilySearch index identifier and image pinpoint for a probably living person's birth record are removed
+  from STATUS, record-coverage and the 2026-07-28 log (the identifiers stay with the retrieval side); the name and
+  identifier are added to the private redaction list so `make privacy-audit` catches them. Earlier Git history still
+  holds the log text.
+
 ### Added — Structured deliberate omissions (2026-12-17)
 
 - `deliberate_omissions` (optional) on persons: a field left unset on purpose, with its reason (EN/PT). The ancestors

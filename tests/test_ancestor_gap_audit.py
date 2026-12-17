@@ -21,6 +21,11 @@ class ClassifyTest(unittest.TestCase):
         person = {"id": "P-9002", "deliberate_omissions": [{"field": "death", "reason": "not evidenced"}]}
         self.assertEqual(classify(person), "review")
 
+    def test_reason_for_another_field_does_not_match_the_phrase_list(self) -> None:
+        person = {"id": "P-9004",
+                  "deliberate_omissions": [{"field": "death", "reason": "Death record not located."}]}
+        self.assertEqual(classify(person), "review")
+
     def test_legacy_note_phrase_still_acknowledges(self) -> None:
         person = {"id": "P-9003", "notes": [{"text": "Parents not located in the register."}]}
         self.assertEqual(classify(person), "phrase")
