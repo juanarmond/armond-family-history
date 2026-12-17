@@ -60,6 +60,11 @@ class TriageIndexValidationTest(unittest.TestCase):
         self.write_index([entry()])
         self.assertEqual([m for m in self.messages() if "triage" in m.lower() or "sha256" in m], [])
 
+    def test_entries_must_be_sorted_by_sha256(self) -> None:
+        low, high = sorted([SHA_A, hashlib.sha256(b"synthetic page b").hexdigest()])
+        self.write_index([entry(sha256=high), entry(sha256=low)])
+        self.assertTrue(any("sorted by sha256" in m for m in self.messages()))
+
     def test_duplicate_sha256_is_an_error(self) -> None:
         self.write_index([entry(), entry()])
         self.assertTrue(any("duplicate sha256" in m for m in self.messages()))

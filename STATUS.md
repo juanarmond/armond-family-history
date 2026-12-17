@@ -10,10 +10,8 @@
 
 Identify the parents of Simplício José Ferreira Armond (P-0016), the family's central gap, and of
 Liliosa Paz Armond (P-0009). Their decisive records are all access-gated (Next steps §1–§2) and are
-retrieved by the external agent through `research/from-retrieval/`. Between cycles this assistant runs
-`make intake` and the value gate (`make triage-audit`; dispositions in `data/triage-index.yaml`,
-narrative in `private/triage/from-retrieval-triage-ledger.md`), promotes only with the owner's
-per-task authorisation, and works the ungated items of §0.
+retrieved by the external agent through `research/from-retrieval/`. Between cycles this assistant processes
+drops as AGENTS.md ("Processing a retrieval drop") sets out and works the ungated items of §0.
 
 ### Objective completion signal
 
@@ -77,10 +75,9 @@ _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives
   BH central); the Honório 1845 _principal_ autos are off-tool (AHMPAJS Barbacena). BPAR Angra: the 6 € high-res set
   was declined, but a €2 order (Requisição nº101) was delivered 2026-09-25 to the retrieval side (C-005).
 - **Scans held in the retrieval repo, not yet authorised:** the handoff never carries images; they are
-  read by path, each promotion owner-authorised (AGENTS.md intake block). Pending: Jacob Borer's
-  Beinwil baptism, the two BPARPD Muniz inventários (1819, 1867), the AMAP São Paio baptisms, the
-  Terceira A2–A4/A6 primaries, and documents naming P-0008, P-0019, P-0032, P-0056 and P-0021
-  (triage ledger, 2026-10-10). Backlog cleared 2026-12-17: 45 candidates for promotion await authorisation (private ledger), first the 1892 Aurora birth (record-coverage P-0016; conflict 16).
+  read by path, each promotion owner-authorised (AGENTS.md intake block). The canonical list is the
+  `candidate-for-promotion` entries of `data/triage-index.yaml` (narrative in the private ledger);
+  first the 1892 Aurora birth (record-coverage P-0016; conflict 16).
 - **FamilySearch restricted images:** `004640627` and `004640632` open only from images 54 and 6;
   earlier images need authorised FS Center/Library access.
 - **Authorisation-gated:** archive enquiries, paid certificates and parish/conservatory requests

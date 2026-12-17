@@ -69,9 +69,14 @@ def validate_triage_index(
     held = held_hashes(root, entities)
 
     seen: dict[str, int] = {}
+    previous = ""
     for index, entry in enumerate(document.get("entries") or []):
         entry_location = f"{location}:$.entries[{index}]"
         digest = entry["sha256"]
+        if digest < previous:
+            # One canonical order keeps lookups predictable and concurrent value gates mergeable.
+            issues.append(Issue("error", entry_location, "entries must be sorted by sha256 (this one sorts earlier)"))
+        previous = max(previous, digest)
         if digest in seen:
             issues.append(Issue("error", entry_location, f"duplicate sha256 (also entry {seen[digest]})"))
             continue

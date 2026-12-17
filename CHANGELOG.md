@@ -5,6 +5,16 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Cleanup of the 2026-12 changes (2026-12-17)
+
+- Triage index sorted by SHA-256 again (the 2026-12 additions had been appended), and the validator now rejects an
+  unsorted index (test added).
+- The 1694 witness reasoning and the 1693 death-day reasoning each live in one place (PAR-0137's and PAR-0136's notes);
+  PAR-0105, F-0068, P-0136, E-0151 and the PAR-0137 abstract point to them. P-0131 points to P-0151 for Maria's parents.
+- The open question of raising E-0137 to confirmed is recorded on E-0137 itself; P-0131's profile refers to it.
+- STATUS: the drop procedure points to AGENTS.md, and the stale hand-kept scan list and count give way to the triage
+  index. Family Story: the 1694 marriage is no longer stated twice.
+
 ### Fixed — Review of the Terceira change (2026-12-17)
 
 - E-0137 (Gaspar's 1727 death) now lists P-0151 as spouse, with the reciprocal event on P-0151.
