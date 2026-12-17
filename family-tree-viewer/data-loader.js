@@ -1,5 +1,5 @@
 import { load as parseYaml } from "./vendor/js-yaml.mjs";
-import { SUBJECT_ID } from "./branches.js";
+import { BRANCHES, dateYear, SUBJECT_ID, visibleParents } from "./branches.js";
 
 const ENTITY_TYPES = {
   people: { directory: "people" },
@@ -288,12 +288,16 @@ export function projectTreeData({ people, families, events, places, sources, fan
   };
   // Sort multi-page document scans into reading order regardless of which page is the
   // primary `digital_file`: pad every run of digits so "p2" < "p10" and "page-01" <
-  // "page-02" sort numerically (e.g. gen1 < p2 < p10; 1867-p5 < 1881-embargos).
-  const naturalPageKey = (p) => (typeof p === "string" ? p : "").replace(/\d+/g, (n) => n.padStart(6, "0"));
+  // "page-02" sort numerically (e.g. gen1 < p2 < p10; 1867-p5 < 1881-embargos). The
+  // extension is dropped first, so an unnumbered first page "X.jpg" precedes "X-p2.jpg"
+  // ("." would otherwise sort after "-").
+  const naturalPageKey = (p) =>
+    (typeof p === "string" ? p : "").replace(/\.[^./]+$/, "").replace(/\d+/g, (n) => n.padStart(6, "0"));
   const pageLabel = (value) => (typeof value === "string" && value.trim() ? value.trim() : null);
   // A record's pages in reading order. The site build renders a multi-page PDF into page
   // images (`rendered_pages`; iOS draws only a PDF's first page), each with an optional
   // caption ("p. 312"); the local viewer, reading the repository directly, keeps the PDF.
+  // A page whose path is not a published evidence file (a privately held scan) is left out.
   const pagesOf = (record) =>
     [record.digital_file, ...(record.additional_pages || [])]
       .filter((ref) => typeof ref?.path === "string")
@@ -307,7 +311,8 @@ export function projectTreeData({ people, families, events, places, sources, fan
           label: pageLabel(page.label),
           labelPt: pageLabel(page.label_pt),
         }));
-      });
+      })
+      .filter((page) => page.url);
   // A source is flagged as an "uncertain reading" only when a CORE genealogical
   // fact could not be read — recorded explicitly per source as
   // `reading_reliability: partial`. Peripheral gap markers (a witness's bairro, an
@@ -537,16 +542,9 @@ export function projectTreeData({ people, families, events, places, sources, fan
   // Derived biography: a structured, language-agnostic summary of a person built
   // purely from their vital events, relationships and occupations, so the viewer
   // can render a narrative that never drifts from the data and never fabricates.
-  const yearOfDate = (d) => {
-    if (!d || typeof d !== "object") return null;
-    if (d.kind === "exact" && typeof d.value === "string") return Number(d.value.slice(0, 4));
-    if ((d.kind === "month" || d.kind === "year") && d.year) return Number(d.year);
-    // Prefer the year stated in the text (e.g. "about 1847") over the range bound.
-    const m = String(d.text || "").match(/\b(\d{4})\b/);
-    if (m) return Number(m[1]);
-    if (d.earliest) return Number(d.earliest);
-    return null;
-  };
+  // A year comes only from a date's structured fields (see dateYear): the free text of
+  // an unknown date may quote a rejected lead or another record's year.
+  const yearOfDate = (d) => dateYear(d)?.year ?? null;
   const isBrazil = (place) => typeof place === "string" && /brazil|brasil/i.test(place);
   const isCertainKind = (d) => d && (d.kind === "exact" || d.kind === "month" || d.kind === "year");
 
@@ -585,16 +583,20 @@ export function projectTreeData({ people, families, events, places, sources, fan
       }
     }
   }
-  const father = new Set(
-    (parentsByChild[SUBJECT_ID] || [])
-      .filter((r) => people[r.parentId]?.sex === "male")
-      .map((r) => r.parentId),
-  );
-  const mother = new Set(
-    (parentsByChild[SUBJECT_ID] || [])
-      .filter((r) => people[r.parentId]?.sex === "female")
-      .map((r) => r.parentId),
-  );
+  // The side of the family a line runs through, from the tree: the branch whose grandparent
+  // heads that parent's line (BRANCHES names each one's side). The public site withholds the
+  // living parents' sex, so it cannot be read from them; a parent's recorded sex is only the
+  // fallback for a tree without those branches.
+  const sideOf = (parentId) => {
+    const grandparents = visibleParents(parentsByChild, parentId);
+    const sides = new Set(
+      BRANCHES.filter((branch) => branch.side && grandparents.includes(branch.rootId)).map((branch) => branch.side),
+    );
+    if (sides.size === 1) return [...sides][0];
+    if (sides.size > 1) return null;
+    const sex = people[parentId]?.sex;
+    return sex === "male" ? "paternal" : sex === "female" ? "maternal" : null;
+  };
   const trimmed = (value) => (typeof value === "string" && value.trim() ? value.trim() : null);
   const lineageOf = (targetId) => {
     if (targetId === SUBJECT_ID || !(targetId in pred)) return null;
@@ -609,8 +611,7 @@ export function projectTreeData({ people, families, events, places, sources, fan
     const edges = rev.map((r) => r.edge); // edges[i]: ids[i] → ids[i+1]
     let relationship;
     if (edges.every((e) => e === "parent")) {
-      const side = father.has(ids[1]) ? "paternal" : mother.has(ids[1]) ? "maternal" : null;
-      relationship = { kind: "ancestor", degree: edges.length, side };
+      relationship = { kind: "ancestor", degree: edges.length, side: sideOf(ids[1]) };
     } else {
       relationship = { kind: "related" };
     }
@@ -622,8 +623,12 @@ export function projectTreeData({ people, families, events, places, sources, fan
     const evs = personEvents[personId] || [];
     const principal = (types) =>
       evs.find((e) => types.includes(e.type) && e.role === "principal");
-    const birthEv = principal(["birth"]) || principal(["baptism"]);
-    const deathEv = principal(["death"]) || principal(["burial"]);
+    const birthOwn = principal(["birth"]);
+    const baptismOwn = principal(["baptism"]);
+    const deathOwn = principal(["death"]);
+    const burialOwn = principal(["burial"]);
+    const birthEv = birthOwn || baptismOwn;
+    const deathEv = deathOwn || burialOwn;
     const parents = [
       ...new Set(
         (parentsByChild[personId] || [])
@@ -664,11 +669,18 @@ export function projectTreeData({ people, families, events, places, sources, fan
     }
     let death = null;
     if (deathEv) {
-      const by = birthEv ? yearOfDate(birthEv.date) : null;
-      const dy = yearOfDate(deathEv.date);
+      // The age at death, from the first event of each pair whose date gives a year: a birth
+      // dated only in free text falls back to the baptism (and a death to the burial), which
+      // makes the age approximate.
+      const withYear = (...candidates) => candidates.find((e) => e && yearOfDate(e.date) !== null) || null;
+      const fromEv = withYear(birthOwn, baptismOwn);
+      const toEv = withYear(deathOwn, burialOwn);
+      const by = fromEv ? yearOfDate(fromEv.date) : null;
+      const dy = toEv ? yearOfDate(toEv.date) : null;
       let age = null;
       if (by && dy && dy >= by && dy - by < 120) {
-        age = { years: dy - by, approx: !(isCertainKind(birthEv.date) && isCertainKind(deathEv.date)) };
+        const exact = fromEv === birthEv && toEv === deathEv && isCertainKind(fromEv.date) && isCertainKind(toEv.date);
+        age = { years: dy - by, approx: !exact };
       }
       death = { date: deathEv.date || null, place: deathEv.place?.name || null, age };
     }

@@ -4,6 +4,7 @@ import {
   branchSides,
   chosenBranches,
   computeBranches,
+  dateYear,
   entryBranches,
   inScope,
   isCurated,
@@ -57,13 +58,13 @@ try {
 // answers with its public key, so the site is safe to deploy before the Worker exists.
 const NOTIFY_API = "https://family-notify.juan-armond.workers.dev";
 
-// Viewer key for personalisation — set from ?viewer= param or detected by the Worker when
-// someone types "I am Felipe" / "Eu sou Hugo" in the chat. Persisted for the browser session.
+// Viewer token for personalisation — only from a personal link's ?viewer= parameter, passed to
+// the assistant Worker as `viewer`. The Worker unlocks personal context for that token alone; it
+// never identifies a reader from a name typed in the chat.
 const VIEWER_KEY_PARAM = (() => {
   try { return new URLSearchParams(location.search).get("viewer") || ""; } catch { return ""; }
 })();
-let sessionViewerKey = VIEWER_KEY_PARAM;
-function getViewerKey() { return sessionViewerKey; }
+function getViewerKey() { return VIEWER_KEY_PARAM; }
 
 const state = {
   data: null,
@@ -283,13 +284,13 @@ function dateLabel(event) {
   return date.text || t("date.unknown");
 }
 
+// The year shown for an event (lifespans, marriages), read only from the date's structured
+// fields (see dateYear): "1894", or "c. 1894" / "bef. 1899" / "aft. 1800" for a bounded date.
+// An unknown or conflicting date shows no year, whatever its free text quotes.
 function yearFromEvent(event) {
-  if (!event?.date) return null;
-  const date = event.date;
-  if (date.kind === "exact") return String(date.value).slice(0, 4);
-  if (date.kind === "month" || date.kind === "year") return String(date.year);
-  const match = String(date.text || "").match(/\b(1[5-9]\d{2}|20\d{2})\b/);
-  return match ? match[1] : null;
+  const shown = dateYear(event?.date);
+  if (!shown) return null;
+  return shown.qualifier ? t(`year.${shown.qualifier}`, { y: shown.year }) : String(shown.year);
 }
 
 // A person's OWN vital event: they must be the PRINCIPAL. person.events also holds
@@ -301,12 +302,10 @@ function ownEvent(person, ...types) {
 }
 
 function lifespan(person) {
-  // Fall back to baptism/burial when the vital event itself is unrecorded, so the
-  // panel header agrees with the biography prose (data-loader falls back too).
-  const birth = ownEvent(person, "birth") || ownEvent(person, "baptism");
-  const death = ownEvent(person, "death") || ownEvent(person, "burial");
-  const birthYear = yearFromEvent(birth);
-  const deathYear = yearFromEvent(death);
+  // Fall back to the baptism/burial year when the vital event is unrecorded or its date
+  // gives no year, so the panel header agrees with the biography (data-loader falls back too).
+  const birthYear = yearFromEvent(ownEvent(person, "birth")) || yearFromEvent(ownEvent(person, "baptism"));
+  const deathYear = yearFromEvent(ownEvent(person, "death")) || yearFromEvent(ownEvent(person, "burial"));
   if (birthYear || deathYear) return `${birthYear || "?"}–${deathYear || ""}`;
   return person.privacy === "living" ? t("lifespan.living") : t("lifespan.unknown");
 }
@@ -1067,24 +1066,17 @@ function resolveInitialLocale(hashLang) {
 function bioWhen(date) {
   if (!date || typeof date !== "object") return "";
   const months = t("bio.months").split("|");
-  const yearIn = (v) => (String(v ?? "").match(/\b(\d{4})\b/) || [])[1];
   if (date.kind === "exact" && typeof date.value === "string") {
     const [y, m, d] = date.value.split("-").map(Number);
     return " " + t("bio.dateExact", { d, m: months[m - 1] || m, y });
   }
   if (date.kind === "month") return " " + t("bio.dateMonth", { m: months[date.month - 1] || date.month, y: date.year });
   if (date.kind === "year") return " " + t("bio.dateYear", { y: date.year });
-  if (date.kind === "approximate") {
-    const y = yearIn(date.text) || date.earliest;
-    return y ? " " + t("bio.dateAbout", { y }) : "";
-  }
-  if (date.kind === "before") {
-    const y = yearIn(date.text) || date.latest;
-    return y ? " " + t("bio.dateBefore", { y }) : "";
-  }
-  if (date.kind === "after") {
-    const y = yearIn(date.text) || date.earliest;
-    return y ? " " + t("bio.dateAfter", { y }) : "";
+  if (date.kind === "approximate" || date.kind === "before" || date.kind === "after") {
+    // The year comes from the date's bounds, never its free text (see dateYear).
+    const shown = dateYear(date);
+    const key = { about: "bio.dateAbout", before: "bio.dateBefore", after: "bio.dateAfter" }[shown?.qualifier];
+    return key ? " " + t(key, { y: shown.year }) : "";
   }
   return ""; // inferred / range / conflicting / unknown → left out of prose
 }
@@ -1258,19 +1250,27 @@ function fileLinkLabel(href) {
   return t("file.viewFile");
 }
 
+// Only a web address or a published evidence file (evidenceHref's "../evidence/…" or, on the
+// site, "./evidence/…") becomes a link; any other scheme in the data (javascript:, data:) does not.
+const SAFE_HREF = /^(?:https?:\/\/|\.{1,2}\/evidence\/)/i;
 function externalLink(href, label, extraClass = "") {
   const anchor = document.createElement("a");
   anchor.className = `source-link ${extraClass}`.trim();
-  anchor.href = href;
+  if (typeof href === "string" && SAFE_HREF.test(href)) anchor.href = href;
   anchor.target = "_blank";
   anchor.rel = "noopener noreferrer";
   anchor.textContent = label;
   return anchor;
 }
 
-function closeReader() {
+// Take the reader off screen, without the "back to the chat" step of closing it.
+function removeReader() {
   const overlay = document.querySelector(".reader-overlay");
   if (overlay) overlay.remove();
+}
+
+function closeReader() {
+  removeReader();
   if (returnToAssistant) { returnToAssistant = false; openAssistant(); }
   syncHeader();
 }
@@ -1438,9 +1438,10 @@ function scanImage(url, className, eager = true) {
   img.alt = "";
   img.draggable = false;
   img.loading = eager ? "eager" : "lazy";
-  const fresh = () => `${url}${url.includes("?") ? "&" : "?"}retry=${Date.now()}`;
+  const fresh = () => (typeof url === "string" && url ? `${url}${url.includes("?") ? "&" : "?"}retry=${Date.now()}` : null);
   let retried = false;
   img.addEventListener("error", () => {
+    if (!fresh()) return; // nothing to ask for again
     if (!retried) {
       retried = true;
       img.src = fresh();
@@ -1459,7 +1460,7 @@ function scanImage(url, className, eager = true) {
     img.hidden = true;
     img.after(retry);
   });
-  img.src = url;
+  if (fresh()) img.src = url;
   return img;
 }
 
@@ -1587,9 +1588,22 @@ function pagesGallery(pages, label) {
   return wrap;
 }
 
+// Whether the reader has anything to show for a record: a published scan, or a transcript or
+// abstract to read. A record the site reduces (it names a living person, or is held privately)
+// has neither, so links to it do not open the reader.
+function readerHasContent(source) {
+  if (!source) return false;
+  const pages = Array.isArray(source.pages) ? source.pages : [];
+  const scan = pages.some((page) => page?.url && page.fileType !== "other")
+    || Boolean(source.file && source.fileType !== "other");
+  return scan || Boolean(source.transcription || source.abstract);
+}
+
 // The split "facsimile + transcript" reading view.
 function openReader(source) {
-  closeReader();
+  if (!source) return;
+  // Clear any open reader without the "back to the chat" step: the flag belongs to this reader.
+  removeReader();
   const overlay = document.createElement("div");
   overlay.className = "reader-overlay";
   overlay.addEventListener("mousedown", (event) => {
@@ -1633,13 +1647,16 @@ function openReader(source) {
   body.className = "reader-body";
   // Several pages (including a PDF the site rendered into page images) → the gallery; one
   // image → the zoomable pane; an unrendered PDF → the browser's own viewer.
-  const pages = Array.isArray(source.pages) ? source.pages : [];
-  const single = pages[0] || { url: source.file, fileType: source.fileType };
-  let leftPane;
+  // A record with no published scan shows its text alone, with a note.
+  const pages = (Array.isArray(source.pages) ? source.pages : []).filter((page) => page?.url);
+  const single = pages[0] || (source.file ? { url: source.file, fileType: source.fileType } : null);
+  let leftPane = null;
   let hintKey = "reader.zoomHint";
   if (pages.length > 1) {
     leftPane = pagesGallery(pages, localeText(source.title, source.titlePt) || source.id);
     hintKey = "reader.galleryHint";
+  } else if (!single || single.fileType === "other") {
+    hintKey = "reader.noScan";
   } else if (single.fileType === "pdf") {
     leftPane = document.createElement("iframe");
     leftPane.className = "reader-pdf";
@@ -1684,7 +1701,7 @@ function openReader(source) {
   else if (source.abstract) showAbs();
   else textEl.textContent = t("reader.noTranscript");
 
-  body.append(leftPane, right);
+  body.append(...[leftPane, right].filter(Boolean));
   dialog.append(header, body);
   if (hintKey) {
     const hint = document.createElement("div");
@@ -2107,11 +2124,7 @@ function personContextQuestions(person) {
   const rootFirst = rootPerson && rootPerson.id !== person.id && rootPerson.privacy !== "living"
     ? firstName(rootPerson.name)
     : null;
-  const repl = (key, extra) => {
-    let s = t(key).replace("{name}", personFirst);
-    if (extra) s = s.replace("{root}", extra);
-    return s;
-  };
+  const repl = (key, extra) => t(key, extra ? { name: personFirst, root: extra } : { name: personFirst });
 
   const pool = [];
   pool.push(repl("assistant.ctx.about"));
@@ -2158,14 +2171,14 @@ function renderAssistantIntro() {
   const intro = document.createElement("p");
   intro.className = "assistant-empty-lead";
   intro.textContent = ctxPerson
-    ? t("assistant.ctx.intro").replace("{name}", ctxFirst)
+    ? t("assistant.ctx.intro", { name: ctxFirst })
     : t("assistant.intro");
   wrap.append(intro);
 
   const label = document.createElement("p");
   label.className = "assistant-empty-label";
   label.textContent = ctxPerson
-    ? t("assistant.ctx.label").replace("{name}", ctxFirst)
+    ? t("assistant.ctx.label", { name: ctxFirst })
     : t("assistant.suggestLabel");
   wrap.append(label);
 
@@ -2286,9 +2299,6 @@ async function submitAssistant() {
     const data = await res.json().catch(() => ({}));
     bot.classList.remove("pending");
     if (res.ok && data.answer && data.answer.trim()) {
-      // If the Worker auto-detected a viewer from a self-introduction, persist it for
-      // the rest of the session so all follow-up questions stay personalised.
-      if (data.detectedViewer && !sessionViewerKey) sessionViewerKey = data.detectedViewer;
       // Render the answer's markdown (bold names, italic source-forms, bullet lists,
       // headings) with the same safe DOM renderer the profiles/story use, then turn
       // entity IDs (people, documents) into clickable navigation links.
@@ -2322,7 +2332,8 @@ function resolveAssistantLink(id) {
   }
   if (/^(?:CIV|GOV|PAR|PRB|NWS|PUB|REC)-\d{3,4}$/.test(id)) {
     const source = state.data && state.data.sources && state.data.sources[id];
-    if (!source) return null;
+    // A record held privately (reduced on the site to its title) has nothing to open.
+    if (!readerHasContent(source)) return null;
     return () => { returnToAssistant = true; closeAssistant(); openReader(source); };
   }
   return null;
@@ -2487,7 +2498,7 @@ function renderGuideNav(container, name) {
   const rows = [
     [t("guide.families.title"), mobile ? t("guide.families.mobile") : t("guide.families.desktop")],
     [t("guide.move.title"), mobile ? t("guide.move.mobile") : t("guide.move.desktop")],
-    [t("guide.home.title"), (mobile ? t("guide.home.mobile") : t("guide.home.desktop")).replace("{name}", name)],
+    [t("guide.home.title"), t(mobile ? "guide.home.mobile" : "guide.home.desktop", { name })],
     [t("guide.search.title"), t("guide.search.body")],
     [t("guide.records.title"), mobile ? t("guide.records.mobile") : t("guide.records.desktop")],
   ];
@@ -2607,7 +2618,7 @@ function renderGuideCard(container, name) {
   defs.append(
     guideDef(t("guide.card.head.label"), t("guide.card.head.body")),
     guideDef(t("guide.card.bio.label"), t("guide.card.bio.body")),
-    guideDef(t("guide.card.rel.label"), t("guide.card.rel.body").replace("{name}", name)),
+    guideDef(t("guide.card.rel.label"), t("guide.card.rel.body", { name })),
     guideDef(t("guide.card.overview.label"), t("guide.card.overview.body")),
     guideDef(t("guide.card.events.label"), t("guide.card.events.body")),
     guideDef(t("guide.card.family.label"), isMobile() ? t("guide.card.family.mobile") : t("guide.card.family.desktop")),
@@ -2882,7 +2893,8 @@ function resolveUpdateLink(id) {
   }
   if (UPDATE_SOURCE_RE.test(id)) {
     const source = state.data && state.data.sources && state.data.sources[id];
-    if (!source) return null;
+    // A record held privately (reduced on the site to its title) has nothing to open.
+    if (!readerHasContent(source)) return null;
     // Open the record reader on top of the feed (z-index 1000); closing it reveals the feed.
     return { label: localeText(source.title, source.titlePt) || id, open: () => openReader(source) };
   }
@@ -4085,6 +4097,7 @@ function bindEvents() {
     state.focusId = null;
     state.homeView = null;
     state.focusHistory = [];
+    state.toggled.clear(); // per-card expand/collapse overrides go too
     state.generations = 4;
     state.autoFit = true;
     elements.generationLimit.value = "4";

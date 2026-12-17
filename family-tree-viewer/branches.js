@@ -8,13 +8,16 @@
 export const SUBJECT_ID = "P-0001";
 
 // The four branches, in the order the Family Story tells them (`river`). Each `rootId` is a
-// grandparent of the subject; which parent's side it is on is derived from the tree. The
-// colours are kept clear of the evidence-tier colours (confirmed / strong / hypothesis).
+// grandparent of the subject; which parent's side it is on is derived from the tree. `side`
+// names that parent as the subject's father's or mother's side — the one kinship fact the tree
+// cannot give on the public site, which withholds the living parents' sex (the Family Story
+// tells it openly). The colours are kept clear of the evidence-tier colours (confirmed /
+// strong / hypothesis).
 export const BRANCHES = [
-  { key: "armond", rootId: "P-0004", label: "Armond", colour: "#2f5d43", river: 1 },
-  { key: "engracio", rootId: "P-0005", label: "Engracio", colour: "#b07d2b", river: 2 },
-  { key: "muniz", rootId: "P-0006", label: "Muniz", colour: "#3d6b8c", river: 3 },
-  { key: "bohrer", rootId: "P-0007", label: "Bohrer", colour: "#8c4a5a", river: 4 },
+  { key: "armond", rootId: "P-0004", label: "Armond", colour: "#2f5d43", river: 1, side: "paternal" },
+  { key: "engracio", rootId: "P-0005", label: "Engracio", colour: "#b07d2b", river: 2, side: "paternal" },
+  { key: "muniz", rootId: "P-0006", label: "Muniz", colour: "#3d6b8c", river: 3, side: "maternal" },
+  { key: "bohrer", rootId: "P-0007", label: "Bohrer", colour: "#8c4a5a", river: 4, side: "maternal" },
 ];
 
 // A person's parents on every link that is not rejected (each parent once).
@@ -24,14 +27,46 @@ export const visibleParents = (parentsByChild, personId) => [...new Set(
     .map((relationship) => relationship.parentId),
 )];
 
-// The year of a structured date ({ kind: exact | month | year | approximate | … }).
-export function yearOfDate(date) {
+// The year a structured date can honestly show, read only from its structured fields — never
+// from its free text, which may quote a rejected lead or another record's date ("the secondary
+// 'b.1806' is rejected as a lead"). Returns { year, qualifier }: qualifier null for an exact,
+// month or year date; "about" for an approximate, inferred or range date (the middle of its
+// earliest–latest bounds, or the one bound it has); "before" (its latest bound) or "after" (its
+// earliest bound). An unknown or conflicting date has no year: null.
+export function dateYear(date) {
   if (!date || typeof date !== "object") return null;
-  if (date.kind === "exact" && typeof date.value === "string") return Number(date.value.slice(0, 4)) || null;
-  if (Number.isFinite(date.year)) return date.year;
-  if (Number.isFinite(date.earliest)) return date.earliest;
-  const match = String(date.text || date.original_text || "").match(/\b(1[5-9]\d{2}|20\d{2})\b/);
-  return match ? Number(match[1]) : null;
+  const bound = (value) => (Number.isInteger(value) && value > 0 ? value : null);
+  switch (date.kind) {
+    case "exact": {
+      const year = bound(typeof date.value === "string" ? Number(date.value.slice(0, 4)) : null);
+      return year ? { year, qualifier: null } : null;
+    }
+    case "month":
+    case "year":
+      return bound(date.year) ? { year: date.year, qualifier: null } : null;
+    case "before":
+      return bound(date.latest) ? { year: date.latest, qualifier: "before" } : null;
+    case "after":
+      return bound(date.earliest) ? { year: date.earliest, qualifier: "after" } : null;
+    case "approximate":
+    case "inferred":
+    case "range": {
+      const earliest = bound(date.earliest);
+      const latest = bound(date.latest);
+      const year = earliest && latest ? Math.round((earliest + latest) / 2) : earliest || latest;
+      return year ? { year, qualifier: "about" } : null;
+    }
+    default:
+      return null; // unknown, conflicting, or a shape this viewer does not know
+  }
+}
+
+// The earliest year a structured date allows: an exact, month or year date's own year, the lower
+// bound of an approximate one, the bound a "before"/"after" date has. Never read from free text.
+export function yearOfDate(date) {
+  const shown = dateYear(date);
+  if (!shown) return null;
+  return shown.qualifier === "about" && Number.isInteger(date.earliest) && date.earliest > 0 ? date.earliest : shown.year;
 }
 
 // The earliest year an original record documents a person: one of their own events that is

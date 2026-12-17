@@ -9,8 +9,10 @@ import { readFileSync } from "node:fs";
 import { load as parseYaml } from "../../family-tree-viewer/vendor/js-yaml.mjs";
 
 import {
+  BRANCHES,
   branchSides,
   computeBranches,
+  dateYear,
   entryBranches,
   entryInScope,
   inScope,
@@ -166,8 +168,35 @@ test("years come from any recorded date shape", () => {
   assert.equal(yearOfDate({ kind: "exact", value: "1892-06-25" }), 1892);
   assert.equal(yearOfDate({ kind: "month", year: 1892, month: 6 }), 1892);
   assert.equal(yearOfDate({ kind: "approximate", text: "about 1898", earliest: 1897, latest: 1898 }), 1897);
-  assert.equal(yearOfDate({ kind: "approximate", text: "c.1894 (aged 76)" }), 1894);
+  assert.equal(yearOfDate({ kind: "before", text: "by 1879", latest: 1879 }), 1879);
+  assert.equal(yearOfDate({ kind: "approximate", text: "c.1894 (aged 76)" }), null, "a year only in the free text is not read");
+  assert.equal(yearOfDate({ kind: "unknown", text: "No age stated; the secondary 'b.1806' is rejected as a lead." }), null);
   assert.equal(yearOfDate(null), null);
+});
+
+test("a shown year comes from a date's structured fields, never its free text", () => {
+  assert.deepEqual(dateYear({ kind: "exact", value: "1892-06-25" }), { year: 1892, qualifier: null });
+  assert.deepEqual(dateYear({ kind: "year", year: 1875 }), { year: 1875, qualifier: null });
+  // An approximate date shows the middle of its bounds (the year its text gives), or its one bound.
+  assert.deepEqual(dateYear({ kind: "approximate", text: "c.1894 (aged 76 at his 1970 death)", earliest: 1893, latest: 1895 }), { year: 1894, qualifier: "about" });
+  assert.deepEqual(dateYear({ kind: "inferred", text: "c.1852 (aged forty on 13 September 1892)", earliest: 1851, latest: 1852 }), { year: 1852, qualifier: "about" });
+  assert.deepEqual(dateYear({ kind: "approximate", text: "about 1847", earliest: 1847 }), { year: 1847, qualifier: "about" });
+  assert.deepEqual(dateYear({ kind: "range", text: "1820s", earliest: 1820, latest: 1829 }), { year: 1825, qualifier: "about" });
+  assert.deepEqual(dateYear({ kind: "before", text: "by 28 October 1899 (CIV-0037); alive in 1895", latest: 1899 }), { year: 1899, qualifier: "before" });
+  assert.deepEqual(dateYear({ kind: "after", text: "after 1800", earliest: 1800 }), { year: 1800, qualifier: "after" });
+  // Unknown and conflicting dates have no year, whatever their text quotes.
+  assert.equal(dateYear({ kind: "unknown", text: "No age stated; the secondary 'b.1806' is rejected as a lead." }), null);
+  assert.equal(dateYear({ kind: "unknown", text: "The 1915 registration states only the birthplace." }), null);
+  assert.equal(dateYear({ kind: "conflicting", text: "1801 or 1806" }), null);
+  assert.equal(dateYear({ kind: "approximate", text: "c.1894" }), null, "no bounds: nothing to show");
+  assert.equal(dateYear({ kind: "before", text: "before 1900" }), null);
+  assert.equal(dateYear(null), null);
+});
+
+test("each branch names the side of the family its grandparent is on", () => {
+  assert.deepEqual(Object.fromEntries(BRANCHES.map((branch) => [branch.key, branch.side])), {
+    armond: "paternal", engracio: "paternal", muniz: "maternal", bohrer: "maternal",
+  });
 });
 
 test("a share summary names the families, counts their people and gives the earliest record year", () => {

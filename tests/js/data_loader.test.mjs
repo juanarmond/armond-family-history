@@ -642,3 +642,101 @@ test("a widow does not inherit her late spouse's death (own events = principal, 
   // ...and the death record that names her as the widow is still linked to her as a source.
   assert.ok(data.people["P-W"].sources.some((src) => src.id === "S-D"), "the death record naming the widow stays in her sources");
 });
+
+test("pages keep an unnumbered first scan ahead of its '-p2' continuation, and drop unpublished scans", () => {
+  const input = {
+    people: {},
+    families: {},
+    events: {},
+    places: {},
+    sources: {
+      "CIV-1": {
+        title: "two-page marriage",
+        linked_people: ["P-1"],
+        digital_file: { path: "evidence/civil/CIV-1-marriage-1899.jpg" },
+        additional_pages: [{ path: "evidence/civil/CIV-1-marriage-1899-p2.jpg" }],
+      },
+      "CIV-2": {
+        title: "a privately held scan",
+        linked_people: ["P-1"],
+        digital_file: { path: "private/evidence/civil/CIV-2.jpg" },
+      },
+    },
+    fan: {},
+  };
+  const data = projectTreeData(input);
+  assert.deepEqual(data.sources["CIV-1"].pages.map((page) => page.url), [
+    "../evidence/civil/CIV-1-marriage-1899.jpg",
+    "../evidence/civil/CIV-1-marriage-1899-p2.jpg",
+  ]);
+  assert.deepEqual(data.sources["CIV-2"].pages, [], "a page with no published file is not offered to the reader");
+  assert.equal(data.sources["CIV-2"].file, null);
+});
+
+test("an unknown date's free text never becomes a year or an age", () => {
+  // Reproduces P-0024 ("aged about 0": both texts quote the 1915 registration) and P-0048
+  // (a rejected 'b.1806' lead quoted in an unknown birth date).
+  const person = (id, eventIds) => ({ id, preferred_name: id, privacy: "deceased", name_variants: [], event_ids: eventIds, family_ids: [], notes: [] });
+  const vital = (id, type, personId, date) => ({ id, event_type: type, date, participants: [{ person_id: personId, role: "principal" }], source_ids: [], status: "confirmed" });
+  const input = {
+    people: {
+      "P-A": person("P-A", ["E-A1", "E-A2"]),
+      "P-B": person("P-B", ["E-B1", "E-B2", "E-B3"]),
+      "P-C": person("P-C", ["E-C1", "E-C2"]),
+    },
+    families: {},
+    events: {
+      "E-A1": vital("E-A1", "birth", "P-A", { kind: "unknown", text: "The 1915 registration states only the birthplace." }),
+      "E-A2": vital("E-A2", "death", "P-A", { kind: "unknown", text: "Before the 12 October 1915 registration; exact date not stated." }),
+      // A birth with no year falls back to the baptism's year — an approximate age.
+      "E-B1": vital("E-B1", "birth", "P-B", { kind: "unknown", text: "No age stated; the secondary 'b.1806' is rejected as a lead." }),
+      "E-B2": vital("E-B2", "baptism", "P-B", { kind: "exact", value: "1810-03-02" }),
+      "E-B3": vital("E-B3", "death", "P-B", { kind: "exact", value: "1870-05-01" }),
+      // An approximate birth reads its bounds, not the death year its text quotes.
+      "E-C1": vital("E-C1", "birth", "P-C", { kind: "approximate", text: "c.1894 (aged 76 at his 1970 death)", earliest: 1893, latest: 1895 }),
+      "E-C2": vital("E-C2", "death", "P-C", { kind: "exact", value: "1970-06-01" }),
+    },
+    places: {},
+    sources: {},
+    fan: {},
+  };
+  const data = projectTreeData(input);
+  assert.equal(data.people["P-A"].biography.death.age, null, "no year on either side: no age");
+  assert.deepEqual(data.people["P-B"].biography.death.age, { years: 60, approx: true }, "from the baptism year, not 1806");
+  assert.deepEqual(data.people["P-C"].biography.death.age, { years: 76, approx: true });
+});
+
+test("the side of a line comes from the tree when the living parents' sex is withheld", () => {
+  // The public site's stubs: the subject and both parents carry no name and no sex.
+  const stub = (id, familyIds) => ({ id, preferred_name: "Private living person", privacy: "living", family_ids: familyIds });
+  const dead = (id, name) => ({ id, preferred_name: name, privacy: "deceased", name_variants: [], event_ids: [], family_ids: [], notes: [] });
+  const child = (personId, parentIds) => ({
+    person_id: personId,
+    parent_relationships: parentIds.map((parentId) => ({ parent_id: parentId, status: "confirmed", source_ids: [] })),
+  });
+  const input = {
+    people: {
+      "P-0001": stub("P-0001", ["F-0011"]),
+      "P-0002": stub("P-0002", ["F-0011", "F-0002"]),
+      "P-0003": stub("P-0003", ["F-0011", "F-0004"]),
+      "P-0004": dead("P-0004", "Geraldo Paz Armond"),
+      "P-0006": dead("P-0006", "Antenor Muniz"),
+      "P-0020": dead("P-0020", "Aristão Ferreira Armond"),
+    },
+    families: {
+      "F-0011": { id: "F-0011", partners: [{ person_id: "P-0002", role: "spouse" }, { person_id: "P-0003", role: "spouse" }], children: [child("P-0001", ["P-0002", "P-0003"])] },
+      "F-0002": { id: "F-0002", partners: [{ person_id: "P-0004", role: "spouse" }], children: [child("P-0002", ["P-0004"])] },
+      "F-0004": { id: "F-0004", partners: [{ person_id: "P-0006", role: "spouse" }], children: [child("P-0003", ["P-0006"])] },
+      "F-0003": { id: "F-0003", partners: [{ person_id: "P-0020", role: "spouse" }], children: [child("P-0004", ["P-0020"])] },
+    },
+    events: {}, places: {}, sources: {}, fan: {},
+  };
+  const data = projectTreeData(input);
+  assert.deepEqual(data.people["P-0004"].lineage.relationship, { kind: "ancestor", degree: 2, side: "paternal" });
+  assert.deepEqual(data.people["P-0020"].lineage.relationship, { kind: "ancestor", degree: 3, side: "paternal" });
+  assert.deepEqual(data.people["P-0006"].lineage.relationship, { kind: "ancestor", degree: 2, side: "maternal" });
+  for (const id of ["P-0002", "P-0003"]) {
+    assert.equal(data.people[id].lineage, null, "a living parent gets no lineage");
+    assert.equal(data.people[id].sex, "unknown", "nothing about the stub is inferred into its own record");
+  }
+});

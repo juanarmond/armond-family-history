@@ -64,6 +64,24 @@ test("an unsupported locale falls back to the default", () => {
   assert.equal(x.t("detail.sources"), "Sources");
 });
 
+test("t replaces every occurrence of a placeholder", () => {
+  const en = createI18n("en");
+  const pt = createI18n("pt-BR");
+  for (const tr of [en, pt]) {
+    const body = tr.t("guide.card.rel.body", { name: "Juan" });
+    assert.ok(!body.includes("{name}"), "a string naming the subject three times has no placeholder left");
+    assert.equal(body.split("Juan").length - 1, 3);
+  }
+});
+
+test("qualified years read naturally in both languages", () => {
+  const en = createI18n("en");
+  const pt = createI18n("pt-BR");
+  assert.equal(en.t("year.about", { y: 1894 }), "c. 1894");
+  assert.equal(en.t("year.before", { y: 1899 }), "bef. 1899");
+  assert.equal(pt.t("year.after", { y: 1800 }), "dep. 1800");
+});
+
 test("pt-BR defines the same keys as en (no missing translations)", () => {
   assert.deepEqual(Object.keys(STRINGS["pt-BR"]).sort(), Object.keys(STRINGS.en).sort());
   assert.deepEqual(Object.keys(VOCAB["pt-BR"]).sort(), Object.keys(VOCAB.en).sort());
