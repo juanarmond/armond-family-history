@@ -1,0 +1,80 @@
+schema_version: 1
+id: FAN-0024
+title: >-
+  30 September 1856 Itaboraí baptism of Francisca, natural daughter of Maria Ignacia Pacheco, with
+  Manoel de Lemos Pereira and Maria Thereza de Jesus as godparents
+title_pt: >-
+  Batismo de Francisca, filha natural de Maria Ignacia Pacheco, em Itaboraí, 30 de setembro de
+  1856, tendo Manoel de Lemos Pereira e Maria Thereza de Jesus como padrinhos
+record_type: Parish baptism register entry (batismo, original) — godparents
+record_category: other
+usage: context
+event_date:
+  kind: exact
+  value: "1856-09-30"
+  original_text: >-
+    "Aos trinta dias do mez de Setembro de mil oitocentos e cincoenta e seis"
+event_place_text: >-
+  Matriz de São João Batista de Itaboraí, Rio de Janeiro, Brazil
+repository:
+  name: FamilySearch (Brazil, Rio de Janeiro, Catholic parish registers)
+  archive_or_registry: Paróquia (Matriz) de São João Batista de Itaboraí, Rio de Janeiro
+  collection: >-
+    Brazil, Rio de Janeiro, registros paroquiais (FamilySearch); Itaboraí baptism book "Batismos
+    1828, Dez-1880, Maio" (FamilySearch book title, per the retrieval side's scan ledger)
+  page: >-
+    fl. 53 (right-hand page), sixth entry
+  image: >-
+    Browse image 55 of the book = DGS 004000317_00102 (label printed on the scan)
+  catalogue_reference: >-
+    FamilySearch DGS 004000317, image 00102 (3:1:939F-VZ9Z-CX). Delivered by the retrieval side
+    (producer file rec-lemos-manoel-maria-thereza-godparents-1856-itaborai.jpg, 4870×3856 px) and
+    read on the image here 2026-12-03 and 2026-12-17.
+access_date: "2026-12-17"
+language: pt-BR
+transcription: >-
+  [Right-hand page (fl. 53), sixth entry; margin "Francisca". Read on the image 2026-12-17.] "Aos
+  trinta dias do mez de Setembro de mil oitocentos e cincoenta e seis, nesta Freguezia, baptizou o
+  Reverendo Coadjuctor a Francisca, branca, nascida a [uncertain: sete] mezes, filha natural de
+  Maria Ignacia Pacheco, natural desta; padrinhos Manoel de Lemos Pereira e Maria Thereza de
+  Jesus, do que fiz este assento." [Signature:] "O Vig.o J.m Mariano de Castro Araujo"
+abstract: >-
+  Baptism at Itaboraí on 30 September 1856 of Francisca, white, natural daughter of Maria Ignacia
+  Pacheco; godparents "Manoel de Lemos Pereira e Maria Thereza de Jesus". If the couple is P-0052
+  × P-0053 [probable], both were alive in September 1856. FAN context.
+abstract_pt: >-
+  Batismo em Itaboraí, em 30 de setembro de 1856, de Francisca, branca, filha natural de Maria
+  Ignacia Pacheco; padrinhos "Manoel de Lemos Pereira e Maria Thereza de Jesus". Se o casal for
+  P-0052 × P-0053 [provável], ambos viviam em setembro de 1856. Contexto FAN.
+digital_file:
+  path: evidence/references/FAN-0024.jpg
+  sha256: 429657b44f5c93370b56bb02acdbea02b6a87d455f7732bf52c6c03dcbbb5908
+participants:
+- person_id: P-0052
+  role: padrinho (godfather)
+  note: >-
+    "Manoel de Lemos Pereira", 30 September 1856, Itaboraí [probable identification].
+- person_id: P-0053
+  role: madrinha (godmother)
+  note: >-
+    "Maria Thereza de Jesus", 30 September 1856, Itaboraí [probable identification].
+linked_places: []
+private: false
+notes:
+- text: >-
+    Identification probable, not strong, for the reasons given on FAN-0023 (a possible younger
+    namesake couple; no "sua mulher").
+  text_pt: >-
+    Identificação provável, não forte, pelas razões dadas no FAN-0023 (possível casal homónimo
+    mais novo; sem "sua mulher").
+- text: >-
+    FAN context only, never evidence for a genealogical conclusion (record_category "other": the
+    FAN schema has no parish-register category). Synced by the retrieval agent as
+    rec-lemos-manoel-maria-thereza-godparents-1856-itaborai.jpg (Itaboraí sweep, 2026-10-09),
+    value-gated here 2026-12-03 and promoted 2026-12-17 on the owner's instruction.
+  text_pt: >-
+    Contexto FAN apenas, nunca evidência para uma conclusão genealógica (record_category "other":
+    o esquema FAN não tem categoria de registo paroquial). Sincronizado pelo agente de recolha
+    como rec-lemos-manoel-maria-thereza-godparents-1856-itaborai.jpg (varredura de Itaboraí,
+    2026-10-09), avaliado aqui em 2026-12-03 e promovido em 2026-12-17 por instrução do
+    proprietário.

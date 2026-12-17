@@ -1,0 +1,106 @@
+schema_version: 1
+id: PAR-0139
+title: >-
+  Parish baptism register entry of "Joaquina" (Joaquina de Lemos), 13 September 1823, Matriz de
+  Itaboraí, daughter of Manoel de Lemos Pereira and Maria Thereza
+title_pt: >-
+  Assento de batismo de "Joaquina" (Joaquina de Lemos), 13 de setembro de 1823, Matriz de
+  Itaboraí, filha de Manoel de Lemos Pereira e Maria Thereza
+record_type: Parish baptism register entry (batismo, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+reading_reliability: complete
+event_date:
+  kind: exact
+  value: "1823-09-13"
+  original_text: >-
+    "Aos treze dias do mez de Setembro de mil oitocentos e vinte trez annos"
+event_place_text: >-
+  Matriz de São João Batista de Itaboraí, Rio de Janeiro, Brazil
+repository:
+  name: FamilySearch (Brazil, Rio de Janeiro, Catholic parish registers)
+  archive_or_registry: Paróquia (Matriz) de São João Batista de Itaboraí, Rio de Janeiro
+  collection: >-
+    Brazil, Rio de Janeiro, registros paroquiais (FamilySearch); Itaboraí baptism book "Batismos
+    1821, Mar-1828, Jul" (FamilySearch book title, per the retrieval side's scan ledger)
+  page: >-
+    left-hand page, first entry
+  image: >-
+    Browse image 137 of the book = DGS 004620556_00259 (two-page spread)
+  catalogue_reference: >-
+    FamilySearch DGS 004620556, image 00259 (FamilySearch 3:1:939F-DD6M-Q); left-hand page, first
+    entry. Delivered by the retrieval side (producer file
+    rec-lemos-joaquina-baptism-1823-itaborai.jpg, 4021×3019 px, the native image) and read on the
+    image here 2026-12-03 and again for promotion 2026-12-17.
+access_date: "2026-12-17"
+language: pt-BR
+transcription: >-
+  [Left-hand page, first entry; margin "Joaquina inn.e" [uncertain]. Read on the image
+  2026-12-17.] "Aos treze dias do mez de Setembro de mil oitocentos e vinte trez annos nesta
+  Matriz de Itaborahi de licença do Reverendo Vigario Francisco Xavier Pina baptizou e poz os
+  Santos Oleos o Reverendo Jeronimo Ferreira Mendes a innocente Joaquina, nascida a quinze de
+  Julho, filha legitima de Manoel de Lemos Pereira, e Maria Thereza, ambos naturaes desta
+  Freguezia; forão Padrinhos Joze Carlos Duarte, e Clotildes Maria de Jezus; de que fiz este
+  assento, que assignei." [Signature:] "Coadj.or Joze Gregorio de Carvalho"
+transcription_pt: >-
+  [Página esquerda, primeiro assento; margem "Joaquina inn.e" [incerto]. Lido na imagem em
+  2026-12-17.] "Aos treze dias do mez de Setembro de mil oitocentos e vinte trez annos nesta
+  Matriz de Itaborahi de licença do Reverendo Vigario Francisco Xavier Pina baptizou e poz os
+  Santos Oleos o Reverendo Jeronimo Ferreira Mendes a innocente Joaquina, nascida a quinze de
+  Julho, filha legitima de Manoel de Lemos Pereira, e Maria Thereza, ambos naturaes desta
+  Freguezia; forão Padrinhos Joze Carlos Duarte, e Clotildes Maria de Jezus; de que fiz este
+  assento, que assignei." [Assinatura:] "Coadj.or Joze Gregorio de Carvalho"
+abstract: >-
+  Baptism at Itaboraí on 13 September 1823 of Joaquina, born 15 July [1823], "filha legitima de
+  Manoel de Lemos Pereira, e Maria Thereza, ambos naturaes desta Freguezia" (P-0052, P-0053,
+  F-0025); godparents Joze Carlos Duarte and Clotildes Maria de Jezus. A sister of Rosa Eugenia de
+  Lemos (P-0035), recorded as a documented child of F-0025.
+abstract_pt: >-
+  Batismo em Itaboraí, em 13 de setembro de 1823, de Joaquina, nascida a 15 de julho [de 1823],
+  "filha legitima de Manoel de Lemos Pereira, e Maria Thereza, ambos naturaes desta Freguezia"
+  (P-0052, P-0053, F-0025); padrinhos Joze Carlos Duarte e Clotildes Maria de Jezus. Irmã de Rosa
+  Eugenia de Lemos (P-0035), registada como filha documentada da F-0025.
+reliability:
+  assessment: >-
+    Primary, original and direct for the baptism, the birth day and the parents; written at the
+    time by the coadjutor. Fully legible on the native scan despite damage lower on the page.
+  informant: >-
+    Not named; entered by the coadjutor Joze Gregorio de Carvalho
+  limitations: >-
+    The mother is "Maria Thereza" without a surname; identification with P-0053 rests on her
+    husband's full name and the parish, as in the couple's other baptisms. Born ten months after
+    the late-entered Joaquim (PAR-0138).
+digital_file:
+  path: evidence/parish/PAR-0139-baptism-joaquina-de-lemos-1823-itaborai.jpg
+  sha256: 185988fff47d389285228ef7e784193f54fe29f959bb77494159084ccfec556e
+linked_people:
+- P-0052
+- P-0053
+linked_families:
+- F-0025
+linked_events: []
+linked_places: []
+private: false
+notes:
+- text: >-
+    No event is created: Joaquina is recorded as a documented child of F-0025, as the couple's
+    other unmodelled children are (PAR-0030–PAR-0033, PAR-0101, PAR-0102), so linked_events is
+    empty on purpose.
+  text_pt: >-
+    Nenhum evento é criado: Joaquina fica registado como filho documentado da F-0025, como os
+    outros filhos não modelados do casal (PAR-0030–PAR-0033, PAR-0101, PAR-0102), pelo que
+    linked_events fica vazio de propósito.
+- text: >-
+    Provenance. Synced by the retrieval agent as rec-lemos-joaquina-baptism-1823-itaborai.jpg (its
+    Itaboraí sweep of 2026-10-09, scan ledger §"2026-10-09 (g)"), value-gated here 2026-12-03 as
+    candidate-for-promotion and promoted 2026-12-17 on the owner's instruction ("please do all
+    your recommendation"), after a second direct read of the image.
+  text_pt: >-
+    Proveniência. Sincronizado pelo agente de recolha como
+    rec-lemos-joaquina-baptism-1823-itaborai.jpg (varredura de Itaboraí de 2026-10-09, livro de
+    digitalizações §"2026-10-09 (g)"), avaliado aqui em 2026-12-03 como candidato a promoção e
+    promovido em 2026-12-17 por instrução do proprietário ("please do all your recommendation"),
+    depois de segunda leitura directa da imagem.

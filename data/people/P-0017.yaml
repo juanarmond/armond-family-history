@@ -22,8 +22,16 @@ name_variants:
   type: source
   source_ids:
   - CIV-0023
+occupations:
+- value: serviços domesticos
+  source_ids:
+  - CIV-0060
+  note: >-
+    "de serviços domesticos, casada, natural de Thebas" — declared by her son at Aurora's
+    birth registration, Boa Família, 13 September 1892 (CIV-0060).
 event_ids:
 - E-0005
+- E-0154
 family_ids:
 - F-0006
 - F-0026
@@ -99,6 +107,20 @@ notes:
     quota paga ao marido. Corrobora o casal (F-0006) e sua reivindicação continuada em um
     espólio Toledo até c.1919. O inventariado cujo espólio se divide, e a data/lugar, estão
     fora da folha retida (a identificação 1919/Leopoldina é do agente de recuperação).
+- text: >-
+    2026-12-17 — CIV-0060 (Aurora's civil birth, Boa Família, 1892): "sua Mãe Dona Elizia Balbina
+    de Toledo, de trinta e [cinco?] annos de idade, de serviços domesticos, casada, natural de
+    Thebas". Its grandparent clause makes Francisco Leocadio de Toledo × Maria Joaquina de Jesus
+    her parents and José Cezario de Toledo × "Blandina" Maria de Jesus her husband's — the reverse
+    of F-0026 (PRB-0006, confirmed). Recorded as a conflict, not applied (STATUS conflict 16; see
+    P-0016).
+  text_pt: >-
+    2026-12-17 — CIV-0060 (nascimento civil de Aurora, Boa Família, 1892): "sua Mãe Dona Elizia
+    Balbina de Toledo, de trinta e [cinco?] annos de idade, de serviços domesticos, casada,
+    natural de Thebas". A cláusula dos avós faz de Francisco Leocadio de Toledo × Maria Joaquina
+    de Jesus os pais dela e de José Cezario de Toledo × "Blandina" Maria de Jesus os do marido — o
+    inverso da F-0026 (PRB-0006, confirmada). Registado como conflito, não aplicado (conflito 16
+    do STATUS; ver P-0016).
 profile: >-
   ## Interesting facts
 
@@ -138,7 +160,7 @@ profile: >-
   DIFFERENT man from her husband Simplício José Ferreira Armond (P-0016), who carries the
   Armond surname [PROVEN].
 
-  - **Birth:** c.1850–1855 [INFERRED] — no baptism located; she was already bearing
+  - **Birth:** c.1857 by her age at Aurora's 1892 birth registration, "de trinta e [cinco?] annos … natural de Thebas" (CIV-0060, E-0154) [hypothesis — a son's declaration; the units word is uncertain and her daughter Marfiza was born c.1873, so the age may be low]. Earlier estimate: c.1850–1855 [INFERRED] — no baptism located; she was already bearing
   children by the early 1870s (Marfiza b.~1873, CIV-0013; Aristides b.~1875, CIV-0023).
 
   - **Marriage:** married Simplício José Ferreira Armond (P-0016), family F-0006,
@@ -408,7 +430,7 @@ profile_pt: >-
   de 1879), pessoa DIFERENTE de seu marido Simplício José Ferreira Armond (P-0016), que
   leva o sobrenome Armond [PROVEN].
 
-  - **Nascimento:** c.1850–1855 [INFERRED] — nenhum batismo localizado; já tinha filhos no
+  - **Nascimento:** c.1857 pela idade declarada no registro de nascimento de Aurora em 1892, "de trinta e [cinco?] annos … natural de Thebas" (CIV-0060, E-0154) [hipótese — declaração de um filho; a palavra das unidades é incerta e a filha Marfiza nasceu c.1873, pelo que a idade pode ser baixa]. Estimativa anterior: c.1850–1855 [INFERRED] — nenhum batismo localizado; já tinha filhos no
   início da década de 1870 (Marfiza n.~1873, CIV-0013; Aristides n.~1875, CIV-0023).
 
   - **Casamento:** casou-se com Simplício José Ferreira Armond (P-0016), família F-0006,

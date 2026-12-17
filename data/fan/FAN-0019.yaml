@@ -1,0 +1,87 @@
+schema_version: 1
+id: FAN-0019
+title: >-
+  18 March 1821 Itaboraí baptism of Izidora, daughter of Luiz Manoel Rodrigues and Maria Thereza,
+  with Manoel de Lemos Pereira "e sua mulher Maria Thereza de Jesus" as godparents
+title_pt: >-
+  Batismo de Izidora, filha de Luiz Manoel Rodrigues e Maria Thereza, em Itaboraí, 18 de março de
+  1821, tendo Manoel de Lemos Pereira "e sua mulher Maria Thereza de Jesus" como padrinhos
+record_type: Parish baptism register entry (batismo, original) — godparents
+record_category: other
+usage: context
+event_date:
+  kind: exact
+  value: "1821-03-18"
+  original_text: >-
+    "Aos dezoito dias do mez de Março de mil e oito centos e vinte e hum annos"
+event_place_text: >-
+  Matriz de São João Batista de Itaboraí, Rio de Janeiro, Brazil
+repository:
+  name: FamilySearch (Brazil, Rio de Janeiro, Catholic parish registers)
+  archive_or_registry: Paróquia (Matriz) de São João Batista de Itaboraí, Rio de Janeiro
+  collection: >-
+    Brazil, Rio de Janeiro, registros paroquiais (FamilySearch); Itaboraí baptism book "Batismos
+    1821, Mar-1828, Jul" (FamilySearch book title, per the retrieval side's scan ledger)
+  page: >-
+    fl. 182 [uncertain] (right-hand page), second entry
+  image: >-
+    Browse image 7 of the book = DGS 004620556_00129 (two-page spread); the page is torn and
+    stained
+  catalogue_reference: >-
+    FamilySearch DGS 004620556, image 00129 (3:1:939F-DD6K-B). Delivered by the retrieval side
+    (producer file rec-lemos-manoel-maria-thereza-godparents-1821-itaborai.jpg, 3858×2939 px) and
+    read on the image here 2026-12-03 and 2026-12-17.
+access_date: "2026-12-17"
+language: pt-BR
+transcription: >-
+  [Right-hand page, second entry; margin "Izidora". The leaf is torn at the top and stained; this
+  entry is legible. Read on the image 2026-12-17.] "Aos dezoito dias do mez de Março de mil e oito
+  centos e vinte e hum annos nesta Matriz de Itaborahy baptizou, e poz os Santos Oleos o Reverendo
+  Vigario Francisco Xavier Pina a Izidora, filha legitima de Luiz Manoel Rodrigues, e de Maria
+  Thereza naturaes desta Freguezia: forão Padrinhos Manoel de Lemos Pereira, e sua mulher Maria
+  Thereza de Jesus; de que fiz este assento, que assignei." [Signature:] "O Coadj.or Luiz Ant.to
+  Ferr.a de Menezes"
+abstract: >-
+  Baptism at Itaboraí on 18 March 1821 of Izidora, legitimate daughter of Luiz Manoel Rodrigues
+  and Maria Thereza; godparents "Manoel de Lemos Pereira, e sua mulher Maria Thereza de Jesus"
+  (P-0052, P-0053). The earliest record held that calls them husband and wife: they were married
+  before 18 March 1821. FAN context.
+abstract_pt: >-
+  Batismo em Itaboraí, em 18 de março de 1821, de Izidora, filha legítima de Luiz Manoel Rodrigues
+  e Maria Thereza; padrinhos "Manoel de Lemos Pereira, e sua mulher Maria Thereza de Jesus"
+  (P-0052, P-0053). O registo mais antigo guardado que os diz marido e mulher: eram casados antes
+  de 18 de março de 1821. Contexto FAN.
+digital_file:
+  path: evidence/references/FAN-0019.jpg
+  sha256: c901be6f629e32aff6c69aa55b15eefb6ff70b4678ed37e747170ec1783f71cf
+participants:
+- person_id: P-0052
+  role: padrinho (godfather)
+  note: >-
+    "Manoel de Lemos Pereira", godfather with his wife, 18 March 1821, Itaboraí.
+- person_id: P-0053
+  role: madrinha (godmother)
+  note: >-
+    "sua mulher Maria Thereza de Jesus", 18 March 1821, Itaboraí.
+linked_places: []
+private: false
+notes:
+- text: >-
+    Identification of the godparents with P-0052 × P-0053 [STRONG]: the full names, the "sua
+    mulher" and the parish match the couple's own children's baptisms; no other couple of these
+    names is known at Itaboraí. The child's mother is another Maria Thereza and is not P-0053.
+  text_pt: >-
+    Identificação dos padrinhos com P-0052 × P-0053 [STRONG]: os nomes completos, o "sua mulher" e
+    a freguesia coincidem com os batismos dos próprios filhos do casal; não se conhece outro casal
+    com estes nomes em Itaboraí. A mãe da criança é outra Maria Thereza e não é a P-0053.
+- text: >-
+    FAN context only, never evidence for a genealogical conclusion (record_category "other": the
+    FAN schema has no parish-register category). Synced by the retrieval agent as
+    rec-lemos-manoel-maria-thereza-godparents-1821-itaborai.jpg (Itaboraí sweep, 2026-10-09),
+    value-gated here 2026-12-03 and promoted 2026-12-17 on the owner's instruction.
+  text_pt: >-
+    Contexto FAN apenas, nunca evidência para uma conclusão genealógica (record_category "other":
+    o esquema FAN não tem categoria de registo paroquial). Sincronizado pelo agente de recolha
+    como rec-lemos-manoel-maria-thereza-godparents-1821-itaborai.jpg (varredura de Itaboraí,
+    2026-10-09), avaliado aqui em 2026-12-03 e promovido em 2026-12-17 por instrução do
+    proprietário.

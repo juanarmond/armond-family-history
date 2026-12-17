@@ -5,6 +5,22 @@ sessions. Detailed reproducible notes live under `logs/` using
 `YYYY-MM-DD-short-question.md`. Later corrections must identify the earlier
 entry they amend; they must not erase it.
 
+## 2026-12-17 (c) — Owner-approved promotions: Itaboraí set, the 1892 Aurora birth; E-0137 confirmed
+
+On the owner's instruction ("please do all your recommendation"), every image re-read here before promotion.
+- **Itaboraí Lemos/Campello set** (proposed 2026-12-03): PAR-0138–PAR-0142 and FAN-0019–FAN-0024. Readings
+  confirmed on the images; two refinements: the 1855 Paulina's mother is "Genoveva Maria de Jesus" (the 1840 godmother of
+  Procopio shares the name, uncertain there), and the 1824 Carolina is a "filha legitima" (Estevão married to a freed
+  woman). Four documented children on F-0025, one on F-0067. Conflicts recorded, not resolved: the 1831 Manoel vs
+  NWS-0002's Manoel Pereira de Lemos (b. c.1826); José Vicente Ribeiro's wife Emerenciana (1840) vs Joaquina Maria de
+  Lemos (1859, FAN-0016); the tight 1821–1823 spacing. F-0067 stays strong-evidence (no record states the marriage).
+- **Aurora's 1892 civil birth** (CIV-0060): Simplício "commerciante, de quarenta annos, natural de Thebas" (E-0153,
+  hypothesis; conflicts with FAN-0017's "natural de Barbacena"), Eliza "de trinta e [cinco?] annos … natural de Thebas"
+  (E-0154, hypothesis). Grandparent clause reversed relative to F-0026 — recorded under conflict 16, nothing restructured.
+- **E-0137** raised to confirmed (the 1694 act closes the identification chain).
+- Not done: the paid BPAR 300-dpi order (no channel from here; it needs the owner or the retrieval side to place it);
+  the other 43 triage candidates (await the owner's selection).
+
 ## 2026-12-17 (b) — Triage backlog cleared: 282 producer scans value-gated in seven parallel passes
 
 No promotion. Seven subagents on disjoint file sets read every scan on the image and proposed dispositions; the lead

@@ -10,6 +10,7 @@ partner_relationship:
   source_ids:
   - PAR-0101
   - PAR-0102
+  - PAR-0141
   notes:
   - text: >-
       José Campello de Moraes and Emerenciana Maria de Jesus are named together as the
@@ -25,7 +26,12 @@ partner_relationship:
       were married. The retrieval side reports them as godparents together in 1822
       and as paternal grandparents in an 1840 baptism of another grandson [LEAD —
       images not held]; their marriage act (Itaboraí, before about 1800) would
-      confirm the union.
+      confirm the union. [2026-12-17: both now read here on the images — the 1840
+      baptism of Procopio names "José Campello de Morais, e Emerencianna Maria de Jesus"
+      as paternal grandparents (PAR-0141), a third declaration from a different family
+      branch, and they stood godparents together on 16 August 1822 (FAN-0020, context).
+      Still no record says they were married, so the status stays strong-evidence and the
+      role "partner".]
     text_pt: >-
       José Campello de Moraes e Emerenciana Maria de Jesus são nomeados juntos como
       avós maternos de filhos de Manoel de Lemos Pereira e Maria Thereza de Jesus em
@@ -39,7 +45,12 @@ partner_relationship:
       porque nenhum registro disponível declara que eram casados. A pesquisa de
       recuperação os relata como padrinhos juntos em 1822 e como avós paternos num
       batismo de 1840 de outro neto [LEAD — imagens não disponíveis]; seu assento de
-      casamento (Itaboraí, antes de cerca de 1800) confirmaria a união.
+      casamento (Itaboraí, antes de cerca de 1800) confirmaria a união. [2026-12-17: ambos
+      agora lidos aqui nas imagens — o batismo de Procopio de 1840 nomeia "José Campello de
+      Morais, e Emerencianna Maria de Jesus" como avós paternos (PAR-0141), uma terceira
+      declaração vinda de outro ramo da família, e foram padrinhos juntos em 16 de agosto de
+      1822 (FAN-0020, contexto). Nenhum registo diz ainda que eram casados, pelo que o
+      estatuto continua strong-evidence e o papel "partner".]
 children:
 - person_id: P-0053
   parent_relationships:
@@ -95,6 +106,18 @@ children:
         "Emmerencianna/Emerencianna Maria de Jesus" (1841) é nomeada avó materna dos
         filhos do mesmo casal. Strong-evidence pelas mesmas razões de identificação.
   notes: []
+documented_children:
+- name: Manoel Campello de Morais
+  source_ids:
+  - PAR-0141
+  lifespan: fl. 1840, Itaboraí
+  note: >-
+    Father of Procopio, baptised at Itaboraí on 24 May 1840: "filho legitimo de Manoel Campello
+    de Morais, e Thereza Maria de Jesus; neto paterno de José Campello de Morais, e
+    Emerencianna Maria de Jesus" (PAR-0141). A brother of Maria Thereza de Jesus (P-0053) by
+    the shared parents [INFERRED — no record calls them siblings]. The retrieval side reports a
+    D. Emerencianna Maria de Jezus as "sua Avó" at his son Antonio's baptism in 1835 [LEAD —
+    image not held].
 event_ids: []
 notes:
 - text: >-
@@ -105,7 +128,8 @@ notes:
     record of their marriage or deaths is held. A son, Manoel Campello de Moraes
     (Maria Thereza's probable brother), is reported by the retrieval side from an
     1840 baptism [LEAD — image not held]; he is not recorded as a documented_child,
-    because no image held here names him.
+    because no image held here names him. [Superseded 2026-12-17: the 1840 baptism is held
+    (PAR-0141), and Manoel Campello de Morais is now a documented child.]
   text_pt: >-
     Pais de Maria Thereza de Jesus (P-0053), portanto avós maternos de Rosa Eugenia de
     Lemos (P-0035) — a primeira geração acima do casal Lemos de Itaboraí F-0025 do lado
@@ -114,4 +138,5 @@ notes:
     de seu casamento ou óbitos. Um filho, Manoel Campello de Moraes (provável irmão de
     Maria Thereza), é relatado pela pesquisa de recuperação a partir de um batismo de
     1840 [LEAD — imagem não disponível]; não é registrado como documented_child, pois
-    nenhuma imagem disponível aqui o nomeia.
+    nenhuma imagem disponível aqui o nomeia. [Substituído em 2026-12-17: o batismo de 1840
+    está guardado (PAR-0141), e Manoel Campello de Morais é agora filho documentado.]

@@ -1,0 +1,111 @@
+schema_version: 1
+id: PAR-0140
+title: >-
+  Parish baptism register entry of "Manoel" (Manoel de Lemos), 23 May 1831, Matriz de Itaboraí,
+  son of Manoel de Lemos Pereira and Maria Thereza de Jezus
+title_pt: >-
+  Assento de batismo de "Manoel" (Manoel de Lemos), 23 de maio de 1831, Matriz de Itaboraí, filho
+  de Manoel de Lemos Pereira e Maria Thereza de Jezus
+record_type: Parish baptism register entry (batismo, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+reading_reliability: complete
+event_date:
+  kind: exact
+  value: "1831-05-23"
+  original_text: >-
+    "Aos vinte trez dias do mez de Maio de mil oitocentos e trinta e hum annos"
+event_place_text: >-
+  Matriz de São João Batista de Itaboraí, Rio de Janeiro, Brazil
+repository:
+  name: FamilySearch (Brazil, Rio de Janeiro, Catholic parish registers)
+  archive_or_registry: Paróquia (Matriz) de São João Batista de Itaboraí, Rio de Janeiro
+  collection: >-
+    Brazil, Rio de Janeiro, registros paroquiais (FamilySearch); Itaboraí baptism book "Batismos
+    1829, Out-1842, Jan" (FamilySearch book title, per the retrieval side's scan ledger)
+  page: >-
+    fl. 55 (right-hand page), first entry
+  image: >-
+    Browse image 26 of the book = DGS 004620557_00029 (two-page spread)
+  catalogue_reference: >-
+    FamilySearch DGS 004620557, image 00029 (FamilySearch 3:1:939F-DWVK-Y); fl. 55 (right-hand
+    page), first entry. Delivered by the retrieval side (producer file
+    rec-lemos-manoel-baptism-1831-itaborai.jpg, 4304×3360 px, the native image) and read on the
+    image here 2026-12-03 and again for promotion 2026-12-17.
+access_date: "2026-12-17"
+language: pt-BR
+transcription: >-
+  [Right-hand page (fl. 55), first entry; margin "Manoel". Read on the image 2026-12-17.] "Aos
+  vinte trez dias do mez de Maio de mil oitocentos e trinta e hum annos nesta Freguezia de
+  Itaborahy de licença minha baptizou, e poz os Santos Oleos o Reverendo Manoel Antonio Pacheco ao
+  innocente Manoel, filho legitimo de Manoel de Lemos Pereira, e de Maria Thereza de Jezus,
+  naturaes desta Freguezia de Itaborahy: forão Padrinhos o Cirurgião Mor Manoel Duarte Moreira e
+  D. Maria Dulce Cherubina de Azevedo; do que mandei fazer este assento que assignei." [A first
+  closing line, "fazer este assento que assignei", is struck through above the final one.]
+  [Signature:] "O Vig.o Fran.co R.[uncertain: ois] da Penha"
+transcription_pt: >-
+  [Página direita (fl. 55), primeiro assento; margem "Manoel". Lido na imagem em 2026-12-17.] "Aos
+  vinte trez dias do mez de Maio de mil oitocentos e trinta e hum annos nesta Freguezia de
+  Itaborahy de licença minha baptizou, e poz os Santos Oleos o Reverendo Manoel Antonio Pacheco ao
+  innocente Manoel, filho legitimo de Manoel de Lemos Pereira, e de Maria Thereza de Jezus,
+  naturaes desta Freguezia de Itaborahy: forão Padrinhos o Cirurgião Mor Manoel Duarte Moreira e
+  D. Maria Dulce Cherubina de Azevedo; do que mandei fazer este assento que assignei." [Uma
+  primeira linha de fecho, "fazer este assento que assignei", está riscada acima da final.]
+  [Assinatura:] "O Vig.o Fran.co R.[incerto: ois] da Penha"
+abstract: >-
+  Baptism at Itaboraí on 23 May 1831 of Manoel, "filho legitimo de Manoel de Lemos Pereira, e de
+  Maria Thereza de Jezus, naturaes desta Freguezia de Itaborahy" (P-0052, P-0053, F-0025);
+  godparents the Cirurgião Mor Manoel Duarte Moreira and D. Maria Dulce Cherubina de Azevedo. A
+  brother of Rosa Eugenia de Lemos (P-0035), recorded as a documented child of F-0025. Whether he
+  is the Manoel Pereira de Lemos who died at Nova Friburgo in 1898 "aged 72" (NWS-0002) is open.
+abstract_pt: >-
+  Batismo em Itaboraí, em 23 de maio de 1831, de Manoel, "filho legitimo de Manoel de Lemos
+  Pereira, e de Maria Thereza de Jezus, naturaes desta Freguezia de Itaborahy" (P-0052, P-0053,
+  F-0025); padrinhos o Cirurgião Mor Manoel Duarte Moreira e D. Maria Dulce Cherubina de Azevedo.
+  Irmão de Rosa Eugenia de Lemos (P-0035), registado como filho documentado da F-0025. Fica em
+  aberto se é o Manoel Pereira de Lemos falecido em Nova Friburgo em 1898 "com 72 anos"
+  (NWS-0002).
+reliability:
+  assessment: >-
+    Primary, original and direct for the baptism and the parents, entered by the vigário's order
+    at the time. Fully legible; only the vigário's abbreviated middle name is uncertain.
+  informant: >-
+    Not named; entered by order of the vigário Francisco R[ois] da Penha
+  limitations: >-
+    No birth date is stated. Conflict kept, not resolved: NWS-0002's Manoel Pereira de Lemos (d.
+    1898, "aged 72", so born c.1826) may be this Manoel (then aged about 67) or another man; the
+    two are kept as separate entries.
+digital_file:
+  path: evidence/parish/PAR-0140-baptism-manoel-de-lemos-1831-itaborai.jpg
+  sha256: 2cecc620591524941861afdda4ce85e21e32483851e22588218568c8e70897f3
+linked_people:
+- P-0052
+- P-0053
+linked_families:
+- F-0025
+linked_events: []
+linked_places: []
+private: false
+notes:
+- text: >-
+    No event is created: Manoel is recorded as a documented child of F-0025, as the couple's other
+    unmodelled children are (PAR-0030–PAR-0033, PAR-0101, PAR-0102), so linked_events is empty on
+    purpose.
+  text_pt: >-
+    Nenhum evento é criado: Manoel fica registado como filho documentado da F-0025, como os outros
+    filhos não modelados do casal (PAR-0030–PAR-0033, PAR-0101, PAR-0102), pelo que linked_events
+    fica vazio de propósito.
+- text: >-
+    Provenance. Synced by the retrieval agent as rec-lemos-manoel-baptism-1831-itaborai.jpg (its
+    Itaboraí sweep of 2026-10-09, scan ledger §"2026-10-09 (g)"), value-gated here 2026-12-03 as
+    candidate-for-promotion and promoted 2026-12-17 on the owner's instruction ("please do all
+    your recommendation"), after a second direct read of the image.
+  text_pt: >-
+    Proveniência. Sincronizado pelo agente de recolha como
+    rec-lemos-manoel-baptism-1831-itaborai.jpg (varredura de Itaboraí de 2026-10-09, livro de
+    digitalizações §"2026-10-09 (g)"), avaliado aqui em 2026-12-03 como candidato a promoção e
+    promovido em 2026-12-17 por instrução do proprietário ("please do all your recommendation"),
+    depois de segunda leitura directa da imagem.

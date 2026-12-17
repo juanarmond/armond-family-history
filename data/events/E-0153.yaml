@@ -1,0 +1,32 @@
+schema_version: 1
+id: E-0153
+event_type: birth
+date:
+  kind: inferred
+  text: >-
+    c.1852 (aged forty on 13 September 1892)
+  earliest: 1851
+  latest: 1852
+  calculation: >-
+    Aurora's 1892 birth registration (CIV-0060) gives him as "de quarenta annos de idade, natural
+    de Thebas": 1892 − 40 = 1851–1852. The 1905 will approval calls him "natural de Barbacena"
+    (FAN-0017, context only), so the birthplace is contested.
+place_text: >-
+  Thebas (Tebas, then in Leopoldina), Minas Gerais — as declared by his son in 1892
+participants:
+- person_id: P-0016
+  role: principal
+status: hypothesis
+source_ids:
+- CIV-0060
+notes:
+- text: >-
+    Aurora's 1892 birth registration (CIV-0060) gives him as "de quarenta annos de idade, natural
+    de Thebas": 1892 − 40 = 1851–1852. The 1905 will approval calls him "natural de Barbacena"
+    (FAN-0017, context only), so the birthplace is contested. Status hypothesis: a single age and
+    birthplace declared by a son, not a record of the birth itself.
+  text_pt: >-
+    O registro de nascimento de Aurora de 1892 (CIV-0060) dá-o "de quarenta annos de idade,
+    natural de Thebas": 1892 − 40 = 1851–1852. A aprovação de testamento de 1905 diz-o "natural de
+    Barbacena" (FAN-0017, só contexto), pelo que a naturalidade é contestada. Estatuto hipótese:
+    uma única idade e naturalidade declaradas por um filho, não um registo do próprio nascimento.

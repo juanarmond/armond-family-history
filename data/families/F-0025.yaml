@@ -15,6 +15,9 @@ partner_relationship:
   - PAR-0033
   - PAR-0101
   - PAR-0102
+  - PAR-0139
+  - PAR-0140
+  - PAR-0142
   notes:
   - text: >-
       Manoel de Lemos [Pereira] and Maria Thereza de Jesus are named as the married
@@ -30,6 +33,10 @@ partner_relationship:
       Jesus") was a misreading, now retired. A coherent body of primary evidence with no
       material conflict (research/README.md, Confirmed). The marriage act itself is not held
       (before March 1821, per the retrieval side's reading of other baptisms — a lead).
+      [2026-12-17: read here on the image — on 18 March 1821 they stood godparents as "Manoel
+      de Lemos Pereira, e sua mulher Maria Thereza de Jesus" (FAN-0019, context), so they were
+      married by then. PAR-0139, PAR-0140 and PAR-0142 add three more legitimate-child or
+      grandchild declarations; the status is unchanged.]
     text_pt: >-
       Elevado de evidência forte para confirmado em 2026-10-10. A auditoria de 2026-08-13 se
       apoiava num único batismo de filho; depois da releitura das imagens em 2026-10-10, cinco
@@ -39,7 +46,11 @@ partner_relationship:
       Nunes de Jesus") era um erro de leitura, agora retirado. Um conjunto coerente de
       evidência primária sem conflito material (research/README.md, Confirmado). O assento de
       casamento em si não está guardado (antes de março de 1821, segundo a leitura de outros
-      batismos pela pesquisa de recuperação — uma pista).
+      batismos pela pesquisa de recuperação — uma pista). [2026-12-17: lido aqui na imagem — em
+      18 de março de 1821 foram padrinhos como "Manoel de Lemos Pereira, e sua mulher Maria
+      Thereza de Jesus" (FAN-0019, contexto), pelo que já eram casados. PAR-0139, PAR-0140 e
+      PAR-0142 acrescentam mais três declarações de filho legítimo ou de neto; o estatuto não
+      muda.]
 children:
 - person_id: P-0035
   parent_relationships:
@@ -183,6 +194,47 @@ documented_children:
     Matriz de Itaboraí; godfather Rev. José Antonio Ferreira Pacheco. A second daughter
     of the name (an elder Maria was baptised in 1832, PAR-0030). Identification with
     this couple STRONG.
+- name: Joaquim de Lemos
+  source_ids:
+  - PAR-0138
+  lifespan: b. 1822, bapt. 30 Sep 1822, Itaboraí (late entry of 14 Oct 1861)
+  note: >-
+    Brother of Rosa Eugenia (P-0035); "nascido nesse anno", baptised 30 September 1822, entered
+    late on 14 October 1861 by order of the episcopal visitor, "filho legitimo de Manoel de
+    Lemos Pereira e Maria Thereza de Jesus, ambos desta Freguezia de Itaborahy"; godparents the
+    Alferes Antonio de Marins Coutinho and Maria Izabel da Conceição (PAR-0138). The 1822 year
+    rests on the 1861 declaration and is tightly spaced between Antonio (bapt. 21 Oct 1821) and
+    Joaquina (b. 15 Jul 1823) [possible error, not shown].
+- name: Joaquina de Lemos
+  source_ids:
+  - PAR-0139
+  lifespan: b. 15 Jul 1823, bapt. 13 Sep 1823, Itaboraí
+  note: >-
+    Sister of Rosa Eugenia (P-0035); "filha legitima de Manoel de Lemos Pereira, e Maria
+    Thereza, ambos naturaes desta Freguezia"; godparents Joze Carlos Duarte and Clotildes Maria
+    de Jezus (PAR-0139). Possibly the "Joaquina Maria de Lemos" who was José Vicente Ribeiro's
+    wife in 1859 (FAN-0016) [INFERRED — not shown; see the Emerenciana entry below].
+- name: Manoel de Lemos
+  source_ids:
+  - PAR-0140
+  lifespan: bapt. 23 May 1831, Itaboraí
+  note: >-
+    Brother of Rosa Eugenia (P-0035); "filho legitimo de Manoel de Lemos Pereira, e de Maria
+    Thereza de Jezus, naturaes desta Freguezia de Itaborahy"; godparents the Cirurgião Mor
+    Manoel Duarte Moreira and D. Maria Dulce Cherubina de Azevedo (PAR-0140). Whether he is the
+    Manoel Pereira de Lemos who died at Nova Friburgo in 1898 "aged 72" (b. c.1826, NWS-0002)
+    is open; they are kept as separate entries.
+- name: Emerenciana Maria de Jesus
+  source_ids:
+  - PAR-0142
+  lifespan: married by 1840 to José Vicente Ribeiro
+  note: >-
+    Sister of Rosa Eugenia (P-0035), attested only as the mother in her daughter Joaquina's
+    baptism of 4 December 1840: "filha legitima de José Vicente Ribeiro, natural de Portugal, e
+    Emerenciana Maria de Jesus natural desta Freguezia … materna de Manoel de Lemos Pereira, e
+    Maria Thereza de Jesus naturaes desta Freguezia" (PAR-0142). A namesake of her maternal
+    grandmother (P-0135). Conflict kept: in 1859 José Vicente Ribeiro's wife is "Joaquina Maria
+    de Lemos" (FAN-0016) — a second marriage or a scribal slip.
 event_ids: []
 notes:
 - text: >-

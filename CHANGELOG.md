@@ -5,6 +5,20 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — Owner-approved promotions: the Itaboraí set, the 1892 Aurora birth; E-0137 confirmed (2026-12-17)
+
+- Itaboraí (one change set): PAR-0138–PAR-0142 (baptisms of Joaquim 1822 [late entry 1861], Joaquina 1823, Manoel
+  1831, Procopio 1840, Joaquina Ribeiro 1840) and FAN-0019–FAN-0024 (the Lemos and Campello couples as godparents
+  1821–1856 and Estevão, enslaved by Manoel de Lemos Pereira, 1824); DOC-0175–DOC-0179. F-0025 gains four documented
+  children (Joaquim, Joaquina, Manoel, Emerenciana) and three partner sources; F-0067 gains PAR-0141 and a documented
+  child (Manoel Campello de Morais), status unchanged. P-0052, P-0053, P-0134, P-0135 synced EN/PT.
+- CIV-0060 (Aurora's civil birth, Boa Família, 1892; DOC-0180), with births of Simplício (c.1852) and Eliza (c.1857) at
+  Tebas as hypotheses (E-0153, E-0154), occupations, and Aurora and Venancio as documented children of F-0006. Its
+  grandparent clause conflicts with F-0026; recorded on P-0016, P-0017, F-0006, F-0026, F-0030 and STATUS conflict 16,
+  not applied.
+- E-0137 (Gaspar's 1727 death) raised to confirmed on the chain PAR-0099 → PAR-0104 → PAR-0136 → PAR-0137 → PAR-0100.
+- Family Story (EN/PT): the 1892 registration added to the Simplício passage. What's new: two editorial entries.
+
 ### Changed — Cleanup of the 2026-12 changes (2026-12-17)
 
 - Triage index sorted by SHA-256 again (the 2026-12 additions had been appended), and the validator now rejects an

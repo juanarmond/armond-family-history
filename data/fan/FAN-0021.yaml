@@ -1,0 +1,84 @@
+schema_version: 1
+id: FAN-0021
+title: >-
+  18 April 1824 Itaboraí baptism of Carolina crioula, daughter of Estevão crioulo, enslaved by
+  Manoel de Lemos Pereira, and of Margarida Maria da Conceição, preta forra
+title_pt: >-
+  Batismo de Carolina crioula, filha de Estevão crioulo, escravizado por Manoel de Lemos Pereira,
+  e de Margarida Maria da Conceição, preta forra, em Itaboraí, 18 de abril de 1824
+record_type: Parish baptism register entry (batismo, original) — slave-owner of the father
+record_category: other
+usage: context
+event_date:
+  kind: exact
+  value: "1824-04-18"
+  original_text: >-
+    "Aos dezoito dias do mez de Abril de mil oitocentos e vinte quatro annos"
+event_place_text: >-
+  Matriz de São João Batista de Itaboraí, Rio de Janeiro, Brazil
+repository:
+  name: FamilySearch (Brazil, Rio de Janeiro, Catholic parish registers)
+  archive_or_registry: Paróquia (Matriz) de São João Batista de Itaboraí, Rio de Janeiro
+  collection: >-
+    Brazil, Rio de Janeiro, registros paroquiais (FamilySearch); Itaboraí baptism book "Batismos
+    1821, Mar-1828, Jul" (FamilySearch book title, per the retrieval side's scan ledger)
+  page: >-
+    left-hand page, third entry
+  image: >-
+    Browse image 165 of the book = DGS 004620556_00287 (two-page spread)
+  catalogue_reference: >-
+    FamilySearch DGS 004620556, image 00287 (3:1:939F-DDD3-P). Delivered by the retrieval side
+    (producer file rec-lemos-manoel-escravo-estevao-filha-carolina-baptism-1824-itaborai.jpg,
+    4069×3168 px) and read on the image here 2026-12-03 and 2026-12-17.
+access_date: "2026-12-17"
+language: pt-BR
+transcription: >-
+  [Left-hand page, third entry; margin "Carolina inn.e". The lower part of the page is
+  water-stained; the godparents' line is partly illegible. Read on the image 2026-12-17.] "Aos
+  dezoito dias do mez de Abril de mil oitocentos e vinte quatro annos nesta Matriz de Itaborahy
+  baptizei e puz os Santos Oleos a innocente Carolina crioula, filha legitima de Estevão crioulo
+  escravo de Manoel de Lemos Pereira e Margarida Maria da Conceição preta forra natural desta
+  Freguezia: forão Padrinhos Custodio, escravo de [illegible] Francisco Vieira e Maria escrava do
+  Tenente [illegible]; de que fiz este assento que assignei." [Signature:] "Coadj.or Joze Gregorio
+  de Carvalho"
+abstract: >-
+  Baptism at Itaboraí on 18 April 1824 of Carolina, crioula, legitimate daughter of "Estevão
+  crioulo escravo de Manoel de Lemos Pereira" and of Margarida Maria da Conceição, "preta forra".
+  It records that Manoel de Lemos Pereira (P-0052) held at least one enslaved man, Estevão, in
+  1824, married to a freed woman. FAN context; Estevão and his family are recorded here by name.
+abstract_pt: >-
+  Batismo em Itaboraí, em 18 de abril de 1824, de Carolina, crioula, filha legítima de "Estevão
+  crioulo escravo de Manoel de Lemos Pereira" e de Margarida Maria da Conceição, "preta forra".
+  Regista que Manoel de Lemos Pereira (P-0052) tinha pelo menos um homem escravizado, Estevão, em
+  1824, casado com uma mulher liberta. Contexto FAN; Estevão e a família ficam aqui registados
+  pelo nome.
+digital_file:
+  path: evidence/references/FAN-0021.jpg
+  sha256: 45540ba3f3cfc17503d1b6dc1f56c0f4b036123aaa90502ecf281669141c1221
+participants:
+- person_id: P-0052
+  role: senhor (slave-owner) of the child's father
+  note: >-
+    "Manoel de Lemos Pereira", named as the owner of Estevão crioulo, 18 April 1824, Itaboraí.
+linked_places: []
+private: false
+notes:
+- text: >-
+    Identification [STRONG]: the full name in his own parish, the year between his children's
+    baptisms of 1823 and 1831. This is the only record held of a person enslaved by the Lemos
+    household; it bears on P-0052's means, not on his family.
+  text_pt: >-
+    Identificação [STRONG]: o nome completo na sua freguesia, no ano entre os batismos dos filhos
+    de 1823 e 1831. É o único registo guardado de uma pessoa escravizada pela casa Lemos; diz
+    respeito aos meios do P-0052, não à família.
+- text: >-
+    FAN context only, never evidence for a genealogical conclusion (record_category "other": the
+    FAN schema has no parish-register category). Synced by the retrieval agent as
+    rec-lemos-manoel-escravo-estevao-filha-carolina-baptism-1824-itaborai.jpg (Itaboraí sweep,
+    2026-10-09), value-gated here 2026-12-03 and promoted 2026-12-17 on the owner's instruction.
+  text_pt: >-
+    Contexto FAN apenas, nunca evidência para uma conclusão genealógica (record_category "other":
+    o esquema FAN não tem categoria de registo paroquial). Sincronizado pelo agente de recolha
+    como rec-lemos-manoel-escravo-estevao-filha-carolina-baptism-1824-itaborai.jpg (varredura de
+    Itaboraí, 2026-10-09), avaliado aqui em 2026-12-03 e promovido em 2026-12-17 por instrução do
+    proprietário.

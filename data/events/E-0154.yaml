@@ -1,0 +1,32 @@
+schema_version: 1
+id: E-0154
+event_type: birth
+date:
+  kind: inferred
+  text: >-
+    c.1857 (aged thirty-[five?] on 13 September 1892)
+  earliest: 1856
+  latest: 1857
+  calculation: >-
+    Aurora's 1892 birth registration (CIV-0060) gives her as "de trinta e [cinco?] annos … natural
+    de Thebas" (the units word uncertain): 1892 − 35 = 1856–1857. Her daughter Marfiza was born
+    c.1873 (CIV-0013), so the stated age may be low.
+place_text: >-
+  Thebas (Tebas, then in Leopoldina), Minas Gerais — as declared by her son in 1892
+participants:
+- person_id: P-0017
+  role: principal
+status: hypothesis
+source_ids:
+- CIV-0060
+notes:
+- text: >-
+    Aurora's 1892 birth registration (CIV-0060) gives her as "de trinta e [cinco?] annos … natural
+    de Thebas" (the units word uncertain): 1892 − 35 = 1856–1857. Her daughter Marfiza was born
+    c.1873 (CIV-0013), so the stated age may be low. Status hypothesis: a single age and
+    birthplace declared by a son, not a record of the birth itself.
+  text_pt: >-
+    O registro de nascimento de Aurora de 1892 (CIV-0060) dá-a "de trinta e [cinco?] annos …
+    natural de Thebas" (a palavra das unidades incerta): 1892 − 35 = 1856–1857. A filha Marfiza
+    nasceu c.1873 (CIV-0013), pelo que a idade declarada pode ser baixa. Estatuto hipótese: uma
+    única idade e naturalidade declaradas por um filho, não um registo do próprio nascimento.

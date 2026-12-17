@@ -1,0 +1,95 @@
+schema_version: 1
+id: FAN-0023
+title: >-
+  14 October [1855] Itaboraí baptism of Paulina, daughter of [Januario?] Francisco da Silva and
+  Genoveva Maria de Jesus, with Manoel de Lemos Pereira and Maria Thereza de Jesus as godparents
+title_pt: >-
+  Batismo de Paulina, filha de [Januario?] Francisco da Silva e Genoveva Maria de Jesus, em
+  Itaboraí, 14 de outubro de [1855], tendo Manoel de Lemos Pereira e Maria Thereza de Jesus como
+  padrinhos
+record_type: Parish baptism register entry (batismo, original) — godparents
+record_category: other
+usage: context
+event_date:
+  kind: inferred
+  text: >-
+    14 October [1855] — the entry writes "mil oitocentos e quarenta e cinco" (1845), but it stands
+    in a run of October 1855 entries in the same hand
+  earliest: 1855
+  latest: 1855
+  calculation: >-
+    The neighbouring entries on the page are dated 9 October 1855 and 14 October 1855, under the
+    same vigário; "quarenta" is read as a slip for "cincoenta" [INFERRED].
+event_place_text: >-
+  Matriz de São João Batista de Itaboraí, Rio de Janeiro, Brazil
+repository:
+  name: FamilySearch (Brazil, Rio de Janeiro, Catholic parish registers)
+  archive_or_registry: Paróquia (Matriz) de São João Batista de Itaboraí, Rio de Janeiro
+  collection: >-
+    Brazil, Rio de Janeiro, registros paroquiais (FamilySearch); Itaboraí baptism book "Batismos
+    1828, Dez-1880, Maio" (FamilySearch book title, per the retrieval side's scan ledger)
+  page: >-
+    fl. 34 (right-hand page), next-to-last entry
+  image: >-
+    Browse image 35 of the book = DGS 004000317_00082 (label printed on the scan)
+  catalogue_reference: >-
+    FamilySearch DGS 004000317, image 00082 (3:1:939F-VZ9Z-XK). Delivered by the retrieval side
+    (producer file rec-lemos-manoel-maria-thereza-godparents-1855-itaborai.jpg, 4865×3856 px) and
+    read on the image here 2026-12-03 and 2026-12-17.
+access_date: "2026-12-17"
+language: pt-BR
+transcription: >-
+  [Right-hand page (fl. 34), next-to-last entry; margin "Paulina". Read on the image 2026-12-17.]
+  "Aos quatorze de Outubro de mil oitocentos e quarenta e cinco, nesta Matriz, baptizou o R.do
+  Coadjuctor a Paulina, branca, nascida a um mez, filha legitima de [uncertain: Januario]
+  Francisco da Silva, natural de Nictheroy e Genoveva Maria de Jesus, natural desta; padrinhos
+  Manoel de Lemos Pereira e Maria Thereza de Jesus; do que fiz este assento." [Signature:] "O
+  Vig.o J.m Mariano de Castro Araujo"
+abstract: >-
+  Baptism at Itaboraí on 14 October [1855] — written "quarenta e cinco" in a run of October 1855
+  entries — of Paulina, white, a month old, legitimate daughter of [Januario?] Francisco da Silva,
+  of Niterói, and Genoveva Maria de Jesus; godparents "Manoel de Lemos Pereira e Maria Thereza de
+  Jesus". If the couple is P-0052 × P-0053 [probable], both were alive in October 1855. FAN
+  context.
+abstract_pt: >-
+  Batismo em Itaboraí, em 14 de outubro de [1855] — escrito "quarenta e cinco" numa sequência de
+  assentos de outubro de 1855 — de Paulina, branca, com um mês, filha legítima de [Januario?]
+  Francisco da Silva, de Niterói, e Genoveva Maria de Jesus; padrinhos "Manoel de Lemos Pereira e
+  Maria Thereza de Jesus". Se o casal for P-0052 × P-0053 [provável], ambos viviam em outubro de
+  1855. Contexto FAN.
+digital_file:
+  path: evidence/references/FAN-0023.jpg
+  sha256: 463ceaa3ca6542c8ab3ac2ba9410a97a9a39ea871c146914a727600ed563606f
+participants:
+- person_id: P-0052
+  role: padrinho (godfather)
+  note: >-
+    "Manoel de Lemos Pereira", 14 October [1855], Itaboraí [probable identification].
+- person_id: P-0053
+  role: madrinha (godmother)
+  note: >-
+    "Maria Thereza de Jesus", 14 October [1855], Itaboraí [probable identification].
+linked_places: []
+private: false
+notes:
+- text: >-
+    Identification probable, not strong: by 1855 the couple's son Manoel was 24 and other Manoels
+    de Lemos lived in the parish, so the pair may be a younger namesake couple; no "sua mulher" is
+    written. The mother, Genoveva Maria de Jesus, shares her name with the 1840 godmother of
+    Procopio (PAR-0141) [uncertain reading there].
+  text_pt: >-
+    Identificação provável, não forte: em 1855 o filho Manoel tinha 24 anos e outros Manoéis de
+    Lemos viviam na freguesia, pelo que o par pode ser um casal homónimo mais novo; não se escreve
+    "sua mulher". A mãe, Genoveva Maria de Jesus, tem o nome da madrinha de Procopio em 1840
+    (PAR-0141) [leitura incerta ali].
+- text: >-
+    FAN context only, never evidence for a genealogical conclusion (record_category "other": the
+    FAN schema has no parish-register category). Synced by the retrieval agent as
+    rec-lemos-manoel-maria-thereza-godparents-1855-itaborai.jpg (Itaboraí sweep, 2026-10-09),
+    value-gated here 2026-12-03 and promoted 2026-12-17 on the owner's instruction.
+  text_pt: >-
+    Contexto FAN apenas, nunca evidência para uma conclusão genealógica (record_category "other":
+    o esquema FAN não tem categoria de registo paroquial). Sincronizado pelo agente de recolha
+    como rec-lemos-manoel-maria-thereza-godparents-1855-itaborai.jpg (varredura de Itaboraí,
+    2026-10-09), avaliado aqui em 2026-12-03 e promovido em 2026-12-17 por instrução do
+    proprietário.

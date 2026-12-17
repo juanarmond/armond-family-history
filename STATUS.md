@@ -28,8 +28,8 @@ drops as AGENTS.md ("Processing a retrieval drop") sets out and works the ungate
 _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives in
 `data/record-coverage.yaml`, archive replies in `logs/correspondence-log.md`.
 
-0. **Next:** promote the Itaboraí Lemos/Campello set if authorised (11 scans, private ledger 2026-12-03); Muriaé 1905
-   images 682/688 (retrieval); a paid 300-dpi BPAR order (owner's go-ahead) for C-1673-1766 pp.0036/0044 and
+0. **Next:** promote the next triage-index candidates (owner's selection; Itaboraí set and the 1892 Aurora birth done
+   2026-12-17); Muriaé 1905 images 682/688 (retrieval); a paid 300-dpi BPAR order (owner's go-ahead) for C-1673-1766 pp.0036/0044 and
    O-1642-1696 p.0080; the Manoel Machado de Armende × Maria Pacheca marriage, the next test of PAR-0105's identity
    (the 1694 witness list did not settle it — LOG 2026-12-17).
 
@@ -157,7 +157,9 @@ subject's private records. Details are canonical in `data/sources/`; gaps in
     ~30 of 188 folhas were sampled). NOT catalogued as Simplício Armond pending a full
     folha-by-folha re-read of all 188 folhas (both esboço + final passes). Eliza's own
     parentage is UNAFFECTED (conflict #14, the 1879 Matilde Título). Heir #8 (Geraldo
-    Augusto vs Josepha Olimpia) is also provisional.
+    Augusto vs Josepha Olimpia) is also provisional. **2026-12-17:** Aurora's 1892 civil birth (CIV-0060) names
+    José Cezário × "Blandina" as her PATERNAL grandparents and Francisco Leocádio × Maria Joaquina as MATERNAL — on its
+    face Simplício as José Cezário's son, against PRB-0006; or a swapped clause. Open (P-0016 notes).
 17. RESOLVED (2026-09-13): Alcida Fernandes de Azevedo's father in her 1975 Mesquita
     death (CIV-0051) reads "Ascendino Maria de Azevedo", conflicting with the modelled
     father José Secundino de Azevedo (P-0038). Resolved in favour of P-0038 — attested

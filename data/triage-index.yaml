@@ -659,10 +659,12 @@ entries:
   size: 712664
   media_type: image/jpeg
   producer_path: evidence/images/rec-lemos-joaquim-baptism-1822-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - PAR-0138
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: 0e5e97d667d0a5ee60e150f0eda076e7306cc2f9c892d0eb920b1b6624dc768e
   size: 671577
   media_type: image/jpeg
@@ -999,10 +1001,12 @@ entries:
   size: 1037870
   media_type: image/jpeg
   producer_path: evidence/images/rec-lemos-joaquina-baptism-1823-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - PAR-0139
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: 18830b9e435d4c381336a768b3f6e4381d59e813ab7e43bd9481972787e973d7
   size: 505425
   media_type: image/jpeg
@@ -1823,10 +1827,12 @@ entries:
   size: 870822
   media_type: image/jpeg
   producer_path: evidence/images/rec-lemos-manoel-baptism-1831-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - PAR-0140
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: 2cf30931d2c35b1c793a614ae4488e975370477ef841d5855e134d7838519f7c
   size: 533427
   media_type: image/jpeg
@@ -2107,9 +2113,11 @@ entries:
   size: 152564
   media_type: image/jpeg
   producer_path: evidence/images/rec-armond-aurora-birth-boafamilia-1892-p1.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
+  disposition: promoted
+  target_ids:
+  - CIV-0060
   decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval to promote the 1892 Aurora birth, candidate-for-promotion of the same day)"
   source: value-gate-2026-12-17
 - sha256: 3362b5b57d29857d174b99740c639839084ec0f920fa7dd2a5ba3bf87191ff69
   size: 1871919
@@ -2740,10 +2748,12 @@ entries:
   size: 1173077
   media_type: image/jpeg
   producer_path: evidence/images/rec-lemos-manoel-maria-thereza-godparents-1856-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - FAN-0024
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: 42c5cb9694a480ac0ce0078dcb2c798b618024b70d41608817e58f8bdb6acc9f
   size: 1527788
   media_type: image/jpeg
@@ -2895,10 +2905,12 @@ entries:
   size: 962816
   media_type: image/jpeg
   producer_path: evidence/images/rec-lemos-manoel-escravo-estevao-filha-carolina-baptism-1824-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - FAN-0021
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: 456466287b3774e2c05cb472f1db6fcec3b03fac26550c1e0a312e156d7cf3fd
   size: 457646
   media_type: image/jpeg
@@ -2920,10 +2932,12 @@ entries:
   size: 1187232
   media_type: image/jpeg
   producer_path: evidence/images/rec-lemos-manoel-maria-thereza-godparents-1855-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - FAN-0023
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: 464c979bb6f1c144a8c3d760c1ce2ba5fa78fa1b053d3ca45c0e1e050185569f
   size: 192405
   media_type: image/jpeg
@@ -3318,9 +3332,11 @@ entries:
   size: 123744
   media_type: image/jpeg
   producer_path: evidence/images/rec-armond-aurora-birth-boafamilia-1892-p2.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
+  disposition: promoted
+  target_ids:
+  - CIV-0060
   decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval to promote the 1892 Aurora birth, candidate-for-promotion of the same day)"
   source: value-gate-2026-12-17
 - sha256: 4f1a18ec5823c79fe2c59ad1a10d99ed47b34fb268c64dfe9a74de01fbb76a7d
   size: 3277743
@@ -3851,10 +3867,12 @@ entries:
   size: 875643
   media_type: image/jpeg
   producer_path: evidence/images/rec-lemos-manoel-maria-thereza-godparents-1831-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - FAN-0022
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: 5bdf1aafe8b649175b0f421409f799ecfc381010e36fec476271a5067f7391da
   size: 827935
   media_type: image/jpeg
@@ -6927,10 +6945,12 @@ entries:
   size: 771197
   media_type: image/jpeg
   producer_path: evidence/images/rec-lemos-joaquina-ribeiro-baptism-1840-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - PAR-0142
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: a728510ad8f96e724ffa1b8affc1eb9c7858826fb7f7c0b12719aa8a6c8ba24b
   size: 1615395
   media_type: image/jpeg
@@ -7984,10 +8004,12 @@ entries:
   size: 1143079
   media_type: image/jpeg
   producer_path: evidence/images/rec-campello-jose-emerenciana-godparents-1822-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - FAN-0020
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: bdef75184b92d82e8e8b0fd7db51b2f1b1f22ae0877c82e3443b3023d82da480
   size: 1733904
   media_type: image/jpeg
@@ -8458,10 +8480,12 @@ entries:
   size: 964295
   media_type: image/jpeg
   producer_path: evidence/images/rec-lemos-manoel-maria-thereza-godparents-1821-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - FAN-0019
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: c94911946a6e62708c45246fd9ab17bf933b9507d1ec597796e583e329a67db9
   size: 766048
   media_type: image/jpeg
@@ -8906,10 +8930,12 @@ entries:
   size: 832596
   media_type: image/jpeg
   producer_path: evidence/images/rec-campello-procopio-baptism-1840-itaborai.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-03'
-  source: value-gate-2026-12-03
+  disposition: promoted
+  target_ids:
+  - PAR-0141
+  decided: '2026-12-17'
+  authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
+  source: value-gate-2026-12-17
 - sha256: d50b8973b1c587e4ea6bab4ade95e95831bf52377d2991b27a1182d4a3e825d1
   size: 881286
   media_type: image/jpeg

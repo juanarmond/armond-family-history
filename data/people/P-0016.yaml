@@ -22,9 +22,17 @@ name_variants:
   - CIV-0023
 event_ids:
 - E-0005
+- E-0153
 family_ids:
 - F-0006
 occupations:
+- value: commerciante
+  source_ids:
+  - CIV-0060
+  note: >-
+    "seu marido Simplicio José Ferreira Armond, commerciante, de quarenta annos de idade" —
+    declared by his son at Aurora's birth registration, Boa Família, 13 September 1892
+    (CIV-0060). FAN-0017 (1905, context) also calls him "commerciante".
 - value: 2.º supplente do subdelegado (distrito de Boa Família, Muriaé)
   source_ids:
   - GOV-0005
@@ -249,6 +257,34 @@ notes:
     material digitado e numa mensagem de lista, não num assento paroquial, e nada ainda liga
     Simplício ao tronco de Barbacena. Seus pais continuam DESCONHECIDOS; nenhum status, vínculo
     ou nome foi alterado.
+- text: >-
+    2026-12-17 — CIV-0060, the civil birth of his daughter Aurora (Boa Família, 10 September
+    1892), registered by their son Venancio José Ferreira Armond. It gives Simplício as
+    "commerciante, de quarenta annos de idade, natural de Thebas" (born c.1852, E-0153,
+    hypothesis), and its grandparent clause names José Cezario de Toledo × "Blandina" Maria de
+    Jesus as Aurora's PATERNAL grandparents and Francisco Leocadio de Toledo × Maria Joaquina de
+    Jesus as her MATERNAL ones. Read literally, that makes Simplício José Cezário's son — the
+    alternative of STATUS conflict 16 — and contradicts the note above ("He is NOT a child of José
+    Cezário"), which rests on PRB-0006 and on the 1867 "Simplicio José Ferreira de Tolledo". If
+    instead the sides were swapped by the clerk or the informant, Francisco Leocádio × Maria
+    Joaquina would be Simplício's parents. Nothing is restructured on one record; the conflict is
+    open and the parents remain UNKNOWN. A swap test: whichever reading holds must also explain
+    Eliza's "natural de Thebas" and her place as a representative under José Cezário's heir #4 in
+    1879 (PRB-0006).
+  text_pt: >-
+    2026-12-17 — CIV-0060, o nascimento civil da filha Aurora (Boa Família, 10 de setembro de
+    1892), registrado pelo filho Venancio José Ferreira Armond. Dá Simplício como "commerciante,
+    de quarenta annos de idade, natural de Thebas" (nascido c.1852, E-0153, hipótese), e a
+    cláusula dos avós nomeia José Cezario de Toledo × "Blandina" Maria de Jesus como avós PATERNOS
+    de Aurora e Francisco Leocadio de Toledo × Maria Joaquina de Jesus como MATERNOS. Lida à
+    letra, faz de Simplício filho de José Cezário — a alternativa do conflito 16 do STATUS — e
+    contradiz a nota acima ("NÃO é filho de José Cezário"), que assenta no PRB-0006 e no
+    "Simplicio José Ferreira de Tolledo" de 1867. Se, em vez disso, os lados foram trocados pelo
+    escrivão ou pelo informante, Francisco Leocádio × Maria Joaquina seriam os pais de Simplício.
+    Nada se reestrutura com um só registo; o conflito fica aberto e os pais continuam
+    DESCONHECIDOS. Teste da troca: a leitura que prevalecer tem de explicar também o "natural de
+    Thebas" de Eliza e o lugar dela como representante sob o herdeiro n.º 4 de José Cezário em
+    1879 (PRB-0006).
 profile: >-
   ## Interesting facts
 
@@ -309,6 +345,9 @@ profile: >-
   (CIV-0023) [PROVEN]. The FamilySearch tree adds five more — Julia (1882–1958), Aurora
   (1883), Rosalina (1885), Simplício Filho (1887) and Tereza (1888) — from tree data only,
   with no parent-naming record held here [LEAD].
+
+  - **Birth:** c.1852 at Thebas (Tebas), as his son declared at Aurora's birth registration in 1892 — "commerciante, de quarenta annos de idade, natural de Thebas" (CIV-0060, E-0153) [hypothesis — one informant; FAN-0017 of 1905 says "natural de Barbacena"].
+
 
   - **Death:** after 1902 [PROVEN] (NWS-0003); alive on 26 July 1913, when he witnessed the
   closing of a Muriaé inventário (FAN-0008, FAN context); and further named as a Toledo heir
@@ -613,7 +652,7 @@ profile: >-
 
   - CIV-0005 (Aristão's 1957 death, names Simplício) · CIV-0013 (Marfiza's 1962 death,
   names Simplício and Eliza) · CIV-0023 (1894 Aristides × João Braga marriage —
-  Simplício named as father and witness).
+  Simplício named as father and witness) · CIV-0060 (1892 civil birth of his daughter Aurora — "commerciante, de quarenta annos, natural de Thebas"; its grandparent clause conflicts with F-0026, see notes).
 
   - PRB-0001 (1881 Toledo heir list — "casado com D. Eliza Balbina de Toledo") ·
   PRB-0002 (1884 petition — his autograph) · PRB-0006 / PRB-0008 / PRB-0009 (Toledo
@@ -734,6 +773,9 @@ profile_pt: >-
   (CIV-0023) [PROVEN]. A árvore do FamilySearch acrescenta mais cinco — Julia (1882–1958),
   Aurora (1883), Rosalina (1885), Simplício Filho (1887) e Tereza (1888) — apenas por dados
   de árvore, sem registro que nomeie os pais disponível aqui [LEAD].
+
+  - **Nascimento:** c.1852 em Thebas (Tebas), segundo declarou o filho no registro de nascimento de Aurora em 1892 — "commerciante, de quarenta annos de idade, natural de Thebas" (CIV-0060, E-0153) [hipótese — um só informante; o FAN-0017 de 1905 diz "natural de Barbacena"].
+
 
   - **Óbito:** depois de 1902 [PROVEN] (NWS-0003); vivo em 26 de julho de 1913, quando
   testemunhou o encerramento de um inventário em Muriaé (FAN-0008, contexto FAN); e ainda
@@ -1048,7 +1090,7 @@ profile_pt: >-
 
   - CIV-0005 (óbito de 1957 de Aristão, nomeia Simplício) · CIV-0013 (óbito de 1962 de
   Marfiza, nomeia Simplício e Eliza) · CIV-0023 (casamento de 1894 de Aristides × João
-  Braga — Simplício nomeado pai e testemunha).
+  Braga — Simplício nomeado pai e testemunha) · CIV-0060 (nascimento civil de 1892 da filha Aurora — "commerciante, de quarenta annos, natural de Thebas"; a cláusula dos avós conflita com a F-0026, ver notas).
 
   - PRB-0001 (lista de herdeiros Toledo de 1881 — "casado com D. Eliza Balbina de
   Toledo") · PRB-0002 (petição de 1884 — sua assinatura autógrafa) · PRB-0006 / PRB-0008

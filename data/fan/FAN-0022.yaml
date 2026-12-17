@@ -1,0 +1,83 @@
+schema_version: 1
+id: FAN-0022
+title: >-
+  8 June 1831 Itaboraí baptism of Euflozina, daughter of Antonio Rodrigues and Leonarda Maria,
+  with Manoel de Lemos Pereira "e sua mulher Maria Thereza de Jezus" as godparents
+title_pt: >-
+  Batismo de Euflozina, filha de Antonio Rodrigues e Leonarda Maria, em Itaboraí, 8 de junho de
+  1831, tendo Manoel de Lemos Pereira "e sua mulher Maria Thereza de Jezus" como padrinhos
+record_type: Parish baptism register entry (batismo, original) — godparents
+record_category: other
+usage: context
+event_date:
+  kind: exact
+  value: "1831-06-08"
+  original_text: >-
+    "Aos oito dias do mez de Junho de mil oitocentos e trinta e hum annos"
+event_place_text: >-
+  Matriz de São João Batista de Itaboraí, Rio de Janeiro, Brazil
+repository:
+  name: FamilySearch (Brazil, Rio de Janeiro, Catholic parish registers)
+  archive_or_registry: Paróquia (Matriz) de São João Batista de Itaboraí, Rio de Janeiro
+  collection: >-
+    Brazil, Rio de Janeiro, registros paroquiais (FamilySearch); Itaboraí baptism book "Batismos
+    1829, Out-1842, Jan" (FamilySearch book title, per the retrieval side's scan ledger)
+  page: >-
+    fl. 56 (right-hand page), first entry
+  image: >-
+    Browse image 27 of the book = DGS 004620557_00030 (two-page spread)
+  catalogue_reference: >-
+    FamilySearch DGS 004620557, image 00030 (3:1:939F-DWVF-L). Delivered by the retrieval side
+    (producer file rec-lemos-manoel-maria-thereza-godparents-1831-itaborai.jpg, 4200×3533 px) and
+    read on the image here 2026-12-03 and 2026-12-17.
+access_date: "2026-12-17"
+language: pt-BR
+transcription: >-
+  [Right-hand page (fl. 56), first entry; margin "Euflozina". Read on the image 2026-12-17.] "Aos
+  oito dias do mez de Junho de mil oitocentos e trinta e hum annos nesta Matriz de Itaborahy
+  baptizei, e puz os Santos Oleos a innocente Euflozina, nascida a hum anno, filha legitima de
+  Antonio Rodrigues, e Leonarda Maria, naturaes [uncertain: elle] de S. Gonçalo e [uncertain:
+  ella] desta Freguezia: forão Padrinhos Manoel de Lemos Pereira, e sua mulher Maria Thereza de
+  Jezus; do que mandei fazer este assento, que assignei." [Signature:] "O Vig.o Fran.co
+  R.[uncertain: ois] da Penha"
+abstract: >-
+  Baptism at Itaboraí on 8 June 1831 of Euflozina, aged a year, legitimate daughter of Antonio
+  Rodrigues and Leonarda Maria; godparents "Manoel de Lemos Pereira, e sua mulher Maria Thereza de
+  Jezus" (P-0052, P-0053), two weeks after their own son Manoel's baptism (PAR-0140). FAN context.
+abstract_pt: >-
+  Batismo em Itaboraí, em 8 de junho de 1831, de Euflozina, com um ano, filha legítima de Antonio
+  Rodrigues e Leonarda Maria; padrinhos "Manoel de Lemos Pereira, e sua mulher Maria Thereza de
+  Jezus" (P-0052, P-0053), duas semanas depois do batismo do próprio filho Manoel (PAR-0140).
+  Contexto FAN.
+digital_file:
+  path: evidence/references/FAN-0022.jpg
+  sha256: 5baff3c5fed00077646251e0fbda8b14a51053cd8b11cca01a2ee023e8be7082
+participants:
+- person_id: P-0052
+  role: padrinho (godfather)
+  note: >-
+    "Manoel de Lemos Pereira", 8 June 1831, Itaboraí.
+- person_id: P-0053
+  role: madrinha (godmother)
+  note: >-
+    "sua mulher Maria Thereza de Jezus", 8 June 1831, Itaboraí.
+linked_places: []
+private: false
+notes:
+- text: >-
+    Identification [STRONG]: same names, "sua mulher", same parish, the same month as their son's
+    baptism.
+  text_pt: >-
+    Identificação [STRONG]: os mesmos nomes, "sua mulher", a mesma freguesia, o mesmo mês do
+    batismo do filho.
+- text: >-
+    FAN context only, never evidence for a genealogical conclusion (record_category "other": the
+    FAN schema has no parish-register category). Synced by the retrieval agent as
+    rec-lemos-manoel-maria-thereza-godparents-1831-itaborai.jpg (Itaboraí sweep, 2026-10-09),
+    value-gated here 2026-12-03 and promoted 2026-12-17 on the owner's instruction.
+  text_pt: >-
+    Contexto FAN apenas, nunca evidência para uma conclusão genealógica (record_category "other":
+    o esquema FAN não tem categoria de registo paroquial). Sincronizado pelo agente de recolha
+    como rec-lemos-manoel-maria-thereza-godparents-1831-itaborai.jpg (varredura de Itaboraí,
+    2026-10-09), avaliado aqui em 2026-12-03 e promovido em 2026-12-17 por instrução do
+    proprietário.
