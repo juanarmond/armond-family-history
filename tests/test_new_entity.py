@@ -19,6 +19,7 @@ from scripts.new_entity import (
     reserve_entity,
 )
 from scripts.validate_data import validate_repository
+from tests.test_validate_data import RepositoryFixture
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -185,6 +186,28 @@ class NewEntityTests(unittest.TestCase):
         self.assertEqual("P-0001", result.identifier)
         self.assertFalse(result.draft_path.exists())
         self.assertEqual(original, self.fixture.read_ledger())
+
+    def test_reserve_never_reissues_a_reclassified_source_identifier(self) -> None:
+        fixture = RepositoryFixture()
+        self.addCleanup(fixture.cleanup)
+        # The highest CIV is reclassified: it keeps its ID in another category
+        # directory, leaving data/sources/civil/ empty.
+        reclassified = fixture.root / "data/sources/parish/CIV-0001.yaml"
+        reclassified.parent.mkdir(parents=True)
+        (fixture.root / "data/sources/civil/CIV-0001.yaml").rename(reclassified)
+        validation = validate_repository(fixture.root, schema_dir=SCHEMA_DIR)
+        self.assertEqual((), validation.errors)
+        result = reserve_entity(
+            fixture.root,
+            "civil",
+            schema_dir=SCHEMA_DIR,
+            template_dir=PROJECT_ROOT / "templates" / "entities",
+        )
+        self.assertEqual("CIV-0002", result.identifier)
+        ledger = yaml.safe_load(
+            (fixture.root / "data/id-ledger.yaml").read_text(encoding="utf-8")
+        )
+        self.assertEqual(["CIV-0002"], ledger["reserved_ids"]["civil"])
 
     def test_materialize_refuses_to_overwrite_existing_draft(self) -> None:
         result = reserve_entity(

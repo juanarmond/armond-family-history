@@ -49,5 +49,11 @@ family-tree-viewer/kb/
 _local/
 
 # Entity transaction lock (scripts/new_entity.py) and its momentary temp file
+# (".<name>.<random>.tmp", so the name starts with two dots)
 .entity-transaction.lock
-.entity-transaction.lock.*.tmp
+..entity-transaction.lock.*.tmp
+# Crash leftovers of the same tool's atomic writes: ".<name>.<random>.tmp" beside
+# the file being written
+data/**/.*.tmp
+evidence/**/.*.tmp
+research/entity-drafts/.*.tmp

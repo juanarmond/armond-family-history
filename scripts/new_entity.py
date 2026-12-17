@@ -14,6 +14,7 @@ import shutil
 import stat
 import tempfile
 import uuid
+from collections import defaultdict
 from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -32,7 +33,12 @@ if __package__:
         format_identifier,
         parse_identifier,
     )
-    from .validation.model import ValidationResult, load_yaml, sha256_file
+    from .validation.model import (
+        ValidationResult,
+        is_private_store_path,
+        load_yaml,
+        sha256_file,
+    )
 else:
     from validate_data import REPOSITORY_ROOT, validate_repository
     from validation.identifiers import (
@@ -43,7 +49,12 @@ else:
         format_identifier,
         parse_identifier,
     )
-    from validation.model import ValidationResult, load_yaml, sha256_file
+    from validation.model import (
+        ValidationResult,
+        is_private_store_path,
+        load_yaml,
+        sha256_file,
+    )
 
 
 TRANSACTION_DIRECTORY = ".entity-promotion-transaction"
@@ -53,6 +64,8 @@ CHANGE_SET_KEYS = {"id", "promote", "replace", "evidence"}
 REPLACE_KEYS = {"path", "base_sha256", "content_from"}
 EVIDENCE_KEYS = {"from", "sha256", "to", "authorisation"}
 LEDGER_RELATIVE_PATH = "data/id-ledger.yaml"
+# The tracked, public evidence tree and the gitignored private store's evidence.
+EVIDENCE_ROOTS = ("evidence", "private/evidence")
 
 
 class AllocationError(RuntimeError):
@@ -189,10 +202,13 @@ def _transaction_lock(
         except (OSError, yaml.YAMLError):
             pid = None
         if pid is None:
+            # Never treated as stale, not even by recover: a holder that cannot
+            # be named cannot be proven dead.
             raise AllocationError(
-                f"lock: {lock_path} exists but names no readable pid; if no "
-                "entity transaction is running, run the recover command and "
-                "then remove the lock by hand"
+                f"lock: {lock_path} exists but names no readable pid, so its "
+                "holder cannot be checked; if no entity transaction is running, "
+                "remove the lock by hand, then run the recover command if an "
+                "unfinished transaction remains"
             )
         if _pid_is_running(pid):
             raise AllocationError(
@@ -344,12 +360,16 @@ def _allocated_numbers(
     ledger: dict[str, Any],
 ) -> set[int]:
     numbers: set[int] = set()
-    entity_dir = root / "data" / config.directory
-    if entity_dir.is_dir():
-        for path in entity_dir.glob("*.yaml"):
-            number = parse_identifier(path.stem, config)
-            if number is not None:
-                numbers.add(number)
+    paths = list((root / "data" / config.directory).glob("*.yaml"))
+    if kind in SOURCE_KINDS:
+        # A reclassified source keeps its ID (and prefix) in another category
+        # directory, so every category directory can hold this prefix.
+        paths += (root / "data" / "sources").glob("*/*.yaml")
+    paths += (root / "research" / "entity-drafts").glob("*.yaml")
+    for path in paths:
+        number = parse_identifier(path.stem, config)
+        if number is not None:
+            numbers.add(number)
     for section_name in ("reserved_ids", "retired_ids"):
         section = ledger.get(section_name, {})
         for identifier in section.get(kind, []):
@@ -435,8 +455,9 @@ def materialize_reserved_entity(
         return ReservationResult(identifier, draft_path, dry_run, recovered=True)
 
 
-def _confined_relative_path(value: Any, prefix: str) -> tuple[str | None, str]:
-    """Return a normalised repository-relative path under ``prefix``, or a problem."""
+def _confined_relative_path(value: Any, *prefixes: str) -> tuple[str | None, str]:
+    """Return a normalised repository-relative path under one of ``prefixes``
+    (each one or more segments), or a problem."""
     if not isinstance(value, str) or not value:
         return None, "must be a non-empty repository-relative path"
     segments = value.split("/")
@@ -444,9 +465,11 @@ def _confined_relative_path(value: Any, prefix: str) -> tuple[str | None, str]:
         return None, "must be a repository-relative POSIX path"
     if any(segment in {"", ".", ".."} for segment in segments):
         return None, "must not contain empty, '.' or '..' segments"
-    if segments[0] != prefix or len(segments) < 2:
-        return None, f"must be under {prefix}/"
-    return value, ""
+    for prefix in prefixes:
+        head = prefix.split("/")
+        if segments[: len(head)] == head and len(segments) > len(head):
+            return value, ""
+    return None, "must be under " + " or ".join(f"{prefix}/" for prefix in prefixes)
 
 
 def load_change_set(path: Path) -> ChangeSet:
@@ -548,7 +571,7 @@ def load_change_set(path: Path) -> ChangeSet:
             problems.append(f"{location}.from: must be an absolute file path")
             source = None
         expected = check_sha256(item.get("sha256"), f"{location}.sha256")
-        destination, problem = _confined_relative_path(item.get("to"), "evidence")
+        destination, problem = _confined_relative_path(item.get("to"), *EVIDENCE_ROOTS)
         if destination is None:
             problems.append(f"{location}.to: {problem}")
         authorisation = item.get("authorisation")
@@ -612,6 +635,16 @@ def _ledger_without_reservations(
     return updated
 
 
+def _evidence_file_records(entity: dict[str, Any]) -> list[dict[str, Any]]:
+    """A source or FAN entity's digital_file and additional_pages records."""
+    digital_file = entity.get("digital_file")
+    files = [digital_file] if isinstance(digital_file, dict) else []
+    pages = entity.get("additional_pages")
+    if isinstance(pages, list):
+        files += [page for page in pages if isinstance(page, dict)]
+    return files
+
+
 def _held_evidence_hashes(root: Path) -> dict[str, str]:
     """Map every evidence sha256 already held to the record that holds it."""
     held: dict[str, str] = {}
@@ -636,13 +669,7 @@ def _held_evidence_hashes(root: Path) -> dict[str, str]:
             entity = load_yaml(path)
             if not isinstance(entity, dict):
                 continue
-            digital_file = entity.get("digital_file")
-            files = [digital_file] if isinstance(digital_file, dict) else []
-            pages = entity.get("additional_pages")
-            files += [page for page in pages if isinstance(page, dict)] if isinstance(
-                pages, list
-            ) else []
-            for file_record in files:
+            for file_record in _evidence_file_records(entity):
                 if isinstance(file_record.get("sha256"), str):
                     held.setdefault(
                         file_record["sha256"], f"{entity.get('id')} ({path.name})"
@@ -690,7 +717,6 @@ def _resolve_change_set(
             continue
         replacements.append((replacement, live_path))
 
-    evidence_root = (root / "evidence").resolve()
     held = _held_evidence_hashes(root)
     transfers: list[tuple[EvidenceTransfer, Path]] = []
     seen_hashes: set[str] = set()
@@ -702,11 +728,20 @@ def _resolve_change_set(
                 "authorisation reference"
             )
             continue
+        private = is_private_store_path(transfer.destination)
+        if private and not (root / "private").is_dir():
+            problems.append(
+                f"{transfer.destination}: the private store (private/) is not "
+                "present in this checkout"
+            )
+            continue
+        allowed_root = EVIDENCE_ROOTS[1] if private else EVIDENCE_ROOTS[0]
         try:
-            destination.resolve().relative_to(evidence_root)
+            destination.resolve().relative_to((root / allowed_root).resolve())
         except ValueError:
             problems.append(
-                f"evidence destination escapes evidence/: {transfer.destination}"
+                f"evidence destination escapes {allowed_root}/: "
+                f"{transfer.destination}"
             )
             continue
         if transfer.destination in seen_paths or os.path.lexists(destination):
@@ -749,6 +784,87 @@ def _resolve_change_set(
         tuple(replacements),
         tuple(transfers),
     )
+
+
+def _check_evidence_privacy(
+    staging_root: Path, evidence: tuple[tuple[EvidenceTransfer, Path], ...]
+) -> None:
+    """Refuse a transfer that the staged records do not catalogue and clear.
+
+    Every transferred file must be referenced by a file record in the staged
+    document inventory or by a staged source or FAN digital_file/additional_pages.
+    A file bound for the tracked, public evidence/ tree also needs a staged
+    inventory record whose privacy_review is 'cleared' and whose sensitive_content
+    omits 'living-person-data'; the private store (private/evidence/) needs no
+    clearance.
+    """
+    if not evidence:
+        return
+    try:
+        inventory = load_yaml(staging_root / "data" / "document-inventory.yaml")
+    except (OSError, yaml.YAMLError) as exc:
+        raise _stage_error(
+            "evidence privacy", [f"cannot read the staged document inventory: {exc}"]
+        ) from exc
+    inventoried: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    documents = inventory.get("documents") if isinstance(inventory, dict) else None
+    for document in documents if isinstance(documents, list) else []:
+        files = document.get("files") if isinstance(document, dict) else None
+        for file_record in files if isinstance(files, list) else []:
+            if isinstance(file_record, dict) and isinstance(
+                file_record.get("path"), str
+            ):
+                inventoried[file_record["path"]].append(file_record)
+    cited: set[str] = set()
+    for kind in (*SOURCE_KINDS, "fan"):
+        for path in (staging_root / "data" / ENTITY_CONFIGS[kind].directory).glob(
+            "*.yaml"
+        ):
+            try:
+                entity = load_yaml(path)
+            except (OSError, yaml.YAMLError):
+                continue  # Reported by the staged validation that follows.
+            if isinstance(entity, dict):
+                cited.update(
+                    file_record["path"]
+                    for file_record in _evidence_file_records(entity)
+                    if isinstance(file_record.get("path"), str)
+                )
+
+    problems: list[str] = []
+    for transfer, _ in evidence:
+        destination = transfer.destination
+        records = inventoried.get(destination, [])
+        if not records and destination not in cited:
+            problems.append(
+                f"{destination} is referenced by no file record in the staged "
+                "document inventory and by no source or FAN digital_file or "
+                "additional_pages"
+            )
+            continue
+        if is_private_store_path(destination):
+            continue
+        if not records:
+            problems.append(
+                f"{destination} would enter the public evidence/ tree with no "
+                "staged document inventory record to carry its privacy review"
+            )
+            continue
+        for file_record in records:
+            review = file_record.get("privacy_review")
+            if review != "cleared":
+                problems.append(
+                    f"{destination} would enter the public evidence/ tree with "
+                    f"inventory privacy_review {review!r}, not 'cleared'"
+                )
+            if "living-person-data" in (file_record.get("sensitive_content") or []):
+                problems.append(
+                    f"{destination} would enter the public evidence/ tree with "
+                    "living-person-data in its inventory sensitive_content; "
+                    "transfer it under private/evidence/ instead"
+                )
+    if problems:
+        raise _stage_error("evidence privacy", problems)
 
 
 def _copy_tree(source: Path, destination: Path, *, hardlink: bool = False) -> None:
@@ -794,6 +910,14 @@ def _validate_prospective_promotion(
             _copy_tree(root / "data", staging_root / "data")
             _copy_tree(root / "research", staging_root / "research")
             _copy_tree(root / "evidence", staging_root / "evidence", hardlink=True)
+            if any(is_private_store_path(t.destination) for t, _ in evidence):
+                # A staged private/ makes the validator check every privately held
+                # scan, so stage the private store's evidence beside the new file.
+                _copy_tree(
+                    root / EVIDENCE_ROOTS[1],
+                    staging_root / EVIDENCE_ROOTS[1],
+                    hardlink=True,
+                )
             for identifier, _, config, _, _ in batch:
                 staging_draft = (
                     staging_root
@@ -830,6 +954,7 @@ def _validate_prospective_promotion(
             raise AllocationError(
                 f"stage: cannot build the staging copy: {exc}"
             ) from exc
+        _check_evidence_privacy(staging_root, evidence)
         validation = validate_repository(
             staging_root, schema_dir=resolved_schema_dir
         )

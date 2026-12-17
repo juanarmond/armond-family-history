@@ -141,7 +141,7 @@ replace:
 evidence:
   - from: <absolute path of the source file>
     sha256: <expected sha256>
-    to: evidence/<category>/<filename>   # must be under evidence/ and not exist
+    to: evidence/<category>/<filename>   # under evidence/ or private/evidence/; must not exist
     authorisation: <owner authorisation reference>
 ```
 
@@ -150,9 +150,13 @@ its stage. **lock**; **live pre-check** (the live repository must validate);
 **resolve** (drafts reserved and present, targets absent; each `base_sha256`
 equals the live file, else *stale replacement*; evidence matches its `sha256`,
 its hash is not already held by the inventory or a source/FAN file, and it
-carries an authorisation); **stage** and **validate staged** (a staging copy
-with every change applied must have no errors and no warning the live
-repository lacks); **journal**; **apply**; **post-commit validation**; then
+carries an authorisation; a `private/evidence/` destination needs the private
+store to be present); **stage**; **evidence privacy** (every transferred file
+must be referenced by a staged inventory file record or a source/FAN
+`digital_file`/`additional_pages`, and a file going to the public `evidence/`
+tree needs an inventory record with `privacy_review: cleared` and no
+`living-person-data`); **validate staged** (a staging copy with every change
+applied must have no errors and no warning the live repository lacks); **journal**; **apply**; **post-commit validation**; then
 commit. A change set that is already fully applied reports *already applied;
 nothing to do* and exits 0.
 

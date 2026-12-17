@@ -581,10 +581,15 @@ def validate_privacy(
     issues: list[Issue],
 ) -> None:
     sources = _merged_sources(entities)
+    # Living-person involvement comes from the whole citation graph, not only
+    # linked_people: a source cited by a living person's event, relationship or
+    # assertion concerns that person just as much as one that lists them.
+    living_by_source: dict[str, set[str]] = defaultdict(set)
     for person_id, person in entities["people"].items():
         if person.data.get("privacy") != "living":
             continue
         for source_id in source_ids_used_by_person(person_id, entities):
+            living_by_source[source_id].add(person_id)
             source = sources.get(source_id)
             if source is not None and source.data.get("private") is not True:
                 issues.append(
@@ -614,9 +619,13 @@ def validate_privacy(
     for source_id, source in sources.items():
         data = source.data
         location = display_path(source.path, root)
-        living = sorted(set(data.get("linked_people") or []) & living_ids)
+        living = sorted(
+            (set(data.get("linked_people") or []) & living_ids)
+            | living_by_source.get(source_id, set())
+        )
         paths = _evidence_paths(data)
-        if data.get("held_privately") is True:
+        held_privately = data.get("held_privately") is True
+        if held_privately:
             for field in held_privately_fields:
                 if field in data:
                     issues.append(
@@ -627,18 +636,51 @@ def validate_privacy(
                             "not in the public repository",
                         )
                     )
-        if living or data.get("held_privately") is True:
-            for path in paths:
-                if not is_private_store_path(path):
-                    issues.append(
-                        Issue(
-                            "error",
-                            f"{location}:$.digital_file",
-                            "the scan of a record naming a living person or held privately "
-                            f"must be in the private store, not {path}",
-                        )
+        if living or held_privately:
+            _require_private_store_scans(location, paths, living, issues)
+        if data.get("withhold_from_site") is not True:
+            if held_privately:
+                issues.append(
+                    Issue(
+                        "error",
+                        f"{location}:$.withhold_from_site",
+                        "a record held privately must be withheld from the site",
                     )
-        if any(is_private_store_path(path) for path in paths) and data.get("withhold_from_site") is not True:
+                )
+            elif any(is_private_store_path(path) for path in paths):
+                issues.append(
+                    Issue(
+                        "error",
+                        f"{location}:$.withhold_from_site",
+                        "a record whose scan is held privately must be withheld from the site",
+                    )
+                )
+
+    # A FAN record naming a living person shows that person's details in its scan
+    # just as a source does. Involvement is read from both ends of the link: the FAN
+    # entity's participants and the living person's own references.
+    living_by_fan: dict[str, set[str]] = defaultdict(set)
+    for person_id in living_ids:
+        for kind, identifier, _ in iter_references(entities["people"][person_id].data):
+            if kind == "fan":
+                living_by_fan[identifier].add(person_id)
+    for fan_id, fan in entities["fan"].items():
+        location = display_path(fan.path, root)
+        paths = _evidence_paths(fan.data)
+        living = sorted(
+            {
+                participant.get("person_id")
+                for participant in fan.data.get("participants") or []
+                if isinstance(participant, dict)
+                and participant.get("person_id") in living_ids
+            }
+            | living_by_fan.get(fan_id, set())
+        )
+        if living:
+            _require_private_store_scans(location, paths, living, issues)
+        if any(is_private_store_path(path) for path in paths) and fan.data.get(
+            "withhold_from_site"
+        ) is not True:
             issues.append(
                 Issue(
                     "error",
@@ -646,15 +688,22 @@ def validate_privacy(
                     "a record whose scan is held privately must be withheld from the site",
                 )
             )
-    for fan_id, fan in entities["fan"].items():
-        if any(is_private_store_path(path) for path in _evidence_paths(fan.data)) and fan.data.get(
-            "withhold_from_site"
-        ) is not True:
+
+
+def _require_private_store_scans(
+    location: str, paths: list[str], living: list[str], issues: list[Issue]
+) -> None:
+    concerning = (
+        f"concerning living person {', '.join(living)}" if living else "held privately"
+    )
+    for path in paths:
+        if not is_private_store_path(path):
             issues.append(
                 Issue(
                     "error",
-                    f"{display_path(fan.path, root)}:$.withhold_from_site",
-                    "a record whose scan is held privately must be withheld from the site",
+                    f"{location}:$.digital_file",
+                    f"the scan of a record {concerning} must be in the private store, "
+                    f"not {path}",
                 )
             )
 

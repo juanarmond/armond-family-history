@@ -83,6 +83,31 @@ class TriageIndexValidationTest(unittest.TestCase):
         self.write_index([entry(disposition="rejected")])
         self.assertTrue(any("held as evidence by CIV-0001" in m for m in self.messages()))
 
+    def test_promoted_targets_must_hold_the_file(self) -> None:
+        evidence = self.fixture.root / "evidence" / "civil" / "synthetic.jpg"
+        evidence.parent.mkdir(parents=True)
+        evidence.write_bytes(b"synthetic page a")
+        source = self.fixture.documents["sources"]["CIV-0001"]
+        source["digital_file"] = {"path": "evidence/civil/synthetic.jpg", "sha256": SHA_A}
+        second = copy.deepcopy(source)
+        second.update(id="CIV-0002", linked_people=[], linked_events=[])
+        del second["digital_file"]
+        self.fixture.documents["sources"]["CIV-0002"] = second
+        self.fixture.rewrite()
+        self.write_index([entry(disposition="promoted", target_ids=["CIV-0002"])])
+        self.assertTrue(any("no target holds this SHA-256 (it is held by CIV-0001)" in m for m in self.messages()))
+        self.write_index([entry(disposition="promoted", target_ids=["CIV-0001"])])
+        self.assertFalse([m for m in self.messages() if "SHA-256" in m])
+
+    def test_malformed_inventory_does_not_crash_the_triage_checks(self) -> None:
+        inventory = self.fixture.root / "data" / "document-inventory.yaml"
+        self.write_index([entry()])
+        for text in ("documents: [unclosed\n", "- not\n- a mapping\n", "documents: 7\n"):
+            with self.subTest(inventory=text):
+                inventory.write_text(text, encoding="utf-8")
+                messages = self.messages()  # must not raise
+                self.assertFalse([m for m in messages if "triage" in m.lower() or "sha256" in m])
+
     def test_unknown_target_is_an_error(self) -> None:
         self.write_index([entry(disposition="fan", target_ids=["FAN-0999"])])
         self.assertTrue(any("target FAN-0999 does not exist" in m for m in self.messages()))

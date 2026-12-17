@@ -13,6 +13,10 @@ It writes ``data/triage-index.yaml`` (public: SHA-256, size, media type, disposi
 target IDs and the producer filename when the filename names no living person — never
 record content) and a private migration report beside the ledger listing every row,
 how it mapped and every row that could not be mapped. No row is dropped silently.
+
+The value gate has since added entries of its own (other ``source`` values) to the
+index. A re-run rebuilds it from the ledger alone, so it refuses to overwrite an index
+holding any such entry unless ``--force`` is given.
 """
 
 from __future__ import annotations
@@ -38,6 +42,7 @@ SCAN_DIRS = ("research/evidence/images", "research/resources")
 SCAN_SUFFIXES = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".pdf"}
 ENTITY_ID = re.compile(r"\b(?:CIV|GOV|PAR|PRB|NWS|PUB|REC|FAN|DOC)-\d{4}\b")
 DATE = re.compile(r"\b(20\d\d-\d\d-\d\d)\b")
+MIGRATION_SOURCE = "ledger-migration-2026-10-11"
 
 # Free-text disposition → controlled vocabulary, first match wins (order matters).
 DISPOSITION_RULES: tuple[tuple[str, str], ...] = (
@@ -169,6 +174,19 @@ def consumer_holdings(root: Path) -> tuple[dict[str, set[str]], dict[str, list[t
     return held, files_of
 
 
+def foreign_entry_count(index: Path) -> int:
+    """Entries of an existing index that this migration did not write (value gate, backfills)."""
+    if not index.is_file():
+        return 0
+    document = yaml.safe_load(index.read_text(encoding="utf-8"))
+    entries = document.get("entries") if isinstance(document, dict) else None
+    return sum(
+        1
+        for entry in (entries if isinstance(entries, list) else [])
+        if not isinstance(entry, dict) or entry.get("source") != MIGRATION_SOURCE
+    )
+
+
 def parse_ledger(text: str) -> list[dict]:
     rows, section, header = [], None, None
     for number, line in enumerate(text.splitlines(), start=1):
@@ -194,7 +212,16 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--producer", type=Path, default=PRODUCER)
     parser.add_argument("--index", type=Path, default=INDEX)
     parser.add_argument("--report", type=Path, default=REPORT)
+    parser.add_argument("--force", action="store_true",
+                        help="overwrite an index that holds entries from other sources, dropping them")
     args = parser.parse_args(argv)
+
+    foreign = foreign_entry_count(args.index)
+    if foreign and not args.force:
+        print(f"REFUSED: {args.index} holds {foreign} entries from sources other than "
+              f"{MIGRATION_SOURCE}; re-running the migration would drop them. "
+              "Pass --force to overwrite anyway.")
+        return 1
 
     rows = parse_ledger(args.ledger.read_text(encoding="utf-8"))
     catalog = producer_catalog(args.producer)
@@ -236,7 +263,7 @@ def main(argv: list[str] | None = None) -> int:
                     "disposition": disposition,
                     "target_ids": [],
                     "decided": None,
-                    "source": "ledger-migration-2026-10-11",
+                    "source": MIGRATION_SOURCE,
                 })
                 entry["target_ids"] = sorted(set(entry["target_ids"]) | set(targets))
                 report.append(f"| {row['line']} | {digest[:12]} | {disposition} (by the target's held file; renamed at the producer) |")
@@ -261,7 +288,7 @@ def main(argv: list[str] | None = None) -> int:
                 "disposition": disposition,
                 "target_ids": [],
                 "decided": None,
-                "source": "ledger-migration-2026-10-11",
+                "source": MIGRATION_SOURCE,
             })
             if PRECEDENCE.index(disposition) < PRECEDENCE.index(entry["disposition"]):
                 entry["disposition"] = disposition

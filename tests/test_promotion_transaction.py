@@ -262,6 +262,42 @@ def parent_family_change_set(
     )
 
 
+def intake_transfer_change_set(
+    fixture: TransactionFixture,
+    destination: str,
+    *,
+    referenced: bool = True,
+    privacy_review: str = "cleared",
+    sensitive_content: tuple[str, ...] = (),
+) -> Path:
+    """One scan transferred for intake, with (or without) its inventory record."""
+    scan = fixture.write_producer_file("images/synthetic-scan.bin", SCAN_BYTES)
+    change_set: dict[str, Any] = {
+        "id": "synthetic intake transfer",
+        "evidence": [
+            {
+                "from": str(scan),
+                "sha256": sha256(SCAN_BYTES),
+                "to": destination,
+                "authorisation": AUTHORISATION,
+            }
+        ],
+    }
+    if referenced:
+        document = inventory_document(destination, sha256(SCAN_BYTES))
+        document.update(status="intake", proposed_source_id=None)
+        document["files"][0].update(
+            privacy_review=privacy_review, sensitive_content=list(sensitive_content)
+        )
+        change_set["replace"] = [
+            fixture.replacement(
+                "data/document-inventory.yaml",
+                {"version": 1, "documents": [document]},
+            )
+        ]
+    return fixture.write_change_set(change_set)
+
+
 class ChangeSetTransactionTests(unittest.TestCase):
     def new_fixture(self) -> TransactionFixture:
         fixture = TransactionFixture()
@@ -540,6 +576,35 @@ class ChangeSetTransactionTests(unittest.TestCase):
                 self.assertEqual(content, lock.read_text(encoding="utf-8"))
                 self.assertEqual([], fixture.read_ledger()["reserved_ids"]["people"])
 
+    def test_lock_with_an_unreadable_pid_is_never_stolen_even_by_recover(
+        self,
+    ) -> None:
+        fixture = AllocationFixture()
+        self.addCleanup(fixture.cleanup)
+        lock = fixture.root / LOCK_FILENAME
+        for content in ("acquired_at: test\n", "pid: [unclosed\n"):
+            with self.subTest(content=content):
+                lock.write_text(content, encoding="utf-8")
+                for operation in (
+                    lambda: reserve_entity(fixture.root, "person", schema_dir=SCHEMA_DIR),
+                    lambda: recover_transaction(fixture.root),
+                ):
+                    with self.assertRaisesRegex(
+                        AllocationError,
+                        "^lock: .* names no readable pid, .*remove the lock by "
+                        "hand, then run the recover command",
+                    ):
+                        operation()
+                    self.assertEqual(content, lock.read_text(encoding="utf-8"))
+                # The message's manual step works: recover then gets past the lock.
+                lock.unlink()
+                with self.assertRaisesRegex(
+                    AllocationError,
+                    "^recover: no unfinished promotion transaction exists$",
+                ):
+                    recover_transaction(fixture.root)
+        self.assertEqual([], fixture.read_ledger()["reserved_ids"]["people"])
+
     # T5 -----------------------------------------------------------------------
 
     def test_evidence_without_authorisation_is_refused(self) -> None:
@@ -610,6 +675,122 @@ class ChangeSetTransactionTests(unittest.TestCase):
                 ):
                     self.apply(fixture, change_set)
                 self.assertEqual(before, fixture.snapshot())
+
+    def test_public_evidence_transfer_needs_a_cleared_inventory_record(self) -> None:
+        destination = "evidence/civil/intake-scan.bin"
+        for case, options, expected in (
+            (
+                "unreferenced",
+                {"referenced": False},
+                f"{destination} is referenced by no file record in the staged "
+                "document inventory and by no source or FAN",
+            ),
+            (
+                "review pending",
+                {"privacy_review": "pending"},
+                f"{destination} would enter the public evidence/ tree with "
+                "inventory privacy_review 'pending', not 'cleared'",
+            ),
+            (
+                "living-person data",
+                {"sensitive_content": ("living-person-data",)},
+                f"{destination} would enter the public evidence/ tree with "
+                "living-person-data in its inventory sensitive_content",
+            ),
+        ):
+            with self.subTest(case=case):
+                fixture = self.new_fixture()
+                change_set = intake_transfer_change_set(fixture, destination, **options)
+                before = fixture.snapshot()
+                for dry_run in (True, False):
+                    with self.assertRaisesRegex(
+                        AllocationError, f"^evidence privacy: {expected}"
+                    ):
+                        self.apply(fixture, change_set, dry_run=dry_run)
+                self.assertEqual(before, fixture.snapshot())
+
+    def test_cleared_public_evidence_transfer_is_applied(self) -> None:
+        destination = "evidence/civil/intake-scan.bin"
+        change_set = intake_transfer_change_set(self.fixture, destination)
+        result = self.apply(self.fixture, change_set)
+        self.assertEqual((destination,), result.transferred)
+        self.assertEqual(sha256(SCAN_BYTES), self.fixture.live_sha256(destination))
+        self.assert_clean(self.fixture)
+
+    def test_source_cited_public_transfer_still_needs_an_inventory_record(self) -> None:
+        destination = "evidence/civil/CIV-0001-scan.bin"
+        scan = self.fixture.write_producer_file("images/synthetic-scan.bin", SCAN_BYTES)
+        source = copy.deepcopy(self.fixture.documents["sources"]["CIV-0001"])
+        source["digital_file"] = {"path": destination, "sha256": sha256(SCAN_BYTES)}
+        change_set = self.fixture.write_change_set(
+            {
+                "id": "scan cited by its source only",
+                "replace": [
+                    self.fixture.replacement("data/sources/civil/CIV-0001.yaml", source)
+                ],
+                "evidence": [
+                    {
+                        "from": str(scan),
+                        "sha256": sha256(SCAN_BYTES),
+                        "to": destination,
+                        "authorisation": AUTHORISATION,
+                    }
+                ],
+            }
+        )
+        before = self.fixture.snapshot()
+        with self.assertRaisesRegex(
+            AllocationError,
+            f"^evidence privacy: {destination} would enter the public evidence/ "
+            "tree with no staged document inventory record",
+        ):
+            self.apply(self.fixture, change_set)
+        self.assertEqual(before, self.fixture.snapshot())
+
+    def test_private_store_transfer_needs_a_reference_but_no_clearance(self) -> None:
+        destination = "private/evidence/civil/intake-scan.bin"
+        held = self.fixture.root / "private/evidence/civil/held.bin"
+        held.parent.mkdir(parents=True)
+        held.write_bytes(b"a privately held scan")
+        # A record already held in the private store must still validate once the
+        # staging copy has a private/ of its own.
+        self.fixture.documents["sources"]["CIV-0001"].update(
+            digital_file={
+                "path": "private/evidence/civil/held.bin",
+                "sha256": sha256(b"a privately held scan"),
+            },
+            withhold_from_site=True,
+        )
+        self.fixture.rewrite()
+        unreferenced = intake_transfer_change_set(
+            self.fixture, destination, referenced=False
+        )
+        with self.assertRaisesRegex(
+            AllocationError,
+            f"^evidence privacy: {destination} is referenced by no file record",
+        ):
+            self.apply(self.fixture, unreferenced)
+        change_set = intake_transfer_change_set(
+            self.fixture,
+            destination,
+            privacy_review="pending",
+            sensitive_content=("living-person-data",),
+        )
+        result = self.apply(self.fixture, change_set)
+        self.assertEqual((destination,), result.transferred)
+        self.assertEqual(sha256(SCAN_BYTES), self.fixture.live_sha256(destination))
+        self.assert_clean(self.fixture)
+
+    def test_private_store_transfer_needs_the_private_store(self) -> None:
+        destination = "private/evidence/civil/intake-scan.bin"
+        change_set = intake_transfer_change_set(self.fixture, destination)
+        before = self.fixture.snapshot()
+        with self.assertRaisesRegex(
+            AllocationError,
+            f"^resolve: {destination}: the private store \\(private/\\) is not present",
+        ):
+            self.apply(self.fixture, change_set)
+        self.assertEqual(before, self.fixture.snapshot())
 
     def test_inventory_transfer_must_match_one_of_its_files(self) -> None:
         scan = self.fixture.root / "evidence/civil/transfer.bin"
@@ -730,7 +911,13 @@ class ChangeSetTransactionTests(unittest.TestCase):
                     },
                 ],
                 "evidence": [
-                    {"from": "relative.bin", "sha256": "0" * 64, "to": "data/x.bin"}
+                    {"from": "relative.bin", "sha256": "0" * 64, "to": "data/x.bin"},
+                    {
+                        "from": "/absolute.bin",
+                        "sha256": "0" * 64,
+                        "to": "private/data/x.bin",
+                        "authorisation": AUTHORISATION,
+                    },
                 ],
                 "extra": True,
             }
@@ -747,7 +934,8 @@ class ChangeSetTransactionTests(unittest.TestCase):
             "$.replace[0].content_from: cannot be read",
             "$.replace[1].path: data/id-ledger.yaml is maintained by this tool",
             "$.evidence[0].from: must be an absolute file path",
-            "$.evidence[0].to: must be under evidence/",
+            "$.evidence[0].to: must be under evidence/ or private/evidence/",
+            "$.evidence[1].to: must be under evidence/ or private/evidence/",
             "$.evidence[0].authorisation: evidence transfer requires an owner "
             "authorisation reference",
         ):

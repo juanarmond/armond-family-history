@@ -922,6 +922,42 @@ class ValidateDataTests(unittest.TestCase):
         result = self.fixture.validate()
         self.assert_issue(result, "error", "draft ID must match filename P-0003")
 
+    def test_source_id_in_two_category_directories_is_a_duplicate(self) -> None:
+        # A reclassification that copies instead of moving leaves one ID in two files.
+        self.fixture.write_yaml(
+            "data/sources/parish/CIV-0001.yaml",
+            self.fixture.documents["sources"]["CIV-0001"],
+        )
+        result = self.fixture.validate()
+        self.assert_issue(
+            result,
+            "error",
+            "duplicate entity ID also used by data/sources/civil/CIV-0001.yaml",
+        )
+
+    def move_source_to_parish_directory(self) -> None:
+        civil = self.fixture.root / "data/sources/civil/CIV-0001.yaml"
+        parish = self.fixture.root / "data/sources/parish/CIV-0001.yaml"
+        parish.parent.mkdir(parents=True, exist_ok=True)
+        civil.rename(parish)
+
+    def test_reclassified_source_keeps_its_id_and_ledger_number(self) -> None:
+        # Reclassifying moves the file but never changes the ID; its number stays
+        # allocated in the CIV sequence, so CIV-0002 leaves no gap.
+        self.fixture.ledger["reserved_ids"]["civil"] = ["CIV-0002"]
+        self.fixture.rewrite()
+        self.move_source_to_parish_directory()
+        result = self.fixture.validate()
+        self.assertEqual((), result.errors)
+        self.assertEqual((), result.warnings)
+
+    def test_reclassified_source_id_cannot_also_be_reserved(self) -> None:
+        self.fixture.ledger["reserved_ids"]["civil"] = ["CIV-0001"]
+        self.fixture.rewrite()
+        self.move_source_to_parish_directory()
+        result = self.fixture.validate()
+        self.assert_issue(result, "error", "current and reserved identifiers overlap")
+
     def test_invalid_calendar_date_is_an_error(self) -> None:
         event = self.fixture.documents["events"]["E-0001"]
         event["date"] = {"kind": "exact", "value": "1900-02-30"}
@@ -1056,6 +1092,104 @@ class ValidateDataTests(unittest.TestCase):
         self.fixture.rewrite()
         result = self.fixture.validate()
         self.assert_issue(result, "error", "must be withheld from the site")
+
+    def test_record_held_privately_must_be_withheld_from_site(self) -> None:
+        self.fixture.documents["sources"]["CIV-0001"]["held_privately"] = True
+        self.fixture.rewrite()
+        result = self.fixture.validate()
+        self.assert_issue(result, "error", "a record held privately must be withheld from the site")
+
+    def test_source_cited_for_a_living_person_needs_a_private_store_scan(self) -> None:
+        # CIV-0002 does not list P-0001 in linked_people, but P-0001's parent
+        # relationship cites it, so its scan shows a living person's details.
+        self.fixture.documents["people"]["P-0001"]["privacy"] = "living"
+        evidence_path = self.fixture.root / "evidence/civil/example.txt"
+        evidence_path.parent.mkdir(parents=True)
+        evidence_path.write_bytes(b"synthetic fixture")
+        source = copy.deepcopy(self.fixture.documents["sources"]["CIV-0001"])
+        source["id"] = "CIV-0002"
+        source["linked_people"] = []
+        source["linked_events"] = []
+        source["digital_file"] = {
+            "path": "evidence/civil/example.txt",
+            "sha256": hashlib.sha256(b"synthetic fixture").hexdigest(),
+        }
+        self.fixture.documents["sources"]["CIV-0002"] = source
+        relationship = self.fixture.documents["families"]["F-0001"]["children"][0][
+            "parent_relationships"
+        ][0]
+        relationship["source_ids"].append("CIV-0002")
+        self.fixture.rewrite()
+        result = self.fixture.validate()
+        self.assert_issue(
+            result,
+            "error",
+            "concerning living person P-0001 must be in the private store, "
+            "not evidence/civil/example.txt",
+        )
+
+    def fan_document(self, scan_path: str) -> dict[str, Any]:
+        return {
+            "schema_version": 1,
+            "id": "FAN-0001",
+            "title": "Example witness record",
+            "record_type": "notarial deed",
+            "record_category": "notarial",
+            "usage": "context",
+            "repository": {"name": "Example notary"},
+            "access_date": "2026-07-28",
+            "language": "Portuguese",
+            "transcription": "Synthetic text.",
+            "abstract": "Synthetic fixture used only for validator tests.",
+            "digital_file": {
+                "path": scan_path,
+                "sha256": hashlib.sha256(b"synthetic fixture").hexdigest(),
+            },
+            "participants": [{"person_id": "P-0001", "role": "witness"}],
+            "private": False,
+        }
+
+    def test_fan_record_naming_a_living_person_needs_a_private_store_scan(self) -> None:
+        self.fixture.documents["people"]["P-0001"]["privacy"] = "living"
+        evidence_path = self.fixture.root / "evidence/fan/example.txt"
+        evidence_path.parent.mkdir(parents=True)
+        evidence_path.write_bytes(b"synthetic fixture")
+        self.fixture.documents["fan"] = {
+            "FAN-0001": self.fan_document("evidence/fan/example.txt")
+        }
+        self.fixture.rewrite()
+        result = self.fixture.validate()
+        self.assert_issue(
+            result,
+            "error",
+            "concerning living person P-0001 must be in the private store, "
+            "not evidence/fan/example.txt",
+        )
+
+    def test_fan_record_naming_a_living_person_may_hold_its_scan_privately(self) -> None:
+        self.fixture.documents["people"]["P-0001"]["privacy"] = "living"
+        fan = self.fan_document("private/evidence/fan/absent.txt")
+        fan["withhold_from_site"] = True
+        self.fixture.documents["fan"] = {"FAN-0001": fan}
+        self.fixture.rewrite()
+        result = self.fixture.validate()
+        self.assertEqual((), result.errors, [issue.render() for issue in result.errors])
+
+    def test_url_must_use_http_or_https(self) -> None:
+        self.fixture.documents["sources"]["CIV-0001"]["repository"]["url"] = (
+            "javascript:alert(1)"
+        )
+        self.fixture.rewrite()
+        result = self.fixture.validate()
+        self.assert_issue(result, "error", "does not match '^https?://")
+
+    def test_https_url_is_accepted(self) -> None:
+        self.fixture.documents["sources"]["CIV-0001"]["repository"]["url"] = (
+            "https://example.invalid/record/1"
+        )
+        self.fixture.rewrite()
+        result = self.fixture.validate()
+        self.assertEqual((), result.errors)
 
     def test_evidence_checksum_mismatch_is_an_error(self) -> None:
         evidence_path = self.fixture.root / "evidence/civil/example.txt"

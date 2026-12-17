@@ -164,6 +164,10 @@ def load_entities(
     entities: dict[str, dict[str, LoadedEntity]] = {
         kind: {} for kind in ENTITY_CONFIGS
     }
+    # One ID, one file, across every entity directory. A reclassified source moves
+    # to its new category directory but keeps its ID (and prefix), so a copy left
+    # behind in the old directory would otherwise pass as a second, distinct source.
+    loaded_by_id: dict[str, LoadedEntity] = {}
     entity_count = 0
 
     for kind, config in ENTITY_CONFIGS.items():
@@ -222,7 +226,7 @@ def load_entities(
                         f"filename must be {expected_filename!r} to match the entity ID",
                     )
                 )
-            previous = entities[kind].get(identifier)
+            previous = loaded_by_id.get(identifier)
             if previous is not None:
                 issues.append(
                     Issue(
@@ -233,6 +237,7 @@ def load_entities(
                     )
                 )
                 continue
+            loaded_by_id[identifier] = loaded
             entities[kind][identifier] = loaded
 
     return entities, entity_count
@@ -348,10 +353,16 @@ def validate_id_ledger(
                 numbers.add(number)
             parsed_sections[section_name][kind] = numbers
 
+    # Account for each identifier under its prefix, not its directory: a reclassified
+    # source keeps its ID in another category directory, and its number stays
+    # allocated in its prefix's sequence.
+    current_ids = {
+        identifier for bucket in entities.values() for identifier in bucket
+    }
     for kind, config in ENTITY_CONFIGS.items():
         current_numbers = {
             number
-            for identifier in entities[kind]
+            for identifier in current_ids
             if (number := parse_identifier(identifier, config)) is not None
         }
         reserved_numbers = parsed_sections["reserved_ids"].get(kind, set())
