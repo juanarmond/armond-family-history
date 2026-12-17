@@ -5,6 +5,11 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — Place PL-0010, São Sebastião (Terceira) (2026-12-17)
+
+- The ten São Sebastião events of the Terceira trunk now carry `place_id: PL-0010` (their place_text kept), and the
+  ten parish sources behind them list it in `linked_places`. E-0138 keeps only its church-specific place_text.
+
 ### Changed — Nationality rule for the Portuguese islands (2026-12-17)
 
 - `data/README.md` checklist item 4 (owner-approved wording): a person born in mainland Portugal, the Azores or

@@ -1,0 +1,46 @@
+schema_version: 1
+id: PL-0010
+preferred_name: São Sebastião, Terceira, Azores, Portugal
+name_variants:
+- value: S. Bas.am
+  source_ids:
+  - PAR-0104
+  note: '"esta Matriz da villa de S. Bas.am" (1690 marriage act; the abbreviation read [uncertain]).'
+- value: S. Seb.am
+  source_ids:
+  - PAR-0100
+  note: '"natural e freguez desta Matriz de S. Seb.am" (1727 death act).'
+place_type: parish
+historical_jurisdiction: >-
+  Parish of São Sebastião, with its Matriz in the Vila de São Sebastião, on the island of
+  Terceira, Azores, in the diocese of Angra; Portuguese Crown territory. The registers of
+  baptisms (TER-AH-SAOSEBASTIAO-B-…), marriages (C-…) and deaths (O-…) of this parish are held
+  by the Biblioteca Pública e Arquivo Regional de Angra do Heroísmo (BPAR) and published on
+  Culturacores.
+current_equivalent: São Sebastião (Vila de São Sebastião), municipality of Angra do Heroísmo, Terceira, Azores, Portugal
+source_ids:
+- PAR-0087
+- PAR-0088
+- PAR-0089
+- PAR-0097
+- PAR-0098
+- PAR-0099
+- PAR-0100
+- PAR-0103
+- PAR-0136
+- PAR-0137
+notes:
+- text: >-
+    Created 2026-12-17 so that the São Sebastião events of the Terceira trunk (E-0126, E-0127,
+    E-0129, E-0130, E-0135, E-0136, E-0137, E-0139, E-0151, E-0152) link to one place instead of
+    repeating free text. The parish is the place of record — the book each act is entered in;
+    an act that names a particular church keeps that church in its event's place_text (E-0138,
+    the 1690 marriage "na Igreja de N. S.ra da Graça", is left without this place for that
+    reason). No coordinates are given: none were checked against a source.
+  text_pt: >-
+    Criado em 2026-12-17 para que os eventos de São Sebastião do tronco da Terceira (E-0126,
+    E-0127, E-0129, E-0130, E-0135, E-0136, E-0137, E-0139, E-0151, E-0152) se liguem a um só
+    lugar, em vez de repetirem texto livre. A freguesia é o lugar de registo — o livro em que cada
+    assento está lançado; um assento que nomeie uma igreja em particular guarda essa igreja no
+    place_text do seu evento (o E-0138, o casamento de 1690 "na Igreja de N. S.ra da Graça", fica
+    sem este lugar por essa razão). Não se dão coordenadas: nenhuma foi verificada numa fonte.
