@@ -7,3 +7,16 @@ compatibility_date = "2024-11-01"
 # The Gemini API key is a SECRET, never committed. Set it with:
 #   wrangler secret put GEMINI_API_KEY
 # (or Worker → Settings → Variables and Secrets → Add, in the dashboard).
+#
+# Optional, also a SECRET: VIEWER_REGISTRY, the token-gated personalisation registry for
+# living relatives (`make upload-viewers`; shape and token issuance in README.md).
+
+# Optional per-IP rate limit on Gemini calls. worker.js uses env.RATE_LIMITER only when it
+# is bound; without it there is no per-IP limit. Uncomment to enable (check the syntax in
+# Cloudflare's Rate Limiting binding docs first — older Wrangler used [[unsafe.bindings]]
+# with type = "ratelimit"). namespace_id is any integer unique within the account; period
+# must be 10 or 60 seconds; the limit is counted per Cloudflare location.
+# [[ratelimits]]
+# name = "RATE_LIMITER"
+# namespace_id = "1001"
+# simple = { limit = 10, period = 60 }

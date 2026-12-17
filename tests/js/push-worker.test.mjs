@@ -1,6 +1,7 @@
 // End-to-end tests of the family-notify Worker's HTTP handler, with an in-memory KV
 // namespace and a mocked push service: origin checks, subscription validation, the
-// /notify token, cleanup of dead subscriptions, idempotent re-runs and pagination.
+// /notify token, cleanup of dead subscriptions, idempotent re-runs (with retries of
+// temporary failures) and pagination.
 import { afterEach, test } from "node:test";
 import assert from "node:assert/strict";
 
@@ -160,6 +161,48 @@ test("re-sending the same message id skips pages that already went out", async (
   assert.equal(again.sent, 0);
   assert.equal(again.skipped, 1);
   assert.equal(pushes, 1);
+});
+
+test("a page whose pushes all failed temporarily is sent again on a re-run", async () => {
+  const env = await makeEnv();
+  await worker.fetch(post("/subscribe", { subscription: await browserSubscription("https://fcm.googleapis.com/fcm/send/a") }), env);
+  await worker.fetch(post("/subscribe", { subscription: await browserSubscription("https://fcm.googleapis.com/fcm/send/b") }), env);
+  let status = 503;
+  let pushes = 0;
+  globalThis.fetch = async () => { pushes += 1; return new Response(null, { status }); };
+  const first = await (await worker.fetch(post("/notify", { ...MESSAGE, id: "outage" }, AUTH), env)).json();
+  assert.deepEqual([first.sent, first.failed], [0, 2]);
+  status = 201;
+  const retried = await (await worker.fetch(post("/notify", { ...MESSAGE, id: "outage" }, AUTH), env)).json();
+  assert.deepEqual([retried.sent, retried.failed, retried.skipped], [2, 0, 0]);
+  const done = await (await worker.fetch(post("/notify", { ...MESSAGE, id: "outage" }, AUTH), env)).json();
+  assert.deepEqual([done.sent, done.skipped], [0, 2]);
+  assert.equal(pushes, 4);
+});
+
+test("a re-run retries only the devices that failed temporarily, never the delivered ones", async () => {
+  const env = await makeEnv();
+  for (const device of ["ok", "busy", "broken"]) {
+    await worker.fetch(post("/subscribe", { subscription: await browserSubscription(`https://fcm.googleapis.com/fcm/send/${device}`) }), env);
+  }
+  const calls = [];
+  let busyStatus = 429;
+  globalThis.fetch = async (url) => {
+    calls.push(String(url));
+    if (String(url).endsWith("busy")) return new Response(null, { status: busyStatus });
+    return new Response(null, { status: String(url).endsWith("broken") ? 403 : 201 });
+  };
+  const first = await (await worker.fetch(post("/notify", { ...MESSAGE, id: "partial" }, AUTH), env)).json();
+  assert.deepEqual([first.sent, first.failed], [1, 2]);
+  calls.length = 0;
+  busyStatus = 201;
+  const second = await (await worker.fetch(post("/notify", { ...MESSAGE, id: "partial" }, AUTH), env)).json();
+  assert.deepEqual(calls.map((url) => url.split("/").pop()), ["busy"], "only the temporary failure is retried");
+  assert.deepEqual([second.sent, second.failed, second.skipped], [1, 0, 2]);
+  calls.length = 0;
+  const third = await (await worker.fetch(post("/notify", { ...MESSAGE, id: "partial" }, AUTH), env)).json();
+  assert.equal(calls.length, 0);
+  assert.equal(third.skipped, 3);
 });
 
 test("notify pages through subscribers 20 at a time", async () => {

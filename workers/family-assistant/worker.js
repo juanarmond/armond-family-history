@@ -5,7 +5,10 @@
 // stateless RAG proxy — the Gemini API key lives here as a Worker secret and is
 // never exposed to the browser.
 //
-// Per request (POST /  body: { question, lang }):
+// Per request (POST /  body: { question, lang, viewer? }):
+//   0. Refuse requests from an Origin other than the site (403), oversized bodies (413) and
+//      malformed input (400); apply the optional per-IP RATE_LIMITER binding before any
+//      Gemini call (429).
 //   1. Load the knowledge base + name index from the public Pages site (edge-cached).
 //   2. Resolve the people/documents the question mentions to IDs.
 //   3. For a two-person "how are X and Y related?" question, compute the exact
@@ -19,6 +22,8 @@
 // Privacy: the knowledge base is built with the same living-person filter as the
 // public site (P-0001/2/3 and their documents are excluded), so nothing private is
 // reachable here. The system prompt additionally forbids speculation about the living.
+// The optional VIEWER_REGISTRY secret (personal context for a living relative) is unlocked
+// only by that entry's unguessable token, never by a name, and its answers are never cached.
 
 const ALLOW_ORIGIN = "https://juanarmond.github.io";
 // Where the Worker reads the knowledge base. Overridable via the KB_BASE env var so
@@ -33,6 +38,11 @@ const DEFAULT_KB_BASE = "https://juanarmond.github.io/armond-family-history/kb/"
 const MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"];
 
 const MAX_QUESTION_CHARS = 2000;
+const MAX_BODY_CHARS = 8192; // a question, a language and a viewer token fit easily
+// A viewer token must be unguessable: at least 128 bits of base64url (22 chars). Entries with
+// a shorter or missing token are never used, so a name can never unlock personal context.
+const MIN_VIEWER_TOKEN_CHARS = 22;
+const MAX_VIEWER_TOKEN_CHARS = 128;
 const MAX_PEOPLE = 6; // people resolved directly from the question
 const MAX_PEOPLE_EXPANDED = 10; // resolved people + their immediate family (full records fetched)
 const MAX_SOURCES = 8; // Tier B source files fetched per query
@@ -43,7 +53,7 @@ const AMBIGUOUS_TOKEN_MAX = 4; // skip a name token shared by more than this man
 // to also invalidate every cached answer after a LOGIC change (system prompt, model,
 // answer formatting) that the data version would not catch on its own.
 const CACHE_TTL_SECONDS = 31536000; // 1 year (best-effort — the Cache API still evicts under pressure)
-const CACHE_VERSION = "20"; // bump to invalidate cached ANSWERS after a prompt/model change
+const CACHE_VERSION = "21"; // bump to invalidate cached ANSWERS after a prompt/model change
 const SUGGEST_VERSION = "2"; // bump to invalidate cached SUGGESTION pools after changing their prompt
 
 // The production site, or any localhost origin (for `wrangler dev` + a local static
@@ -60,6 +70,93 @@ function corsHeaders(request) {
     "Access-Control-Allow-Headers": "Content-Type",
     "Vary": "Origin",
   };
+}
+
+function jsonResponse(cors, data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { ...cors, "Content-Type": "application/json" },
+  });
+}
+
+// Read and validate the JSON body: a plain object no larger than MAX_BODY_CHARS. Returns
+// { data } or { status, error } so the caller answers with CORS headers, never a bare 500.
+async function readBody(request) {
+  const declared = Number(request.headers.get("Content-Length") || 0);
+  if (declared > MAX_BODY_CHARS) return { status: 413, error: "Request too large." };
+  const text = await request.text().catch(() => "");
+  if (text.length > MAX_BODY_CHARS) return { status: 413, error: "Request too large." };
+  let data;
+  try { data = JSON.parse(text); } catch { return { status: 400, error: "Invalid JSON body." }; }
+  if (!data || typeof data !== "object" || Array.isArray(data)) {
+    return { status: 400, error: "Invalid JSON body." };
+  }
+  if (data.question !== undefined && typeof data.question !== "string") {
+    return { status: 400, error: "Invalid question." };
+  }
+  return { data };
+}
+
+// Constant-time string comparison (same as family-notify's): the loop always covers the
+// longer input, so the time taken does not reveal how much of a token matched.
+const encoder = new TextEncoder();
+function sameSecret(given, expected) {
+  const a = encoder.encode(given || "");
+  const b = encoder.encode(expected || "");
+  let diff = a.length ^ b.length;
+  for (let i = 0; i < Math.max(a.length, b.length); i += 1) diff |= (a[i] || 0) ^ (b[i] || 0);
+  return diff === 0 && b.length > 0;
+}
+
+// The VIEWER_REGISTRY entry whose `token` equals the request's `viewer` value, or null.
+// The registry (a secret, never in the repo) maps a label to { token, name, full_name, born,
+// relation_en, parents_en, lineage }. Only an entry with its own unguessable token can match;
+// every entry is compared (no early exit), and a malformed registry simply disables it.
+function resolveViewer(registryJson, token) {
+  if (!registryJson || typeof token !== "string") return null;
+  if (token.length < MIN_VIEWER_TOKEN_CHARS || token.length > MAX_VIEWER_TOKEN_CHARS) return null;
+  let registry;
+  try { registry = JSON.parse(registryJson); } catch { return null; }
+  if (!registry || typeof registry !== "object" || Array.isArray(registry)) return null;
+  let match = null;
+  for (const [label, entry] of Object.entries(registry)) {
+    if (label.startsWith("_") || !entry || typeof entry !== "object") continue;
+    const expected = typeof entry.token === "string" ? entry.token : "";
+    if (expected.length < MIN_VIEWER_TOKEN_CHARS) continue; // no strong token: never used
+    if (sameSecret(token, expected) && !match) match = entry;
+  }
+  return match;
+}
+
+// The personal preamble for a token-identified viewer. Kinship is left to the entry's own
+// lineage and the family graph: no relationship is hard-coded here.
+function viewerHeader(entry) {
+  const text = (value) => (typeof value === "string" ? value.trim() : "");
+  const fullName = text(entry.full_name) || text(entry.name);
+  if (!fullName) return null;
+  const born = text(entry.born) ? ` (born ${text(entry.born)})` : "";
+  const about = [text(entry.relation_en), text(entry.parents_en)].filter(Boolean).join(", ");
+  const lineage = text(entry.lineage);
+  return `VIEWER CONTEXT — The person reading this answer is ${fullName}${born}${about ? `, ${about}` : ""}.` +
+    `${lineage ? ` ${lineage.replace(/\.?$/, ".")}` : ""} When they ask about "my family", "my ancestors", or ` +
+    `"where I come from", they mean their own line as described here. Address them as ` +
+    `${text(entry.name) || fullName}, frame relationships from their perspective — derive every kinship ` +
+    `term (generation, paternal or maternal side) from this lineage and the family graph, never guess ` +
+    `it — and greet them warmly by name where it feels natural.\n\n`;
+}
+
+// Optional per-IP limit on Gemini calls, active only when a Workers Rate Limiting binding
+// named RATE_LIMITER is configured (see wrangler.toml / README). Fails open: the binding is
+// a guard, not a dependency, so an error in it never blocks the assistant.
+async function rateLimited(env, request) {
+  if (!env.RATE_LIMITER || typeof env.RATE_LIMITER.limit !== "function") return false;
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  try {
+    const { success } = await env.RATE_LIMITER.limit({ key: ip });
+    return success === false;
+  } catch {
+    return false;
+  }
 }
 
 function normalize(text) {
@@ -214,8 +311,15 @@ function immediateFamily(kb, pid) {
   return out;
 }
 
+// Words that make a question relational. Stems with no trailing \b, so the inflected forms
+// match too (ancestors, descendant/descendente, parentes/parentesco, relacionado, ligado).
+// Tested against normalize(question), so accents are already stripped and case folded.
 const RELATIONAL_RE =
-  /\b(related|relation|relationship|connected|descend|ancestor|parente|parentes|relacionad|relaç[aã]o|conex[aã]o)\b/i;
+  /\b(?:related|relation|relative|connect|descend|ancestor|parente|relacionad|relacao|conexao|ligad[oa]|ligacao)/;
+
+function isRelationalQuestion(question) {
+  return RELATIONAL_RE.test(normalize(question));
+}
 
 const SYSTEM_PROMPT = `You are the genealogy assistant for the Armond ("Four Rivers") family history project.
 Answer strictly from the FAMILY DATA and FULL RECORDS provided in the user message — this is a
@@ -262,8 +366,8 @@ accuracy or asserting anything the records do not support.
 - SURFACE THE INTERESTING DETAIL: find the one thing in the profile/records a reader would find
   genuinely fascinating — the human texture, not just the skeleton — and make sure it lands.
 - CLOSE WITH INSIGHT: end on a short, memorable line that steps back — what this tells us, or how this
-  person/record fits the larger story: the "four rivers" converging, the line down to **Iris Bohrer
-  Muniz** (P-0007), a family pattern of migration, land, faith or resilience. Leave the reader with
+  person/record fits the larger story: the "four rivers" (the Armond, Engracio, Muniz and Bohrer lines)
+  converging, a family pattern of migration, land, faith or resilience. Leave the reader with
   meaning, not just data.
 The hook and the closing must themselves be grounded — things the records actually support (mark any
 inference). Never invent drama, never embellish a fact, never pad.
@@ -320,8 +424,10 @@ plus vital stats. Structure it as:
    to know BOTH people, not a thin summary of each.
 3. Close with the SIGNIFICANCE of the connection for the family: what this link represents — e.g. the
    point where two family lines converge, a marriage that united two of the "four rivers", or an
-   ancestral bridge down to Iris Bohrer Muniz (P-0007). Make it full and vivid — this is a highlight
-   moment, so give it depth and a sense of the family's story, not a bare fact.
+   ancestral bridge down to one of the four grandparents who head them (P-0004, P-0005, P-0006,
+   P-0007) — the four lines meet only in the present, living generation, which the data deliberately
+   omits. Make it full and vivid — this is a highlight moment, so give it depth and a sense of the
+   family's story, not a bare fact.
 
 Always:
 - Put ONLY the person's id in parentheses right after their name the first time it appears —
@@ -449,7 +555,10 @@ Rules:
 
 // Named exports for offline unit testing of the deterministic retrieval/BFS logic.
 // The Cloudflare runtime only ever calls the default export's fetch(); these are inert there.
-export { normalize, resolvePeople, resolveSources, buildAdjacency, relationshipPath };
+export {
+  normalize, resolvePeople, resolveSources, buildAdjacency, relationshipPath,
+  isRelationalQuestion, resolveViewer, viewerHeader, sameSecret,
+};
 
 export default {
   async fetch(request, env, ctx) {
@@ -458,56 +567,30 @@ export default {
     if (request.method !== "POST") {
       return new Response("Method Not Allowed", { status: 405, headers: cors });
     }
+    // Only the site (or a localhost dev server) may call the assistant. Browsers cannot fake
+    // the Origin header; a script can, so this is a cheap filter, not authentication — the
+    // optional RATE_LIMITER binding below is the second guard.
+    if (!isAllowedOrigin(request.headers.get("Origin") || "")) {
+      return jsonResponse(cors, { error: "Forbidden." }, 403);
+    }
     if (!env.GEMINI_API_KEY) {
-      return new Response(JSON.stringify({ error: "Assistant not configured." }), {
-        status: 503,
-        headers: { ...cors, "Content-Type": "application/json" },
-      });
+      return jsonResponse(cors, { error: "Assistant not configured." }, 503);
     }
 
     const url = new URL(request.url);
-    const data = await request.json().catch(() => ({}));
-    const lang = data && data.lang === "pt" ? "pt" : "en";
+    const input = await readBody(request);
+    if (input.error) return jsonResponse(cors, { error: input.error }, input.status);
+    const data = input.data;
+    const lang = data.lang === "pt" ? "pt" : "en";
     const kbBase = env.KB_BASE || DEFAULT_KB_BASE;
 
-    // Viewer personalisation: explicit "viewer" key from the client (set after self-introduction)
-    // OR auto-detected from the question text ("I am Felipe", "Eu sou Hugo", etc.).
-    // The registry lives in the VIEWER_REGISTRY secret (JSON, never in the repo).
-    let viewerKey = (typeof data.viewer === "string" ? data.viewer.trim().toLowerCase() : "").slice(0, 32);
-    let detectedViewer = null; // returned to the client so it can persist for the session
-    let viewerCtx = null;
-    let registry = null;
-    if (env.VIEWER_REGISTRY) {
-      try { registry = JSON.parse(env.VIEWER_REGISTRY); } catch { /* malformed secret */ }
-    }
-    if (!viewerKey && registry && data.question) {
-      // Match "I am X", "I'm X", "my name is X", "sou X", "eu sou X", "meu nome é X"
-      const m = data.question.match(
-        /\b(?:I\s+am|I'm|my\s+name\s+is|sou|eu\s+sou|meu\s+nome\s+[eé])\s+([A-ZÀ-ÖØ-öø-ÿa-z]{2,20})\b/i
-      );
-      if (m) {
-        const candidate = m[1].toLowerCase();
-        if (registry[candidate]) {
-          viewerKey = candidate;
-          detectedViewer = candidate;
-        }
-      }
-    }
-    if (viewerKey && registry) {
-      viewerCtx = registry[viewerKey] || null;
-    }
-    // If auto-detected from a first name, check whether the question also contains at least
-    // one additional word from the registry entry's full name (e.g. "Armond", "Carlos").
-    // If yes, the person already provided enough to confirm identity — no gate needed.
-    const needsConfirmation = detectedViewer && viewerCtx && (() => {
-      const fullNameTokens = viewerCtx.full_name.toLowerCase().split(/\s+/).slice(1); // skip first name
-      const qLower = data.question.toLowerCase();
-      return !fullNameTokens.some(tok => tok.length > 2 && qLower.includes(tok));
-    })();
-    const viewerHeader = viewerCtx
-      ? `VIEWER CONTEXT — The person reading this answer is ${viewerCtx.full_name}${viewerCtx.born ? ` (born ${viewerCtx.born})` : ""}, ${viewerCtx.relation_en}, ${viewerCtx.parents_en}. ${viewerCtx.lineage}. When they ask about "my family", "my ancestors", or "where I come from", they mean their own line — the same Armond/Muniz/Bohrer/Guimarães ancestry as Juan (P-0001). Address them as ${viewerCtx.name}, frame relationships from their perspective (e.g. Geraldo Paz Armond (P-0004) is their paternal grandfather, Celina Bohrer (P-0015) is their paternal great-grandmother on the Bohrer side), and greet them warmly by name where it feels natural.${needsConfirmation ? `\n\nIDENTITY CONFIRMATION REQUIRED — This context was inferred from a first name only. Before using any of it, confirm the full identity: greet them by first name, then ask "Você é ${viewerCtx.full_name}?" (or the English equivalent). Do NOT reveal personalized details (parents, grandparents, lineage, children) until they confirm.` : ""}\n\n`
-      : null;
-    const systemPrompt = viewerHeader ? viewerHeader + SYSTEM_PROMPT : SYSTEM_PROMPT;
+    // Viewer personalisation: the client sends the ?viewer= value it was given as `viewer`;
+    // it unlocks a VIEWER_REGISTRY entry (a secret, never in the repo) only when it equals
+    // that entry's own unguessable token. Nothing is ever inferred from a name in the question,
+    // and nothing about the registry is echoed back.
+    const viewerCtx = resolveViewer(env.VIEWER_REGISTRY, data.viewer);
+    const personalHeader = viewerCtx ? viewerHeader(viewerCtx) : null;
+    const systemPrompt = personalHeader ? personalHeader + SYSTEM_PROMPT : SYSTEM_PROMPT;
     const cache = caches.default;
 
     // --- Suggestions endpoint: a pool of grounded example questions for the empty state. ---
@@ -528,6 +611,9 @@ export default {
         return new Response(await suggestHit.text(), {
           headers: { ...cors, "Content-Type": "application/json", "Cache-Control": "no-store", "X-Cache": "HIT" },
         });
+      }
+      if (await rateLimited(env, request)) {
+        return jsonResponse(cors, { questions: [], error: "Too many requests." }, 429);
       }
       try {
         const questions = await generateSuggestions(env.GEMINI_API_KEY, kb, lang);
@@ -550,14 +636,11 @@ export default {
     }
 
     // --- Answer endpoint ---
-    let question = typeof data.question === "string" ? data.question.trim() : "";
-    if (!question) {
-      return new Response(JSON.stringify({ error: "Empty question." }), {
-        status: 400,
-        headers: { ...cors, "Content-Type": "application/json" },
-      });
+    const question = typeof data.question === "string" ? data.question.trim() : "";
+    if (!question) return jsonResponse(cors, { error: "Empty question." }, 400);
+    if (question.length > MAX_QUESTION_CHARS) {
+      return jsonResponse(cors, { error: "Question too long." }, 413);
     }
-    if (question.length > MAX_QUESTION_CHARS) question = question.slice(0, MAX_QUESTION_CHARS);
 
     const [kb, nameIndex] = await Promise.all([
       fetchJson(`${kbBase}knowledge-base.json`),
@@ -574,15 +657,16 @@ export default {
     // KB version + language + normalized question, so a repeat (especially the fixed
     // suggested-question chips) skips all resolution + the Gemini call. Including
     // kb.generated means a data change / redeploy automatically bypasses stale answers.
+    // A personalised answer (viewerCtx) may carry a living relative's details, so it is
+    // never read from nor written to this shared cache.
     const normalizedQuestion = question.trim().toLowerCase().replace(/\s+/g, " ");
-    const cacheKey = new Request(
+    const cacheKey = viewerCtx ? null : new Request(
       "https://family-assistant.cache/ask?cv=" + CACHE_VERSION +
         "&v=" + encodeURIComponent(kb.generated || "0") +
         "&lang=" + lang +
-        (viewerKey ? "&viewer=" + encodeURIComponent(viewerKey) : "") +
         "&q=" + encodeURIComponent(normalizedQuestion),
     );
-    const hit = await cache.match(cacheKey);
+    const hit = cacheKey ? await cache.match(cacheKey) : null;
     if (hit) {
       const body = await hit.text();
       return new Response(body, {
@@ -595,10 +679,14 @@ export default {
       });
     }
 
+    if (await rateLimited(env, request)) {
+      return jsonResponse(cors, { error: "Too many questions — please wait a minute." }, 429);
+    }
+
     // Resolve entities and (for a two-person relationship question) the exact path.
     const peopleIds = resolvePeople(question, nameIndex).slice(0, MAX_PEOPLE);
     let path = null;
-    if (RELATIONAL_RE.test(question) && peopleIds.length >= 2) {
+    if (isRelationalQuestion(question) && peopleIds.length >= 2) {
       path = relationshipPath(kb, peopleIds[0], peopleIds[1]);
     }
 
@@ -651,19 +739,21 @@ export default {
       const answer = rawAnswer
         .replace(/\*\*([^*]+?)\*\*\s*\(\s*\*\*\1\*\*[,\s]*(P-\d{3,4})\)/g, "**$1** ($2)")
         .replace(/([A-Za-zÀ-ú][A-Za-zÀ-ú.'\- ]+?)\s*\(\s*\*\*\1\*\*[,\s]*(P-\d{3,4})\)/g, "**$1** ($2)");
-      const payload = JSON.stringify(detectedViewer ? { answer, detectedViewer } : { answer });
-      // Cache only a successful, non-empty answer (askGemini returns non-empty or throws).
-      // The cached Response carries a Cache-Control TTL so the Cache API will store it.
-      const cacheable = new Response(payload, {
-        headers: { "Content-Type": "application/json", "Cache-Control": "max-age=" + CACHE_TTL_SECONDS },
-      });
-      ctx.waitUntil(cache.put(cacheKey, cacheable.clone()));
+      const payload = JSON.stringify({ answer });
+      // Cache only a successful, non-empty, anonymous answer (askGemini returns non-empty or
+      // throws). The cached Response carries a Cache-Control TTL so the Cache API will store it.
+      if (cacheKey) {
+        const cacheable = new Response(payload, {
+          headers: { "Content-Type": "application/json", "Cache-Control": "max-age=" + CACHE_TTL_SECONDS },
+        });
+        ctx.waitUntil(cache.put(cacheKey, cacheable.clone()));
+      }
       return new Response(payload, {
         headers: {
           ...cors,
           "Content-Type": "application/json",
           "Cache-Control": "no-store",
-          "X-Cache": "MISS",
+          "X-Cache": cacheKey ? "MISS" : "BYPASS",
         },
       });
     } catch (err) {

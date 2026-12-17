@@ -16,7 +16,8 @@
 //                      Authorization: Bearer NOTIFY_TOKEN — from the deploy workflow.
 //                      Sends to one page of subscribers and returns { cursor } for the
 //                      next page. A page already sent for the same message id is skipped,
-//                      so re-running a failed deploy never notifies a device twice.
+//                      so re-running a failed deploy never notifies a device twice; only
+//                      the devices whose push failed temporarily (429/5xx) are retried.
 //
 // Setup (see README.md): bind a KV namespace as SUBSCRIPTIONS; set the variable
 // VAPID_PUBLIC_KEY and the secrets VAPID_PRIVATE_KEY and NOTIFY_TOKEN.
@@ -278,19 +279,32 @@ async function notify(request, env) {
   const page = await env.SUBSCRIPTIONS.list({ prefix: "sub:", limit: PAGE_SIZE, cursor: data.cursor || undefined });
   const next = page.list_complete ? null : page.cursor;
   const marker = typeof data.id === "string" && data.id ? `sent:${data.id}:${data.cursor || "start"}` : null;
-  if (marker && (await env.SUBSCRIPTIONS.get(marker))) {
-    return json(request, { sent: 0, removed: 0, failed: 0, skipped: page.keys.length, cursor: next });
+  // The marker is "1" once every device on the page was reached (or permanently failed), or
+  // { retry: [key names] } listing the devices whose push failed temporarily: a re-run sends
+  // to those alone, so it neither skips them nor notifies anyone twice.
+  let targets = page.keys;
+  const previous = marker ? await env.SUBSCRIPTIONS.get(marker) : null;
+  if (previous) {
+    let retry = [];
+    try { retry = JSON.parse(previous).retry || []; } catch { /* "1": the page is done */ }
+    const pending = new Set(Array.isArray(retry) ? retry : []);
+    targets = page.keys.filter(({ name }) => pending.has(name));
+    if (!targets.length) {
+      return json(request, { sent: 0, removed: 0, failed: 0, skipped: page.keys.length, cursor: next });
+    }
   }
 
   const sign = createVapidSigner(env.VAPID_PUBLIC_KEY, env.VAPID_PRIVATE_KEY);
   let sent = 0;
   let removed = 0;
   let failed = 0;
-  await Promise.all(page.keys.map(async ({ name, metadata }) => {
+  const retry = []; // temporary failures, kept for a re-run with the same message id
+  await Promise.all(targets.map(async ({ name, metadata }) => {
+    let status = 0;
     try {
       const record = metadata || (await env.SUBSCRIPTIONS.get(name, "json"));
       if (!record) return;
-      const status = await sendPush(record, {
+      status = await sendPush(record, {
         title: pick(data.title, record.lang),
         body: pick(data.body, record.lang),
         url: data.url || "./?open=updates",
@@ -304,6 +318,7 @@ async function notify(request, env) {
         removed += 1;
       } else if (status === 429 || status >= 500) {
         failed += 1; // the push service's problem, not the subscription's
+        retry.push(name);
       } else {
         // Other 4xx: a broken or foreign subscription. Count it and drop it after a few, so a
         // one-off problem on our side never wipes every subscriber at once.
@@ -318,10 +333,18 @@ async function notify(request, env) {
       }
     } catch {
       failed += 1;
+      // A network error before the push service answered is worth another try; a KV error
+      // after it answered is not (the device may already have the message).
+      if (!status) retry.push(name);
     }
   }));
-  if (marker) await env.SUBSCRIPTIONS.put(marker, "1", { expirationTtl: SENT_MARKER_TTL });
-  return json(request, { sent, removed, failed, cursor: next });
+  if (marker) {
+    const value = retry.length ? JSON.stringify({ retry: retry.sort() }) : "1";
+    await env.SUBSCRIPTIONS.put(marker, value, { expirationTtl: SENT_MARKER_TTL });
+  }
+  const result = { sent, removed, failed, cursor: next };
+  if (targets !== page.keys) result.skipped = page.keys.length - targets.length;
+  return json(request, result);
 }
 
 export default {

@@ -103,7 +103,10 @@ and `gh secret set NOTIFY_TOKEN < _local/notify-token.txt`.
   `/notify` sends to 20 devices at a time (one VAPID signature per push service per call) and
   returns a cursor; the script follows it until everyone is reached.
 - Re-running a failed deploy is safe: each summary has an id, and the Worker skips any page
-  it already sent for that id (markers expire after a week).
+  it already sent for that id (markers expire after a week). A device whose push failed only
+  temporarily (the push service answered 429 or 5xx, or could not be reached) is listed in
+  that page's marker, and a re-run with the same id retries those devices alone, so nobody is
+  skipped and nobody is notified twice.
 - What counts as new: a curated entry not already live and dated no earlier than the newest
   live one, so rewording or re-dating an old entry does not re-announce it. Documents are
   matched by record id. There is no per-IP rate limit on `/subscribe`.

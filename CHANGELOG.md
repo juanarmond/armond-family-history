@@ -5,6 +5,29 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Fixed — Whole-repository code review (2026-12-17)
+
+- Validator: living-person privacy rules now follow the full citation graph and FAN participants; duplicate source IDs
+  are caught across category directories, and a reclassified source keeps its ledger number; `held_privately` requires
+  `withhold_from_site`; a malformed inventory no longer crashes the triage checks; promoted triage entries must name a
+  holder; `url` fields must be http(s).
+- Change sets: evidence transfers must be referenced by the staged inventory or a source, and public destinations need a
+  cleared, living-person-free inventory record; `private/evidence/` destinations are allowed. `reserve` no longer
+  re-issues the ID of a reclassified source. The triage migration refuses to overwrite later dispositions; lock and
+  temp-file handling fixed.
+- GEDCOM backup: rejected/hypothesis child links are no longer exported as fact; every source and every scan page is
+  included; marriages unlisted on their family are found; 5.5.1 line splitting keeps spaces and the byte limit.
+- Site and knowledge base fail closed on `privacy` other than deceased and on `held_privately`; the What's-new guard
+  checks `primary`; the pre-commit privacy audit scans staged content; the ancestors audit reads notes only.
+- Viewer: years come only from structured dates (no years parsed from free-text notes), with c./bef./aft. qualifiers;
+  links to withheld records no longer open a broken reader; page order, help text, reset and paternal/maternal side
+  fixed; the terms page describes the assistant and visitor counter accurately.
+- Workers: the family assistant no longer unlocks personal context by name (per-viewer tokens only, never cached),
+  refuses foreign origins and oversized input, and supports an optional rate limiter; prompts no longer hard-code wrong
+  kinship; the notifier retries only temporarily failed devices. Not deployed.
+- Data: F-0014 lists its 1884 marriage (E-0085); ten people declare their unlocated parents in
+  `deliberate_omissions`; the 2026-10-08 What's-new entry no longer links the withheld CIV-0003.
+
 ### Fixed — Code review of the unpushed branch (2026-12-17)
 
 - `ancestor_gap_audit.py`: the phrase fallback no longer searches `deliberate_omissions` reasons, so a declared
