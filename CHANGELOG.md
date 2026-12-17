@@ -5,6 +5,12 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Nationality rule for the Portuguese islands (2026-12-17)
+
+- `data/README.md` checklist item 4 (owner-approved wording): a person born in mainland Portugal, the Azores or
+  Madeira is recorded as Portuguese, not separately "Azorean" or "Madeiran", unless a record says otherwise. P-0123,
+  P-0131 and P-0136 now point to the rule instead of re-arguing it.
+
 ### Changed — triage-audit totals; four flagged corrections; GOV-0007 re-read (2026-12-17)
 
 - `scripts/triage_audit.py` prints the index's totals by disposition (from the index alone) and lists the

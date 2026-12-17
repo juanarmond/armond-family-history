@@ -209,7 +209,10 @@ not established"). For each `P-NNNN`:
 4. **nationality** — from birthplace (Brazilian by *jus soli*) or a record's
    stated *nacionalidade*; assert a foreign nationality only where a record says
    so, and leave it unset only when genuinely contested. Never infer it from a
-   surname.
+   surname. A person born in mainland Portugal, the Azores or Madeira is recorded
+   as Portuguese (not separately "Azorean" or "Madeiran"), unless a record says
+   otherwise; the note then needs only the person's own basis (birthplace, a
+   stated *naturalidade*).
 5. **name_variants** — every recorded spelling with its `source_ids`; keep maiden
    and married forms distinct.
 6. **events** — create a **birth and a death event** for every deceased person
