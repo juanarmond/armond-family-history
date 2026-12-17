@@ -7,9 +7,10 @@ browser only ever talks to the Worker, never to Google directly.
 
 How it works (per question):
 
-1. Loads the knowledge base from the public site — `knowledge-base.json` (Tier A: a
-   summary of every person, every document's title, and the full family/event graph)
-   and `name-index.json` — both edge-cached for an hour.
+1. Loads `name-index.json` from the public site, whose data version keys the answer
+   cache, and on a cache miss the knowledge base, `knowledge-base.json` (Tier A: a
+   summary of every person, every document's title, and the full family/event graph) —
+   both edge-cached for an hour.
 2. Resolves the people and documents the question mentions to IDs (explicit `P-####`
    / `PAR-####` etc., then exact indexed names, then single-word name tokens).
 3. For a two-person **"how are X and Y related?"** question, computes the exact

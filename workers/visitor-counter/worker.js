@@ -14,7 +14,8 @@
 // visitor's own number in localStorage; the Worker only ever increments the
 // global total when the page reports a brand-new visitor (?new=1).
 
-const ALLOW_ORIGIN = "https://juanarmond.github.io";
+// The same site origin as the other Workers (a parity test keeps the copies in step).
+export const ALLOW_ORIGIN = "https://juanarmond.github.io";
 
 function corsHeaders(request) {
   const origin = request.headers.get("Origin") || "";

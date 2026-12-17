@@ -9,7 +9,8 @@
 //   0. Refuse requests from an Origin other than the site (403), oversized bodies (413) and
 //      malformed input (400); apply the optional per-IP RATE_LIMITER binding before any
 //      Gemini call (429).
-//   1. Load the knowledge base + name index from the public Pages site (edge-cached).
+//   1. Load the name index from the public Pages site (edge-cached); its data version keys the
+//      answer cache, and the knowledge base is loaded only on a cache miss.
 //   2. Resolve the people/documents the question mentions to IDs.
 //   3. For a two-person "how are X and Y related?" question, compute the exact
 //      relationship path deterministically (BFS over the family graph) so the model
@@ -49,15 +50,16 @@ const MAX_SOURCES = 8; // Tier B source files fetched per query
 const AMBIGUOUS_TOKEN_MAX = 4; // skip a name token shared by more than this many people
 
 // Answer-cache TTL (1 year) and a manual version token. The cache key already includes
-// the DATA version (kb.generated), so updating records auto-invalidates. Bump CACHE_VERSION
-// to also invalidate every cached answer after a LOGIC change (system prompt, model,
-// answer formatting) that the data version would not catch on its own.
+// the DATA version (the build's `generated` date), so updating records auto-invalidates.
+// Bump CACHE_VERSION to also invalidate every cached answer after a LOGIC change (system
+// prompt, model, answer formatting) that the data version would not catch on its own.
 const CACHE_TTL_SECONDS = 31536000; // 1 year (best-effort — the Cache API still evicts under pressure)
 const CACHE_VERSION = "21"; // bump to invalidate cached ANSWERS after a prompt/model change
 const SUGGEST_VERSION = "2"; // bump to invalidate cached SUGGESTION pools after changing their prompt
 
 // The production site, or any localhost origin (for `wrangler dev` + a local static
-// server). Localhost can never be a third party, so this is safe.
+// server). Localhost can never be a third party, so this is safe. Shared with family-notify
+// (a parity test keeps the copies in step).
 function isAllowedOrigin(origin) {
   return origin === ALLOW_ORIGIN || /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
 }
@@ -72,11 +74,36 @@ function corsHeaders(request) {
   };
 }
 
-function jsonResponse(cors, data, status = 200) {
-  return new Response(JSON.stringify(data), {
+// A JSON Response with the CORS headers. `data` is serialised unless it is already a JSON
+// string (a payload read back from the edge cache).
+function jsonResponse(cors, data, status = 200, extraHeaders = {}) {
+  return new Response(typeof data === "string" ? data : JSON.stringify(data), {
     status,
-    headers: { ...cors, "Content-Type": "application/json" },
+    headers: { ...cors, "Content-Type": "application/json", ...extraHeaders },
   });
+}
+
+// The edge-cache flow shared by /suggest and the answer path. A null key (a personalised
+// answer) never touches the cache, and the browser is told not to cache any of these responses.
+const cacheHeaders = (xCache) => ({ "Cache-Control": "no-store", "X-Cache": xCache });
+
+// The payload stored under `key`, served as a HIT, or null on a miss.
+async function serveFromCache(cors, key) {
+  const hit = key ? await caches.default.match(key) : null;
+  return hit ? jsonResponse(cors, await hit.text(), 200, cacheHeaders("HIT")) : null;
+}
+
+// Serve a freshly produced payload as a MISS (a BYPASS without a key), storing it under the
+// key unless `store` is false. The stored copy carries a Cache-Control TTL so the Cache API
+// keeps it.
+function serveAndCache(cors, ctx, key, data, store = true) {
+  const payload = JSON.stringify(data);
+  if (key && store) {
+    ctx.waitUntil(caches.default.put(key, new Response(payload, {
+      headers: { "Content-Type": "application/json", "Cache-Control": "max-age=" + CACHE_TTL_SECONDS },
+    })));
+  }
+  return jsonResponse(cors, payload, 200, cacheHeaders(key ? "MISS" : "BYPASS"));
 }
 
 // Read and validate the JSON body: a plain object no larger than MAX_BODY_CHARS. Returns
@@ -97,8 +124,9 @@ async function readBody(request) {
   return { data };
 }
 
-// Constant-time string comparison (same as family-notify's): the loop always covers the
-// longer input, so the time taken does not reveal how much of a token matched.
+// Constant-time string comparison (shared with family-notify; a parity test keeps the copies
+// in step): the loop always covers the longer input, so the time taken does not reveal how much
+// of a token matched.
 const encoder = new TextEncoder();
 function sameSecret(given, expected) {
   const a = encoder.encode(given || "");
@@ -172,16 +200,36 @@ function cachedFetch(url) {
   return fetch(url, { cf: { cacheTtl: 3600, cacheEverything: true } });
 }
 
-async function fetchJson(url) {
+// A file's text, or null on a network or HTTP failure — treated as "not found" so one bad
+// fetch cannot crash the whole request (previously this surfaced as an intermittent 500).
+async function fetchText(url) {
   try {
     const res = await cachedFetch(url);
-    if (!res.ok) return null;
-    return await res.json();
+    return res.ok ? await res.text() : null;
   } catch {
-    // Network/parse failure — treat as "not found" so one bad fetch cannot crash the
-    // whole request (previously this surfaced as an intermittent 500).
     return null;
   }
+}
+
+function parseJson(text) {
+  try {
+    return text === null ? null : JSON.parse(text);
+  } catch {
+    return null;
+  }
+}
+
+async function fetchJson(url) {
+  return parseJson(await fetchText(url));
+}
+
+// The knowledge base, parsed for lookups, plus its text to embed in the prompt as built: the
+// build writes compact JSON (ensure_ascii=False, no integer-like keys, integer numbers only),
+// which is byte-identical to JSON.stringify of the parsed object, so it is not re-serialised.
+async function fetchKnowledgeBase(kbBase) {
+  const text = await fetchText(`${kbBase}knowledge-base.json`);
+  const kb = parseJson(text);
+  return kb ? { kb, text: text.trimEnd() } : null;
 }
 
 // Resolve the people a question refers to, in priority order:
@@ -223,10 +271,12 @@ function resolvePeople(question, nameIndex) {
   return ordered;
 }
 
-function resolveSources(question) {
+// Document IDs the question names that the knowledge base holds, whatever their category
+// prefix: every public source is in kb.sources and has a Tier B file.
+function resolveSources(question, kb) {
   const ids = new Set();
-  for (const m of question.matchAll(/\b(?:CIV|GOV|PAR|PRB|NWS|PUB|REC)-\d{4}\b/g)) {
-    ids.add(m[0]);
+  for (const [id] of question.matchAll(/\b[A-Z]{3}-\d{4}\b/g)) {
+    if (kb.sources?.[id]) ids.add(id);
   }
   return [...ids];
 }
@@ -441,12 +491,12 @@ Always:
 - Be precise and grounded — state only what the records support, and do not embellish or vary the
   facts between runs. Prefer the same wording and ordering each time the same question is asked.`;
 
-function buildUserContent(kb, question, lang, path, people, sources) {
+function buildUserContent(kbText, question, path, people, sources) {
   const blocks = [];
   blocks.push(
     "--- FAMILY DATA (every person summary, document descriptor, family and event) ---",
   );
-  blocks.push(JSON.stringify(kb));
+  blocks.push(kbText);
   blocks.push("\n--- COMPUTED RELATIONSHIP PATH ---");
   blocks.push(path || "(not a two-person relationship question — use the family graph above)");
   blocks.push("\n--- FULL RECORDS RELEVANT TO THIS QUESTION ---");
@@ -553,11 +603,13 @@ Rules:
     .slice(0, 18);
 }
 
-// Named exports for offline unit testing of the deterministic retrieval/BFS logic.
+// Named exports for offline unit testing of the deterministic retrieval/BFS logic, and for
+// the parity tests that keep the copies shared with family-notify and the viewer in step.
 // The Cloudflare runtime only ever calls the default export's fetch(); these are inert there.
 export {
   normalize, resolvePeople, resolveSources, buildAdjacency, relationshipPath,
-  isRelationalQuestion, resolveViewer, viewerHeader, sameSecret,
+  isRelationalQuestion, resolveViewer, viewerHeader, sameSecret, isAllowedOrigin,
+  ALLOW_ORIGIN, SYSTEM_PROMPT,
 };
 
 export default {
@@ -591,47 +643,31 @@ export default {
     const viewerCtx = resolveViewer(env.VIEWER_REGISTRY, data.viewer);
     const personalHeader = viewerCtx ? viewerHeader(viewerCtx) : null;
     const systemPrompt = personalHeader ? personalHeader + SYSTEM_PROMPT : SYSTEM_PROMPT;
-    const cache = caches.default;
 
     // --- Suggestions endpoint: a pool of grounded example questions for the empty state. ---
     // Generated once per data version + language (cached), then the browser shows a random 6.
+    // The data version comes from the small name index (written with the same `generated` as
+    // the knowledge base), so a cache HIT never downloads the knowledge base.
     if (url.pathname.endsWith("/suggest")) {
-      const kb = await fetchJson(`${kbBase}knowledge-base.json`);
-      if (!kb) {
-        return new Response(JSON.stringify({ questions: [] }), {
-          status: 200, headers: { ...cors, "Content-Type": "application/json" },
-        });
-      }
+      const nameIndex = await fetchJson(`${kbBase}name-index.json`);
+      if (!nameIndex) return jsonResponse(cors, { questions: [] });
       const suggestKey = new Request(
         "https://family-assistant.cache/suggest?sv=" + SUGGEST_VERSION +
-          "&v=" + encodeURIComponent(kb.generated || "0") + "&lang=" + lang,
+          "&v=" + encodeURIComponent(nameIndex.generated || "0") + "&lang=" + lang,
       );
-      const suggestHit = await cache.match(suggestKey);
-      if (suggestHit) {
-        return new Response(await suggestHit.text(), {
-          headers: { ...cors, "Content-Type": "application/json", "Cache-Control": "no-store", "X-Cache": "HIT" },
-        });
-      }
+      const suggestHit = await serveFromCache(cors, suggestKey);
+      if (suggestHit) return suggestHit;
+      const kb = await fetchJson(`${kbBase}knowledge-base.json`);
+      if (!kb) return jsonResponse(cors, { questions: [] });
       if (await rateLimited(env, request)) {
         return jsonResponse(cors, { questions: [], error: "Too many requests." }, 429);
       }
       try {
         const questions = await generateSuggestions(env.GEMINI_API_KEY, kb, lang);
-        const payload = JSON.stringify({ questions });
-        if (questions.length >= 6) {
-          const cacheable = new Response(payload, {
-            headers: { "Content-Type": "application/json", "Cache-Control": "max-age=" + CACHE_TTL_SECONDS },
-          });
-          ctx.waitUntil(cache.put(suggestKey, cacheable.clone()));
-        }
-        return new Response(payload, {
-          headers: { ...cors, "Content-Type": "application/json", "Cache-Control": "no-store", "X-Cache": "MISS" },
-        });
+        return serveAndCache(cors, ctx, suggestKey, { questions }, questions.length >= 6);
       } catch (err) {
         // On failure, return empty so the browser falls back to its curated pool.
-        return new Response(JSON.stringify({ questions: [], error: String(err.message || err) }), {
-          status: 200, headers: { ...cors, "Content-Type": "application/json" },
-        });
+        return jsonResponse(cors, { questions: [], error: String(err.message || err) });
       }
     }
 
@@ -642,42 +678,29 @@ export default {
       return jsonResponse(cors, { error: "Question too long." }, 413);
     }
 
-    const [kb, nameIndex] = await Promise.all([
-      fetchJson(`${kbBase}knowledge-base.json`),
-      fetchJson(`${kbBase}name-index.json`),
-    ]);
-    if (!kb || !nameIndex) {
-      return new Response(JSON.stringify({ error: "Knowledge base unavailable." }), {
-        status: 502,
-        headers: { ...cors, "Content-Type": "application/json" },
-      });
-    }
+    const nameIndex = await fetchJson(`${kbBase}name-index.json`);
+    if (!nameIndex) return jsonResponse(cors, { error: "Knowledge base unavailable." }, 502);
 
     // Answer cache (Cloudflare Cache API — free, shared across visitors). Keyed on the
-    // KB version + language + normalized question, so a repeat (especially the fixed
-    // suggested-question chips) skips all resolution + the Gemini call. Including
-    // kb.generated means a data change / redeploy automatically bypasses stale answers.
+    // data version + language + normalized question, so a repeat (especially the fixed
+    // suggested-question chips) skips all resolution + the Gemini call, and the knowledge base
+    // is not even downloaded. The data version (the name index's `generated`, the same as the
+    // knowledge base's) means a data change / redeploy automatically bypasses stale answers.
     // A personalised answer (viewerCtx) may carry a living relative's details, so it is
     // never read from nor written to this shared cache.
     const normalizedQuestion = question.trim().toLowerCase().replace(/\s+/g, " ");
     const cacheKey = viewerCtx ? null : new Request(
       "https://family-assistant.cache/ask?cv=" + CACHE_VERSION +
-        "&v=" + encodeURIComponent(kb.generated || "0") +
+        "&v=" + encodeURIComponent(nameIndex.generated || "0") +
         "&lang=" + lang +
         "&q=" + encodeURIComponent(normalizedQuestion),
     );
-    const hit = cacheKey ? await cache.match(cacheKey) : null;
-    if (hit) {
-      const body = await hit.text();
-      return new Response(body, {
-        headers: {
-          ...cors,
-          "Content-Type": "application/json",
-          "Cache-Control": "no-store",
-          "X-Cache": "HIT",
-        },
-      });
-    }
+    const hit = await serveFromCache(cors, cacheKey);
+    if (hit) return hit;
+
+    const knowledge = await fetchKnowledgeBase(kbBase);
+    if (!knowledge) return jsonResponse(cors, { error: "Knowledge base unavailable." }, 502);
+    const { kb } = knowledge;
 
     if (await rateLimited(env, request)) {
       return jsonResponse(cors, { error: "Too many questions — please wait a minute." }, 429);
@@ -709,7 +732,7 @@ export default {
 
     // Documents to load in full: those named in the question, plus those linked to the
     // resolved people (bounded).
-    const sourceIds = new Set(resolveSources(question));
+    const sourceIds = new Set(resolveSources(question, kb));
     for (const pid of peopleIds) {
       for (const sid of kb.people[pid]?.source_ids || []) {
         if (sourceIds.size >= MAX_SOURCES) break;
@@ -723,9 +746,8 @@ export default {
     ]);
 
     const userContent = buildUserContent(
-      kb,
+      knowledge.text,
       question,
-      lang,
       path,
       peopleRecords.filter(Boolean),
       sourceRecords.filter(Boolean),
@@ -739,28 +761,11 @@ export default {
       const answer = rawAnswer
         .replace(/\*\*([^*]+?)\*\*\s*\(\s*\*\*\1\*\*[,\s]*(P-\d{3,4})\)/g, "**$1** ($2)")
         .replace(/([A-Za-zÀ-ú][A-Za-zÀ-ú.'\- ]+?)\s*\(\s*\*\*\1\*\*[,\s]*(P-\d{3,4})\)/g, "**$1** ($2)");
-      const payload = JSON.stringify({ answer });
       // Cache only a successful, non-empty, anonymous answer (askGemini returns non-empty or
-      // throws). The cached Response carries a Cache-Control TTL so the Cache API will store it.
-      if (cacheKey) {
-        const cacheable = new Response(payload, {
-          headers: { "Content-Type": "application/json", "Cache-Control": "max-age=" + CACHE_TTL_SECONDS },
-        });
-        ctx.waitUntil(cache.put(cacheKey, cacheable.clone()));
-      }
-      return new Response(payload, {
-        headers: {
-          ...cors,
-          "Content-Type": "application/json",
-          "Cache-Control": "no-store",
-          "X-Cache": cacheKey ? "MISS" : "BYPASS",
-        },
-      });
+      // throws; a personalised answer has no cache key).
+      return serveAndCache(cors, ctx, cacheKey, { answer });
     } catch (err) {
-      return new Response(JSON.stringify({ error: String(err.message || err) }), {
-        status: 502,
-        headers: { ...cors, "Content-Type": "application/json" },
-      });
+      return jsonResponse(cors, { error: String(err.message || err) }, 502);
     }
   },
 };

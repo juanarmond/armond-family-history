@@ -5,7 +5,7 @@
 import { afterEach, beforeEach, test } from "node:test";
 import assert from "node:assert/strict";
 
-import worker, { isRelationalQuestion, resolveViewer } from "../../workers/family-assistant/worker.js";
+import worker, { isRelationalQuestion, resolveSources, resolveViewer } from "../../workers/family-assistant/worker.js";
 
 const SITE = "https://juanarmond.github.io";
 const KB_BASE = "https://kb.example/kb/";
@@ -22,7 +22,7 @@ const KB = {
   families: { "F-0100": { partners: ["P-0100"], children: ["P-0101"] } },
   sources: {},
 };
-const NAME_INDEX = { names: { "ana velha": ["P-0100"], "bento velho": ["P-0101"] }, tokens: {} };
+const NAME_INDEX = { generated: KB.generated, names: { "ana velha": ["P-0100"], "bento velho": ["P-0101"] }, tokens: {} };
 const REGISTRY = JSON.stringify({
   _comment: { token: TOKEN.replace(/./g, "z") },
   ana: { name: "Ana", full_name: "Ana Example", born: "2000", relation_en: "a test viewer", parents_en: "child of X and Y", lineage: "Test lineage" },
@@ -33,11 +33,13 @@ const REGISTRY = JSON.stringify({
 let gemini;   // the request bodies Gemini received
 let cacheMap; // the in-memory Cache API
 let pending;  // ctx.waitUntil promises
+let kbFetches; // downloads of knowledge-base.json
 
 beforeEach(() => {
   gemini = [];
   cacheMap = new Map();
   pending = [];
+  kbFetches = 0;
   globalThis.caches = {
     default: {
       async match(request) {
@@ -53,7 +55,10 @@ beforeEach(() => {
       gemini.push(JSON.parse(init.body));
       return Response.json({ candidates: [{ content: { parts: [{ text: `answer ${gemini.length}` }] } }] });
     }
-    if (href === `${KB_BASE}knowledge-base.json`) return Response.json(KB);
+    if (href === `${KB_BASE}knowledge-base.json`) {
+      kbFetches += 1;
+      return Response.json(KB);
+    }
     if (href === `${KB_BASE}name-index.json`) return Response.json(NAME_INDEX);
     if (href.startsWith(KB_BASE)) return new Response("not found", { status: 404 });
     throw new Error(`unexpected fetch ${href}`);
@@ -129,9 +134,11 @@ test("the optional rate limiter blocks Gemini calls, serves cached answers, and 
 
   const first = await call(ask({ question: "Who was Ana Velha?" }));
   assert.equal(first.headers.get("X-Cache"), "MISS");
+  const fetchesBefore = kbFetches;
   const cached = await call(ask({ question: "Who was Ana Velha?" }), env(blocked));
   assert.equal(cached.status, 200);
   assert.equal(cached.headers.get("X-Cache"), "HIT");
+  assert.equal(kbFetches, fetchesBefore, "a cached answer never downloads the knowledge base");
 
   const broken = { RATE_LIMITER: { async limit() { throw new Error("binding down"); } } };
   const open = await call(ask({ question: "Who was Bento Velho?" }), env(broken));
@@ -177,6 +184,12 @@ test("the right token personalises the answer, which is never cached or served t
   assert.equal(gemini.length, callsBefore + 1);
 });
 
+test("resolveSources keeps only the document IDs the knowledge base holds", () => {
+  const kb = { sources: { "PAR-0076": {}, "CIV-0001": {} } };
+  assert.deepEqual(resolveSources("Per PAR-0076, CIV-0001 and PAR-0076 again", kb), ["PAR-0076", "CIV-0001"]);
+  assert.deepEqual(resolveSources("What about ABC-1234, XPAR-0076 or PAR-00761?", kb), []);
+});
+
 test("resolveViewer matches only a strong per-entry token", () => {
   assert.equal(resolveViewer(REGISTRY, TOKEN).full_name, "Cris Example");
   assert.equal(resolveViewer(REGISTRY, "short"), null);
@@ -205,6 +218,11 @@ test("relational questions are detected in their inflected forms", () => {
   for (const question of ["Who was Ana Velha?", "Quem foram os pais de Bento?", "Tell me about Ana's parents"]) {
     assert.ok(!isRelationalQuestion(question), question);
   }
+});
+
+test("the knowledge base reaches Gemini as served, without re-serialising", async () => {
+  await call(ask({ question: "Who was Ana Velha?" }));
+  assert.ok(gemini.at(-1).contents[0].parts[0].text.includes(`\n${JSON.stringify(KB)}\n`));
 });
 
 test("the prompt hard-codes no kinship to a named ancestor", async () => {

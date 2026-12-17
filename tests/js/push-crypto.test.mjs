@@ -8,9 +8,9 @@ import assert from "node:assert/strict";
 import {
   b64urlDecode,
   b64urlEncode,
+  createVapidSigner,
   encryptPayload,
   isPushEndpoint,
-  vapidAuthorization,
 } from "../../workers/family-notify/worker.js";
 
 const { subtle } = globalThis.crypto;
@@ -67,13 +67,13 @@ test("encryptPayload produces an aes128gcm message a browser can decrypt", async
   assert.equal(new TextDecoder().decode(result.plaintext), message);
 });
 
-test("vapidAuthorization signs a verifiable ES256 JWT for the push service origin", async () => {
+test("createVapidSigner signs a verifiable ES256 JWT for the push service origin", async () => {
   const keys = await subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
   const publicKey = b64urlEncode(new Uint8Array(await subtle.exportKey("raw", keys.publicKey)));
   const privateKey = (await subtle.exportKey("jwk", keys.privateKey)).d;
   const now = 1_800_000_000;
 
-  const header = await vapidAuthorization("https://fcm.googleapis.com/fcm/send/abc", publicKey, privateKey, now);
+  const header = await createVapidSigner(publicKey, privateKey, now)("https://fcm.googleapis.com/fcm/send/abc");
   const match = /^vapid t=([^.]+)\.([^.]+)\.([^,]+), k=(.+)$/.exec(header);
   assert.ok(match, header);
   const [, jwtHeader, jwtClaims, signature, k] = match;

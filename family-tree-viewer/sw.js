@@ -1,16 +1,23 @@
 // Service worker — for the optional "What's new" push notifications, and for Chrome's install
 // prompt (beforeinstallprompt), which still asks for a fetch handler. The handler answers only
-// page loads, and passes them straight to the network (no caching): images, scripts and data
-// load directly, so a scan never streams through the worker (the suspected cause of scans left
-// half-drawn on an iPhone). Add cache logic here if you ever want offline support.
+// page loads, and passes them straight to the network (no caching), through navigation preload
+// where the browser has it so the page request does not wait for the worker to start. Images,
+// scripts and data load directly, so a scan never streams through the worker (the suspected
+// cause of scans left half-drawn on an iPhone). Add cache logic here if you ever want offline
+// support.
 
-// Must match NOTIFY_API in app.js.
+// Must match NOTIFY_API in app.js (tests/js/worker-parity.test.mjs checks it).
 const NOTIFY_API = "https://family-notify.juan-armond.workers.dev";
 
 self.addEventListener("install", () => self.skipWaiting());
-self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
+self.addEventListener("activate", (e) => e.waitUntil(Promise.all([
+  self.clients.claim(),
+  self.registration.navigationPreload?.enable(),
+])));
 self.addEventListener("fetch", (event) => {
-  if (event.request.mode === "navigate") event.respondWith(fetch(event.request));
+  if (event.request.mode === "navigate") {
+    event.respondWith((async () => (await event.preloadResponse) || fetch(event.request))());
+  }
 });
 
 // A push from the family-notify Worker: { title, body, url, tag }. One tag means a newer

@@ -22,7 +22,7 @@
 // Setup (see README.md): bind a KV namespace as SUBSCRIPTIONS; set the variable
 // VAPID_PUBLIC_KEY and the secrets VAPID_PRIVATE_KEY and NOTIFY_TOKEN.
 
-const ALLOW_ORIGIN = "https://juanarmond.github.io";
+export const ALLOW_ORIGIN = "https://juanarmond.github.io";
 const VAPID_SUBJECT = "https://juanarmond.github.io/";
 // 20 devices per call keeps well inside the free plan's 50 outgoing requests and 10 ms CPU.
 const PAGE_SIZE = 20;
@@ -148,10 +148,6 @@ export function createVapidSigner(publicKey, privateKey, now = Math.floor(Date.n
   };
 }
 
-export function vapidAuthorization(endpoint, publicKey, privateKey, now) {
-  return createVapidSigner(publicKey, privateKey, now)(endpoint);
-}
-
 async function sendPush(subscription, message, sign) {
   const body = await encryptPayload(
     encoder.encode(JSON.stringify(message)), subscription.keys.p256dh, subscription.keys.auth,
@@ -172,7 +168,9 @@ async function sendPush(subscription, message, sign) {
   return response.status;
 }
 
-function isAllowedOrigin(origin) {
+// Shared with family-assistant (a parity test keeps the copies in step): the production site,
+// or any localhost origin for a local dev server.
+export function isAllowedOrigin(origin) {
   return origin === ALLOW_ORIGIN || /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
 }
 
@@ -194,10 +192,14 @@ function json(request, data, status = 200) {
   });
 }
 
+// The request body as parsed JSON, or null when it is too large, unreadable or not JSON.
 async function readJson(request) {
-  const text = await request.text();
-  if (text.length > MAX_BODY_BYTES) throw new Error("body too large");
-  return JSON.parse(text);
+  try {
+    const text = await request.text();
+    return text.length > MAX_BODY_BYTES ? null : JSON.parse(text);
+  } catch {
+    return null;
+  }
 }
 
 async function subscriptionKey(endpoint) {
@@ -205,7 +207,9 @@ async function subscriptionKey(endpoint) {
   return `sub:${b64urlEncode(digest)}`;
 }
 
-function sameSecret(given, expected) {
+// Constant-time string comparison, shared with family-assistant (a parity test keeps the
+// copies in step).
+export function sameSecret(given, expected) {
   const a = encoder.encode(given || "");
   const b = encoder.encode(expected || "");
   let diff = a.length ^ b.length;
@@ -235,11 +239,8 @@ async function saveRecord(env, name, record) {
   await env.SUBSCRIPTIONS.put(name, JSON.stringify(record), { metadata: record });
 }
 
-async function subscribe(request, env) {
-  if (!isAllowedOrigin(request.headers.get("Origin") || "")) return json(request, { error: "forbidden" }, 403);
-  let data;
-  try { data = await readJson(request); } catch { return json(request, { error: "bad request" }, 400); }
-  const subscription = data && data.subscription;
+async function subscribe(request, env, data) {
+  const subscription = data.subscription;
   if (!subscription || !isPushEndpoint(subscription.endpoint) || !(await validBrowserKeys(subscription.keys))) {
     return json(request, { error: "invalid subscription" }, 400);
   }
@@ -260,11 +261,8 @@ async function subscribe(request, env) {
   return json(request, { ok: true });
 }
 
-async function unsubscribe(request, env) {
-  if (!isAllowedOrigin(request.headers.get("Origin") || "")) return json(request, { error: "forbidden" }, 403);
-  let data;
-  try { data = await readJson(request); } catch { return json(request, { error: "bad request" }, 400); }
-  if (!data || typeof data.endpoint !== "string") return json(request, { error: "bad request" }, 400);
+async function unsubscribe(request, env, data) {
+  if (typeof data.endpoint !== "string") return json(request, { error: "bad request" }, 400);
   await env.SUBSCRIPTIONS.delete(await subscriptionKey(data.endpoint));
   return json(request, { ok: true });
 }
@@ -272,8 +270,8 @@ async function unsubscribe(request, env) {
 async function notify(request, env) {
   const token = (request.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
   if (!sameSecret(token, env.NOTIFY_TOKEN)) return json(request, { error: "unauthorised" }, 401);
-  let data;
-  try { data = await readJson(request); } catch { return json(request, { error: "bad request" }, 400); }
+  const data = await readJson(request);
+  if (!data) return json(request, { error: "bad request" }, 400);
   const pick = (field, lang) => (field && (lang === "pt-BR" ? field.pt : field.en)) || "";
 
   const page = await env.SUBSCRIPTIONS.list({ prefix: "sub:", limit: PAGE_SIZE, cursor: data.cursor || undefined });
@@ -355,8 +353,13 @@ export default {
       return json(request, { ok: configured(env), publicKey: configured(env) ? env.VAPID_PUBLIC_KEY : null });
     }
     if (!configured(env)) return json(request, { error: "not configured" }, 503);
-    if (request.method === "POST" && pathname === "/subscribe") return subscribe(request, env);
-    if (request.method === "POST" && pathname === "/unsubscribe") return unsubscribe(request, env);
+    if (request.method === "POST" && (pathname === "/subscribe" || pathname === "/unsubscribe")) {
+      // The browser endpoints: the site's Origin and a JSON body, checked once for both.
+      if (!isAllowedOrigin(request.headers.get("Origin") || "")) return json(request, { error: "forbidden" }, 403);
+      const data = await readJson(request);
+      if (!data) return json(request, { error: "bad request" }, 400);
+      return pathname === "/subscribe" ? subscribe(request, env, data) : unsubscribe(request, env, data);
+    }
     if (request.method === "POST" && pathname === "/notify") return notify(request, env);
     return json(request, { error: "not found" }, 404);
   },
