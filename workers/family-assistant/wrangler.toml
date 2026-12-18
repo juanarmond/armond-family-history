@@ -3,6 +3,9 @@
 name = "family-assistant"
 main = "worker.js"
 compatibility_date = "2024-11-01"
+# Keep plain variables set in the dashboard (GEMINI_PAID_TIER) on `wrangler deploy`: without this,
+# Wrangler deletes every dashboard variable that is not in this file. Secrets are kept either way.
+keep_vars = true
 
 # The Gemini API key is a SECRET, never committed. Set it with:
 #   wrangler secret put GEMINI_API_KEY
@@ -12,7 +15,8 @@ compatibility_date = "2024-11-01"
 # living relatives (`make upload-viewers`; shape and token issuance in README.md). It is used
 # only when the plain variable GEMINI_PAID_TIER is "true" (a billing-enabled key: Google may use
 # free-tier prompts to improve its products). It is deliberately not set in a [vars] block here,
-# because `wrangler deploy` would then overwrite a value set in the dashboard.
+# so a value set in the dashboard is the only one; keep_vars above stops `wrangler deploy` from
+# deleting it.
 
 # Optional per-IP rate limit on Gemini calls. worker.js uses env.RATE_LIMITER only when it
 # is bound; without it there is no per-IP limit. Uncomment to enable (check the syntax in

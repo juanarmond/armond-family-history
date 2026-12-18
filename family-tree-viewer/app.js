@@ -3491,11 +3491,7 @@ function renderBranchPanel() {
   } else {
     // One Share button: the system share sheet (with the message) where the browser has one,
     // else the link is copied — and shown to press and hold only if copying fails.
-    const share = button(t("branch.share"), "update-chip branch-share-button", async () => {
-      if (navigator.share) {
-        navigator.share({ title: t("page.title"), text: shareMessage(), url: shareUrl() }).catch(() => { /* dismissed */ });
-        return;
-      }
+    const copyLink = async () => {
       try {
         await navigator.clipboard.writeText(shareUrl());
         share.textContent = t("branch.copied");
@@ -3503,6 +3499,19 @@ function renderBranchPanel() {
         share.textContent = t("branch.copyFailed");
         if (!footer.querySelector(".branch-share-url")) share.after(el("code", "branch-share-url", shareUrl()));
       }
+    };
+    const share = button(t("branch.share"), "update-chip branch-share-button", async () => {
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: t("page.title"), text: shareMessage(), url: shareUrl() });
+        } catch (error) {
+          // Dismissing the sheet is an AbortError; any other failure (a webview that exposes
+          // navigator.share but cannot share, a blocked call) falls back to copying the link.
+          if (error?.name !== "AbortError") await copyLink();
+        }
+        return;
+      }
+      await copyLink();
     });
     footer.append(share, button(t("branch.done"), "branch-cta", closeBranchPanel));
   }

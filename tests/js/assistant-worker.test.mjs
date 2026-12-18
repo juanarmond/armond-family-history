@@ -208,8 +208,9 @@ function mockModels(reply) {
     const model = String(url).match(/\/models\/([^:]+):generateContent/)?.[1];
     if (!model) return base(url, init);
     tried.push(model);
-    const status = reply(model, JSON.parse(init.body));
-    return status ? new Response(`{"error":{"code":${status}}}`, { status }) : base(url, init);
+    const reply_ = reply(model, JSON.parse(init.body));
+    const { status, body } = typeof reply_ === "object" && reply_ ? reply_ : { status: reply_ };
+    return status ? new Response(body || `{"error":{"code":${status}}}`, { status }) : base(url, init);
   };
   return tried;
 }
@@ -240,6 +241,13 @@ test("models are tried in order at low thinking, and a retired or rejecting mode
   failing = { "gemini-helium": 401 };
   const rejected = await call(ask({ question: "Who were Ana Velha's children?" }));
   assert.equal(rejected.status, 502);
+  assert.deepEqual(tried, ["gemini-helium"]);
+
+  // Gemini reports an invalid key as a 400 naming API_KEY_INVALID: also fails at once.
+  tried.length = 0;
+  failing = { "gemini-helium": { status: 400, body: '{"error":{"code":400,"message":"API key not valid.","status":"INVALID_ARGUMENT","details":[{"reason":"API_KEY_INVALID"}]}}' } };
+  const badKey = await call(ask({ question: "Who were Bento Velho's children?" }));
+  assert.equal(badKey.status, 502);
   assert.deepEqual(tried, ["gemini-helium"]);
 });
 
