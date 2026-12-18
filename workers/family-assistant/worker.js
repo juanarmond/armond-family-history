@@ -17,26 +17,38 @@
 //      narrates a verified path instead of hallucinating one.
 //   4. Fetch the full Tier B records (profiles + document transcriptions) for just
 //      those entities.
-//   5. Ask Gemini (2.5 Flash, falling back to 2.0 Flash-Lite on quota) and stream
-//      the answer back as plain text.
+//   5. Ask Gemini (Helium, falling back to 3.8 Flash and then 3.5 Flash-Lite) at a low
+//      thinking level, and return the answer as JSON.
 //
 // Privacy: the knowledge base is built with the same living-person filter as the
 // public site (P-0001/2/3 and their documents are excluded), so nothing private is
 // reachable here. The system prompt additionally forbids speculation about the living.
 // The optional VIEWER_REGISTRY secret (personal context for a living relative) is unlocked
 // only by that entry's unguessable token, never by a name, and its answers are never cached.
+// It is consulted only when GEMINI_PAID_TIER is "true" (see paidTier): that context travels to
+// Google inside the prompt, and Google may use free-tier prompts to improve its products.
 
 const ALLOW_ORIGIN = "https://juanarmond.github.io";
 // Where the Worker reads the knowledge base. Overridable via the KB_BASE env var so
 // `wrangler dev` can point at a locally-served copy for testing (see README).
 const DEFAULT_KB_BASE = "https://juanarmond.github.io/armond-family-history/kb/";
 
-// Default model first, quota/overload fallback second. The "-latest" aliases track
-// Google's current stable Flash, so the Worker keeps working when version IDs rotate
-// (a pinned "gemini-2.5-flash" broke when it was retired for new users). flash-latest
-// is the stronger model; flash-lite-latest is the lighter, higher-quota fallback used
-// when flash is rate-limited (429) or overloaded (503).
-const MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"];
+// Models tried in order, all on Gemini's free tier (checked 2026-12-18 against Google's model
+// list). Pinned IDs, not "-latest" aliases: gemini-flash-latest moved silently to a preview
+// model, and gemini-flash-lite-latest has since disappeared from the docs. Free-tier quotas are
+// per model, so each fallback adds its own allowance. askGemini moves to the next model when
+// one is rate-limited, overloaded, retired or unknown, rejects the request, or stalls, so a
+// retired ID degrades the assistant instead of taking it down; update this list when Google
+// retires one.
+const MODELS = ["gemini-helium", "gemini-3.8-flash", "gemini-3.5-flash-lite"];
+// Thinking tokens count against maxOutputTokens, and Helium thinks at "high" by default, which
+// risks cut-off answers and the 30 s timeout on our large prompt. "low" is accepted by all three
+// models ("minimal" is not: gemini-3.8-flash rejects it).
+const THINKING_LEVEL = "low";
+// HTTP statuses that are the model's problem, not the request's: rate-limited (429), overloaded
+// (503), retired or unknown model ID (404), or a model-specific rejection (400). Anything else
+// (a bad key, a server error) fails at once rather than spending the other models' quota.
+const FALLTHROUGH_STATUSES = new Set([400, 404, 429, 503]);
 
 const MAX_QUESTION_CHARS = 2000;
 const MAX_BODY_CHARS = 8192; // a question, a language and a viewer token fit easily
@@ -54,8 +66,8 @@ const AMBIGUOUS_TOKEN_MAX = 4; // skip a name token shared by more than this man
 // Bump CACHE_VERSION to also invalidate every cached answer after a LOGIC change (system
 // prompt, model, answer formatting) that the data version would not catch on its own.
 const CACHE_TTL_SECONDS = 31536000; // 1 year (best-effort — the Cache API still evicts under pressure)
-const CACHE_VERSION = "21"; // bump to invalidate cached ANSWERS after a prompt/model change
-const SUGGEST_VERSION = "2"; // bump to invalidate cached SUGGESTION pools after changing their prompt
+const CACHE_VERSION = "22"; // bump to invalidate cached ANSWERS after a prompt/model change
+const SUGGEST_VERSION = "3"; // bump to invalidate cached SUGGESTION pools after a prompt/model change
 
 // The production site, or any localhost origin (for `wrangler dev` + a local static
 // server). Localhost can never be a third party, so this is safe. Shared with family-notify
@@ -171,6 +183,13 @@ function viewerHeader(entry) {
     `${text(entry.name) || fullName}, frame relationships from their perspective — derive every kinship ` +
     `term (generation, paternal or maternal side) from this lineage and the family graph, never guess ` +
     `it — and greet them warmly by name where it feels natural.\n\n`;
+}
+
+// True only when the operator declares, with the plain variable GEMINI_PAID_TIER = "true", that
+// the Gemini key belongs to a billing-enabled project. Google may use free-tier prompts to
+// improve its products, so a living relative's personal context is sent only on the paid tier.
+function paidTier(env) {
+  return String(env.GEMINI_PAID_TIER).trim().toLowerCase() === "true";
 }
 
 // Optional per-IP limit on Gemini calls, active only when a Workers Rate Limiting binding
@@ -509,21 +528,22 @@ function buildUserContent(kbText, question, path, people, sources) {
   return blocks.join("\n");
 }
 
-// Ask Gemini for the full answer (non-streaming). Tries each model in turn; a 429/503
-// (quota/overload) or a stall falls through to the next (flash-latest → flash-lite-latest).
-// A per-model 30s AbortController is the key robustness fix: streaming previously hung the
-// Worker indefinitely when the model stalled under load; here a stalled call is aborted and
-// retried on the lighter model, so a request can never hang forever.
+// Ask Gemini for the full answer (non-streaming). Tries each model in MODELS order; a status in
+// FALLTHROUGH_STATUSES, an empty answer or a stall moves on to the next model, and the error
+// thrown when all fail names what happened to each. A per-model 30s AbortController is the key
+// robustness fix: streaming previously hung the Worker indefinitely when the model stalled under
+// load; here a stalled call is aborted and retried on the next model, so a request can never
+// hang forever.
 async function askGemini(apiKey, userContent, systemPrompt = SYSTEM_PROMPT, temperature = 0) {
   const body = JSON.stringify({
     system_instruction: { parts: [{ text: systemPrompt }] },
     contents: [{ role: "user", parts: [{ text: userContent }] }],
     // temperature 0 = as deterministic as the model allows, so the same question yields
     // essentially the same answer each time (the cache guarantees byte-identical repeats).
-    generationConfig: { temperature, maxOutputTokens: 4096 },
+    generationConfig: { temperature, maxOutputTokens: 4096, thinkingConfig: { thinkingLevel: THINKING_LEVEL } },
   });
 
-  let lastError = "no model responded";
+  const failures = [];
   for (const model of MODELS) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 30000);
@@ -545,24 +565,24 @@ async function askGemini(apiKey, userContent, systemPrompt = SYSTEM_PROMPT, temp
           .join("")
           .trim();
         if (text) return text;
-        lastError = `${model}: empty response`;
+        failures.push(`${model}: empty response`);
         continue; // try the next model
       }
-      if (res.status !== 429 && res.status !== 503) {
-        const detail = await res.text();
-        throw new Error(`Gemini ${model} error ${res.status}: ${detail.slice(0, 200)}`);
+      const detail = (await res.text()).slice(0, 200);
+      if (!FALLTHROUGH_STATUSES.has(res.status)) {
+        throw new Error(`Gemini ${model} error ${res.status}: ${detail}`);
       }
-      lastError = `${model}: HTTP ${res.status}`; // quota/overload — fall through
+      failures.push(`${model}: HTTP ${res.status}`); // the model's problem — try the next one
     } catch (err) {
       clearTimeout(timer);
       if (err.name === "AbortError") {
-        lastError = `${model}: timed out`;
-        continue; // a stall is treated like an overload — try the lighter model
+        failures.push(`${model}: timed out`);
+        continue; // a stall is treated like an overload — try the next model
       }
       throw err;
     }
   }
-  throw new Error(lastError);
+  throw new Error(failures.join("; ") || "no model responded");
 }
 
 // Generate a pool of grounded example questions for the empty-state suggestions. Uses only
@@ -639,8 +659,10 @@ export default {
     // Viewer personalisation: the client sends the ?viewer= value it was given as `viewer`;
     // it unlocks a VIEWER_REGISTRY entry (a secret, never in the repo) only when it equals
     // that entry's own unguessable token. Nothing is ever inferred from a name in the question,
-    // and nothing about the registry is echoed back.
-    const viewerCtx = resolveViewer(env.VIEWER_REGISTRY, data.viewer);
+    // and nothing about the registry is echoed back. On the free tier (no GEMINI_PAID_TIER) the
+    // registry is not consulted: a token is ignored and the question is answered, and cached,
+    // like any anonymous one, so no living relative's details reach Google.
+    const viewerCtx = paidTier(env) ? resolveViewer(env.VIEWER_REGISTRY, data.viewer) : null;
     const personalHeader = viewerCtx ? viewerHeader(viewerCtx) : null;
     const systemPrompt = personalHeader ? personalHeader + SYSTEM_PROMPT : SYSTEM_PROMPT;
 

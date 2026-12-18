@@ -1,7 +1,8 @@
 // Tests of the family-assistant Worker's HTTP handler with a mocked knowledge base, Gemini
 // and Cache API: the Origin guard, input validation, the optional rate limiter, viewer
-// personalisation by unguessable token only (never by a name, never cached, never echoed),
-// relational-question detection and the prompt's kinship wording.
+// personalisation by unguessable token only (never by a name, never cached, never echoed, and
+// only on the paid tier), the model fallback order, relational-question detection and the
+// prompt's kinship wording.
 import { afterEach, beforeEach, test } from "node:test";
 import assert from "node:assert/strict";
 
@@ -146,7 +147,7 @@ test("the optional rate limiter blocks Gemini calls, serves cached answers, and 
 });
 
 test("a name in the question never unlocks the viewer registry or reveals who is in it", async () => {
-  const environment = env({ VIEWER_REGISTRY: REGISTRY });
+  const environment = env({ VIEWER_REGISTRY: REGISTRY, GEMINI_PAID_TIER: "true" });
   for (const question of ["I am Cris", "Eu sou Ana", "My name is Cris Example"]) {
     const response = await call(ask({ question }), environment);
     const body = await response.json();
@@ -162,7 +163,7 @@ test("a name in the question never unlocks the viewer registry or reveals who is
 });
 
 test("the right token personalises the answer, which is never cached or served to others", async () => {
-  const environment = env({ VIEWER_REGISTRY: REGISTRY });
+  const environment = env({ VIEWER_REGISTRY: REGISTRY, GEMINI_PAID_TIER: "true" });
   const personal = await call(ask({ question: "Where do I come from?", viewer: TOKEN }), environment);
   assert.equal(personal.headers.get("X-Cache"), "BYPASS");
   assert.deepEqual(Object.keys(await personal.json()), ["answer"]);
@@ -182,6 +183,64 @@ test("the right token personalises the answer, which is never cached or served t
   const again = await call(ask({ question: "Where do I come from?", viewer: TOKEN }), environment);
   assert.equal(again.headers.get("X-Cache"), "BYPASS");
   assert.equal(gemini.length, callsBefore + 1);
+});
+
+test("on the free tier even the right token is ignored, so no personal context reaches Gemini", async () => {
+  for (const paid of [undefined, "false", "yes", ""]) {
+    cacheMap.clear();
+    const environment = env({ VIEWER_REGISTRY: REGISTRY, GEMINI_PAID_TIER: paid });
+    const first = await call(ask({ question: "Where do I come from?", viewer: TOKEN }), environment);
+    assert.equal(first.headers.get("X-Cache"), "MISS", "answered like an anonymous question");
+    assert.doesNotMatch(gemini.at(-1).system_instruction.parts[0].text, /^VIEWER CONTEXT|Cris Example/);
+    const again = await call(ask({ question: "Where do I come from?", viewer: TOKEN }), environment);
+    assert.equal(again.headers.get("X-Cache"), "HIT");
+  }
+  const paid = await call(ask({ question: "Where do I come from?", viewer: TOKEN }),
+    env({ VIEWER_REGISTRY: REGISTRY, GEMINI_PAID_TIER: " TRUE " }));
+  assert.equal(paid.headers.get("X-Cache"), "BYPASS");
+});
+
+// Routes Gemini calls through `reply(model, body)`: a status to fail with, or null to answer.
+function mockModels(reply) {
+  const base = globalThis.fetch;
+  const tried = [];
+  globalThis.fetch = async (url, init) => {
+    const model = String(url).match(/\/models\/([^:]+):generateContent/)?.[1];
+    if (!model) return base(url, init);
+    tried.push(model);
+    const status = reply(model, JSON.parse(init.body));
+    return status ? new Response(`{"error":{"code":${status}}}`, { status }) : base(url, init);
+  };
+  return tried;
+}
+
+test("models are tried in order at low thinking, and a retired or rejecting model falls through", async () => {
+  const levels = new Set();
+  let failing = { "gemini-helium": 404, "gemini-3.8-flash": 400 };
+  const tried = mockModels((model, body) => {
+    levels.add(body.generationConfig.thinkingConfig?.thinkingLevel);
+    return failing[model] || null;
+  });
+  const answered = await call(ask({ question: "Who was Ana Velha?" }));
+  assert.equal(answered.status, 200);
+  assert.deepEqual(tried, ["gemini-helium", "gemini-3.8-flash", "gemini-3.5-flash-lite"]);
+  assert.deepEqual([...levels], ["low"]);
+
+  // When every model fails, the error names what happened to each.
+  tried.length = 0;
+  failing = { "gemini-helium": 429, "gemini-3.8-flash": 503, "gemini-3.5-flash-lite": 404 };
+  const exhausted = await call(ask({ question: "Who was Bento Velho?" }));
+  assert.equal(exhausted.status, 502);
+  assert.equal(tried.length, 3);
+  assert.match((await exhausted.json()).error,
+    /gemini-helium: HTTP 429; gemini-3\.8-flash: HTTP 503; gemini-3\.5-flash-lite: HTTP 404/);
+
+  // A bad key is not a model problem: it fails at once instead of spending the others' quota.
+  tried.length = 0;
+  failing = { "gemini-helium": 401 };
+  const rejected = await call(ask({ question: "Who were Ana Velha's children?" }));
+  assert.equal(rejected.status, 502);
+  assert.deepEqual(tried, ["gemini-helium"]);
 });
 
 test("resolveSources keeps only the document IDs the knowledge base holds", () => {

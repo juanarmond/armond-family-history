@@ -195,6 +195,6 @@ Canonical person-by-record actions and last-reviewed dates live in `data/record-
   secrets set); see `workers/family-notify/README.md`.
 - **Family branches + phone layout (viewer):** built 2026-10-09 — branch picker, share links,
   scoped search / home / What's new / story, bottom tab bar; see `family-tree-viewer/README.md`.
-- **Workers:** 2026-12-17 review and simplify fixes not deployed; personal answers need viewer tokens (family-assistant README).
+- **Workers:** 2026-12-17 review and simplify fixes and the 2026-12-18 family-assistant model switch (Gemini Helium → 3.8 Flash → 3.5 Flash-Lite) not deployed; personal answers need viewer tokens and, from 2026-12-18, a billing-enabled key declared with `GEMINI_PAID_TIER` (family-assistant README).
 - **Deferred until schema stability:** generated person pages.
 Completed engineering work is recorded only in `CHANGELOG.md`.

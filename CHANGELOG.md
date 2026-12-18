@@ -5,6 +5,16 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Family assistant models and free-tier personalisation (2026-12-18, not deployed)
+
+- `workers/family-assistant`: pinned free-tier models `gemini-helium` → `gemini-3.8-flash` → `gemini-3.5-flash-lite`
+  (replacing the `gemini-flash-latest` / `gemini-flash-lite-latest` aliases, the second no longer in Google's docs), at
+  thinking level `low`; a 400 or 404 now falls through to the next model like a 429/503, and the final error names each
+  model's failure. Answer and suggestion caches bumped so cached answers regenerate on the new models.
+- Personalised answers (`VIEWER_REGISTRY`) now require the plain variable `GEMINI_PAID_TIER = "true"`: Google may use
+  free-tier prompts to improve its products, so a living relative's context is no longer sent on the free tier. Without
+  it a viewer token is ignored and the answer is the shared anonymous one.
+
 ### Changed — Retrieval intake (2026-12-18)
 
 - `scripts/intake.py` accepts the producer's optional `privacy_screen` summary (redaction counts only) in v0

@@ -8,3 +8,7 @@ GEMINI_API_KEY=your-gemini-key-here
 # static server from the REPO ROOT (`python3 -m http.server 8765`) after
 # `make knowledge-base`, then use:
 KB_BASE=http://127.0.0.1:8765/family-tree-viewer/kb/
+#
+# Viewer personalisation (VIEWER_REGISTRY) is used only on a billing-enabled key, declared with
+# the line below; Google may use free-tier prompts to improve its products. See README.md.
+# GEMINI_PAID_TIER=true

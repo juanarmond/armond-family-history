@@ -68,7 +68,8 @@ knowledge-base:
 
 # Upload the living-family viewer registry to the Worker as an encrypted secret.
 # Edit _local/viewer_registry.json (gitignored) to add or update entries, then run this.
-# Requires wrangler in PATH (nvm use 22 first if needed).
+# Requires wrangler in PATH (nvm use 22 first if needed). The Worker uses the registry only when
+# its GEMINI_PAID_TIER variable is true (workers/family-assistant/README.md, "Personalisation").
 upload-viewers:
 	@test -f _local/viewer_registry.json || (echo "Missing _local/viewer_registry.json" && exit 1)
 	$(PYTHON) -c "import json,sys; d={k:v for k,v in json.load(open('_local/viewer_registry.json')).items() if not k.startswith('_')}; print(json.dumps(d,ensure_ascii=False))" \
