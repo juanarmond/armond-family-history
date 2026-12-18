@@ -27,10 +27,22 @@ name_variants:
   type: source
   source_ids:
   - PAR-0147
+- value: Manoel Muniz Bitancurt
+  type: source
+  source_ids:
+  - PAR-0149
+  note: >-
+    His own burial of 23 December 1819, "viuvo de Tereza do Amaral" (the margin "M.el Muniz").
+- value: Manoel Moniz
+  type: source
+  source_ids:
+  - PAR-0150
 event_ids:
 - E-0156
 - E-0157
 - E-0158
+- E-0159
+- E-0160
 family_ids:
 - F-0040
 - F-0077
@@ -55,8 +67,14 @@ notes:
     2026-12-18 — Marriage and parents found. On 21 September 1796, at Mãe de Deus, "Manoel Munis filho de João Munis ja defuncto e de Maria de Medeiros" married "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" (PAR-0144, event E-0156). Identified as this man and Tereza do Amaral (P-0083) — strong evidence, not proven: the act does not write "Bitancourt", but their son João was baptised there on 8 October 1797 as son of "Manoel Moniz de Bitancurt" and "Thereza de Amaral" (PAR-0145) and a daughter Maria on 15 September 1799 (PAR-0146). His parents, João Munis (P-0152, dead by 1796) and Maria de Medeiros (P-0153), are modelled as family F-0077 at strong-evidence. His son João's 1876 death (PAR-0147) names him "Manoel Muniz Byttencourt". This supersedes the earlier notes that his marriage and parents were not located.
   text_pt: >-
     2026-12-18 — Encontrados o casamento e os pais. A 21 de setembro de 1796, em Mãe de Deus, "Manoel Munis filho de João Munis ja defuncto e de Maria de Medeiros" casou com "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" (PAR-0144, evento E-0156). Identificado como este homem e Tereza do Amaral (P-0083) — evidência forte, não prova: o assento não escreve "Bitancourt", mas o filho João foi ali batizado a 8 de outubro de 1797 como filho de "Manoel Moniz de Bitancurt" e "Thereza de Amaral" (PAR-0145), e uma filha Maria a 15 de setembro de 1799 (PAR-0146). Os pais dele, João Munis (P-0152, falecido até 1796) e Maria de Medeiros (P-0153), ficam modelados como família F-0077, em strong-evidence. O óbito de 1876 do filho João (PAR-0147) nomeia-o "Manoel Muniz Byttencourt". Isto substitui as notas anteriores de que o casamento e os pais não estavam localizados.
+- text: >-
+    2026-12-18 (second drop) — Death found. "Manoel Muniz Bitancurt viuvo de Tereza do Amaral", aged fifty, died intestate on 23 December 1819 and was buried in the parish church of Mãe de Deus (PAR-0149, event E-0160, confirmed) — so born about 1769, and dead ten weeks after his son João Francisco's marriage. His wife had died on 6 October 1818 (PAR-0148, E-0159). The burial writes the "Bitancurt" the 1796 marriage lacks, joining "Manoel Munis" (PAR-0144) to the "Manoel Muniz Bitancourt" of 1819 (PAR-0037). A third child, Roza, born 14 December 1802 (PAR-0150), is a documented child of F-0040. The retrieval agent's walk of every Mãe de Deus baptism January 1796 – December 1818 found no second João or Maria of the couple and no other Manoel Muniz married to a Tereza do Amaral. This supersedes the notes above that his death is not located.
+  text_pt: >-
+    2026-12-18 (segunda entrega) — Encontrado o óbito. "Manoel Muniz Bitancurt viuvo de Tereza do Amaral", com cinquenta anos, faleceu sem testamento a 23 de dezembro de 1819 e foi sepultado na igreja paroquial de Mãe de Deus (PAR-0149, evento E-0160, confirmado) — portanto nascido por volta de 1769, e morto dez semanas depois do casamento do filho João Francisco. A mulher morrera a 6 de outubro de 1818 (PAR-0148, E-0159). O óbito escreve o "Bitancurt" que falta ao casamento de 1796, ligando "Manoel Munis" (PAR-0144) ao "Manoel Muniz Bitancourt" de 1819 (PAR-0037). Uma terceira filha, Roza, nascida a 14 de dezembro de 1802 (PAR-0150), é filha documentada de F-0040. O levantamento, pelo agente de recolha, de todos os batismos de Mãe de Deus de janeiro de 1796 a dezembro de 1818 não encontrou segundo João nem segunda Maria do casal, nem outro Manoel Muniz casado com uma Tereza do Amaral. Isto substitui as notas acima de que o óbito não está localizado.
 profile: >-
   ## Interesting facts
+
+  - **[PROVEN record]** He died on 23 December 1819 at Mãe de Deus, aged fifty, "Manoel Muniz Bitancurt viuvo de Tereza do Amaral", intestate, and was buried in the parish church (PAR-0149) — fourteen months after his wife (6 October 1818, PAR-0148) and ten weeks after his son João Francisco's wedding. The burial carries the "Bitancurt" his 1796 marriage lacks.
 
   - **[PROVEN record; identity STRONG]** His marriage is found. On 21 September 1796, at Mãe de Deus, "Manoel Munis filho de João Munis ja defuncto e de Maria de Medeiros" married "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" (PAR-0144) — naming his parents, João Munis (P-0152) and Maria de Medeiros (P-0153), and Tereza's, Manoel do Amaral (P-0154) and a second Maria de Medeiros (P-0155): the line's first step above him. The act does not write "Bitancourt"; the identification rests on name, parish and the baptism of their son João a year later as son of "Manoel Moniz de Bitancurt" (PAR-0145).
 
@@ -78,8 +96,12 @@ profile: >-
   Muniz" in his daughter's 1818 marriage (PAR-0048). He is "Manoel Munis" at his own 1796
   marriage (PAR-0144), "Manoel Moniz de Bitancurt" and "Manoel Muniz de Bitancurt" at his
   children's baptisms in 1797 and 1799 (PAR-0145, PAR-0146), and "Manoel Muniz Byttencourt" at
-  his son's death in 1876 (PAR-0147). His own baptism and death are not located.
+  his son's death in 1876 (PAR-0147), and "Manoel Muniz Bitancurt viuvo de Tereza do Amaral" at
+  his own burial in 1819 (PAR-0149). His own baptism is not located.
   [PROVEN as named; the 1796 identity STRONG]
+
+  - **Death:** 23 December 1819, Nossa Senhora Mãe de Deus, aged fifty (PAR-0149, E-0160);
+  hence born about 1769. [PROVEN record; the age an informant's figure]
 
   - **Parents:** João Munis (P-0152), already dead in September 1796, and Maria de Medeiros
   (P-0153), family F-0077 — named in his 1796 marriage (PAR-0144). [PROVEN record; identity STRONG]
@@ -121,9 +143,11 @@ profile: >-
   who married Manoel Cabral on 30 December 1818 (PAR-0048), and a grandson, Agostinho Muniz,
   whose 1843 baptism (PAR-0044) names this couple as his paternal grandparents ("Manoel Munis
   de Betencourt" and the devotional variant "Tereza d'Assumpção"). His daughters took the
-  maternal "de Medeiros" surname, his son the paternal "Muniz Bitancourt". A further daughter,
-  Roza Jacinta de Medeiros (⚭ João Jacinto, 1819), was read in the same register but is not yet
-  promoted here. [PROVEN for the son, the 1818 daughter and the grandson; Roza a LEAD]
+  maternal "de Medeiros" surname, his son the paternal "Muniz Bitancourt". A third child, Roza,
+  was born on 14 December 1802 (PAR-0150); she is very probably the Roza Jacinta de Medeiros who
+  married João Jacinto in 1819 (that act is not held). No child of the couple is baptised at Mãe de
+  Deus after her, to December 1818. [PROVEN records for the son, the daughters and the grandson;
+  Roza's 1819 identity a LEAD]
 
   **[PROVEN records; identity STRONG]** Son of João Munis (P-0152) and Maria de Medeiros (P-0153),
   he married Thereza do Amaral at Mãe de Deus on 21 September 1796 (PAR-0144). Their son João was
@@ -159,13 +183,15 @@ profile: >-
   belonging, which cost nothing, was real, and proved entirely non-portable when his
   great-grandsons crossed the Atlantic.
 
-  **3. He settled two children in ten months, newly widowed [PROVEN / INFERRED].** His wife
-  Tereza do Amaral is recorded "já defunta" by October 1819 (PAR-0037), and is named without
-  that marker at his daughter's marriage the previous December (PAR-0048). In those ten
-  months he married off a daughter and a son in the same church. **[INFERRED]** A widower
-  settling two adult children in quick succession is a household reorganising after the loss
-  of the mother; it is also the moment at which whatever he held first became a question of
-  who would inherit it.
+  **3. A widower who settled two children and then died [PROVEN / INFERRED].** His wife
+  Tereza do Amaral died on 6 October 1818 (PAR-0148); he married off their daughter Maria
+  Jacintha on 30 December 1818 (PAR-0048) and their son João Francisco on 7 October 1819
+  (PAR-0037), and died himself on 23 December 1819 (PAR-0149) — all in the same church, within
+  fourteen months. **[INFERRED]** A widower settling two adult children in quick succession is
+  a household reorganising after the loss of the mother; his own death so soon after made it
+  the moment at which whatever he held passed to the next generation. (The 1818 marriage act
+  names Tereza without a deceased marker although she had died twelve weeks before — a clerk's
+  omission, and the reason an absent marker is weak evidence.)
 
   **4. No status display anywhere in his record [PROVEN absence / INFERRED].** Neither he
   nor his wife is ever given an honorific, in registers that style a witness at his own
@@ -181,12 +207,16 @@ profile: >-
   bounded negative across the 1801–1822 book stands; the 1766–1801 book, open on FamilySearch
   (DGS 5229225), holds it. [SUPERSEDED 2026-12-18]
 
-  - Proving the 1796 identification: a baptism of one of the couple's children naming João Munis
-  × Maria de Medeiros as grandparents, a sweep showing no second João, and the rest of the
-  1796–1801 marriage book checked for namesakes (requested of the retrieval agent, 2026-12-18). [OPEN]
+  - Proving the 1796 identification. Done on the retrieval side 2026-12-18: no second João or Maria
+  of the couple in any Mãe de Deus baptism 1796–1818, no other Manoel Muniz married to a Tereza
+  do Amaral in the marriage book to 1801, and his 1819 burial writes "Bitancurt" with Tereza's
+  name (PAR-0149). No baptism names the grandparents, so the 1796 act stays strong-evidence. [PARTLY
+  CLOSED 2026-12-18]
 
-  - His own baptism (Mãe de Deus, perhaps 1760s–1770s; FamilySearch Batismos 1770–1790, DGS
-  5228522) and death (after 1819; the Mãe de Deus óbitos are on FamilySearch). [OPEN]
+  - His death — found: 23 December 1819 (PAR-0149). [CLOSED 2026-12-18]
+
+  - His own baptism (Mãe de Deus, about 1769; FamilySearch Batismos before 1770, DGS 5228521, and
+  1770–1790, DGS 5228522). [OPEN]
 
   ## Sources held (this repository)
 
@@ -197,7 +227,9 @@ profile: >-
   1796 — "Manoel Munis", with both parent couples; identity strong) · PAR-0145 (1797 baptism of
   his son João — "Manoel Moniz de Bitancurt") · PAR-0146 (1799 baptism of his daughter Maria —
   "Manoel Muniz de Bitancurt") · PAR-0147 (1876 death of his son João — "Manoel Muniz
-  Byttencourt").
+  Byttencourt") · PAR-0148 (1818 burial of his wife — "Tereza do Amaral mulher de Manoel Muniz") ·
+  PAR-0149 (his own burial, 23 December 1819 — "Manoel Muniz Bitancurt viuvo de Tereza do
+  Amaral") · PAR-0150 (1802 baptism of his daughter Roza — "Manoel Moniz").
 
   ## Regional and migration context
 
@@ -220,6 +252,8 @@ profile: >-
 profile_pt: >-
   ## Fatos interessantes
 
+  - **[PROVEN record]** Morreu a 23 de dezembro de 1819 em Mãe de Deus, com cinquenta anos, "Manoel Muniz Bitancurt viuvo de Tereza do Amaral", sem testamento, e foi sepultado na igreja paroquial (PAR-0149) — catorze meses depois da mulher (6 de outubro de 1818, PAR-0148) e dez semanas depois do casamento do filho João Francisco. O óbito traz o "Bitancurt" que falta ao seu casamento de 1796.
+
   - **[PROVEN record; identidade STRONG]** O seu casamento foi encontrado. A 21 de setembro de 1796, em Mãe de Deus, "Manoel Munis filho de João Munis ja defuncto e de Maria de Medeiros" casou com "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" (PAR-0144) — nomeando os pais dele, João Munis (P-0152) e Maria de Medeiros (P-0153), e os de Tereza, Manoel do Amaral (P-0154) e uma segunda Maria de Medeiros (P-0155): o primeiro degrau da linha acima dele. O assento não escreve "Bitancourt"; a identificação assenta no nome, na freguesia e no batismo do filho João um ano depois como filho de "Manoel Moniz de Bitancurt" (PAR-0145).
 
   - **[PROVEN]** Nomeado como pai em cinco documentos ao longo de quase oitenta anos — os batismos dos filhos João (1797, PAR-0145) e Maria (1799, PAR-0146), o casamento da filha em 1818 (PAR-0048), o casamento do filho em 1819 (PAR-0037) e o óbito do filho em 1876 (PAR-0147) — e como avô no batismo do neto em 1843 (PAR-0044). O seu próprio casamento (PAR-0144) é o único assento em que é parte principal.
@@ -240,8 +274,12 @@ profile_pt: >-
   também o registra como "Manoel Muniz" no casamento de 1818 de sua filha (PAR-0048). É
   "Manoel Munis" no seu próprio casamento de 1796 (PAR-0144), "Manoel Moniz de Bitancurt" e
   "Manoel Muniz de Bitancurt" nos batismos dos filhos em 1797 e 1799 (PAR-0145, PAR-0146), e
-  "Manoel Muniz Byttencourt" no óbito do filho em 1876 (PAR-0147). O seu batismo e óbito não
-  foram localizados. [PROVEN quanto ao nome; identidade de 1796 STRONG]
+  "Manoel Muniz Byttencourt" no óbito do filho em 1876 (PAR-0147), e "Manoel Muniz Bitancurt viuvo
+  de Tereza do Amaral" no seu próprio óbito, em 1819 (PAR-0149). O seu batismo não foi localizado.
+  [PROVEN quanto ao nome; identidade de 1796 STRONG]
+
+  - **Óbito:** 23 de dezembro de 1819, Nossa Senhora Mãe de Deus, com cinquenta anos (PAR-0149,
+  E-0160); portanto nascido por volta de 1769. [PROVEN record; a idade é dado do informante]
 
   - **Pais:** João Munis (P-0152), já falecido em setembro de 1796, e Maria de Medeiros
   (P-0153), família F-0077 — nomeados no casamento de 1796 (PAR-0144). [PROVEN record; identidade STRONG]
@@ -281,9 +319,11 @@ profile_pt: >-
   que se casou com Manoel Cabral em 30 de dezembro de 1818 (PAR-0048), e um neto, Agostinho
   Muniz, cujo batismo de 1843 (PAR-0044) nomeia este casal como seus avós paternos ("Manoel
   Munis de Betencourt" e a variante devocional "Tereza d'Assumpção"). Suas filhas adotaram o
-  sobrenome materno "de Medeiros", e o filho o paterno "Muniz Bitancourt". Uma outra filha, Roza
-  Jacinta de Medeiros (⚭ João Jacinto, 1819), foi lida no mesmo registro, mas ainda não está
-  promovida aqui. [PROVEN quanto ao filho, à filha de 1818 e ao neto; Roza uma LEAD]
+  sobrenome materno "de Medeiros", e o filho o paterno "Muniz Bitancourt". Uma terceira filha, Roza,
+  nasceu a 14 de dezembro de 1802 (PAR-0150); é muito provavelmente a Roza Jacinta de Medeiros que
+  casou com João Jacinto em 1819 (esse assento não está guardado). Nenhum filho do casal é batizado
+  em Mãe de Deus depois dela, até dezembro de 1818. [PROVEN records quanto ao filho, às filhas e ao
+  neto; a identidade de Roza em 1819 uma LEAD]
 
   **[PROVEN records; identidade STRONG]** Filho de João Munis (P-0152) e de Maria de Medeiros
   (P-0153), casou com Thereza do Amaral em Mãe de Deus a 21 de setembro de 1796 (PAR-0144). O
@@ -320,13 +360,15 @@ profile_pt: >-
   pertencimento local, que nada custava, era real e se provou inteiramente intransportável
   quando seus bisnetos atravessaram o Atlântico.
 
-  **3. Estabeleceu dois filhos em dez meses, recém-enviuvado [PROVEN / INFERRED].** Sua
-  mulher Tereza do Amaral está registrada "já defunta" em outubro de 1819 (PAR-0037), e é
-  nomeada sem esse indicativo no casamento da filha, em dezembro anterior (PAR-0048). Nesses
-  dez meses casou uma filha e um filho na mesma igreja. **[INFERRED]** Um viúvo
-  estabelecendo dois filhos adultos em rápida sucessão é uma casa que se reorganiza depois
-  da perda da mãe; é também o momento em que o que quer que ele tivesse passou, pela
-  primeira vez, a ser uma questão de quem herdaria.
+  **3. Um viúvo que estabeleceu dois filhos e depois morreu [PROVEN / INFERRED].** A mulher,
+  Tereza do Amaral, morreu a 6 de outubro de 1818 (PAR-0148); ele casou a filha Maria Jacintha
+  a 30 de dezembro de 1818 (PAR-0048) e o filho João Francisco a 7 de outubro de 1819
+  (PAR-0037), e morreu a 23 de dezembro de 1819 (PAR-0149) — tudo na mesma igreja, em catorze
+  meses. **[INFERRED]** Um viúvo estabelecendo dois filhos adultos em rápida sucessão é uma
+  casa que se reorganiza depois da perda da mãe; a sua própria morte, tão pouco depois, fez
+  desse o momento em que o que quer que tivesse passou à geração seguinte. (O assento de 1818
+  nomeia Tereza sem indicativo de falecida, embora tivesse morrido doze semanas antes — uma
+  omissão do escrivão, e a razão por que a ausência do indicativo é prova fraca.)
 
   **4. Nenhuma exibição de posição em todo o seu registro [PROVEN na ausência / INFERRED].**
   Nem ele nem a mulher recebem jamais tratamento honorífico, em registros que chamam de
@@ -343,13 +385,16 @@ profile_pt: >-
   negativo delimitado anterior no livro de 1801–1822 mantém-se; o livro de 1766–1801, aberto no
   FamilySearch (DGS 5229225), contém-no. [SUPERSEDED 2026-12-18]
 
-  - Provar a identificação de 1796: um batismo de um dos filhos do casal que nomeie João Munis ×
-  Maria de Medeiros como avós, uma varredura que mostre não haver segundo João, e o resto do livro
-  de casamentos de 1796–1801 verificado quanto a homónimos (pedido ao agente de recolha,
-  2026-12-18). [OPEN]
+  - Provar a identificação de 1796. Feito do lado da recolha a 2026-12-18: nenhum segundo João nem
+  segunda Maria do casal em qualquer batismo de Mãe de Deus de 1796–1818, nenhum outro Manoel Muniz
+  casado com uma Tereza do Amaral no livro de casamentos até 1801, e o seu óbito de 1819 escreve
+  "Bitancurt" com o nome de Tereza (PAR-0149). Nenhum batismo nomeia os avós, por isso o assento de
+  1796 fica em strong-evidence. [PARCIALMENTE FECHADO 2026-12-18]
 
-  - O seu batismo (Mãe de Deus, talvez décadas de 1760–1770; FamilySearch Batismos 1770–1790, DGS
-  5228522) e óbito (depois de 1819; os óbitos de Mãe de Deus estão no FamilySearch). [OPEN]
+  - O seu óbito — encontrado: 23 de dezembro de 1819 (PAR-0149). [FECHADO 2026-12-18]
+
+  - O seu batismo (Mãe de Deus, por volta de 1769; FamilySearch Batismos anteriores a 1770, DGS
+  5228521, e 1770–1790, DGS 5228522). [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
@@ -360,7 +405,9 @@ profile_pt: >-
   1796 — "Manoel Munis", com os dois casais de pais; identidade forte) · PAR-0145 (batismo de 1797
   do filho João — "Manoel Moniz de Bitancurt") · PAR-0146 (batismo de 1799 da filha Maria —
   "Manoel Muniz de Bitancurt") · PAR-0147 (óbito de 1876 do filho João — "Manoel Muniz
-  Byttencourt").
+  Byttencourt") · PAR-0148 (óbito de 1818 da mulher — "Tereza do Amaral mulher de Manoel Muniz") ·
+  PAR-0149 (o seu próprio óbito, 23 de dezembro de 1819 — "Manoel Muniz Bitancurt viuvo de Tereza
+  do Amaral") · PAR-0150 (batismo de 1802 da filha Roza — "Manoel Moniz").
 
   ## Contexto regional e migratório
 

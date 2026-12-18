@@ -6,6 +6,57 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-18 (d) — Second 2026-12-18 drop: the retrieval agent's answers; the elder Muniz couple's burials; FAN-0003 corrected
+
+Intake: the producer's intake instructions changed (a new "promotion-ready sync" note: each record presented for promotion
+now carries a dossier in `findings/transcriptions/` with a §5 readiness table). Reviewed — procedure only, nothing that
+overrides this repository's policies — and accepted; drop pinned `98dd4132…`. It carries
+`findings/CONSUMER-REQUESTS-2026-12-18.md`, the producer's answer to this repository's request of the same day, and nine
+transcription dossiers. Triage audit: 1,891 producer scans, 13 new (all Muniz), all now dispositioned.
+
+Promoted on the owner's "please do your work" (standing instruction that strong-evidence promotions need no separate
+approval), each read here on the image:
+- **PAR-0148** — burial of Tereza do Amaral, "mulher de Manoel Muniz", 6 Oct 1818, aged 50 (FS DGS 5229278 img 73, fl.
+  66v): event **E-0159**, strong-evidence. She died twelve weeks *before* her daughter's marriage of 30 Dec 1818, so the
+  profile's inference (death between Dec 1818 and Oct 1819, from the missing "já defunta" in 1818) is superseded.
+- **PAR-0149** — burial of "Manoel Muniz Bitancurt viuvo de Tereza do Amaral", 23 Dec 1819, aged 50 (img 83, fl. 77;
+  unsigned): event **E-0160**, confirmed. It writes the "Bitancurt" the 1796 marriage lacks.
+- **PAR-0150** — baptism of Roza, b. 14 / bapt. 21 Dec 1802, daughter of "Manoel Moniz" × "Thereza do Amaral" (DGS
+  5228847 img 285, fl. 288): a third, previously unknown child — a documented child of F-0040 (very probably the Roza
+  Jacinta de Medeiros ⚭ 1819, not held).
+- Producer's bounds (not re-walked here): every Mãe de Deus baptism 3 Jan 1796 – 27 Dec 1818 (1,769 acts) — no second João
+  or Maria of the couple, no grandparent clause; marriages to 1801 (imgs 224–273 act by act, 140–223 by margins) — no other
+  Manoel Muniz × Tereza do Amaral; burials 26 Aug 1799 – 29 Dec 1819. F-0077/F-0078 stay strong-evidence (no record names
+  the 1796 groom's parents as João Francisco's grandparents). Maria (1799) = Maria Jacintha (1818): strong by elimination,
+  still two entries.
+- Triaged, not promoted: seven godparent/witness baptisms 1796–1814 (FAN — the couple as godparents; Manoel signing
+  "Manoel Muniz de Bitancurt" 1801, "Manoel Moniz de Bitencurt" 1804, "Manoel Monis de Bitancourt" 1814; Tereza named
+  with her brother Manoel Carreiro as a child of Manoel do Amaral × Maria de Medeiros, 28 Jul 1796); the 1815 burial of
+  Maria de Medeiros, widow of Manoel Carreiro, whose son "M.el Muniz" paid her Masses (reviewed-lead: possibly the
+  groom's remarried mother — not adopted); a FamilySearch native copy of PAR-0048 (duplicate).
+
+Corrected: **FAN-0003** (4 Feb 1889 Muriaé escritura) — Simplício was an **instrumentary witness**, not a party. The
+witness clause on fl. 11 (producer p5) was checked here on the image; the held page is the traslado's p6 (signature list).
+P-0016's profile (EN/PT), the abstract, title and date are updated; pages p1–p5 are not yet catalogued.
+
+Profiles P-0082, P-0083 (EN/PT), F-0040, record coverage, family story (EN/PT) and What's new (a milestone and a
+correction) updated.
+
+Not done (the producer's answers are in the pinned drop; next sessions):
+- The three Nova Friburgo inventories — dossiers now complete (Moser 64/64; Jacob Borer and Francisco José "as available",
+  gated pages _00641 and _01320). Each is one whole-record cataloguing session.
+- **PRB-0008 corrections** reported by the producer (§6 Q8) and not yet applied: partilha auto dated 20 (not 22) Sep 1869,
+  judge "Souza Lintz", partidores Angelo Lopes dos Reis and Antonio Felicio de Miranda Ribeiro, sentença 28 May 1870;
+  heir 6 is "Simplicio José de Tolledo" (JC's son), so no Eliza share passes to Simplício Armond; the 3:885$000 debt is
+  owed **to** the estate by Francisco Leocadio de Tolledo ("meu Irmão"); tutor Aureliano Christino da Silva Lima from 14
+  Sep 1867; Claudina alive June 1872, dead by 24 Jul 1876. PRB-0008's abstract still says Claudina died before 4 Mar 1867
+  — a conflict to resolve against P-0055.
+- PRB-0009: no page of the José Cesário image set is Ladisláo's; its pages come from the Ladisláo files (as catalogued);
+  ord00098/99 are José Cesário's. The "1889" folio is not in the producer's holdings.
+- GOV-0008 (p1, p3, p4 transcribed: Antonio Engracio de Souza voted as a 1ª-secção elector at the 2ª secção's table) and
+  FAN-0012 (the case is the estate of Antonio Marques da Silva; our pages are i359/i367/i368; a fourth Aristão page,
+  fl. 32) — missing pages to add.
+
 ## 2026-12-18 (c) — The Muniz records promoted: the elder couple's 1796 marriage, four new ancestors
 
 On the owner's instruction ("please yes to this": promote the four Muniz records as strong-evidence), each re-read on the

@@ -10,6 +10,8 @@ name_variants:
   source_ids:
   - PAR-0037
   - PAR-0146
+  - PAR-0148
+  - PAR-0149
 - value: Thereza do Amaral
   type: source
   source_ids:
@@ -20,6 +22,12 @@ name_variants:
   type: source
   source_ids:
   - PAR-0145
+- value: Thereza do Amaral
+  type: source
+  source_ids:
+  - PAR-0150
+  note: >-
+    As the mother at her daughter Roza's 1802 baptism (PAR-0150).
 - value: Theresa de Amaral
   type: source
   source_ids:
@@ -28,6 +36,8 @@ event_ids:
 - E-0156
 - E-0157
 - E-0158
+- E-0159
+- E-0160
 family_ids:
 - F-0040
 - F-0078
@@ -49,6 +59,10 @@ notes:
     2026-12-18 — Marriage and parents found. On 21 September 1796, at Mãe de Deus, "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" married "Manoel Munis" (PAR-0144, event E-0156). Identified as this woman and Manoel Muniz Bitancourt the elder (P-0082) — strong evidence, not proven: Tereza do Amaral was a common name in the parish, but the couple's son João was baptised there on 8 October 1797 as son of "Manoel Moniz de Bitancurt" and "Thereza de Amaral" (PAR-0145) and a daughter Maria on 15 September 1799 (PAR-0146). Her parents, Manoel do Amaral (P-0154) and Maria de Medeiros (P-0155, dead by 1796), are modelled as family F-0078 at strong-evidence. Her death is still bounded only by 1819 ("já defunta", PAR-0037). This supersedes the earlier notes that no record of her own was located.
   text_pt: >-
     2026-12-18 — Encontrados o casamento e os pais. A 21 de setembro de 1796, em Mãe de Deus, "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" casou com "Manoel Munis" (PAR-0144, evento E-0156). Identificada como esta mulher e Manoel Muniz Bitancourt, o velho (P-0082) — evidência forte, não prova: Tereza do Amaral era nome comum na freguesia, mas o filho do casal, João, foi ali batizado a 8 de outubro de 1797 como filho de "Manoel Moniz de Bitancurt" e "Thereza de Amaral" (PAR-0145), e uma filha Maria a 15 de setembro de 1799 (PAR-0146). Os pais dela, Manoel do Amaral (P-0154) e Maria de Medeiros (P-0155, falecida até 1796), ficam modelados como família F-0078, em strong-evidence. A morte continua limitada apenas por 1819 ("já defunta", PAR-0037). Isto substitui as notas anteriores de que nenhum registo próprio dela estava localizado.
+- text: >-
+    2026-12-18 (second drop) — Death found. "Tereza do Amaral mulher de Manoel Muniz", aged fifty, died intestate on 6 October 1818 and was buried in the parish church of Mãe de Deus in a habit of sayal (PAR-0148, event E-0159, strong-evidence) — so born about 1768. Her husband was buried on 23 December 1819 as "Manoel Muniz Bitancurt viuvo de Tereza do Amaral" (PAR-0149, E-0160). She had died twelve weeks before her daughter Maria Jacintha's marriage of 30 December 1818 (PAR-0048), whose act names her without a deceased marker; the earlier working inference that she died between that marriage and October 1819 is superseded. A third child, Roza, born 14 December 1802 (PAR-0150), is a documented child of F-0040.
+  text_pt: >-
+    2026-12-18 (segunda entrega) — Encontrado o óbito. "Tereza do Amaral mulher de Manoel Muniz", com cinquenta anos, faleceu sem testamento a 6 de outubro de 1818 e foi sepultada na igreja paroquial de Mãe de Deus em hábito de saial (PAR-0148, evento E-0159, strong-evidence) — portanto nascida por volta de 1768. O marido foi sepultado a 23 de dezembro de 1819 como "Manoel Muniz Bitancurt viuvo de Tereza do Amaral" (PAR-0149, E-0160). Morrera doze semanas antes do casamento da filha Maria Jacintha, a 30 de dezembro de 1818 (PAR-0048), cujo assento a nomeia sem indicativo de falecida; fica superada a inferência de trabalho anterior de que morreu entre esse casamento e outubro de 1819. Uma terceira filha, Roza, nascida a 14 de dezembro de 1802 (PAR-0150), é filha documentada de F-0040.
 profile: >-
   ## Interesting facts
 
@@ -56,7 +70,7 @@ profile: >-
 
   - **[INFERRED]** Both grandmothers of her children were called Maria de Medeiros — her own mother (P-0155) and her husband's (P-0153). The "de Medeiros" her daughters carried need not be a vagary of the register: it was the surname of both their grandmothers.
 
-  - **[PROVEN]** Recorded "já defunta" (already deceased) in her son's 1819 Mãe de Deus marriage act (PAR-0037) — giving a firm upper bound on her death before 7 October 1819, the only fixed date in her existence.
+  - **[PROVEN record; identity STRONG]** She died on 6 October 1818 at Mãe de Deus, aged fifty, "Tereza do Am.al mulher de Manoel Muniz", intestate, and was buried in the parish church wrapped in a habit of sayal, with an office of nine lessons and thirty-five Masses for her soul (PAR-0148). Her son's 1819 marriage calls her "já defunta" (PAR-0037), and her husband was buried fourteen months after her as her widower (PAR-0149).
 
   - **[CONTEXTUAL]** She died on São Miguel before the island's orange-export crisis of the 1850s–1860s that drove her great-grandsons to emigrate to Brazil — she never experienced the economic collapse that reshaped the family's future, though the morgadio land-lock that constrained the whole line was already in place throughout her lifetime.
 
@@ -70,10 +84,10 @@ profile: >-
   mother of João Francisco Muniz Bitancourt (P-0048), wife of Manoel Muniz Bitancourt (P-0082),
   family F-0040. [PROVEN as named]
 
-  - **Death:** before 7 October 1819 — recorded "já defunta" (already deceased) at her son's
-  marriage (PAR-0037). [PROVEN as bound]
+  - **Death:** 6 October 1818, Nossa Senhora Mãe de Deus, aged fifty (PAR-0148, E-0159); "já
+  defunta" at her son's marriage in 1819 (PAR-0037). [PROVEN record; identity STRONG]
 
-  - **Born:** about the 1750s–1770 — mother of a son who married in 1819. [INFERRED, soft]
+  - **Born:** about 1768 — aged fifty at her death in 1818 (PAR-0148). [INFERRED from a stated age]
 
   - **Name variant:** her grandson Agostinho's 1843 baptism (PAR-0044) records her as "Tereza
   d'Assumpção" — a devotional variant of "do Amaral" — a second document naming her. [PROVEN as named]
@@ -101,9 +115,9 @@ profile: >-
   Muniz Bitancourt (P-0048), through whom the line reaches the emigrant João Muniz Bittencourt
   (P-0019). A daughter, Maria Jacintha de Medeiros (⚭ Manoel Cabral, 1818, PAR-0048), and a
   grandson, Agostinho (1843 baptism, PAR-0044), name her a second and third time. Her daughters
-  carried her "de Medeiros" surname. A further daughter, Roza Jacinta de Medeiros (⚭ João
-  Jacinto, 1819), was read in the same register but is not yet promoted here. [PROVEN for the
-  son, the 1818 daughter and the grandson; Roza a LEAD]
+  carried her "de Medeiros" surname. A third child, Roza, was born on 14 December 1802 (PAR-0150);
+  she is very probably the Roza Jacinta de Medeiros who married João Jacinto in 1819 (not held).
+  [PROVEN records for the son, the daughters and the grandson; Roza's 1819 identity a LEAD]
 
   **[PROVEN records; identity STRONG]** Daughter of Manoel do Amaral (P-0154) and Maria de
   Medeiros (P-0155), she married Manoel Munis at Mãe de Deus on 21 September 1796 (PAR-0144).
@@ -129,12 +143,14 @@ profile: >-
   give a consistent one is the plainest evidence that hers carried nothing, and it is why
   her line above this point cannot be traced by name.
 
-  **3. Her death has a narrow documented window [INFERRED].** She is named without any
-  deceased marker at her daughter's marriage on 30 December 1818 (PAR-0048) and is expressly
-  "já defunta" at her son's marriage on 7 October 1819 (PAR-0037). **[INFERRED]** That
-  brackets her death to those ten months — though the inference rests partly on the
-  *absence* of the marker in 1818, which is weaker evidence than its presence in 1819, so
-  the bound should be treated as probable rather than proven.
+  **3. Her death is fixed, and it corrects an inference [PROVEN record].** She died on 6
+  October 1818, aged fifty (PAR-0148) — twelve weeks *before* her daughter's marriage of 30
+  December 1818, whose act names her without a deceased marker (PAR-0048). The earlier
+  inference that she died between that marriage and her son's in October 1819 is superseded:
+  the missing "já defunta" of 1818 was a clerk's omission, which is why an absent marker was
+  only ever weak evidence. **[INFERRED]** The thirty-five Masses owed for her soul, said in full
+  by the margin's account, show a household able to pay for a proper funeral, if not for a
+  will.
 
   **4. What she transmitted was belonging, not capital [INFERRED].** Like the other women of
   this Azorean line, the asset she carried was membership in a rooted home parish rather
@@ -147,10 +163,10 @@ profile: >-
   - Her marriage to Manoel Muniz Bitancourt — now found: 21 September 1796 (PAR-0144), in the
   1766–1801 book open on FamilySearch (DGS 5229225). [SUPERSEDED 2026-12-18]
 
-  - Her burial, between September 1799 and October 1819, in the Mãe de Deus óbitos (FamilySearch
-  DGS 5229277 and 5229278) — would fix her death (requested of the retrieval agent, 2026-12-18). [OPEN]
+  - Her burial — found: 6 October 1818 (PAR-0148). [CLOSED 2026-12-18]
 
-  - Her own baptism (perhaps 1760s–1770s; FamilySearch Batismos 1770–1790, DGS 5228522). [OPEN]
+  - Her own baptism (about 1768; FamilySearch Batismos before 1770, DGS 5228521, and 1770–1790,
+  DGS 5228522). [OPEN]
 
   ## Sources held (this repository)
 
@@ -160,12 +176,14 @@ profile: >-
   "Tereza d'Assumpção") · PAR-0144 (her own marriage, 21 September 1796 — "Thereza do Amaral",
   with both parent couples; identity strong) · PAR-0145 (1797 baptism of her son João — "Thereza
   de Amaral") · PAR-0146 (1799 baptism of her daughter Maria — "Tereza do Amaral") · PAR-0147
-  (1876 death of her son João — "Theresa de Amaral").
+  (1876 death of her son João — "Theresa de Amaral") · PAR-0148 (her own burial, 6 October 1818 —
+  "Tereza do Amaral mulher de Manoel Muniz") · PAR-0149 (her husband's 1819 burial — "viuvo de
+  Tereza do Amaral") · PAR-0150 (1802 baptism of her daughter Roza — "Thereza do Amaral").
 
   ## Regional and migration context
 
   Lived and died at N.S. Mãe de Deus / Povoação, São Miguel (Açores) — a São Miguel root of
-  the Muniz patriline, deceased before 1819, with no move documented. [INFERRED] The
+  the Muniz patriline, died in 1818, with no move documented. [INFERRED] The
   emigration is three generations below her (between 1866 and 1882 (most plausibly near
   1880; see P-0019)), driven by the island's *morgadio* land-lock, overpopulation and the
   1860s collapse of the orange-export economy. [CONTEXTUAL] The Brazil pull ran through the
@@ -175,7 +193,7 @@ profile: >-
 
   ## Where to go today
 
-  - **Family parish (her children's marriages; she was already deceased by 1819):** Igreja Matriz de
+  - **Family parish (her burial in 1818 and her children's marriages):** Igreja Matriz de
   Nossa Senhora da Mãe de Deus, Vila da Povoação, São Miguel, Açores, Portugal (coords 37.74891, -25.24372) [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=37.74891,-25.24372)
 profile_pt: >-
   ## Fatos interessantes
@@ -184,7 +202,7 @@ profile_pt: >-
 
   - **[INFERRED]** As duas avós dos seus filhos chamavam-se Maria de Medeiros — a mãe dela (P-0155) e a do marido (P-0153). O "de Medeiros" que as filhas usaram não tem de ser um capricho do registo: era o apelido de ambas as avós.
 
-  - **[PROVEN]** Registrada "já defunta" (já falecida) no assento de casamento do filho em Mãe de Deus, em 1819 (PAR-0037) — estabelecendo um limite superior firme para sua morte antes de 7 de outubro de 1819, a única data fixa em sua existência.
+  - **[PROVEN record; identidade STRONG]** Morreu a 6 de outubro de 1818 em Mãe de Deus, com cinquenta anos, "Tereza do Am.al mulher de Manoel Muniz", sem testamento, e foi sepultada na igreja paroquial envolta em hábito de saial, com um ofício de nove lições e trinta e cinco Missas pela sua alma (PAR-0148). O casamento do filho, em 1819, chama-lhe "já defunta" (PAR-0037), e o marido foi sepultado catorze meses depois dela como seu viúvo (PAR-0149).
 
   - **[CONTEXTUAL]** Morreu em São Miguel antes da crise de exportação de laranja das décadas de 1850–1860 que levou seus bisnetos a emigrar para o Brasil — nunca experimentou o colapso econômico que moldou o futuro da família, embora o bloqueio fundiário do morgadio que constrangia toda a linha já estivesse em vigor durante sua vida.
 
@@ -198,10 +216,11 @@ profile_pt: >-
   mãe de João Francisco Muniz Bitancourt (P-0048), esposa de Manoel Muniz Bitancourt (P-0082),
   família F-0040. [PROVEN quanto ao nome]
 
-  - **Óbito:** antes de 7 de outubro de 1819 — registrada "já defunta" no casamento de seu filho
-  (PAR-0037). [PROVEN quanto ao limite]
+  - **Óbito:** 6 de outubro de 1818, Nossa Senhora Mãe de Deus, com cinquenta anos (PAR-0148,
+  E-0159); "já defunta" no casamento do filho em 1819 (PAR-0037). [PROVEN record; identidade STRONG]
 
-  - **Nascimento:** por volta de 1750–1770 — mãe de um filho que se casou em 1819. [INFERRED, soft]
+  - **Nascimento:** por volta de 1768 — com cinquenta anos ao morrer, em 1818 (PAR-0148). [INFERRED a
+  partir de uma idade declarada]
 
   - **Variante de nome:** o batismo de 1843 de seu neto Agostinho (PAR-0044) a registra como
   "Tereza d'Assumpção" — variante devocional de "do Amaral" — um segundo documento que a nomeia.
@@ -230,9 +249,10 @@ profile_pt: >-
   Muniz Bitancourt (P-0048), por meio de quem a linha alcança o emigrante João Muniz Bittencourt
   (P-0019). Uma filha, Maria Jacintha de Medeiros (⚭ Manoel Cabral, 1818, PAR-0048), e um neto,
   Agostinho (batismo de 1843, PAR-0044), a nomeiam uma segunda e terceira vez. Suas filhas
-  carregaram seu sobrenome "de Medeiros". Uma outra filha, Roza Jacinta de Medeiros (⚭ João
-  Jacinto, 1819), foi lida no mesmo registro, mas ainda não está promovida aqui. [PROVEN quanto
-  ao filho, à filha de 1818 e ao neto; Roza uma LEAD]
+  carregaram seu sobrenome "de Medeiros". Uma terceira filha, Roza, nasceu a 14 de dezembro de 1802
+  (PAR-0150); é muito provavelmente a Roza Jacinta de Medeiros que casou com João Jacinto em 1819
+  (não guardado). [PROVEN records quanto ao filho, às filhas e ao neto; a identidade de Roza em 1819
+  uma LEAD]
 
   **[PROVEN records; identidade STRONG]** Filha de Manoel do Amaral (P-0154) e de Maria de
   Medeiros (P-0155), casou com Manoel Munis em Mãe de Deus a 21 de setembro de 1796 (PAR-0144). O
@@ -259,12 +279,14 @@ profile_pt: >-
   carregava, e é por isso que sua linhagem acima deste ponto não pode ser rastreada pelo
   nome.
 
-  **3. Sua morte tem uma janela documental estreita [INFERRED].** É nomeada sem qualquer
-  indicativo de falecimento no casamento da filha, em 30 de dezembro de 1818 (PAR-0048), e é
-  expressamente "já defunta" no casamento do filho, em 7 de outubro de 1819 (PAR-0037).
-  **[INFERRED]** Isso delimita sua morte a esses dez meses — ainda que a inferência se apoie
-  em parte na *ausência* do indicativo em 1818, prova mais fraca do que sua presença em
-  1819, de modo que o limite deve ser tratado como provável, e não como comprovado.
+  **3. Sua morte está fixada, e corrige uma inferência [PROVEN record].** Morreu a 6 de
+  outubro de 1818, com cinquenta anos (PAR-0148) — doze semanas *antes* do casamento da filha,
+  a 30 de dezembro de 1818, cujo assento a nomeia sem indicativo de falecida (PAR-0048). Fica
+  superada a inferência anterior de que morreu entre esse casamento e o do filho, em outubro de
+  1819: a falta do "já defunta" em 1818 foi uma omissão do escrivão, e por isso a ausência do
+  indicativo nunca passou de prova fraca. **[INFERRED]** As trinta e cinco Missas devidas pela
+  sua alma, todas ditas segundo a margem, mostram uma casa capaz de pagar um funeral condigno,
+  ainda que não um testamento.
 
   **4. O que ela transmitiu foi pertencimento, não capital [INFERRED].** Como as demais
   mulheres desta linhagem açoriana, o bem que carregava era o pertencimento a uma freguesia
@@ -277,11 +299,10 @@ profile_pt: >-
   - O casamento com Manoel Muniz Bitancourt — agora encontrado: 21 de setembro de 1796 (PAR-0144),
   no livro de 1766–1801 aberto no FamilySearch (DGS 5229225). [SUPERSEDED 2026-12-18]
 
-  - O seu sepultamento, entre setembro de 1799 e outubro de 1819, nos óbitos de Mãe de Deus
-  (FamilySearch DGS 5229277 e 5229278) — fixaria a morte (pedido ao agente de recolha,
-  2026-12-18). [OPEN]
+  - O seu sepultamento — encontrado: 6 de outubro de 1818 (PAR-0148). [FECHADO 2026-12-18]
 
-  - O seu batismo (talvez décadas de 1760–1770; FamilySearch Batismos 1770–1790, DGS 5228522). [OPEN]
+  - O seu batismo (por volta de 1768; FamilySearch Batismos anteriores a 1770, DGS 5228521, e
+  1770–1790, DGS 5228522). [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
@@ -291,12 +312,15 @@ profile_pt: >-
   d'Assumpção") · PAR-0144 (o seu próprio casamento, 21 de setembro de 1796 — "Thereza do
   Amaral", com os dois casais de pais; identidade forte) · PAR-0145 (batismo de 1797 do filho João
   — "Thereza de Amaral") · PAR-0146 (batismo de 1799 da filha Maria — "Tereza do Amaral") ·
-  PAR-0147 (óbito de 1876 do filho João — "Theresa de Amaral").
+  PAR-0147 (óbito de 1876 do filho João — "Theresa de Amaral") · PAR-0148 (o seu próprio óbito, 6
+  de outubro de 1818 — "Tereza do Amaral mulher de Manoel Muniz") · PAR-0149 (óbito do marido em
+  1819 — "viuvo de Tereza do Amaral") · PAR-0150 (batismo de 1802 da filha Roza — "Thereza do
+  Amaral").
 
   ## Contexto regional e migratório
 
   Viveu e faleceu em N.S. Mãe de Deus / Povoação, São Miguel (Açores) — uma raiz em São
-  Miguel da patrilinha Muniz, falecida antes de 1819, sem mudança documentada. [INFERRED] A
+  Miguel da patrilinha Muniz, falecida em 1818, sem mudança documentada. [INFERRED] A
   emigração está três gerações abaixo dela (entre 1866 e 1882 (mais plausivelmente por volta
   de 1880; ver P-0019)), impulsionada pelo bloqueio fundiário do *morgadio* da ilha, pela
   superpopulação e pelo colapso, na década de 1860, da economia de exportação da laranja.
@@ -307,5 +331,5 @@ profile_pt: >-
 
   ## Onde ir hoje
 
-  - **Paróquia da família (casamentos de seus filhos; ela já falecida em 1819):** Igreja Matriz de
+  - **Paróquia da família (o seu sepultamento em 1818 e os casamentos dos filhos):** Igreja Matriz de
   Nossa Senhora da Mãe de Deus, Vila da Povoação, São Miguel, Açores, Portugal (coordenadas 37.74891, -25.24372) [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=37.74891,-25.24372)

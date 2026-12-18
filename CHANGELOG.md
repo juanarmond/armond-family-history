@@ -5,6 +5,16 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — The elder Muniz couple's burials and a third child; FAN-0003 corrected (2026-12-18)
+
+- PAR-0148 (Tereza do Amaral's burial, 6 Oct 1818; E-0159, strong-evidence), PAR-0149 (Manoel Muniz Bitancurt's burial,
+  23 Dec 1819, "viuvo de Tereza do Amaral"; E-0160, confirmed) and PAR-0150 (Roza's baptism, 1802; a documented child of
+  F-0040), promoted from the retrieval agent's answer to this repository's 2026-12-18 request. P-0082/P-0083 profiles
+  (EN/PT), F-0040, record coverage, the family story and What's new updated; the 13 new producer scans triaged.
+- FAN-0003: Simplício was an instrumentary witness to the 1889 Muriaé deed, not a party (witness clause checked on the
+  image); title, date, abstract and P-0016's profile corrected.
+- Intake: accepted the producer's revised intake instructions (promotion-ready dossiers).
+
 ### Changed — Simplify pass over the 2026-12-18 changes (2026-12-18)
 
 - Viewer CSS: the desktop header and toolbar values live in the base rules (the two `min-width: 701px` override

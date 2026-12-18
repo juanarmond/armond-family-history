@@ -28,9 +28,9 @@ drops as AGENTS.md ("Processing a retrieval drop") sets out and works the ungate
 _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives in
 `data/record-coverage.yaml`, archive replies in `logs/correspondence-log.md`.
 
-0. **Next:** promote the remaining 2026-12-18 candidates (LOG): the Muniz records are done (PAR-0144–0147, 2026-12-18;
-   raising F-0077/F-0078 to confirmed waits on the retrieval agent's sweep, consumer request items 1b–1d), so next the Nova Friburgo inventories of Moser 1838, Jacob Borer 1851–64 and Francisco José Bohrer 1888–90 (whole records); add
-   the producer's missing pages to FAN-0003 ("party" vs "witness"), FAN-0012, GOV-0008, PRB-0009; then older candidates; Muriaé 1905 images 682/688 (retrieval); a paid 300-dpi BPAR order (owner's go-ahead) for C-1673-1766 pp.0036/0044 and
+0. **Next** (LOG 2026-12-18 (d); answers in drop `98dd4132…` `findings/CONSUMER-REQUESTS-2026-12-18.md`): apply the
+   producer's PRB-0008 corrections (§6 Q8; Claudina alive 1872 vs "deceased by 1867", P-0055); catalogue the Nova Friburgo
+   inventories from the dossiers (Moser, Jacob Borer, Francisco José); add missing pages to FAN-0003, FAN-0012, GOV-0008; then older candidates; Muriaé 1905 images 682/688 (retrieval); a paid 300-dpi BPAR order (owner's go-ahead) for C-1673-1766 pp.0036/0044 and
    O-1642-1696 p.0080; the Manoel Machado de Armende × Maria Pacheca marriage, the next test of PAR-0105's identity
    (the 1694 witness list did not settle it — LOG 2026-12-17).
 
