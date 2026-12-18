@@ -240,6 +240,14 @@ class ContractVersionTests(IntakeCase):  # C3
                 self.assertEqual("a" * 40 if version else None, entry["source_commit"])
                 self.assertEqual(False if version else None, entry["source_dirty"])
 
+    def test_legacy_privacy_screen_summary_is_accepted(self) -> None:
+        screen = {"identifiers_file": "research/sync/private-identifiers.txt", "owner_literals": 1,
+                  "generic_patterns": ["CPF"], "files_redacted": 1, "redactions": 2}
+        write_drop(self.drop, version=0, privacy_screen=screen)
+        result = self.intake()
+        self.assertEqual(intake.EXIT_OK, result.exit_code, self.text(result))
+        self.assertEqual("accepted", result.status)
+
     def test_unsupported_contract_version_is_rejected(self) -> None:
         write_drop(self.drop, contract_version=2)
         self.assert_rejected(self.intake(), "invalid", "unsupported contract_version")
@@ -267,6 +275,7 @@ class ContractVersionTests(IntakeCase):  # C3
             (0, {"unexpected_key": True}, "legacy manifest shape"),
             (0, {"files": [1, 2, 3]}, "legacy manifest shape"),
             (0, {"total_files": "3"}, "legacy manifest shape"),
+            (0, {"privacy_screen": "redacted"}, "legacy manifest shape"),
             (0, {"generated_at": "yesterday"}, "generated_at is not an ISO-8601 timestamp"),
         ]
         for version, override, needle in cases:

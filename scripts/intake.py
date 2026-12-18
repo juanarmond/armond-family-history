@@ -99,6 +99,10 @@ LEGACY_KEYS: dict[str, type] = {
     "class_counts": dict,
     "files": list,
 }
+# Informational blocks a legacy manifest may carry: privacy_screen is the
+# producer's own redaction summary (counts only). It is never trusted in place of
+# this repository's privacy review.
+LEGACY_OPTIONAL_KEYS: dict[str, type] = {"privacy_screen": dict}
 SHA256_RE = re.compile(r"[0-9a-f]{64}")
 LOG_HEADER = """\
 # Retrieval-handoff intake log, written by scripts/intake.py (do not hand-edit).
@@ -278,10 +282,11 @@ def _schema_errors(schema_name: str, document: object) -> str | None:
 
 def _check_legacy_shape(manifest: dict[str, Any]) -> None:
     missing = [key for key in LEGACY_KEYS if key not in manifest]
-    extra = sorted(set(manifest) - set(LEGACY_KEYS))
+    extra = sorted(set(manifest) - set(LEGACY_KEYS) - set(LEGACY_OPTIONAL_KEYS))
     if missing or extra:
         raise InvalidHandoff(f"legacy manifest shape: missing {missing}, unexpected {extra}")
-    for key, kind in LEGACY_KEYS.items():
+    present = {key: kind for key, kind in LEGACY_OPTIONAL_KEYS.items() if key in manifest}
+    for key, kind in {**LEGACY_KEYS, **present}.items():
         value = manifest[key]
         if not isinstance(value, kind) or isinstance(value, bool):
             raise InvalidHandoff(f"legacy manifest shape: {key} must be {kind.__name__}")
