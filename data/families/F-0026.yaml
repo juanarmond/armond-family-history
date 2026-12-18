@@ -27,11 +27,44 @@ children:
   parent_relationships:
   - parent_id: P-0054
     relationship_type: biological
-    status: confirmed
+    status: hypothesis
     source_ids:
     - PRB-0006
     notes:
     - text: >-
+        2026-12-18 (f) — Status lowered from confirmed to hypothesis on the owner's approval of
+        2026-12-18 (STATUS conflict 16). Re-read on the images, PRB-0006 does not name Eliza as José
+        Cezário's child. Folio 9 lists "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de
+        Tolledo. 5º" under heir #4, with a pencilled "N" (neto) above Simplício's name, while the
+        married granddaughters on the same folios are entered under their own names ("Maria Bulandina
+        de Tolledo, cazada com Manoel Marques Jorge"). The 1885 cálculo of the same inventário
+        (f.371–372 and f.374–375v, read in the producer's copy; not held here) lists "Simplicio José
+        Ferreira Armond e sua mulher Dona Elisa Balbina de Toledo" among José Cezário × Claudina's eight
+        children, and "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira
+        Armond" among the six children of Francisco Leocádio de Toledo × Maria Joaquina de Jesus
+        (F-0030). The other records agree with the cálculo: PRB-0008 (Eliza is not among José
+        Cezário's nine children of 1867), CIV-0060 (Francisco Leocádio × Maria Joaquina are named as
+        her parents) and PAR-0143 (she and Simplício were first cousins). On this evidence the link
+        meets research/README's "rejected". It is held at hypothesis, and nothing is restructured,
+        until the owner decides. source_ids keeps PRB-0006, the record the link was built on.
+      text_pt: >-
+        2026-12-18 (f) — Status baixado de confirmado para hipótese com a aprovação do proprietário
+        de 2026-12-18 (conflito 16 do STATUS). Relido nas imagens, o PRB-0006 não nomeia Eliza como
+        filha de José Cezário. O fólio 9 arrola "Simplicio José Ferreira Armond, cazado com D. Eliza
+        Balbina de Tolledo. 5º" sob o herdeiro n.º 4, com um "N" (neto) a lápis sobre o nome de
+        Simplício, enquanto as netas casadas dos mesmos fólios são lançadas com o próprio nome ("Maria
+        Bulandina de Tolledo, cazada com Manoel Marques Jorge"). O cálculo de 1885 do mesmo inventário
+        (f.371–372 e f.374–375v, lidos na cópia do produtor; não guardados aqui) arrola "Simplicio José
+        Ferreira Armond e sua mulher Dona Elisa Balbina de Toledo" entre os oito filhos de José Cezário
+        × Claudina, e "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira
+        Armond" entre os seis filhos de Francisco Leocádio de Toledo × Maria Joaquina de Jesus (F-0030).
+        Os outros registos concordam com o cálculo: PRB-0008 (Eliza não está entre os nove filhos de
+        José Cezário de 1867), CIV-0060 (Francisco Leocádio × Maria Joaquina são nomeados pais dela) e
+        PAR-0143 (ela e Simplício eram primos-irmãos). Com esta evidência o vínculo cabe na definição
+        de "rejeitado" do research/README. Fica em hipótese, e nada se reestrutura, até a decisão do
+        proprietário. source_ids mantém o PRB-0006, o registo em que o vínculo foi construído.
+    - text: >-
+        [SUPERSEDED 2026-12-18 (f) — the reading below is withdrawn; see the note above.]
         PRB-0006 (1879 Matilde inventário, folio 9, Film 2 triage 2026-08-07): Eliza
         appears as representante #5 under heir #4 (JC × Claudina). Per 19th-century
         Brazilian inheritance law, a married woman appeared in estate proceedings through
@@ -44,10 +77,20 @@ children:
         José Ferreira ARMOND married into the Toledo family; he is NOT JC's son.
   - parent_id: P-0055
     relationship_type: biological
-    status: confirmed
+    status: hypothesis
     source_ids:
     - PRB-0006
-    notes: []
+    notes:
+    - text: >-
+        2026-12-18 (f) — Lowered from confirmed to hypothesis with the P-0054 link (owner approval of
+        2026-12-18): the 1885 cálculo of PRB-0006 names Claudina's eight children with José Cezário,
+        and Eliza is not one of them except as Simplício's wife. See the P-0054 relationship note and
+        STATUS conflict 16.
+      text_pt: >-
+        2026-12-18 (f) — Baixado de confirmado para hipótese junto com o vínculo a P-0054 (aprovação
+        do proprietário de 2026-12-18): o cálculo de 1885 do PRB-0006 nomeia os oito filhos de
+        Claudina com José Cezário, e Eliza não está entre eles senão como mulher de Simplício. Ver a
+        nota do vínculo a P-0054 e o conflito 16 do STATUS.
   notes: []
 documented_children:
 - name: José Augusto de Toledo Lima
@@ -155,6 +198,14 @@ documented_children:
     awaits the owner's adjudication (STATUS conflict 16): the heirs' "Ficamos Scientes" of
     8 May 1869 carries a signature read "Simplicio [uncertain: a] José Ferr.a e
     [uncertain: Armonde]" where the minor heir would sign (PRB-0008, fl.62v).
+    2026-12-18 (f): the sentence above that no Toledo-surnamed Simplício appears in PRB-0006,
+    and that he therefore died without issue between 1869 and 1879, is SUPERSEDED. In the 1879
+    título "Simplicio José Ferreira Armond" stands in exactly his place among José Cezário's
+    children (between Maria Bulandina and Ladisláo), marked "N" (neto) in pencil, and the 1885
+    cálculo counts him among José Cezário × Claudina's eight children. The lead researcher's
+    assessment is that this documented child is P-0016 [INFERRED from name, place in the birth
+    order, age (14 in 1867; 40 in 1892, CIV-0060) and the 1885 list]. Not merged: that is the
+    owner's decision (STATUS conflict 16).
 - name: Cesário José de Toledo
   source_ids:
   - PRB-0009
@@ -174,7 +225,8 @@ documented_children:
 event_ids: []
 notes:
 - text: >-
-    Eliza Balbina de Toledo (P-0017) is the sole structured child of JC × Claudina
+    [SUPERSEDED 2026-12-18 (f) — the parentage claim in this note is withdrawn; see the note of
+    that date below.] Eliza Balbina de Toledo (P-0017) is the sole structured child of JC × Claudina
     in this family. Her parentage is confirmed by PRB-0006 (1879 Matilde inventário,
     Film 2 triage 2026-08-07): she appears as representante #5 under heir #4, with her
     husband Simplício José Ferreira Armond acting as her legal representative per
@@ -189,7 +241,9 @@ notes:
     surname, Eliza's husband). This led to P-0016 being added as a structured child
     and Eliza being removed. Corrected same day once the Film 2 triage of the 1879
     Matilde inventário confirmed the legal-representative pattern and Eliza's status
-    as JC's daughter.
+    as JC's daughter. [SUPERSEDED 2026-12-18 (f): that "correction" is itself withdrawn — the
+    1879 título does not support a legal-representative reading, and the 1885 cálculo names
+    Simplício among this couple's children and Eliza among Francisco Leocádio's.]
 - text: >-
     Tier audit 2026-08-13: kept confirmed under the "coherent body of primary
     evidence" clause — the partner_relationship P-0054 × P-0055 rests on three
@@ -221,3 +275,44 @@ notes:
     2026-12-17 — registo em conflito: o nascimento civil de Aurora de 1892 (CIV-0060) nomeia este
     casal como avós PATERNOS dela, isto é, como pais de Simplício e não de Eliza. A F-0026 mantém
     Eliza como filha (PRB-0006); ver P-0016 e o conflito 16 do STATUS.
+- text: >-
+    2026-12-18 (f) — PRB-0006 checked on the images (owner-approved check of 2026-12-18). Heir #4
+    of Mathilde's 1879 título is her son "José Cezario de Tolledo Lima, fallecido, cazado que foi
+    com D. Claudina tambem fallecida" (folio 8). His fifth representante is "Simplicio José Ferreira
+    Armond, cazado com D. Eliza Balbina de Tolledo" (folio 9), marked "N" (neto) in pencil like his
+    siblings; Eliza is named only as his wife. The partilha of 1 August 1885 in the same process
+    (read in the producer's copy, rec-toledo-matilde-inventario-1879-FOCUSED.pdf, pp.547–593;
+    not held) states that José Cezário and Claudina left eight children, among them "Simplicio José
+    Ferreira Armond e sua mulher Dona Elisa Balbina de Toledo" (f.372), and that Francisco Leocádio
+    de Toledo and Maria Joaquina de Jesus left six, the fourth "Dona Elisa Baldoina de Toledo e seu
+    marido Simplicio José Ferreira Armond" (f.375–375v). The couple's single entry in the
+    recapitulação, 1:539$738 (f.378), equals a share from this couple (659$888) plus one from
+    Francisco Leocádio's (879$850, f.381) [INFERRED arithmetic]. The lead researcher's assessment:
+    the combined evidence (with PRB-0008, CIV-0060 and PAR-0143) favours Simplício as this
+    couple's son and Eliza as Francisco Leocádio's daughter. The P-0017 child links are lowered to
+    hypothesis and nothing is restructured. Proposed for the owner: move P-0017 to F-0030; add
+    P-0016 here as a child, folding in the documented child "Simplício José Ferreira de Toledo". A second estate says the same: Ladisláo's inventário (PRB-0009 process, fl.129, read in the
+    producer's copy, not held) lists Maria Joaquina de Jesus's legitimate children by Francisco
+    Leocádio as "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de Toledo - Elisa
+    hoje casada com Simplicio José Ferreira Armond - Adolpho".
+  text_pt: >-
+    2026-12-18 (f) — PRB-0006 conferido nas imagens (verificação aprovada pelo proprietário em
+    2026-12-18). O herdeiro n.º 4 do título de 1879 de Mathilde é o filho dela, "José Cezario de
+    Tolledo Lima, fallecido, cazado que foi com D. Claudina tambem fallecida" (fólio 8). O quinto
+    representante dele é "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo"
+    (fólio 9), marcado "N" (neto) a lápis como os irmãos; Eliza é nomeada só como mulher dele. A
+    partilha de 1 de agosto de 1885 do mesmo processo (lida na cópia do produtor,
+    rec-toledo-matilde-inventario-1879-FOCUSED.pdf, pp.547–593; não guardada aqui) diz que José
+    Cezário e Claudina deixaram oito filhos, entre eles "Simplicio José Ferreira Armond e sua mulher
+    Dona Elisa Balbina de Toledo" (f.372), e que Francisco Leocádio de Toledo e Maria Joaquina de
+    Jesus deixaram seis, a quarta "Dona Elisa Baldoina de Toledo e seu marido Simplicio José
+    Ferreira Armond" (f.375–375v). O lançamento único do casal na recapitulação, 1:539$738 (f.378),
+    é igual a uma parte deste casal (659$888) mais uma do de Francisco Leocádio (879$850, f.381)
+    [INFERRED, aritmética]. Avaliação do pesquisador principal: a evidência conjunta (com PRB-0008,
+    CIV-0060 e PAR-0143) favorece Simplício como filho deste casal e Eliza como filha de Francisco
+    Leocádio. Os vínculos de filha de P-0017 baixam para hipótese e nada se reestrutura. Proposto ao
+    proprietário: mover P-0017 para F-0030; acrescentar P-0016 aqui como filho, absorvendo o filho
+    documentado "Simplício José Ferreira de Toledo". Um segundo espólio diz o mesmo: o inventário de Ladisláo (processo do PRB-0009, fl.129, lido
+    na cópia do produtor, não guardado) arrola os filhos legítimos de Maria Joaquina de Jesus com
+    Francisco Leocádio como "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de
+    Toledo - Elisa hoje casada com Simplicio José Ferreira Armond - Adolpho".

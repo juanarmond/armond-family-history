@@ -5,6 +5,22 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Fixed — Eliza Balbina de Toledo's parentage lowered to hypothesis; PRB-0006 re-read on the images (2026-12-18)
+
+- On the owner's approval, F-0026's child links for Eliza (P-0017) to José Cezário (P-0054) and Claudina (P-0055)
+  lowered from confirmed to hypothesis (STATUS conflict 16). No restructure: Eliza stays on F-0026, Simplício (P-0016)
+  in no birth family, F-0030 without children, pending the owner.
+- PRB-0006 checked on the images: heir #4's representante #5 is Simplício ("cazado com D. Eliza Balbina de Tolledo",
+  pencilled "N"); the 7 Aug 2026 "legal representative" reading withdrawn. The 1885 partilha of the same process, read in
+  the producer's copy (not held), names Simplício among José Cezário's eight children and Eliza the fourth of Francisco
+  Leocádio × Maria Joaquina's six; Ladisláo's inventário fl.129 (PRB-0009 process) agrees. Transcription, abstract,
+  assessment and notes corrected; the pages are listed as the next transfer to authorise.
+- PRB-0011 identified as a later extract of the couple's 1885 folha (same figures), not a c.1919 estate.
+- Notes and profiles (EN/PT) updated where they called the parentage confirmed or rested on the withdrawn readings:
+  P-0016, P-0017 (new name variant "Elisa Baldoina de Toledo"), P-0054, P-0055, P-0061, P-0056, P-0027, P-0004 (PRB-0011
+  passage), F-0026, F-0027, F-0030, PRB-0004, PRB-0008, PRB-0009, CIV-0060, PAR-0143, the document inventory, record
+  coverage, STATUS, the family story and a What's-new correction.
+
 ### Fixed — The family assistant answers in the question's language (2026-12-18)
 
 - A question asked in Portuguese could be answered in English: the reply language was left to the model, which drifted

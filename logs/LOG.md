@@ -6,6 +6,56 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-18 (f) — PRB-0006 checked on the images: Eliza's parentage (STATUS conflict 16)
+
+Question: in Mathilde Maria de Jesus's inventário (PRB-0006), who is heir #4 and in what capacity does Eliza Balbina de
+Toledo (P-0017) appear under him? Owner approvals of 2026-12-18: (A) lower F-0026's P-0017 links from confirmed to
+hypothesis; (B) check PRB-0006 on the images. Sources searched: the held PRB-0006 scans (evidence/probate/, folios 6–10);
+by path in the producer repository (read only, no transfer, no git): rec-toledo-matilde-inventario-1879-FOCUSED.pdf
+(919 pp., sha256 4e54ac83…) pp.547, 566, 573–575, 579–582, 587, 593, 740–742, and
+rec-toledo-ladislao-inventario-1867-FOCUSED.pdf p.258; the producer's page transcripts (output/transcripts/matilde-1879-*,
+ladislao-1867-part04) used only to find pages. Names and forms: Eliza/Elisa/Elizia Balbina/Baldoina/Balduina de
+Toledo/Tolledo; Simplicio José Ferreira Armond/Armonde; José Cezario/Cesario de Toledo Lima; Francisco Leocadio de Toledo;
+Maria Joaquina de Jezus/Jesus.
+
+Read on the images, each quoted in PRB-0006 / PRB-0009:
+- **Heir #4** (fl. 8, held): "José Cezario de Tolledo Lima, fallecido, cazado que foi com D. Claudina tambem fallecida,
+  dos quaes são seos reprezentantes" — Mathilde's son. **Representante #5** (fl. 9, held): "Simplicio José Ferreira
+  Armond, cazado com D. Eliza Balbina de Tolledo. 5º", a pencilled "N" (neto) over Simplício as over each grandchild
+  ("Netos" fl. 8v–9, "Bisnetos" over the great-grandchildren). Married granddaughters stand under their own names ("Maria
+  Bulandina de Tolledo, cazada com Manoel Marques Jorge"). Eliza is named only as Simplício's wife; she is not a child,
+  a "por cabeça" grandchild or a spouse-represented heir in the título. The 7 Aug 2026 "legal representative" reading
+  is withdrawn.
+- **Partilha of 1 Aug 1885** (f.358; not held): JC × Claudina "deixando oito filhos", with "Simplicio José Ferreira Armond
+  e sua mulher Dona Elisa Balbina de Toledo" (f.372); "Quinto filho. Francisco Leocadio de Toledo e sua mulher Dona Maria
+  Joaquina de Jezus … deixando seis filhos", the fourth "Dona Elisa Baldoina de Toledo e seu marido Simplicio José
+  Ferreira Armond" (f.374–375v; again f.367v). Recapitulação: the couple 1:539$738 (f.378) = 659$888 (each JC child)
+  + 879$850 (each FL child, f.381) [INFERRED arithmetic]. Folha (f.454v–455v): "Pagamento feito a Simplicio José Ferreira
+  Armond e sua mulher Dona Elisa Baldoina de Toledo …"; its figures (72$910, 9$113, 3$645, 14$582) are PRB-0011's, so
+  PRB-0011 is a later extract of this 1885 folha, not a c.1919 estate.
+- **Ladisláo's inventário** fl.129 (PRB-0009 process; not held): Maria Joaquina's legitimate children by Francisco
+  Leocádio — "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de Toledo - Elisa hoje casada com
+  Simplicio José Ferreira Armond - Adolpho". The old "[Philos?] José Ferreira Armond" lead was "Simplicio".
+
+Negative: none of the pages read names Eliza as José Cezário's child. Not read: the remaining FL-line folhas, the
+declarant and date of fl.129 (preceding page).
+
+Conclusion (the lead researcher's assessment, an inference): with PRB-0008, CIV-0060 and PAR-0143 the evidence is a
+coherent body favouring model B — Simplício = José Cezário × Claudina's son (the 1867 heir 6) and Eliza = Francisco
+Leocádio × Maria Joaquina's daughter (F-0030) — and no surviving record supports model A.
+
+Done: (A) F-0026's P-0017 links lowered confirmed → hypothesis (owner approval), notes rewritten with the superseded
+reading kept; nothing restructured. PRB-0006 corrected (heir-4 folios re-transcribed with the pencil marks, 1885 passages
+added as read by path, abstract and assessment rewritten, superseded abstract kept in notes, links to P-0061/P-0062/F-0030);
+PRB-0011 identified as an extract of the 1885 folha; PRB-0009 fl.129 recorded; notes in F-0027, F-0030, PRB-0004,
+PRB-0008, CIV-0060, PAR-0143 and the document inventory; P-0017 notes, name variant "Elisa Baldoina de Toledo" and
+profile (EN/PT); P-0016, P-0054, P-0055, P-0061, P-0056, P-0027 and the PRB-0011 passages of P-0004 (parallel checks);
+the family story (EN/PT); a What's-new correction; record coverage; STATUS conflicts 14 and 16, §0–§1.
+
+Next: owner's adjudication of conflict 16 (restructure proposal in STATUS); authorise the transfer of the PRB-0006 1885
+pages and Ladisláo's fl.129 (no evidence was copied); then the Simplício × Eliza marriage (Argirita book 1, Dec 1871 –
+1872) and Simplício's c.1852 baptism as a son of José Cezário × Claudina.
+
 ## 2026-12-18 (e) — PRB-0008 corrected: José Cezário's inventário re-read in full, with its partilha
 
 Question: does the producer's full re-read of José Cezário de Toledo Lima's inventário (drop `98dd4132…`, §6 of
