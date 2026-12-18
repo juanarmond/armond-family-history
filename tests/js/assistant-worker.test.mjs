@@ -6,7 +6,7 @@
 import { afterEach, beforeEach, test } from "node:test";
 import assert from "node:assert/strict";
 
-import worker, { isRelationalQuestion, resolveSources, resolveViewer } from "../../workers/family-assistant/worker.js";
+import worker, { isRelationalQuestion, questionLanguage, resolveSources, resolveViewer } from "../../workers/family-assistant/worker.js";
 
 const SITE = "https://juanarmond.github.io";
 const KB_BASE = "https://kb.example/kb/";
@@ -249,6 +249,29 @@ test("models are tried in order at low thinking, and a retired or rejecting mode
   const badKey = await call(ask({ question: "Who were Bento Velho's children?" }));
   assert.equal(badKey.status, 502);
   assert.deepEqual(tried, ["gemini-helium"]);
+});
+
+test("the answer language follows the question's own words, then the site's language", async () => {
+  await call(ask({ question: "Quem foram os pais de Bento Velho?", lang: "en" }));
+  await call(ask({ question: "Who were Ana Velha's children?", lang: "pt" }));
+  await call(ask({ question: "Ana Velha", lang: "pt" }));
+  await call(ask({ question: "Bento Velho", lang: "en" }));
+  const notes = gemini.map((body) => body.contents[0].parts[0].text.split("--- ANSWER LANGUAGE ---\n")[1]);
+  assert.match(notes[0], /written in Portuguese\. Write the ENTIRE answer in Brazilian Portuguese/);
+  assert.match(notes[1], /written in English\. Write the ENTIRE answer in English/);
+  assert.match(notes[2], /no clear language .* ENTIRE answer in Brazilian Portuguese/);
+  assert.match(notes[3], /no clear language .* ENTIRE answer in English/);
+});
+
+test("questionLanguage reads function words, never names or record IDs", () => {
+  assert.equal(questionLanguage("Quem foram os pais de Simplício?"), "pt");
+  assert.equal(questionLanguage("Conte-me sobre a família Muniz"), "pt");
+  assert.equal(questionLanguage("onde nasceu meu bisavô"), "pt");
+  assert.equal(questionLanguage("Quem era a mãe dele?".normalize("NFD")), "pt");
+  assert.equal(questionLanguage("Who was Tereza do Amaral?"), "en");
+  assert.equal(questionLanguage("Where was João Muniz Bitancourt baptised at Mãe de Deus?"), "en");
+  assert.equal(questionLanguage("Simplício José Ferreira Armond"), null);
+  assert.equal(questionLanguage("PAR-0143"), null);
 });
 
 test("resolveSources keeps only the document IDs the knowledge base holds", () => {

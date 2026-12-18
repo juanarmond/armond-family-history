@@ -76,7 +76,7 @@ const AMBIGUOUS_TOKEN_MAX = 4; // skip a name token shared by more than this man
 // Bump CACHE_VERSION to also invalidate every cached answer after a LOGIC change (system
 // prompt, model, answer formatting) that the data version would not catch on its own.
 const CACHE_TTL_SECONDS = 31536000; // 1 year (best-effort — the Cache API still evicts under pressure)
-const CACHE_VERSION = "22"; // bump to invalidate cached ANSWERS after a prompt/model change
+const CACHE_VERSION = "23"; // bump to invalidate cached ANSWERS after a prompt/model change
 const SUGGEST_VERSION = "3"; // bump to invalidate cached SUGGESTION pools after a prompt/model change
 
 // The production site, or any localhost origin (for `wrangler dev` + a local static
@@ -429,7 +429,7 @@ Rules:
 - Cite the record ID when you assert a fact from a document (e.g. "per PAR-0076").
 - When a COMPUTED RELATIONSHIP PATH is given, it was derived deterministically from the records —
   treat it as authoritative and put it into plain words; never recompute or contradict it.
-- Detect the language of the question and answer in that exact language — English question → English answer; Portuguese question → Portuguese answer. Never switch languages mid-answer.
+- Answer in the language stated under ANSWER LANGUAGE at the end of the request (the language the question is written in): a Portuguese question gets a Portuguese answer even though the family data is in English. Never switch languages mid-answer.
 
 When an unknown person introduces themselves by name and they are NOT already identified in the VIEWER CONTEXT:
 - **First name only** (e.g. "I am Lucineide", "Eu sou Maria"): Greet them warmly by name, then politely explain that you need a little more to find their branch — ask for their last name, or their parents' or grandparents' names, so you can locate exactly where they sit in the documented family tree. Do NOT give a generic "here are the four ancestral lines" overview — that tells them nothing personal.
@@ -520,7 +520,55 @@ Always:
 - Be precise and grounded — state only what the records support, and do not embellish or vary the
   facts between runs. Prefer the same wording and ordering each time the same question is asked.`;
 
-function buildUserContent(kbText, question, path, people, sources) {
+// The answer language. Without an explicit instruction Gemini drifts into English, the language
+// of the ~80k-token family data, even for a Portuguese question. So the question's language is
+// decided here from its function words (never from names, places or record IDs, which are
+// Portuguese in either language, hence no "do"/"da"/"de"/"dos"/"das" and no word that is also
+// English) and stated after the question, where the model reads it last. A question with no clear
+// signal (names only, another language) falls back to the language the visitor reads the site in.
+const PT_WORDS = new Set(`quem qual quais quando onde como porque porquê quanto quantos quantas foi foram
+  eram é são sao está estão tem têm tinha há existe existem meu minha meus minhas seu sua seus suas
+  nosso nossa nossos nossas eu ele ela eles elas dele dela deles delas você voce sou avô avó avo avós
+  avos bisavô bisavó bisavós tataravô tataravó pai mãe mae pais filho filha filhos filhas irmão irmã
+  irmao irma irmãos irmaos tio tia primo prima neto neta netos esposa marido nasceu nasceram morreu
+  morreram faleceu casou casaram casado casada casamento família familia sobre conte fale mostre
+  explique quero saber não nao sim que com para pelo pela uma um uns umas nos nas ao aos num numa pra
+  isso este esta esse essa também tambem origem vieram veio morava viveu documento documentos
+  registro registros certidão batismo óbito obito antepassados ancestrais descendentes história
+  historia ramo linha chegou chegaram imigrou imigraram trabalhava profissão profissao`.split(/\s+/));
+const EN_WORDS = new Set(`who whom whose what which when where why how was were is are did does has have
+  had the of and to in on at for it an my his her their our your i am born died death married
+  marriage children child son daughter sons daughters parents father mother grandfather grandmother
+  grandparents brother sister siblings uncle aunt cousin wife husband family about tell show explain
+  from with there any many much come came lived live records record document documents ancestors
+  descendants story history branch line arrived emigrated worked occupation this that these those be
+  been know want find give`.split(/\s+/));
+const LANGUAGE_NAMES = { pt: "Brazilian Portuguese (pt-BR)", en: "English" };
+
+// "pt", "en", or null when the question's own words do not settle it.
+function questionLanguage(question) {
+  let pt = 0;
+  let en = 0;
+  for (const word of question.normalize("NFC").toLowerCase().match(/\p{L}+/gu) || []) {
+    if (PT_WORDS.has(word)) pt += 1;
+    else if (EN_WORDS.has(word)) en += 1;
+  }
+  return pt > en ? "pt" : en > pt ? "en" : null;
+}
+
+function answerLanguageNote(question, siteLang) {
+  const detected = questionLanguage(question);
+  if (detected) {
+    return `The question is written in ${detected === "pt" ? "Portuguese" : "English"}. Write the ENTIRE ` +
+      `answer in ${LANGUAGE_NAMES[detected]}, headings and relationship words included, even though ` +
+      "the family data above is in English.";
+  }
+  return "Answer in the language the question is written in. If it gives no clear language (only " +
+    `names or record IDs), write the ENTIRE answer in ${LANGUAGE_NAMES[siteLang]}, the language the ` +
+    "visitor is reading the site in.";
+}
+
+function buildUserContent(kbText, question, path, people, sources, siteLang = "en") {
   const blocks = [];
   blocks.push(
     "--- FAMILY DATA (every person summary, document descriptor, family and event) ---",
@@ -535,6 +583,8 @@ function buildUserContent(kbText, question, path, people, sources) {
   blocks.push(sources.length ? JSON.stringify(sources) : "(none resolved)");
   blocks.push(`\n--- QUESTION ---`);
   blocks.push(question);
+  blocks.push("\n--- ANSWER LANGUAGE ---");
+  blocks.push(answerLanguageNote(question, siteLang));
   return blocks.join("\n");
 }
 
@@ -644,7 +694,7 @@ Rules:
 // The Cloudflare runtime only ever calls the default export's fetch(); these are inert there.
 export {
   normalize, resolvePeople, resolveSources, buildAdjacency, relationshipPath,
-  isRelationalQuestion, resolveViewer, viewerHeader, sameSecret, isAllowedOrigin,
+  isRelationalQuestion, questionLanguage, resolveViewer, viewerHeader, sameSecret, isAllowedOrigin,
   ALLOW_ORIGIN, SYSTEM_PROMPT,
 };
 
@@ -789,6 +839,7 @@ export default {
       path,
       peopleRecords.filter(Boolean),
       sourceRecords.filter(Boolean),
+      lang,
     );
 
     try {

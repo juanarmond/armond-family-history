@@ -17,7 +17,11 @@ How it works (per question):
    relationship path by BFS over the family graph, so the model narrates a *verified*
    path instead of guessing one. Living people are never traversable.
 4. Fetches the full Tier B records (per-person profiles and per-document
-   transcriptions) for just the resolved entities.
+   transcriptions) for just the resolved entities, and states the answer language after the
+   question: the question's own language, read from its Portuguese or English function words
+   (never from names or record IDs), or, when the words do not settle it, the site language
+   the browser sends as `lang`. Without this the model drifts into English, the language of
+   the family data, even for a Portuguese question.
 5. Asks Gemini **Helium** at a low thinking level, falling back to **3.8 Flash** and then
    **3.5 Flash-Lite** when a model is rate-limited, overloaded, retired or stalls (free-tier
    quotas are per model, so each fallback adds its own allowance), and returns the answer as

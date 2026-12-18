@@ -5,6 +5,14 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Fixed — The family assistant answers in the question's language (2026-12-18)
+
+- A question asked in Portuguese could be answered in English: the reply language was left to the model, which drifted
+  into the language of the ~80k-token English family data. The Worker now decides the question's language from its
+  Portuguese or English function words (never names or record IDs) and states it after the question; a question with
+  no clear signal (names only) is answered in the site language the browser sends. Answer cache version 22 → 23, so
+  earlier wrong-language answers are not served again. Tested; not deployed.
+
 ### Fixed — PRB-0008 (José Cezário's inventário) re-read in full and corrected (2026-12-18)
 
 - On the owner's approval, PRB-0008 re-read on the images with the producer's full re-read as a draft, and extended by
