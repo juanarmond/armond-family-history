@@ -5,6 +5,21 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Viewer: touch targets, readable text, one Share button (2026-12-18)
+
+- Every phone control is now at least 2.75rem (44 px), as `design/UI-STANDARDS.md` requires: the logo, ?, ‹ Back,
+  EN | PT, surname chips, the scope switch, "Select both", "More details", relationship links, reader tabs, record
+  buttons and the panel and zoom buttons on desktop (were 22–38 px). Interface text outside the zoomed tree is at least
+  0.75rem (12 px; tab labels, family tags, record IDs and section headings were 9–11 px).
+- The masthead's people count no longer includes the three living people (`publicPeopleCount`, tested). The families
+  sheet's share box (about 400 px with the full link, which pushed Bohrer off a phone screen) is one "Share this view"
+  button. Events read "Birth · 27 February 1929" with their evidence badge (were "birth · 1929-02-27 · Strong
+  evidence"); the Overview drops "Privacy: deceased" and a zero "Context references". "Full details" is the standard
+  green pill, record IDs no longer split across lines, "great-grandmother" no longer breaks at the hyphen, and the
+  Start person box shows names without IDs.
+- `design/mockups/capture.mjs` opens a person with a public scan for the record-reader screen (P-0004's records no
+  longer have one), and the reference screens are recaptured.
+
 ### Changed — Viewer: room for the tree, readable colours, one data file (2026-12-18)
 
 - Desktop: the masthead is one slim bar (title, tagline, the people/families/sources counts, logo) and the toolbar one

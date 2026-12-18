@@ -191,7 +191,8 @@ await open({ branch: "all", hash: "sel=P-0004" });
 await click(".portrait-more-btn", 900);
 await scroll(".portrait-panel-body", 700);
 await shot("14-more-details");
-await click("#header-back", 500);
+// A record with a public scan (P-0004's records have none in the public build).
+await open({ branch: "all", hash: "sel=P-0016" });
 await click("#details-content .reader-open", 1800);
 await shot("15-record-reader");
 

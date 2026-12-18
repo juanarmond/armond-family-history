@@ -17,6 +17,7 @@ import {
   LANG_STORAGE_KEY,
   normaliseScope,
   parseScope,
+  publicPeopleCount,
   reorderStory,
   scopeRoot,
   scopeSize,
@@ -261,14 +262,19 @@ function text(value, fallback = t("text.unknown")) {
   return typeof value === "string" && value.trim() ? value.trim() : fallback;
 }
 
+// An event's date as read in the active language: "27 February 1929", "February 1929" or
+// "1929"; any other kind shows its recorded text.
 function dateLabel(event) {
   if (!event?.date) return t("date.unknown");
   const date = event.date;
-  if (date.kind === "exact") return date.value;
-  if (date.kind === "month") return `${String(date.month).padStart(2, "0")}/${date.year}`;
+  if (date.kind === "exact") return formatIsoDate(date.value, true, date.value);
+  if (date.kind === "month") return formatIsoDate(`${date.year}-${date.month}`, false, `${String(date.month).padStart(2, "0")}/${date.year}`);
   if (date.kind === "year") return String(date.year);
   return date.text || t("date.unknown");
 }
+
+// A vocabulary word that opens a line ("birth" → "Birth").
+const sentenceCase = (word) => (word ? word[0].toLocaleUpperCase(i18n.intlLocale) + word.slice(1) : word);
 
 // The year shown for an event (lifespans, marriages), read only from the date's structured
 // fields (see dateYear): "1894", or "c. 1894" / "bef. 1899" / "aft. 1800" for a bounded date.
@@ -848,11 +854,15 @@ function syncHash() {
 function populatePersonSelect() {
   const people = Object.values(state.data.people).sort((a, b) => a.name.localeCompare(b.name));
 
+  // The name alone, so it fits the box. Two deceased people who share a name are told apart by
+  // their years; the living all read "Private living person" and carry nothing more.
+  const nameCount = new Map();
+  for (const person of people) nameCount.set(person.name, (nameCount.get(person.name) || 0) + 1);
   elements.rootSelect.replaceChildren();
   for (const person of people) {
     const option = document.createElement("option");
     option.value = person.id;
-    option.textContent = `${person.name} (${person.id})`;
+    option.textContent = nameCount.get(person.name) > 1 && !isLiving(person) ? `${person.name} (${lifespan(person)})` : person.name;
     option.selected = person.id === state.rootId;
     elements.rootSelect.append(option);
   }
@@ -1169,7 +1179,8 @@ function relationshipTerm(person) {
   if (rel.side && rel.degree >= 2) {
     term += ` · ${t(rel.side === "paternal" ? "rel.paternalLine" : "rel.maternalLine")}`;
   }
-  return term;
+  // A non-breaking hyphen, so "great-grandmother" never splits across two lines.
+  return term.replaceAll("-", "\u{2011}");
 }
 
 // The "Relationship to <subject>" block: a term line plus a clickable breadcrumb
@@ -1213,6 +1224,11 @@ function list(items, emptyText) {
   ul.className = "detail-list";
   for (const item of items) {
     const li = document.createElement("li");
+    if (item instanceof Node) {
+      li.append(item);
+      ul.append(li);
+      continue;
+    }
     const segments = item.split("\n");
     for (let i = 0; i < segments.length; i++) {
       if (i > 0) li.append(document.createElement("br"));
@@ -1809,10 +1825,13 @@ function openDetails(personId) {
 
   const facts = document.createElement("dl");
   facts.className = "detail-grid";
+  // Privacy shows only for the living (everyone else is deceased), and context references only
+  // when there are any — a row that always reads the same tells the reader nothing.
+  const contextRefs = (person.fanReferences || []).length;
   const factRows = [
-    [t("fact.privacy"), vocab("privacy", person.privacy)],
+    ...(isLiving(person) ? [[t("fact.privacy"), vocab("privacy", person.privacy)]] : []),
     [t("fact.sources"), String(person.sourceCount)],
-    [t("fact.contextRefs"), String((person.fanReferences || []).length)],
+    ...(contextRefs ? [[t("fact.contextRefs"), String(contextRefs)]] : []),
     // Birthplace falls back to the person's own baptism place when no birth event is
     // held — for pre-registration ancestors the baptism parish is the birthplace.
     // ownEvent() requires the principal role, so a spouse's role in a death record or a
@@ -1831,9 +1850,12 @@ function openDetails(personId) {
   }
   elements.detailsContent.append(section(t("detail.overview"), facts));
 
+  // "Birth · 27 February 1929 · Place", then the evidence badge.
   const eventItems = person.events.map((event) => {
     const place = event.place?.name ? ` · ${localePlace(event.place.name)}` : "";
-    return `${vocab("event", event.type)} · ${dateLabel(event)}${place} · ${vocab("status", event.status)}`;
+    const line = document.createDocumentFragment();
+    line.append(`${sentenceCase(vocab("event", event.type))} · ${dateLabel(event)}${place} `, createBadge(vocab("status", event.status), event.status));
+    return line;
   });
   elements.detailsContent.append(section(t("detail.events"), list(eventItems, t("empty.events"))));
 
@@ -3232,7 +3254,7 @@ function renderMobileFocus() {
   } else if (person.connection) {
     head.append(el("p", "mobile-focus-rel", t("rel.notProven")));
   }
-  head.append(button(`${t("mobile.fullDetails")} ›`, "mobile-details-btn", () => openDetails(person.id)));
+  head.append(button(`${t("mobile.fullDetails")} ›`, "branch-cta mobile-details-btn", () => openDetails(person.id)));
   container.append(head);
 
   const parentIds = visibleParents(state.data.parentsByChild, person.id);
@@ -3467,32 +3489,21 @@ function renderBranchPanel() {
       footer.append(install);
     }
   } else {
-    const share = document.createElement("div");
-    share.className = "branch-share";
-    const shareTitle = el("p", "branch-share-title", t("branch.share"));
-    const url = document.createElement("code");
-    url.textContent = shareUrl();
-    const actions = document.createElement("div");
-    actions.className = "branch-share-actions";
-    const copy = button(t("branch.copy"), "update-chip", async () => {
+    // One Share button: the system share sheet (with the message) where the browser has one,
+    // else the link is copied — and shown to press and hold only if copying fails.
+    const share = button(t("branch.share"), "update-chip branch-share-button", async () => {
+      if (navigator.share) {
+        navigator.share({ title: t("page.title"), text: shareMessage(), url: shareUrl() }).catch(() => { /* dismissed */ });
+        return;
+      }
       try {
         await navigator.clipboard.writeText(shareUrl());
-        copy.textContent = t("branch.copied");
+        share.textContent = t("branch.copied");
       } catch {
-        copy.textContent = t("branch.copyFailed");
+        share.textContent = t("branch.copyFailed");
+        if (!footer.querySelector(".branch-share-url")) share.after(el("code", "branch-share-url", shareUrl()));
       }
     });
-    actions.append(copy);
-    share.append(shareTitle);
-    // Where the browser can share, Send… adds the message — and only there is it previewed.
-    if (navigator.share) {
-      const message = el("p", "branch-share-message", shareMessage());
-      share.append(message);
-      actions.append(button(t("branch.send"), "update-chip", () => {
-        navigator.share({ title: t("page.title"), text: message.textContent, url: shareUrl() }).catch(() => { /* dismissed */ });
-      }));
-    }
-    share.append(url, actions);
     footer.append(share, button(t("branch.done"), "branch-cta", closeBranchPanel));
   }
   panel.append(footer);
@@ -3852,7 +3863,7 @@ async function initialise() {
     populatePersonSelect();
     elements.rootSelect.value = state.rootId;
     elements.generationLimit.value = String(state.generations);
-    elements.personCount.textContent = String(Object.keys(state.data.people).length);
+    elements.personCount.textContent = String(publicPeopleCount(state.data.people));
     elements.familyCount.textContent = String(state.data.familyCount);
     elements.sourceCount.textContent = String(Object.keys(state.data.sources).length);
     elements.loading.hidden = true;

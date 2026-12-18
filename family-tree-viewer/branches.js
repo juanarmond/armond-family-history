@@ -28,6 +28,10 @@ export const isLiving = (person) => person?.privacy !== "deceased";
 // parent, partner or marriage links are shown).
 export const isVisibleRelationship = (relationship) => relationship?.status !== "rejected";
 
+// How many people the archive shows by name: a public people count never includes the living
+// (fail-closed: anyone not recorded as deceased is left out).
+export const publicPeopleCount = (people) => Object.values(people || {}).filter((person) => !isLiving(person)).length;
+
 // A person's parents on every link that is not rejected (each parent once).
 export const visibleParents = (parentsByChild, personId) => [...new Set(
   (parentsByChild[personId] || [])

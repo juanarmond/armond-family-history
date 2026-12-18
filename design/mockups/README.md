@@ -17,6 +17,9 @@ with logo and title or ‹ Back, and ?; bottom bar) and the families chip moved 
 Recaptured the same day after the phone styles were consolidated: the family question's footer
 and the record reader's header now fit the screen.
 Recaptured again the same day to add a record from a book (cover, then the cited pages).
+Recaptured on 2026-12-18 after the slim desktop masthead and tree cards, the contrast colours, the 2.75rem touch
+targets and 12 px text, and the single Share button; the record-reader screen now opens a person whose record has a
+public scan.
 
 ## Regenerate after a viewer change
 

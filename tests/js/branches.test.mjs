@@ -19,6 +19,7 @@ import {
   keysInScope,
   normaliseScope,
   parseScope,
+  publicPeopleCount,
   reorderStory,
   scopeRoot,
   scopeSize,
@@ -216,4 +217,16 @@ test("the shipped Family Story has each of the four rivers exactly once, in both
     const rivers = storyChapters(story[lang]).map((chapter) => chapter.river).filter(Boolean);
     assert.deepEqual(rivers.sort(), [1, 2, 3, 4], `${lang}: one chapter per river`);
   }
+});
+
+test("publicPeopleCount never counts the living", () => {
+  const archive = {
+    "P-0001": { privacy: "living" },
+    "P-0002": { privacy: "deceased" },
+    "P-0003": {},
+    "P-0004": { privacy: "deceased" },
+  };
+  assert.equal(publicPeopleCount(archive), 2, "living and unrecorded privacy are both left out");
+  assert.equal(publicPeopleCount({}), 0);
+  assert.equal(publicPeopleCount(undefined), 0);
 });

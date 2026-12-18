@@ -150,11 +150,7 @@
   [aria-pressed="true"] .switch { background: var(--b); }
   [aria-pressed="true"] .switch::after { left: 20px; }
   .side-label { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin: 10px 2px 0; }
-  .share { margin-top: 12px; background: var(--paper); border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 12px; }
-  .share .t { font-weight: 700; font-size: .86rem; }
-  .share code { display: block; font-size: .72rem; color: var(--ink-2); margin: 5px 0 8px; word-break: break-all; }
-  .share .row { display: flex; gap: 8px; }
-  .share button { flex: 1; border: 1px solid var(--green); background: none; color: var(--green); border-radius: 999px; padding: 7px; font-weight: 700; font-size: .8rem; }
+  .share-btn { display: block; width: 100%; margin-top: 12px; border: 1px solid var(--rule-strong); background: var(--card); color: var(--green); border-radius: 999px; padding: 11px; font-weight: 700; font-size: .86rem; }
   .sheet .cta { margin-top: 12px; }
 
   /* person page — copied from today's detail panel */
@@ -220,8 +216,6 @@
   .results-card .rel { margin: 0; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; background: transparent; }
   .results-card .search-more { padding: 10px 12px; border-top: 1px dashed var(--rule-strong); background: var(--card-2); color: var(--green-deep); font-size: .8rem; font-weight: 600; }
 
-  .share-msg { margin: 5px 0 0; font-size: .86rem; font-style: italic; line-height: 1.45; color: var(--ink-2); }
-  .share code { font-size: .74rem; color: var(--ink-2); }
 </style>
 </head>
 <body>
@@ -533,16 +527,11 @@
         <div class="side-label" data-en="Muniz side" data-pt="Lado Muniz"></div>
         <button class="toggle-row" data-branch="muniz" aria-pressed="true" style="--b: var(--b-muniz)"><span class="dot"></span><span class="grow"><span class="t">Muniz</span><span class="s" data-en="Antenor · 23 people" data-pt="Antenor · 23 pessoas"></span></span><span class="switch"></span></button>
         <button class="toggle-row" data-branch="bohrer" aria-pressed="true" style="--b: var(--b-bohrer)"><span class="dot"></span><span class="grow"><span class="t">Bohrer</span><span class="s" data-en="Iris · 56 people" data-pt="Iris · 56 pessoas"></span></span><span class="switch"></span></button>
-        <div class="share">
-          <div class="t" data-en="Share this view" data-pt="Compartilhar esta visão"></div>
-          <p class="share-msg" data-share-msg></p>
-          <code data-share></code>
-          <div class="row"><button data-en="Copy link" data-pt="Copiar link"></button><button data-en="Send…" data-pt="Enviar…"></button></div>
-        </div>
+        <button class="share-btn" data-en="Share this view" data-pt="Compartilhar esta visão"></button>
         <button class="cta" data-en="Done" data-pt="Pronto"></button>
       </div>
     </div>
-    <p class="note"><b>Everything is the first switch</b>, so getting back to the full view is one tap. Turning on all four families also lands on Everything. <b>The share link</b> carries the choice, and <b>Send…</b> adds a short message in the app's language — which families, how many people, how far back: send <code>#branch=muniz,bohrer</code> to the Muniz cousins and the app opens on their side. A link with no choice opens on Everything.</p>
+    <p class="note"><b>Everything is the first switch</b>, so getting back to the full view is one tap. Turning on all four families also lands on Everything. <b>Share this view</b> opens the phone's share sheet with a link that carries the choice and a short message in the app's language — which families, how many people, how far back (where there is no share sheet it copies the link): send <code>#branch=muniz,bohrer</code> to the Muniz cousins and the app opens on their side. A link with no choice opens on Everything.</p>
   </figure>
 
   <!-- 8 · PERSON PAGE -->
