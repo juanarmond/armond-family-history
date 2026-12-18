@@ -1,17 +1,18 @@
 schema_version: 1
 id: FAN-0003
 title: >-
-  1889 Muriaé escritura/traslado naming Simplício José Ferreira Armond as one of
-  the parties
+  1889 Muriaé escritura (traslado) of assignment of a mortgage debt, witnessed by
+  Simplício José Ferreira Armond
 title_pt: >-
-  Escritura/traslado de 1889 em Muriaé que nomeia Simplício José Ferreira Armond
-  como uma das partes
+  Escritura (traslado) de 1889 em Muriaé de cessão de dívida hipotecária, testemunhada
+  por Simplício José Ferreira Armond
 record_type: Escritura / traslado (notarial deed)
 record_category: notarial
 usage: context
 event_date:
-  kind: year
-  year: 1889
+  kind: exact
+  value: "1889-02-04"
+  original_text: Muriahé 4 de Fevereiro de 1889
 event_place_text: Muriaé, Minas Gerais, Brazil
 repository:
   name: FamilySearch Full-Text (Minas Gerais court and notarial records)
@@ -55,22 +56,36 @@ transcription: |-
   [Left-margin annotation, written vertically along the page edge; largely
   illegible: [illegible].]
 abstract: >-
-  A Muriaé notarial deed (escritura/traslado) that lists Simplício José Ferreira
-  Armond (P-0016) among the named parties/signatories alongside several others.
-  Retained as FAN context for his network and standing in the Muriaé comarca; it
-  is not a record whose subject is this family.
+  The closing page of the traslado of a Muriaé notarial deed of 4 February 1889 (Livro
+  21 de Notas, 2º Ofício, fls. 43v–46; tabelião José Theodoro Pires), by which the widow,
+  children and sons-in-law of Manoel Antonio de Oliveira e Silva assigned to Manoel
+  Mendes de Cerqueira, for 3:300$000, the rest of a debt owed to them by the estate of
+  Fortunato José Pereira Martinho, secured by a mortgage on the farm Bom Sucesso.
+  Simplício José Ferreira Armond (P-0016) was one of the two instrumentary witnesses,
+  with João Rodrigues de Oliveira e Silva; he is not a party. Retained as FAN context for
+  his presence and literacy in Muriaé in 1889; it is not a record whose subject is this
+  family.
 abstract_pt: >-
-  Uma escritura/traslado notarial de Muriaé que lista Simplício José Ferreira
-  Armond (P-0016) entre as partes/signatários nomeados, ao lado de várias outras
-  pessoas. Mantido como contexto FAN por sua rede de relações e posição na
-  comarca de Muriaé; não é um registro cujo objeto seja esta família.
+  A página final do traslado de uma escritura notarial de Muriaé de 4 de fevereiro de
+  1889 (Livro 21 de Notas, 2º Ofício, fls. 43v–46; tabelião José Theodoro Pires), pela
+  qual a viúva, os filhos e os genros de Manoel Antonio de Oliveira e Silva cederam a
+  Manoel Mendes de Cerqueira, por 3:300$000, o resto de uma dívida que o espólio de
+  Fortunato José Pereira Martinho lhes devia, garantida por hipoteca da situação Bom
+  Sucesso. Simplício José Ferreira Armond (P-0016) foi uma das duas testemunhas
+  instrumentárias, com João Rodrigues de Oliveira e Silva; não é parte. Mantido como
+  contexto FAN pela sua presença e alfabetização em Muriaé em 1889; não é um registro
+  cujo objeto seja esta família.
 digital_file:
   path: evidence/references/FAN-0003.jpg
   sha256: 1e695c3edf48d6486fabbc4012fb8cad66bdb3c00eebe51114aa205946298091
 participants:
 - person_id: P-0016
-  role: parte / signatário (one of the parties named in the deed)
-  note: One of several parties; not the subject of the act.
+  role: testemunha instrumentária (instrumentary witness)
+  note: >-
+    One of the two witnesses before whom the deed was read and accepted ("tudo perante
+    as ditas testemunhas Simplicio José Ferreira Armond e João Rodrigues de Oliveira e
+    Silva, com as quaes assignão", folio 11, read 2026-12-18 on the producer's page 5);
+    he signed in his own name. Not a party and not signing a rogo.
 private: false
 notes:
 - text: >-
@@ -79,3 +94,26 @@ notes:
     transcription is the Full-Text OCR extract of a faint preview, not a full
     manual reading. Search context in
     logs/2026-07-29-fulltext-muriae-leopoldina-probate-hits.md.
+- text: >-
+    2026-12-18 correction — role. This record called Simplício "one of the parties",
+    read from the closing signature list alone (the held page). The retrieval agent has
+    since filed and transcribed all six pages of the traslado (FamilySearch DGS 108360702,
+    images 12–17; the held page is its page 6, byte-identical, folio 11v), and the witness
+    clause on folio 11 — checked here on the image — makes him an instrumentary witness;
+    his name in the signature list is a witness's signature. The parties are the heirs of
+    Manoel Antonio de Oliveira e Silva (outorgantes) and Manoel Mendes de Cerqueira
+    (outorgado). The deed's summary in the abstract follows the retrieval agent's reading of
+    pages 1–5 (findings/transcriptions/rec-armond-simplicio-testemunha-escritura-transferencia-divida-hipoteca-muriae-1889.md),
+    which are not held here; cataloguing them as additional pages is a later step. Its
+    "Armond" (not "Armonde") is the clerk's spelling.
+  text_pt: >-
+    Correção de 2026-12-18 — papel. Este registo chamava Simplício "uma das partes",
+    lido apenas a partir da lista final de assinaturas (a página guardada). O agente de
+    recolha arquivou e transcreveu entretanto as seis páginas do traslado (FamilySearch
+    DGS 108360702, imagens 12–17; a página guardada é a sua página 6, idêntica byte a byte,
+    fólio 11v), e a cláusula das testemunhas no fólio 11 — verificada aqui na imagem —
+    faz dele testemunha instrumentária; o seu nome na lista de assinaturas é assinatura de
+    testemunha. As partes são os herdeiros de Manoel Antonio de Oliveira e Silva
+    (outorgantes) e Manoel Mendes de Cerqueira (outorgado). O resumo da escritura no
+    abstract segue a leitura das páginas 1–5 pelo agente de recolha, que não estão
+    guardadas aqui; catalogá-las como páginas adicionais fica para um passo posterior.
