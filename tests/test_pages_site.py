@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from scripts import build_pages_site  # noqa: E402
-from validation.model import safe_load  # noqa: E402
+from validation.model import load_entity_dir, safe_load  # noqa: E402
 
 
 def _load_dir(directory: Path) -> list[dict]:
@@ -163,13 +163,8 @@ class PagesSiteEvidenceTest(unittest.TestCase):
         bundle = json.loads((self.site / "data" / "bundle.json").read_text(encoding="utf-8"))
         index = json.loads((self.site / "entity-index.json").read_text(encoding="utf-8"))
         self.assertEqual({kind: sorted(entities) for kind, entities in bundle.items()}, index)
-        mismatched = [
-            entity_id
-            for entities in bundle.values()
-            for entity_id, entity in entities.items()
-            if safe_load(self.site_yaml[entity_id].read_text(encoding="utf-8")) != entity
-        ]
-        self.assertEqual(mismatched, [], "bundled entities differ from their published YAML")
+        published = {kind: load_entity_dir(self.site / "data" / kind, recursive=True) for kind in bundle}
+        self.assertEqual(published, bundle, "bundled entities differ from their published YAML")
 
     def test_withheld_records_ship_no_scan_or_transcription(self) -> None:
         withheld = [rec for rec in self.records if rec.get("withhold_from_site") is True]

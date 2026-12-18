@@ -29,7 +29,6 @@ export function resolveLocale(preferred) {
 const STRINGS = {
   en: {
     "page.title": "Four Rivers",
-    "header.eyebrow": "Private research archive",
     "header.subtitle":
       "Four family lines, from four continents — every ancestor traced to an original record.",
     "toolbar.aria": "Tree controls",
@@ -478,7 +477,6 @@ const STRINGS = {
   },
   "pt-BR": {
     "page.title": "Quatro Rios",
-    "header.eyebrow": "Arquivo de pesquisa privado",
     "header.subtitle":
       "Quatro linhas familiares, de quatro continentes — cada ancestral rastreado até um registro original.",
     "toolbar.aria": "Controles da árvore",

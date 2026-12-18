@@ -208,8 +208,8 @@ function mockModels(reply) {
     const model = String(url).match(/\/models\/([^:]+):generateContent/)?.[1];
     if (!model) return base(url, init);
     tried.push(model);
-    const reply_ = reply(model, JSON.parse(init.body));
-    const { status, body } = typeof reply_ === "object" && reply_ ? reply_ : { status: reply_ };
+    const outcome = reply(model, JSON.parse(init.body));
+    const { status, body } = typeof outcome === "number" ? { status: outcome } : outcome ?? {};
     return status ? new Response(body || `{"error":{"code":${status}}}`, { status }) : base(url, init);
   };
   return tried;

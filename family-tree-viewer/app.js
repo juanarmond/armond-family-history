@@ -268,7 +268,7 @@ function dateLabel(event) {
   if (!event?.date) return t("date.unknown");
   const date = event.date;
   if (date.kind === "exact") return formatIsoDate(date.value, true, date.value);
-  if (date.kind === "month") return formatIsoDate(`${date.year}-${date.month}`, false, `${String(date.month).padStart(2, "0")}/${date.year}`);
+  if (date.kind === "month") return formatYmd(date.year, date.month);
   if (date.kind === "year") return String(date.year);
   return date.text || t("date.unknown");
 }
@@ -476,15 +476,14 @@ function createPersonCard(person, relationship, options = {}) {
     button.classList.add("is-private");
     button.append(name);
   } else {
-    const main = document.createElement("span");
+    const main = el("span");
     const flag = nationalityFlag(person.nationality);
     if (flag) name.append(" ", flag);
     main.append(name, el("span", "person-years", lifespan(person)), el("span", "person-place", primaryPlace(person)));
     // Fall back to a text label only for a recorded nationality that has no flag.
     if (person.nationality && !flag) main.append(el("span", "person-nationality", person.nationality));
 
-    const meta = document.createElement("span");
-    meta.className = "card-meta";
+    const meta = el("span", "card-meta");
     if (relationship) {
       const label = person.hasConflict ? `${vocab("status", status)} ⚠` : vocab("status", status);
       meta.append(createBadge(label, status));
@@ -862,7 +861,9 @@ function populatePersonSelect() {
   for (const person of people) {
     const option = document.createElement("option");
     option.value = person.id;
-    option.textContent = nameCount.get(person.name) > 1 && !isLiving(person) ? `${person.name} (${lifespan(person)})` : person.name;
+    option.textContent = nameCount.get(person.name) > 1 && !isLiving(person)
+      ? nameWithLifespan({ name: person.name, lifespan: lifespan(person) })
+      : person.name;
     option.selected = person.id === state.rootId;
     elements.rootSelect.append(option);
   }
@@ -1226,13 +1227,12 @@ function list(items, emptyText) {
     const li = document.createElement("li");
     if (item instanceof Node) {
       li.append(item);
-      ul.append(li);
-      continue;
-    }
-    const segments = item.split("\n");
-    for (let i = 0; i < segments.length; i++) {
-      if (i > 0) li.append(document.createElement("br"));
-      li.append(document.createTextNode(segments[i]));
+    } else {
+      const segments = item.split("\n");
+      for (let i = 0; i < segments.length; i++) {
+        if (i > 0) li.append(document.createElement("br"));
+        li.append(document.createTextNode(segments[i]));
+      }
     }
     ul.append(li);
   }
@@ -1829,9 +1829,9 @@ function openDetails(personId) {
   // when there are any — a row that always reads the same tells the reader nothing.
   const contextRefs = (person.fanReferences || []).length;
   const factRows = [
-    ...(isLiving(person) ? [[t("fact.privacy"), vocab("privacy", person.privacy)]] : []),
+    isLiving(person) && [t("fact.privacy"), vocab("privacy", person.privacy)],
     [t("fact.sources"), String(person.sourceCount)],
-    ...(contextRefs ? [[t("fact.contextRefs"), String(contextRefs)]] : []),
+    contextRefs && [t("fact.contextRefs"), String(contextRefs)],
     // Birthplace falls back to the person's own baptism place when no birth event is
     // held — for pre-registration ancestors the baptism parish is the birthplace.
     // ownEvent() requires the principal role, so a spouse's role in a death record or a
@@ -1839,7 +1839,7 @@ function openDetails(personId) {
     [t("fact.birthplace"), localePlace((ownEvent(person, "birth") || ownEvent(person, "baptism"))?.place?.name) || t("value.notEstablished")],
     [t("fact.nationality"), nationalityValue(person.nationality)],
     [t("fact.deathplace"), localePlace((ownEvent(person, "death") || ownEvent(person, "burial"))?.place?.name) || t("value.notEstablished")],
-  ];
+  ].filter(Boolean);
   for (const [term, value] of factRows) {
     const dt = document.createElement("dt");
     dt.textContent = term;
@@ -2655,17 +2655,24 @@ function dateFormat(kind) {
   return dateFormats.get(key);
 }
 
+// A year and month (1–12) as "May 2026" or, with a day, "12 May 2026" in the active language;
+// null when they make no date.
+function formatYmd(year, month, day) {
+  const withDay = day !== undefined;
+  try {
+    return dateFormat(withDay ? "day" : "month").format(new Date(Date.UTC(year, month - 1, withDay ? day : 1)));
+  } catch {
+    return null;
+  }
+}
+
 // An ISO date as "May 2026" or, withDay, "12 May 2026" in the active language; `fallback` when
 // its year and month (and day) cannot be read. Without the day only the first two parts count.
 function formatIsoDate(iso, withDay, fallback) {
   const parts = String(iso).split("-").map(Number);
   const read = withDay ? parts : parts.slice(0, 2);
   if (read.length < (withDay ? 3 : 2) || read.some(Number.isNaN)) return fallback;
-  try {
-    return dateFormat(withDay ? "day" : "month").format(new Date(Date.UTC(parts[0], parts[1] - 1, withDay ? parts[2] : 1)));
-  } catch {
-    return fallback;
-  }
+  return formatYmd(parts[0], parts[1], withDay ? parts[2] : undefined) ?? fallback;
 }
 
 const monthLabel = (iso) => formatIsoDate(iso, false, "");
@@ -2692,24 +2699,35 @@ function resolveUpdateLink(id) {
 
 // A What's new entry starts clamped (a 4-line headline, its first three chips, each on one line);
 // "Read more" appears only once the entry is laid out and something is actually cut, and toggles it.
-const CLAMPED_CHIPS = 3; // matches .update-chip:nth-child(n + 4) in styles.css
+const CLAMPED_CHIPS = 3; // chips past it get update-chip--extra, hidden while clamped
+// Each watched headline's entry parts, so the observer measures without searching the DOM.
+const clampParts = new WeakMap();
 let clampObserver = null;
-function watchClamp(item, more) {
-  clampObserver ||= new ResizeObserver((records) => {
-    for (const { target } of records) {
-      if (!target.classList.contains("is-clamped")) continue;
-      const chips = target.querySelectorAll(".update-chip");
-      const cut = chips.length > CLAMPED_CHIPS || [target.querySelector(".update-title"), ...chips]
-        .some((node) => node && (node.scrollHeight > node.clientHeight + 1 || node.scrollWidth > node.clientWidth + 1));
-      target.querySelector(".update-more").hidden = !cut;
-    }
-  });
-  more.addEventListener("click", () => {
-    const open = item.classList.toggle("is-clamped") === false;
+const isCut = (node) => node.scrollHeight > node.clientHeight + 1 || node.scrollWidth > node.clientWidth + 1;
+
+// Append an entry's "Read more" toggle. More chips than the clamp shows are always cut, so it
+// shows at once; otherwise the headline is watched (not the entry, which the button resizes as it
+// appears) and the button shows while the headline or a chip is cut.
+function addReadMore(item, title, chips) {
+  const more = button(t("updates.more"), "update-more", () => {
+    const open = !item.classList.toggle("is-clamped");
     more.textContent = t(open ? "updates.less" : "updates.more");
     more.setAttribute("aria-expanded", String(open));
   });
-  clampObserver.observe(item);
+  more.setAttribute("aria-expanded", "false");
+  item.append(more);
+  if (chips.length > CLAMPED_CHIPS) return;
+  more.hidden = true;
+  clampObserver ||= new ResizeObserver((records) => {
+    // Every measurement first, then every change, so no write forces a fresh layout mid-loop.
+    const cuts = records
+      .map(({ target }) => clampParts.get(target))
+      .filter((parts) => parts?.item.classList.contains("is-clamped"))
+      .map((parts) => [parts.more, [parts.title, ...parts.chips].some(isCut)]);
+    for (const [toggle, cut] of cuts) toggle.hidden = !cut;
+  });
+  clampParts.set(title, { item, title, chips, more });
+  clampObserver.observe(title);
 }
 
 // The curated entries this device has seen. The first time, everything already published
@@ -2768,6 +2786,7 @@ function scopeSwitch(scopedCount, allCount, showingAll, allLabelKey, onChange) {
 
 // unseen: keys of curated entries this device had not seen when the panel opened.
 function renderUpdates(container, entries, unseen = new Set()) {
+  clampObserver?.disconnect();
   container.textContent = "";
   if (state.scope.size) {
     const scoped = entries.filter(updateInScope);
@@ -2819,22 +2838,20 @@ function renderUpdates(container, entries, unseen = new Set()) {
     const chips = (Array.isArray(entry.links) ? entry.links : [])
       .filter((id) => id !== entry.primary)
       .map(resolveUpdateLink)
-      .filter(Boolean);
+      .filter(Boolean)
+      .map((chip, index) => {
+        const node = button(chip.label, chip.source ? "update-chip update-chip--source" : "update-chip", chip.open);
+        if (chip.source) node.title = chip.label;
+        if (index >= CLAMPED_CHIPS) node.classList.add("update-chip--extra");
+        return node;
+      });
     if (chips.length) {
       const links = document.createElement("div");
       links.className = "update-links";
-      for (const chip of chips) {
-        const node = button(chip.label, chip.source ? "update-chip update-chip--source" : "update-chip", chip.open);
-        if (chip.source) node.title = chip.label;
-        links.appendChild(node);
-      }
+      links.append(...chips);
       item.appendChild(links);
     }
-    const more = button(t("updates.more"), "update-more", null);
-    more.hidden = true;
-    more.setAttribute("aria-expanded", "false");
-    item.appendChild(more);
-    watchClamp(item, more);
+    addReadMore(item, title, chips);
     container.appendChild(item);
   }
 }
@@ -2990,6 +3007,7 @@ async function openUpdates() {
   closeStory();
   closeDetails();
   const opening = showPanel(elements.updatesPanel, elements.updatesBackdrop);
+  clampObserver?.disconnect();
   elements.updatesContent.textContent = t("updates.loading");
   renderNotifyBar();
   if (opening) elements.closeUpdates.focus();
@@ -3501,15 +3519,12 @@ function renderBranchPanel() {
       }
     };
     const share = button(t("branch.share"), "update-chip branch-share-button", async () => {
-      if (navigator.share) {
-        try {
-          await navigator.share({ title: t("page.title"), text: shareMessage(), url: shareUrl() });
-        } catch (error) {
-          // Dismissing the sheet is an AbortError; any other failure (a webview that exposes
-          // navigator.share but cannot share, a blocked call) falls back to copying the link.
-          if (error?.name !== "AbortError") await copyLink();
-        }
-        return;
+      // Dismissing the sheet is an AbortError and ends there; no share sheet, or any other failure
+      // (a webview that exposes navigator.share but cannot share, a blocked call), copies the link.
+      try {
+        if (navigator.share) return await navigator.share({ title: t("page.title"), text: shareMessage(), url: shareUrl() });
+      } catch (error) {
+        if (error?.name === "AbortError") return;
       }
       await copyLink();
     });

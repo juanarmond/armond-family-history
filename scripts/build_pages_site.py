@@ -316,16 +316,14 @@ def main() -> None:
     }
 
     source_dirs = source_subpaths()
-    entity_index: dict[str, list[str]] = {}
     # Every published entity again in one file, so the viewer loads the archive in one request
     # instead of one per entity. json.dumps has no fallback, so a value YAML would not round-trip
     # as JSON (an unquoted date) fails the build rather than reaching the viewer changed.
     bundle: dict[str, dict[str, dict]] = {}
     for kind, entities in datasets.items():
-        entity_index[kind] = sorted(entities)
         bundle[kind] = {}
         for entity_id, entity in sorted(entities.items()):
-            entity = bundle[kind][entity_id] = scrub(entity)
+            published = bundle[kind][entity_id] = scrub(entity)
             if kind == "sources":
                 sub = source_dirs.get(entity_id)
                 if not sub:
@@ -335,13 +333,14 @@ def main() -> None:
                 target = OUTPUT / "data" / kind
             target.mkdir(parents=True, exist_ok=True)
             (target / f"{entity_id}.yaml").write_text(
-                yaml.dump(entity, Dumper=SAFE_DUMPER, allow_unicode=True, sort_keys=False, width=100),
+                yaml.dump(published, Dumper=SAFE_DUMPER, allow_unicode=True, sort_keys=False, width=100),
                 encoding="utf-8",
             )
     (OUTPUT / "data" / "bundle.json").write_text(
         json.dumps(bundle, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
     )
 
+    entity_index = {kind: list(entities) for kind, entities in bundle.items()}  # ids, sorted above
     (OUTPUT / "entity-index.json").write_text(
         json.dumps(entity_index, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",

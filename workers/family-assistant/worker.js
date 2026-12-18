@@ -47,9 +47,18 @@ const MODELS = ["gemini-helium", "gemini-3.8-flash", "gemini-3.5-flash-lite"];
 const THINKING_LEVEL = "low";
 // HTTP statuses that are the model's problem, not the request's: rate-limited (429), overloaded
 // (503), retired or unknown model ID (404), or a model-specific rejection (400). Anything else
-// (a bad key — which Gemini reports as a 400 naming API_KEY_INVALID, handled in askGemini — or a
-// server error) fails at once rather than spending the other models' quota.
+// (a bad key — which Gemini reports as a 400 whose error.details name API_KEY_INVALID, handled in
+// askGemini — or a server error) fails at once rather than spending the other models' quota.
 const FALLTHROUGH_STATUSES = new Set([400, 404, 429, 503]);
+
+// The machine-readable reasons in a Google API error body (error.details[].reason).
+function errorReasons(body) {
+  try {
+    return (JSON.parse(body)?.error?.details || []).map((detail) => detail?.reason);
+  } catch {
+    return [];
+  }
+}
 
 const MAX_QUESTION_CHARS = 2000;
 const MAX_BODY_CHARS = 8192; // a question, a language and a viewer token fit easily
@@ -569,10 +578,11 @@ async function askGemini(apiKey, userContent, systemPrompt = SYSTEM_PROMPT, temp
         failures.push(`${model}: empty response`);
         continue; // try the next model
       }
-      const detail = (await res.text()).slice(0, 200);
+      const errorBody = await res.text();
+      const detail = errorBody.slice(0, 200);
       // Gemini answers an invalid key with 400 INVALID_ARGUMENT, not 401/403, so a 400 that names
       // the key is the request's problem and fails at once like any other non-model status.
-      const badKey = res.status === 400 && /API_KEY_INVALID|API key not valid/i.test(detail);
+      const badKey = res.status === 400 && errorReasons(errorBody).includes("API_KEY_INVALID");
       if (badKey || !FALLTHROUGH_STATUSES.has(res.status)) {
         throw new Error(`Gemini ${model} error ${res.status}: ${detail}`);
       }

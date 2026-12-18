@@ -611,7 +611,6 @@
     bohrer: { name: "Bohrer", people: 56, since: 1751 },
   };
   const TOTAL = 123; // everyone in the four families (the living subject and parents are in none)
-  const SITE = "juanarmond.github.io/armond-family-history/";
   let lang = location.hash === "#pt" ? "pt" : "en";
   // Each picker keeps its own choice; an empty set means Everything.
   const pickers = new Map();
@@ -631,25 +630,6 @@
     if (cta) cta.textContent = chosen.size === 0
       ? t(`Explore everything · ${TOTAL} people`, `Explorar tudo · ${TOTAL} pessoas`)
       : t(`Explore ${names.join(" + ")} · ${people} people`, `Explorar ${names.join(" + ")} · ${people} pessoas`);
-    const msg = root.querySelector("[data-share-msg]");
-    const keys = chosen.size ? Object.keys(BRANCHES).filter((key) => chosen.has(key)) : Object.keys(BRANCHES);
-    if (msg) {
-      const year = Math.min(...keys.map((key) => BRANCHES[key].since));
-      const list = new Intl.ListFormat(lang === "pt" ? "pt-BR" : "en-GB", { type: "conjunction" }).format(keys.map((key) => BRANCHES[key].name));
-      const n = chosen.size ? people : TOTAL;
-      const since = t(`, with original records back to ${year}`, `, com registros originais desde ${year}`);
-      msg.textContent = !chosen.size
-        ? t(`Explore all four of our family lines — ${n} people${since} — in Four Rivers, our family history.`,
-            `Conheça as quatro linhas da nossa família — ${n} pessoas${since} — no Quatro Rios, a história da nossa família.`)
-        : keys.length === 1
-          ? t(`Explore the ${list} family — ${n} people${since} — in Four Rivers, our family history.`,
-              `Conheça a família ${list} — ${n} pessoas${since} — no Quatro Rios, a história da nossa família.`)
-          : t(`Explore the ${list} families — ${n} people${since} — in Four Rivers, our family history.`,
-              `Conheça as famílias ${list} — ${n} pessoas${since} — no Quatro Rios, a história da nossa família.`);
-    }
-    const share = root.querySelector("[data-share]");
-    const langParam = `lang=${lang === "pt" ? "pt-BR" : "en"}`;
-    if (share) share.textContent = chosen.size === 0 ? `${SITE}#${langParam}` : `${SITE}#branch=${keys.join(",")}&${langParam}`;
   }
 
   function render() {

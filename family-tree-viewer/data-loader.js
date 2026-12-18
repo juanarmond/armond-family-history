@@ -46,24 +46,35 @@ function entityPath(kind, id) {
   return `${DATA_ROOT}/${kind}/${id}.yaml`;
 }
 
-// A YAML mapping (null for any other document). `cache` is the fetch cache mode; the default
-// "no-cache" still revalidates every request, so an unchanged file costs a 304, not a download.
-export async function fetchYaml(path, { cache = "no-cache" } = {}) {
+// A plain object: the only document shape the loader accepts at its top level.
+const isMapping = (value) => Boolean(value) && typeof value === "object" && !Array.isArray(value);
+
+// Refuse an entity that does not carry the identifier it was read under.
+function expectId(entity, id, message) {
+  if (!entity || entity.id !== id) throw new Error(message);
+}
+
+// The response for path, or an error naming its HTTP status. `cache` is the fetch cache mode; the
+// default "no-cache" still revalidates every request, so an unchanged file costs a 304, not a download.
+async function fetchOk(path, cache = "no-cache") {
   const response = await fetch(path, { cache });
   if (!response.ok) {
     throw new Error(`Unable to read ${path}: HTTP ${response.status}`);
   }
-  const parsed = parseYaml(await response.text());
-  return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : null;
+  return response;
+}
+
+const fetchJson = async (path) => (await fetchOk(path)).json();
+
+// A YAML mapping (null for any other document).
+export async function fetchYaml(path, { cache = "no-cache" } = {}) {
+  const parsed = parseYaml(await (await fetchOk(path, cache)).text());
+  return isMapping(parsed) ? parsed : null;
 }
 
 async function loadEntityIndex() {
-  const response = await fetch(INDEX_PATH, { cache: "no-cache" });
-  if (!response.ok) {
-    throw new Error(`Unable to read ${INDEX_PATH}: HTTP ${response.status}`);
-  }
-  const index = await response.json();
-  if (!index || typeof index !== "object" || Array.isArray(index)) {
+  const index = await fetchJson(INDEX_PATH);
+  if (!isMapping(index)) {
     throw new Error("The entity index is invalid.");
   }
   return index;
@@ -78,9 +89,7 @@ async function loadEntityType(kind, index) {
   const entries = await Promise.all(
     ids.map(async (id) => {
       const entity = await fetchYaml(entityPath(kind, id));
-      if (!entity || entity.id !== id) {
-        throw new Error(`Entity ${id} is missing or does not match its indexed identifier.`);
-      }
+      expectId(entity, id, `Entity ${id} is missing or does not match its indexed identifier.`);
       return [id, entity];
     }),
   );
@@ -129,18 +138,14 @@ function sourceIdsFromPerson(person) {
 
 // Every kind's entities from the site's bundle, checked as strictly as the per-file path.
 async function loadBundle() {
-  const response = await fetch(DATA_BUNDLE, { cache: "no-cache" });
-  if (!response.ok) {
-    throw new Error(`Unable to read ${DATA_BUNDLE}: HTTP ${response.status}`);
-  }
-  const bundle = await response.json();
+  const bundle = await fetchJson(DATA_BUNDLE);
   return ENTITY_KINDS.map((kind) => {
     const entities = bundle?.[kind];
-    if (!entities || typeof entities !== "object" || Array.isArray(entities)) {
+    if (!isMapping(entities)) {
       throw new Error(`The data bundle does not contain a valid ${kind} map.`);
     }
     for (const [id, entity] of Object.entries(entities)) {
-      if (!entity || entity.id !== id) throw new Error(`Entity ${id} does not match its bundled identifier.`);
+      expectId(entity, id, `Entity ${id} does not match its bundled identifier.`);
     }
     return entities;
   });

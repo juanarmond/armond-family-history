@@ -5,6 +5,19 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Simplify pass over the 2026-12-18 changes (2026-12-18)
+
+- Viewer CSS: the desktop header and toolbar values live in the base rules (the two `min-width: 701px` override
+  blocks are gone; the one remaining desktop block is the exact complement of the phone query, so a fractional width
+  such as 700.5px is no longer in neither); `--tap` and `--text-min` tokens hold the 2.75rem touch target and the
+  12 px text floor; the round close buttons and the "Read more"/"More details" links share one rule each; the hidden
+  header eyebrow and leftover avatar-grid rules are removed. Screens pixel-identical at nine widths and in every panel.
+- Viewer JS: one `addReadMore` helper owns What's new's clamp; it watches the headline instead of the entry (no more
+  ResizeObserver loop errors), measures before it writes, is disconnected on every re-render, and the chip limit lives
+  only in `CLAMPED_CHIPS`. `data-loader.js` shares one fetch-and-check helper; dates format through one `formatYmd`.
+- family-assistant: a bad key is recognised from Google's structured `API_KEY_INVALID` reason, not message text.
+  Not deployed.
+
 ### Changed — Viewer: touch targets, readable text, one Share button (2026-12-18)
 
 - Every phone control is now at least 2.75rem (44 px), as `design/UI-STANDARDS.md` requires: the logo, ?, ‹ Back,
