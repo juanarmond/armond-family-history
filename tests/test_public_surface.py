@@ -12,11 +12,13 @@ from __future__ import annotations
 
 import contextlib
 import io
+import os
 import shutil
 import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import yaml
 
@@ -85,6 +87,13 @@ class PrivacyAuditSurfacesTest(unittest.TestCase):
     TERM = "Zebulon Quixote Example"
 
     def setUp(self) -> None:
+        # Under a pre-commit hook Git exports GIT_INDEX_FILE (an absolute lock-file path
+        # for `git commit -- <paths>`); inherited, it would point the throwaway
+        # repository's commands at the real commit's index and stage note.md there.
+        outer_git = {name: value for name, value in os.environ.items() if not name.startswith("GIT_")}
+        env = mock.patch.dict(os.environ, outer_git, clear=True)
+        env.start()
+        self.addCleanup(env.stop)
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.root = Path(tmp.name)
