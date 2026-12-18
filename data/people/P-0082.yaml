@@ -9,9 +9,31 @@ name_variants:
   type: source
   source_ids:
   - PAR-0037
-event_ids: []
+- value: Manoel Munis
+  type: source
+  source_ids:
+  - PAR-0144
+  note: >-
+    The groom of the 21 September 1796 marriage (PAR-0144), written without "Bitancourt"; identity strong, not proven.
+- value: Manoel Moniz de Bitancurt
+  type: source
+  source_ids:
+  - PAR-0145
+- value: Manoel Muniz de Bitancurt
+  type: source
+  source_ids:
+  - PAR-0146
+- value: Manoel Muniz Byttencourt
+  type: source
+  source_ids:
+  - PAR-0147
+event_ids:
+- E-0156
+- E-0157
+- E-0158
 family_ids:
 - F-0040
+- F-0077
 notes:
 - text: >-
     Father of João Francisco Muniz Bitancourt (P-0048); hence the paternal
@@ -29,10 +51,16 @@ notes:
     distinto de seu neto Manoel Muniz Bytancourt (P-0042). Seus próprios registros
     de batismo, casamento e óbito não foram localizados; a família é natural de
     Nossa Senhora Mãe de Deus, Povoação, Ilha de São Miguel (Açores).
+- text: >-
+    2026-12-18 — Marriage and parents found. On 21 September 1796, at Mãe de Deus, "Manoel Munis filho de João Munis ja defuncto e de Maria de Medeiros" married "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" (PAR-0144, event E-0156). Identified as this man and Tereza do Amaral (P-0083) — strong evidence, not proven: the act does not write "Bitancourt", but their son João was baptised there on 8 October 1797 as son of "Manoel Moniz de Bitancurt" and "Thereza de Amaral" (PAR-0145) and a daughter Maria on 15 September 1799 (PAR-0146). His parents, João Munis (P-0152, dead by 1796) and Maria de Medeiros (P-0153), are modelled as family F-0077 at strong-evidence. His son João's 1876 death (PAR-0147) names him "Manoel Muniz Byttencourt". This supersedes the earlier notes that his marriage and parents were not located.
+  text_pt: >-
+    2026-12-18 — Encontrados o casamento e os pais. A 21 de setembro de 1796, em Mãe de Deus, "Manoel Munis filho de João Munis ja defuncto e de Maria de Medeiros" casou com "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" (PAR-0144, evento E-0156). Identificado como este homem e Tereza do Amaral (P-0083) — evidência forte, não prova: o assento não escreve "Bitancourt", mas o filho João foi ali batizado a 8 de outubro de 1797 como filho de "Manoel Moniz de Bitancurt" e "Thereza de Amaral" (PAR-0145), e uma filha Maria a 15 de setembro de 1799 (PAR-0146). Os pais dele, João Munis (P-0152, falecido até 1796) e Maria de Medeiros (P-0153), ficam modelados como família F-0077, em strong-evidence. O óbito de 1876 do filho João (PAR-0147) nomeia-o "Manoel Muniz Byttencourt". Isto substitui as notas anteriores de que o casamento e os pais não estavam localizados.
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** Named as father in three documents spanning three decades — his son's 1819 marriage (PAR-0037), his daughter's 1818 marriage (PAR-0048), and his grandson's 1843 baptism (PAR-0044) — with no record of his own located: he survives entirely through his children's and grandchildren's acts.
+  - **[PROVEN record; identity STRONG]** His marriage is found. On 21 September 1796, at Mãe de Deus, "Manoel Munis filho de João Munis ja defuncto e de Maria de Medeiros" married "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" (PAR-0144) — naming his parents, João Munis (P-0152) and Maria de Medeiros (P-0153), and Tereza's, Manoel do Amaral (P-0154) and a second Maria de Medeiros (P-0155): the line's first step above him. The act does not write "Bitancourt"; the identification rests on name, parish and the baptism of their son João a year later as son of "Manoel Moniz de Bitancurt" (PAR-0145).
+
+  - **[PROVEN]** Named as a father in five documents spanning nearly eighty years — the baptisms of his children João (1797, PAR-0145) and Maria (1799, PAR-0146), his daughter's 1818 marriage (PAR-0048), his son's 1819 marriage (PAR-0037) and his son's 1876 death (PAR-0147) — and as a grandfather in his grandson's 1843 baptism (PAR-0044). His own marriage (PAR-0144) is the only act in which he is a principal.
 
   - **[CONTEXTUAL]** He lived on Ilha de São Miguel during the island's orange-export boom (peak c.1820s–1850s), before the citrus blight of the 1850s–1860s collapsed that economy and set off the emigration wave that eventually carried his great-grandsons to Brazil — he died without seeing the crisis that shaped his descendants' futures.
 
@@ -47,8 +75,18 @@ profile: >-
 
   - **Name and variants:** named in his son's 7 October 1819 Mãe de Deus marriage (PAR-0037)
   as "Manoel Muniz Bitancourt"; the same parish marriage book also records him as "Manoel
-  Muniz" in his daughter's 1818 marriage (PAR-0048). His own vital records are not located.
-  [PROVEN as named]
+  Muniz" in his daughter's 1818 marriage (PAR-0048). He is "Manoel Munis" at his own 1796
+  marriage (PAR-0144), "Manoel Moniz de Bitancurt" and "Manoel Muniz de Bitancurt" at his
+  children's baptisms in 1797 and 1799 (PAR-0145, PAR-0146), and "Manoel Muniz Byttencourt" at
+  his son's death in 1876 (PAR-0147). His own baptism and death are not located.
+  [PROVEN as named; the 1796 identity STRONG]
+
+  - **Parents:** João Munis (P-0152), already dead in September 1796, and Maria de Medeiros
+  (P-0153), family F-0077 — named in his 1796 marriage (PAR-0144). [PROVEN record; identity STRONG]
+
+  - **Marriage:** 21 September 1796, Nossa Senhora Mãe de Deus, to "Thereza do Amaral", daughter
+  of Manoel do Amaral (P-0154) and Maria de Medeiros (P-0155) (PAR-0144, E-0156); officiant the
+  cura of Nossa Senhora da Annunciação da Achada Grande, by licence. [PROVEN record; identity STRONG]
 
   - **"The elder":** distinguished from his grandson Manoel Muniz Bytancourt (P-0042,
   b.1821), who carries the same given name and surname — the Azorean same-name-across-generations
@@ -87,6 +125,14 @@ profile: >-
   Roza Jacinta de Medeiros (⚭ João Jacinto, 1819), was read in the same register but is not yet
   promoted here. [PROVEN for the son, the 1818 daughter and the grandson; Roza a LEAD]
 
+  **[PROVEN records; identity STRONG]** Son of João Munis (P-0152) and Maria de Medeiros (P-0153),
+  he married Thereza do Amaral at Mãe de Deus on 21 September 1796 (PAR-0144). Their son João was
+  born on 2 October 1797 and baptised on the 8th (PAR-0145) — probably the first child, a year
+  after the wedding — and a daughter Maria was born on 8 September 1799 and baptised on the 15th
+  (PAR-0146). Whether this Maria is the Maria Jacintha who married Manoel Cabral in 1818 is not
+  settled. [LEAD] The 1796 witness Manoel Raposo de Medeiros was the father of João's 1797
+  godparents, and a "Manoel do Amaral" witnessed Maria's baptism by mark — perhaps Tereza's father.
+
   Namesake caution: this documented daughter Maria Jacintha de Medeiros is a *different* woman
   from her same-named niece-by-marriage, the spine ancestor Maria Jacintha de Medeiros (P-0049,
   daughter of João de Medeiros Brandão × Maria Eugenia); the two must never be merged (PAR-0048).
@@ -97,8 +143,9 @@ profile: >-
   grandparent.*
 
   **1. His standing is entirely inferential, and should stay that way [PROVEN absence /
-  INFERRED].** Not one of the three acts that name him states an occupation, property,
-  office or title (PAR-0037, PAR-0048, PAR-0044). His son João is recorded a *proprietário*
+  INFERRED].** Not one of the seven acts that name him, 1796–1876, states an occupation,
+  property, office or title (PAR-0144, PAR-0145, PAR-0146, PAR-0048, PAR-0037, PAR-0044,
+  PAR-0147). His son João is recorded a *proprietário*
   at Mãe de Deus in 1866 (PAR-0015), which makes a landholding household the plausible
   setting; but no record says so of this man, and on a *morgadio*-entailed island where
   patrimony passed largely intact to a firstborn, the direction of transmission cannot be
@@ -130,19 +177,27 @@ profile: >-
 
   ## Open questions
 
-  - His marriage to Tereza do Amaral is a bounded negative across the 1801–1822 Mãe de Deus
-  marriage book (all 196 pages read; the couple appear only as parents) → the marriage is
-  pre-1801, consistent with children already marrying in 1818–1819. The pre-1818 Mãe de Deus
-  books are not online (BPARPD, Ponta Delgada). [OPEN]
+  - His marriage to Tereza do Amaral — now found: 21 September 1796 (PAR-0144). The earlier
+  bounded negative across the 1801–1822 book stands; the 1766–1801 book, open on FamilySearch
+  (DGS 5229225), holds it. [SUPERSEDED 2026-12-18]
 
-  - His own baptism, death and parents lie in the same pre-1801 books; off-tool. [OPEN]
+  - Proving the 1796 identification: a baptism of one of the couple's children naming João Munis
+  × Maria de Medeiros as grandparents, a sweep showing no second João, and the rest of the
+  1796–1801 marriage book checked for namesakes (requested of the retrieval agent, 2026-12-18). [OPEN]
+
+  - His own baptism (Mãe de Deus, perhaps 1760s–1770s; FamilySearch Batismos 1770–1790, DGS
+  5228522) and death (after 1819; the Mãe de Deus óbitos are on FamilySearch). [OPEN]
 
   ## Sources held (this repository)
 
   - PAR-0037 (1819 marriage of his son João Francisco — names him as the groom's father) ·
   PAR-0048 (1818 marriage of his daughter Maria Jacintha de Medeiros to Manoel Cabral — names
   him as the bride's father) · PAR-0044 (1843 baptism of his grandson Agostinho — names him a
-  paternal grandparent, "Manoel Munis de Betencourt").
+  paternal grandparent, "Manoel Munis de Betencourt") · PAR-0144 (his own marriage, 21 September
+  1796 — "Manoel Munis", with both parent couples; identity strong) · PAR-0145 (1797 baptism of
+  his son João — "Manoel Moniz de Bitancurt") · PAR-0146 (1799 baptism of his daughter Maria —
+  "Manoel Muniz de Bitancurt") · PAR-0147 (1876 death of his son João — "Manoel Muniz
+  Byttencourt").
 
   ## Regional and migration context
 
@@ -165,7 +220,9 @@ profile: >-
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** Nomeado como pai em três documentos ao longo de três décadas — o casamento de seu filho em 1819 (PAR-0037), o casamento de sua filha em 1818 (PAR-0048) e o batismo de seu neto em 1843 (PAR-0044) — sem que nenhum registro próprio tenha sido localizado: sobrevive inteiramente pelos atos de seus filhos e netos.
+  - **[PROVEN record; identidade STRONG]** O seu casamento foi encontrado. A 21 de setembro de 1796, em Mãe de Deus, "Manoel Munis filho de João Munis ja defuncto e de Maria de Medeiros" casou com "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" (PAR-0144) — nomeando os pais dele, João Munis (P-0152) e Maria de Medeiros (P-0153), e os de Tereza, Manoel do Amaral (P-0154) e uma segunda Maria de Medeiros (P-0155): o primeiro degrau da linha acima dele. O assento não escreve "Bitancourt"; a identificação assenta no nome, na freguesia e no batismo do filho João um ano depois como filho de "Manoel Moniz de Bitancurt" (PAR-0145).
+
+  - **[PROVEN]** Nomeado como pai em cinco documentos ao longo de quase oitenta anos — os batismos dos filhos João (1797, PAR-0145) e Maria (1799, PAR-0146), o casamento da filha em 1818 (PAR-0048), o casamento do filho em 1819 (PAR-0037) e o óbito do filho em 1876 (PAR-0147) — e como avô no batismo do neto em 1843 (PAR-0044). O seu próprio casamento (PAR-0144) é o único assento em que é parte principal.
 
   - **[CONTEXTUAL]** Viveu na Ilha de São Miguel durante o auge das exportações de laranja da ilha (c.1820–1850), antes de a praga dos citros das décadas de 1850–1860 colapsar essa economia e desencadear a onda de emigração que levou seus bisnetos ao Brasil — morreu sem ver a crise que moldou o futuro da família.
 
@@ -180,8 +237,18 @@ profile_pt: >-
 
   - **Nome e variantes:** nomeado no casamento de seu filho em 7 de outubro de 1819, em Mãe de
   Deus (PAR-0037), como "Manoel Muniz Bitancourt"; o mesmo livro de casamentos da freguesia
-  também o registra como "Manoel Muniz" no casamento de 1818 de sua filha (PAR-0048). Seus
-  próprios registros vitais não foram localizados. [PROVEN quanto ao nome]
+  também o registra como "Manoel Muniz" no casamento de 1818 de sua filha (PAR-0048). É
+  "Manoel Munis" no seu próprio casamento de 1796 (PAR-0144), "Manoel Moniz de Bitancurt" e
+  "Manoel Muniz de Bitancurt" nos batismos dos filhos em 1797 e 1799 (PAR-0145, PAR-0146), e
+  "Manoel Muniz Byttencourt" no óbito do filho em 1876 (PAR-0147). O seu batismo e óbito não
+  foram localizados. [PROVEN quanto ao nome; identidade de 1796 STRONG]
+
+  - **Pais:** João Munis (P-0152), já falecido em setembro de 1796, e Maria de Medeiros
+  (P-0153), família F-0077 — nomeados no casamento de 1796 (PAR-0144). [PROVEN record; identidade STRONG]
+
+  - **Casamento:** 21 de setembro de 1796, Nossa Senhora Mãe de Deus, com "Thereza do Amaral",
+  filha de Manoel do Amaral (P-0154) e de Maria de Medeiros (P-0155) (PAR-0144, E-0156);
+  celebrante o cura de Nossa Senhora da Anunciação da Achada Grande, com licença. [PROVEN record; identidade STRONG]
 
   - **"O velho":** distinto de seu neto Manoel Muniz Bytancourt (P-0042, n.1821), que
   carrega o mesmo prenome e sobrenome — o padrão açoriano de nomes repetidos entre gerações. [PROVEN]
@@ -218,6 +285,15 @@ profile_pt: >-
   Jacinta de Medeiros (⚭ João Jacinto, 1819), foi lida no mesmo registro, mas ainda não está
   promovida aqui. [PROVEN quanto ao filho, à filha de 1818 e ao neto; Roza uma LEAD]
 
+  **[PROVEN records; identidade STRONG]** Filho de João Munis (P-0152) e de Maria de Medeiros
+  (P-0153), casou com Thereza do Amaral em Mãe de Deus a 21 de setembro de 1796 (PAR-0144). O
+  filho João nasceu a 2 de outubro de 1797 e foi batizado a 8 (PAR-0145) — provavelmente o
+  primeiro filho, um ano depois do casamento — e uma filha Maria nasceu a 8 de setembro de 1799
+  e foi batizada a 15 (PAR-0146). Se esta Maria é a Maria Jacintha que casou com Manoel Cabral em
+  1818 não está resolvido. [LEAD] A testemunha de 1796 Manoel Raposo de Medeiros era o pai dos
+  padrinhos de João em 1797, e um "Manoel do Amaral" testemunhou de cruz o batismo de Maria —
+  talvez o pai de Tereza.
+
   Cautela de homonímia: esta filha documentada, Maria Jacintha de Medeiros, é uma mulher
   *diferente* de sua sobrinha por afinidade homônima, a ancestral da linha principal Maria
   Jacintha de Medeiros (P-0049, filha de João de Medeiros Brandão × Maria Eugenia); as duas
@@ -229,8 +305,8 @@ profile_pt: >-
   avô.*
 
   **1. Sua posição é inteiramente inferencial, e assim deve permanecer [PROVEN na ausência /
-  INFERRED].** Nenhum dos três atos que o nomeiam declara ocupação, bens, cargo ou título
-  (PAR-0037, PAR-0048, PAR-0044). Seu filho João é registrado *proprietário* em Mãe de Deus
+  INFERRED].** Nenhum dos sete atos que o nomeiam, 1796–1876, declara ocupação, bens, cargo
+  ou título (PAR-0144, PAR-0145, PAR-0146, PAR-0048, PAR-0037, PAR-0044, PAR-0147). Seu filho João é registrado *proprietário* em Mãe de Deus
   em 1866 (PAR-0015), o que torna plausível uma casa com terras; mas registro algum o diz
   deste homem, e numa ilha travada pelo *morgadio*, em que o patrimônio passava quase
   íntegro a um primogênito, a direção da transmissão não pode ser presumida só pela condição
@@ -263,19 +339,28 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - Seu casamento com Tereza do Amaral é um negativo delimitado em todo o livro de casamentos de
-  Mãe de Deus de 1801–1822 (todas as 196 páginas lidas; o casal aparece apenas como pais) → o
-  casamento é anterior a 1801, coerente com filhos já se casando em 1818–1819. Os livros de Mãe de
-  Deus anteriores a 1818 não estão online (BPARPD, Ponta Delgada). [OPEN]
+  - O casamento com Tereza do Amaral — agora encontrado: 21 de setembro de 1796 (PAR-0144). O
+  negativo delimitado anterior no livro de 1801–1822 mantém-se; o livro de 1766–1801, aberto no
+  FamilySearch (DGS 5229225), contém-no. [SUPERSEDED 2026-12-18]
 
-  - Seu próprio batismo, óbito e pais estão nos mesmos livros anteriores a 1801; fora de alcance. [OPEN]
+  - Provar a identificação de 1796: um batismo de um dos filhos do casal que nomeie João Munis ×
+  Maria de Medeiros como avós, uma varredura que mostre não haver segundo João, e o resto do livro
+  de casamentos de 1796–1801 verificado quanto a homónimos (pedido ao agente de recolha,
+  2026-12-18). [OPEN]
+
+  - O seu batismo (Mãe de Deus, talvez décadas de 1760–1770; FamilySearch Batismos 1770–1790, DGS
+  5228522) e óbito (depois de 1819; os óbitos de Mãe de Deus estão no FamilySearch). [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
   - PAR-0037 (casamento de 1819 de seu filho João Francisco — o nomeia como pai do noivo) ·
   PAR-0048 (casamento de 1818 de sua filha Maria Jacintha de Medeiros com Manoel Cabral — o
   nomeia como pai da noiva) · PAR-0044 (batismo de 1843 de seu neto Agostinho — o nomeia como avô
-  paterno, "Manoel Munis de Betencourt").
+  paterno, "Manoel Munis de Betencourt") · PAR-0144 (o seu próprio casamento, 21 de setembro de
+  1796 — "Manoel Munis", com os dois casais de pais; identidade forte) · PAR-0145 (batismo de 1797
+  do filho João — "Manoel Moniz de Bitancurt") · PAR-0146 (batismo de 1799 da filha Maria —
+  "Manoel Muniz de Bitancurt") · PAR-0147 (óbito de 1876 do filho João — "Manoel Muniz
+  Byttencourt").
 
   ## Contexto regional e migratório
 

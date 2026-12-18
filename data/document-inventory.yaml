@@ -8740,3 +8740,151 @@ documents:
     resolution: max-res
     authorisation: "owner 2026-12-18: 'please do your work' (retrieval-drop cycle, AGENTS.md 'Processing a retrieval drop'; promotion of the top-ranked candidate of the 2026-12-18 value gate)"
     transferred_at: "2026-12-18"
+- inventory_id: DOC-0183
+  status: catalogued
+  added_date: "2026-12-18"
+  apparent_record_type: Parish marriage register (Mãe de Deus, Povoação, Matrimónios 1766–1801) — FamilySearch native image, two-page spread
+  apparent_people:
+  - Manoel Munis (P-0082)
+  - Thereza do Amaral (P-0083)
+  - João Munis (P-0152)
+  - Maria de Medeiros (P-0153)
+  - Manoel do Amaral (P-0154)
+  - Maria de Medeiros (P-0155)
+  apparent_event: marriage
+  image_quality: adequate
+  provenance: >-
+    FamilySearch DGS 5229225, image 220 (catalogue olib:1910984, Mãe de Deus Matrimónios 1766–1801), delivered to the retrieval side on 2026-12-18. Authorised by the owner for promotion on 2026-12-18; read in place at ~/Documents/meu/armond-genealogy-retrieval/research/evidence/images/rec-muniz-manoel-elder-tereza-amaral-marriage-1796-maededeus.jpg and copied byte-for-byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0144-manoel-munis-thereza-do-amaral-marriage-1796-saomiguel.jpg
+    sha256: 1643c7a547746f9c06910c913a5162c4ee916ced0a8af8309c8f654a24e25671
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3118
+      pixel_height: 2476
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0144
+  notes:
+  - The act is the only entry on the right-hand page; the left-hand page is an unrelated marriage of 19 September 1796.
+  transfer:
+    producer_path: evidence/images/rec-muniz-manoel-elder-tereza-amaral-marriage-1796-maededeus.jpg
+    producer_sha256: 1643c7a547746f9c06910c913a5162c4ee916ced0a8af8309c8f654a24e25671
+    handoff_digest: 3b51802311b2e8e8ee1872dbcd1a25b2044681632310f6fa39a81f7779639a3f
+    resolution: max-res
+    authorisation: "owner 2026-12-18: 'please yes to this' — authorised promoting the four Muniz records (the 1796 marriage, the 1797 and 1799 baptisms and the 1876 death) as strong-evidence"
+    transferred_at: "2026-12-18"
+- inventory_id: DOC-0184
+  status: catalogued
+  added_date: "2026-12-18"
+  apparent_record_type: Parish baptism register (Mãe de Deus, Povoação, Batismos 1790–1803) — FamilySearch native image, two-page spread
+  apparent_people:
+  - João (P-0048)
+  - Manoel Moniz de Bitancurt (P-0082)
+  - Thereza de Amaral (P-0083)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: >-
+    FamilySearch DGS 5228847, image 124, folio 128 (catalogue olib:1910984, Mãe de Deus Batismos 1790–1803), delivered to the retrieval side on 2026-12-18. Authorised by the owner for promotion on 2026-12-18; read in place at ~/Documents/meu/armond-genealogy-retrieval/research/evidence/images/rec-muniz-joaofrancisco-baptism-1797-maededeus.jpg and copied byte-for-byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0145-joao-muniz-bitancourt-baptism-1797-saomiguel.jpg
+    sha256: 94acfe998028798ff285161079bf9f957f483a8a531c35428253575215e42b6a
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3444
+      pixel_height: 2520
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0145
+  notes:
+  - The entry is the second on the right-hand page (folio 128); the other three entries on the spread are unrelated October 1797 baptisms.
+  transfer:
+    producer_path: evidence/images/rec-muniz-joaofrancisco-baptism-1797-maededeus.jpg
+    producer_sha256: 94acfe998028798ff285161079bf9f957f483a8a531c35428253575215e42b6a
+    handoff_digest: 3b51802311b2e8e8ee1872dbcd1a25b2044681632310f6fa39a81f7779639a3f
+    resolution: max-res
+    authorisation: "owner 2026-12-18: 'please yes to this' — authorised promoting the four Muniz records (the 1796 marriage, the 1797 and 1799 baptisms and the 1876 death) as strong-evidence"
+    transferred_at: "2026-12-18"
+- inventory_id: DOC-0185
+  status: catalogued
+  added_date: "2026-12-18"
+  apparent_record_type: Parish baptism register (Mãe de Deus, Povoação, Batismos 1790–1803) — FamilySearch native image, two-page spread
+  apparent_people:
+  - Maria (documented child of F-0040)
+  - Manoel Muniz de Bitancurt (P-0082)
+  - Tereza do Amaral (P-0083)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: >-
+    FamilySearch DGS 5228847, image 176, folio 179v (catalogue olib:1910984, Mãe de Deus Batismos 1790–1803), delivered to the retrieval side on 2026-12-18. Authorised by the owner for promotion on 2026-12-18; read in place at ~/Documents/meu/armond-genealogy-retrieval/research/evidence/images/rec-muniz-maria-baptism-1799-maededeus.jpg and copied byte-for-byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0146-maria-muniz-bitancourt-baptism-1799-saomiguel.jpg
+    sha256: df77ca03b6d3f3700a5cb69f22aaf75bff0fabf85c25e737db9866e93febcc66
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3435
+      pixel_height: 2442
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0146
+  notes:
+  - The entry is the only one on the left-hand page (folio 179v); the facing page (folio 180) is an unrelated September 1799 baptism.
+  transfer:
+    producer_path: evidence/images/rec-muniz-maria-baptism-1799-maededeus.jpg
+    producer_sha256: df77ca03b6d3f3700a5cb69f22aaf75bff0fabf85c25e737db9866e93febcc66
+    handoff_digest: 3b51802311b2e8e8ee1872dbcd1a25b2044681632310f6fa39a81f7779639a3f
+    resolution: max-res
+    authorisation: "owner 2026-12-18: 'please yes to this' — authorised promoting the four Muniz records (the 1796 marriage, the 1797 and 1799 baptisms and the 1876 death) as strong-evidence"
+    transferred_at: "2026-12-18"
+- inventory_id: DOC-0186
+  status: catalogued
+  added_date: "2026-12-18"
+  apparent_record_type: Parish death register (Mãe de Deus, Povoação, Óbitos 1876) — FamilySearch native image, two-page spread
+  apparent_people:
+  - João Muniz Byttencourt (P-0048)
+  - Maria Jacintha de Medeiros (P-0049)
+  - Manoel Muniz Byttencourt (P-0082)
+  - Theresa de Amaral (P-0083)
+  apparent_event: death
+  image_quality: adequate
+  provenance: >-
+    FamilySearch DGS 5229380, image 21 (catalogue olib:1910984, Mãe de Deus Óbitos 1876), delivered to the retrieval side and value-gated on 2026-12-17. Authorised by the owner for promotion on 2026-12-18; read in place at ~/Documents/meu/armond-genealogy-retrieval/research/evidence/images/rec-muniz-joaofrancisco-obito-1876-maededeus.jpg and copied byte-for-byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0147-joao-muniz-byttencourt-death-1876-saomiguel.jpg
+    sha256: 5fed509f50780f7a1489ffa4f13407f7d39f388298550d6a73132c72dc7cad0d
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3146
+      pixel_height: 2400
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0147
+  notes:
+  - Entry Nº 73 is the second on the right-hand page; the spread also shows unrelated August 1876 deaths (Nºs 71 and 72 and the end of an earlier entry).
+  transfer:
+    producer_path: evidence/images/rec-muniz-joaofrancisco-obito-1876-maededeus.jpg
+    producer_sha256: 5fed509f50780f7a1489ffa4f13407f7d39f388298550d6a73132c72dc7cad0d
+    handoff_digest: 3b51802311b2e8e8ee1872dbcd1a25b2044681632310f6fa39a81f7779639a3f
+    resolution: max-res
+    authorisation: "owner 2026-12-18: 'please yes to this' — authorised promoting the four Muniz records (the 1796 marriage, the 1797 and 1799 baptisms and the 1876 death) as strong-evidence"
+    transferred_at: "2026-12-18"

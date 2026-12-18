@@ -10,7 +10,11 @@ partner_relationship:
   source_ids:
   - PAR-0037
   - PAR-0044
+  - PAR-0147
+  - PAR-0144
   notes:
+  - text: >-
+      2026-12-18 — Their marriage is found: "Manoel Munis" and "Thereza do Amaral", 21 September 1796, Mãe de Deus (PAR-0144, event E-0156, strong-evidence — the act does not write "Bitancourt" and Tereza do Amaral was a common name). Their son João's 1876 death (PAR-0147) names them again as his parents, "Manoel Muniz Byttencourt e Theresa de Amaral". The union stays confirmed on PAR-0037, PAR-0044 and PAR-0147; PAR-0144 is cited as their probable marriage.
   - text: >-
       Manoel Muniz Bitancourt (P-0082) and Tereza do Amaral (P-0083) are named
       together as the parents of their son João Francisco Muniz Bitancourt (P-0048)
@@ -28,6 +32,7 @@ children:
     source_ids:
     - PAR-0037
     - PAR-0044
+    - PAR-0147
     notes:
     - text: >-
         PAR-0044 cited and tier upgraded strong-evidence → confirmed on 2026-09-24
@@ -50,6 +55,7 @@ children:
     source_ids:
     - PAR-0037
     - PAR-0044
+    - PAR-0147
     notes:
     - text: >-
         PAR-0044 cited and tier upgraded strong-evidence → confirmed on 2026-09-24
@@ -75,7 +81,13 @@ documented_children:
     Cabral on 30 December 1818 at N.S. Mãe de Deus (PAR-0048). NOTE: a distinct
     namesake of the spine ancestor Maria Jacintha de Medeiros (P-0049), whose parents
     are different (João de Medeiros Brandão × Maria Eugenia, PAR-0037) — never merge.
-event_ids: []
+- name: Maria
+  source_ids:
+  - PAR-0146
+  note: >-
+    Born 8 September 1799 and baptised on the 15th at N.S. Mãe de Deus, "filha legitima de Manoel Muniz de Bitancurt e de Tereza do Amaral" (PAR-0146); godparents Antonio Furtado Leite and his wife, a namesake Tereza do Amaral. Possibly the same woman as Maria Jacintha de Medeiros above (m. 1818) — not settled; kept as a separate entry until a record ties or separates them, so the two entries may be one sister.
+event_ids:
+- E-0156
 notes:
 - text: >-
     Parents of João Francisco Muniz Bitancourt (P-0048), established by his 1819
@@ -95,3 +107,7 @@ notes:
     evidence" clause: it cites the son's 1819 marriage (PAR-0037) plus the 1843
     baptism of grandson Agostinho (PAR-0044), two independent primary records
     naming the couple.
+- text: >-
+    2026-12-18 — The couple's marriage (21 September 1796, PAR-0144, E-0156) names their parents: João Munis × Maria de Medeiros (family F-0077) and Manoel do Amaral × Maria de Medeiros (family F-0078), modelled at strong-evidence. Their son João's baptism (8 October 1797, PAR-0145) is attached to P-0048 at strong-evidence; a daughter Maria (b. 8 September 1799, PAR-0146) is a documented child.
+  text_pt: >-
+    2026-12-18 — O casamento do casal (21 de setembro de 1796, PAR-0144, E-0156) nomeia os pais: João Munis × Maria de Medeiros (família F-0077) e Manoel do Amaral × Maria de Medeiros (família F-0078), modelados em strong-evidence. O batismo do filho João (8 de outubro de 1797, PAR-0145) fica ligado a P-0048 em strong-evidence; uma filha Maria (n. 8 de setembro de 1799, PAR-0146) é filha documentada.

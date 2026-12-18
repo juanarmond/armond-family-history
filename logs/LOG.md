@@ -6,6 +6,28 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-18 (c) — The Muniz records promoted: the elder couple's 1796 marriage, four new ancestors
+
+On the owner's instruction ("please yes to this": promote the four Muniz records as strong-evidence), each re-read on the
+image with enlarged crops:
+- **PAR-0144** — Mãe de Deus marriage, 21 Sep 1796 (FS DGS 5229225 img 220): "Manoel Munis filho de João Munis ja
+  defuncto e de Maria de Medeiros" × "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta";
+  event **E-0156** (strong-evidence — no "Bitancourt" in the act; Tereza do Amaral a common name). New people **P-0152**
+  João Munis, **P-0153** Maria de Medeiros (wife of João Munis), **P-0154** Manoel do Amaral, **P-0155** Maria de Medeiros
+  (wife of Manoel do Amaral) — two namesake Marias, qualified in their preferred names — and families **F-0077**, **F-0078**
+  (strong-evidence). "Achada [?] Grande" reads "Achada Grande".
+- **PAR-0145** — baptism of João, 8 Oct 1797 (DGS 5228847 img 124, fl. 128): **born the 2nd ("doij"), not the 12th** as
+  the producer read it, so there was no baptism-before-birth slip. Attached to P-0048 at strong-evidence (event **E-0157**;
+  birth E-0108 now dated 1797-10-02).
+- **PAR-0146** — baptism of Maria, b. 8 / bapt. 15 Sep 1799 (img 176, fl. 179v): a documented child of F-0040, kept
+  separate from Maria Jacintha (m. 1818) until a record ties them. [LEAD] a witness signed by mark "Manoel do Amaral".
+- **PAR-0147** — P-0048's death, 9 Aug 1876, Lomba do Botão (DGS 5229380 img 21, Nº 73), camponês, "de setenta annos"
+  (understated): event **E-0158**, **confirmed** (the record names his wife and both parents). The passage the producer cut
+  is the closing formula only.
+Profiles of P-0048, P-0082, P-0083 synced (EN/PT); F-0040 cites PAR-0144/PAR-0147 and lists Maria; coverage entries
+opened for P-0048, P-0082, P-0083; family story and a What's-new milestone added. Still open: the identification proof and
+Tereza's burial (retrieval request of 2026-12-18, items 1b–1d).
+
 ## 2026-12-18 (b) — PAR-0143 promoted: Simplício and Eliza were first cousins
 
 On the owner's instruction ("please do your work"), the top-ranked candidate of the value gate below, re-read on the image

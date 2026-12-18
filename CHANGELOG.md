@@ -15,6 +15,13 @@ also remain traceable through source records and research logs.
   free-tier prompts to improve its products, so a living relative's context is no longer sent on the free tier. Without
   it a viewer token is ignored and the answer is the shared anonymous one.
 
+### Added — The Muniz records of 1796–1876 (2026-12-18)
+
+- PAR-0144 (the 1796 Mãe de Deus marriage of the elder Manoel Muniz Bitancourt × Tereza do Amaral), PAR-0145 (P-0048's
+  probable 1797 baptism), PAR-0146 (a daughter Maria, 1799) and PAR-0147 (P-0048's 1876 death) promoted through a change
+  set, with events E-0156–E-0158, four new ancestors P-0152–P-0155 and their families F-0077/F-0078 (strong-evidence);
+  E-0108 dated from the baptism; profiles, F-0040, coverage, family story and What's new updated.
+
 ### Changed — Retrieval intake (2026-12-18)
 
 - `scripts/intake.py` accepts the producer's optional `privacy_screen` summary (redaction counts only) in v0

@@ -9,9 +9,28 @@ name_variants:
   type: source
   source_ids:
   - PAR-0037
-event_ids: []
+  - PAR-0146
+- value: Thereza do Amaral
+  type: source
+  source_ids:
+  - PAR-0144
+  note: >-
+    The bride of the 21 September 1796 marriage (PAR-0144); identity strong, not proven (a common name in the parish).
+- value: Thereza de Amaral
+  type: source
+  source_ids:
+  - PAR-0145
+- value: Theresa de Amaral
+  type: source
+  source_ids:
+  - PAR-0147
+event_ids:
+- E-0156
+- E-0157
+- E-0158
 family_ids:
 - F-0040
+- F-0078
 notes:
 - text: >-
     Mother of João Francisco Muniz Bitancourt (P-0048); wife of Manoel Muniz
@@ -26,8 +45,16 @@ notes:
     portanto faleceu antes de 7 de outubro de 1819. Nenhum registro próprio dela foi
     localizado; natural de Nossa Senhora Mãe de Deus, Povoação, Ilha de São Miguel
     (Açores).
+- text: >-
+    2026-12-18 — Marriage and parents found. On 21 September 1796, at Mãe de Deus, "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" married "Manoel Munis" (PAR-0144, event E-0156). Identified as this woman and Manoel Muniz Bitancourt the elder (P-0082) — strong evidence, not proven: Tereza do Amaral was a common name in the parish, but the couple's son João was baptised there on 8 October 1797 as son of "Manoel Moniz de Bitancurt" and "Thereza de Amaral" (PAR-0145) and a daughter Maria on 15 September 1799 (PAR-0146). Her parents, Manoel do Amaral (P-0154) and Maria de Medeiros (P-0155, dead by 1796), are modelled as family F-0078 at strong-evidence. Her death is still bounded only by 1819 ("já defunta", PAR-0037). This supersedes the earlier notes that no record of her own was located.
+  text_pt: >-
+    2026-12-18 — Encontrados o casamento e os pais. A 21 de setembro de 1796, em Mãe de Deus, "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" casou com "Manoel Munis" (PAR-0144, evento E-0156). Identificada como esta mulher e Manoel Muniz Bitancourt, o velho (P-0082) — evidência forte, não prova: Tereza do Amaral era nome comum na freguesia, mas o filho do casal, João, foi ali batizado a 8 de outubro de 1797 como filho de "Manoel Moniz de Bitancurt" e "Thereza de Amaral" (PAR-0145), e uma filha Maria a 15 de setembro de 1799 (PAR-0146). Os pais dela, Manoel do Amaral (P-0154) e Maria de Medeiros (P-0155, falecida até 1796), ficam modelados como família F-0078, em strong-evidence. A morte continua limitada apenas por 1819 ("já defunta", PAR-0037). Isto substitui as notas anteriores de que nenhum registo próprio dela estava localizado.
 profile: >-
   ## Interesting facts
+
+  - **[PROVEN record; identity STRONG]** Her marriage is found: on 21 September 1796, at Mãe de Deus, "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" married "Manoel Munis" (PAR-0144). She had already lost her mother; her father, Manoel do Amaral (P-0154), was living. A son João followed in October 1797 (PAR-0145) and a daughter Maria in September 1799 (PAR-0146).
+
+  - **[INFERRED]** Both grandmothers of her children were called Maria de Medeiros — her own mother (P-0155) and her husband's (P-0153). The "de Medeiros" her daughters carried need not be a vagary of the register: it was the surname of both their grandmothers.
 
   - **[PROVEN]** Recorded "já defunta" (already deceased) in her son's 1819 Mãe de Deus marriage act (PAR-0037) — giving a firm upper bound on her death before 7 October 1819, the only fixed date in her existence.
 
@@ -51,9 +78,14 @@ profile: >-
   - **Name variant:** her grandson Agostinho's 1843 baptism (PAR-0044) records her as "Tereza
   d'Assumpção" — a devotional variant of "do Amaral" — a second document naming her. [PROVEN as named]
 
-  - **Attestation:** named as a parent in her son's 1819 marriage (PAR-0037), her daughter's
-  1818 marriage (PAR-0048) and her grandson's 1843 baptism (PAR-0044); no record of her own is
-  held. Portuguese (Açorean). [OPEN on her own record]
+  - **Attestation:** named as a parent in her children's baptisms of 1797 and 1799 (PAR-0145,
+  PAR-0146), her son's 1819 marriage (PAR-0037), her daughter's 1818 marriage (PAR-0048) and her
+  son's 1876 death (PAR-0147), and as a grandparent in her grandson's 1843 baptism (PAR-0044).
+  Her own marriage, 21 September 1796, is the only act in which she is a principal (PAR-0144).
+  Portuguese (Açorean). [PROVEN records; the 1796 identity STRONG]
+
+  - **Parents:** Manoel do Amaral (P-0154), living in 1796, and Maria de Medeiros (P-0155),
+  already dead, family F-0078 — named in her 1796 marriage (PAR-0144). [PROVEN record; identity STRONG]
 
   ## Standing and profession
 
@@ -72,6 +104,13 @@ profile: >-
   carried her "de Medeiros" surname. A further daughter, Roza Jacinta de Medeiros (⚭ João
   Jacinto, 1819), was read in the same register but is not yet promoted here. [PROVEN for the
   son, the 1818 daughter and the grandson; Roza a LEAD]
+
+  **[PROVEN records; identity STRONG]** Daughter of Manoel do Amaral (P-0154) and Maria de
+  Medeiros (P-0155), she married Manoel Munis at Mãe de Deus on 21 September 1796 (PAR-0144).
+  Their son João was born on 2 October 1797 (PAR-0145) and a daughter Maria on 8 September 1799
+  (PAR-0146); whether this Maria is the Maria Jacintha who married in 1818 is not settled. The
+  godmother at Maria's baptism, another Tereza do Amaral (wife of Antonio Furtado Leite), is a
+  namesake — never merge.
 
   ## What we can extrapolate
 
@@ -105,18 +144,23 @@ profile: >-
 
   ## Open questions
 
-  - Her marriage to Manoel Muniz Bitancourt is a bounded negative across the 1801–1822 Mãe de
-  Deus marriage book (196 pages read; she appears only as a parent, and was already deceased by
-  1819) → the marriage is pre-1801. Off-tool (BPARPD, Ponta Delgada). [OPEN]
+  - Her marriage to Manoel Muniz Bitancourt — now found: 21 September 1796 (PAR-0144), in the
+  1766–1801 book open on FamilySearch (DGS 5229225). [SUPERSEDED 2026-12-18]
 
-  - Her baptism, death (before 1819) and parents lie in the same pre-1801 books; off-tool. [OPEN]
+  - Her burial, between September 1799 and October 1819, in the Mãe de Deus óbitos (FamilySearch
+  DGS 5229277 and 5229278) — would fix her death (requested of the retrieval agent, 2026-12-18). [OPEN]
+
+  - Her own baptism (perhaps 1760s–1770s; FamilySearch Batismos 1770–1790, DGS 5228522). [OPEN]
 
   ## Sources held (this repository)
 
   - PAR-0037 (1819 marriage of her son João Francisco — names her, deceased, as his mother) ·
   PAR-0048 (1818 marriage of her daughter Maria Jacintha de Medeiros — names her as the bride's
   mother) · PAR-0044 (1843 baptism of her grandson Agostinho — names her a paternal grandparent,
-  "Tereza d'Assumpção").
+  "Tereza d'Assumpção") · PAR-0144 (her own marriage, 21 September 1796 — "Thereza do Amaral",
+  with both parent couples; identity strong) · PAR-0145 (1797 baptism of her son João — "Thereza
+  de Amaral") · PAR-0146 (1799 baptism of her daughter Maria — "Tereza do Amaral") · PAR-0147
+  (1876 death of her son João — "Theresa de Amaral").
 
   ## Regional and migration context
 
@@ -135,6 +179,10 @@ profile: >-
   Nossa Senhora da Mãe de Deus, Vila da Povoação, São Miguel, Açores, Portugal (coords 37.74891, -25.24372) [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=37.74891,-25.24372)
 profile_pt: >-
   ## Fatos interessantes
+
+  - **[PROVEN record; identidade STRONG]** O seu casamento foi encontrado: a 21 de setembro de 1796, em Mãe de Deus, "Thereza do Amaral filha de Manoel do Amaral e de Maria de Medeiros ja defuncta" casou com "Manoel Munis" (PAR-0144). Já tinha perdido a mãe; o pai, Manoel do Amaral (P-0154), vivia. Seguiram-se um filho João em outubro de 1797 (PAR-0145) e uma filha Maria em setembro de 1799 (PAR-0146).
+
+  - **[INFERRED]** As duas avós dos seus filhos chamavam-se Maria de Medeiros — a mãe dela (P-0155) e a do marido (P-0153). O "de Medeiros" que as filhas usaram não tem de ser um capricho do registo: era o apelido de ambas as avós.
 
   - **[PROVEN]** Registrada "já defunta" (já falecida) no assento de casamento do filho em Mãe de Deus, em 1819 (PAR-0037) — estabelecendo um limite superior firme para sua morte antes de 7 de outubro de 1819, a única data fixa em sua existência.
 
@@ -159,9 +207,14 @@ profile_pt: >-
   "Tereza d'Assumpção" — variante devocional de "do Amaral" — um segundo documento que a nomeia.
   [PROVEN quanto ao nome]
 
-  - **Atestação:** nomeada como progenitora no casamento de 1819 de seu filho (PAR-0037), no
-  casamento de 1818 de sua filha (PAR-0048) e no batismo de 1843 de seu neto (PAR-0044); nenhum
-  registro próprio é obtido. Portuguesa (açoriana). [OPEN quanto ao registro próprio]
+  - **Atestação:** nomeada como progenitora nos batismos dos filhos de 1797 e 1799 (PAR-0145,
+  PAR-0146), no casamento de 1819 do filho (PAR-0037), no casamento de 1818 da filha (PAR-0048) e
+  no óbito do filho em 1876 (PAR-0147), e como avó no batismo de 1843 do neto (PAR-0044). O seu
+  próprio casamento, a 21 de setembro de 1796, é o único assento em que é parte principal
+  (PAR-0144). Portuguesa (açoriana). [PROVEN records; identidade de 1796 STRONG]
+
+  - **Pais:** Manoel do Amaral (P-0154), vivo em 1796, e Maria de Medeiros (P-0155), já
+  falecida, família F-0078 — nomeados no casamento de 1796 (PAR-0144). [PROVEN record; identidade STRONG]
 
   ## Posição social e profissão
 
@@ -180,6 +233,13 @@ profile_pt: >-
   carregaram seu sobrenome "de Medeiros". Uma outra filha, Roza Jacinta de Medeiros (⚭ João
   Jacinto, 1819), foi lida no mesmo registro, mas ainda não está promovida aqui. [PROVEN quanto
   ao filho, à filha de 1818 e ao neto; Roza uma LEAD]
+
+  **[PROVEN records; identidade STRONG]** Filha de Manoel do Amaral (P-0154) e de Maria de
+  Medeiros (P-0155), casou com Manoel Munis em Mãe de Deus a 21 de setembro de 1796 (PAR-0144). O
+  filho João nasceu a 2 de outubro de 1797 (PAR-0145) e uma filha Maria a 8 de setembro de 1799
+  (PAR-0146); se esta Maria é a Maria Jacintha que casou em 1818 não está resolvido. A madrinha no
+  batismo de Maria, outra Tereza do Amaral (mulher de Antonio Furtado Leite), é homónima — nunca
+  fundir.
 
   ## O que podemos extrapolar
 
@@ -214,20 +274,24 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - Seu casamento com Manoel Muniz Bitancourt é um negativo delimitado em todo o livro de
-  casamentos de Mãe de Deus de 1801–1822 (196 páginas lidas; ela aparece apenas como progenitora
-  e já estava falecida em 1819) → o casamento é anterior a 1801. Fora de alcance (BPARPD, Ponta
-  Delgada). [OPEN]
+  - O casamento com Manoel Muniz Bitancourt — agora encontrado: 21 de setembro de 1796 (PAR-0144),
+  no livro de 1766–1801 aberto no FamilySearch (DGS 5229225). [SUPERSEDED 2026-12-18]
 
-  - Seu batismo, óbito (antes de 1819) e pais estão nos mesmos livros anteriores a 1801; fora de
-  alcance. [OPEN]
+  - O seu sepultamento, entre setembro de 1799 e outubro de 1819, nos óbitos de Mãe de Deus
+  (FamilySearch DGS 5229277 e 5229278) — fixaria a morte (pedido ao agente de recolha,
+  2026-12-18). [OPEN]
+
+  - O seu batismo (talvez décadas de 1760–1770; FamilySearch Batismos 1770–1790, DGS 5228522). [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
   - PAR-0037 (casamento de 1819 de seu filho João Francisco — a nomeia, falecida, como mãe) ·
   PAR-0048 (casamento de 1818 de sua filha Maria Jacintha de Medeiros — a nomeia como mãe da
   noiva) · PAR-0044 (batismo de 1843 de seu neto Agostinho — a nomeia como avó paterna, "Tereza
-  d'Assumpção").
+  d'Assumpção") · PAR-0144 (o seu próprio casamento, 21 de setembro de 1796 — "Thereza do
+  Amaral", com os dois casais de pais; identidade forte) · PAR-0145 (batismo de 1797 do filho João
+  — "Thereza de Amaral") · PAR-0146 (batismo de 1799 da filha Maria — "Tereza do Amaral") ·
+  PAR-0147 (óbito de 1876 do filho João — "Theresa de Amaral").
 
   ## Contexto regional e migratório
 

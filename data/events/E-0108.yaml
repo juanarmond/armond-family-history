@@ -2,9 +2,9 @@ schema_version: 1
 id: E-0108
 event_type: birth
 date:
-  kind: unknown
-  text: >-
-    No age stated; the secondary 'b.1806' is rejected as a lead in his own entry.
+  kind: exact
+  value: "1797-10-02"
+  original_text: nasceo em os doij dias do mes de outubro de mil sete centos noventa e sete (baptism of 8 October 1797, PAR-0145)
 place_text: >-
   Freguesia de Nossa Senhora Mãe de Deus, Villa da Povoação, Ilha de São Miguel, Açores, Portugal
 participants:
@@ -13,6 +13,11 @@ participants:
 status: strong-evidence
 source_ids:
 - PAR-0037
+- PAR-0145
 notes:
 - text: >-
     Birthplace from his own 1819 marriage (PAR-0037, "ambos naturaes e freguezes desta dita Igreja aonde forão baptizados" — N.S. Mãe de Deus, Povoação) and his son's 1866 death (PAR-0015, "naturaes desta freguesia"). São Miguel, Azores.
+- text: >-
+    2026-12-18 — Dated from his probable baptism: "João f.º legitimo de Manoel Moniz de Bitancurt e de Thereza de Amaral … nasceo em os doij dias do mes de outubro de mil sete centos noventa e sete", baptised on the 8th (PAR-0145, event E-0157). Strong-evidence: the parents and parish match, but no second João of the couple has yet been ruled out. This supersedes the earlier "unknown" date. The secondary "b. 1806" stays rejected; it reflects the understated age ("setenta annos") in his 1876 death (PAR-0147).
+  text_pt: >-
+    2026-12-18 — Datado pelo batismo provável: "João f.º legitimo de Manoel Moniz de Bitancurt e de Thereza de Amaral … nasceo em os doij dias do mes de outubro de mil sete centos noventa e sete", batizado a 8 (PAR-0145, evento E-0157). Strong-evidence: os pais e a freguesia coincidem, mas ainda não se excluiu um segundo João do casal. Substitui a data anterior "desconhecida". O "n. 1806" secundário continua rejeitado; reflecte a idade subestimada ("setenta annos") do óbito de 1876 (PAR-0147).

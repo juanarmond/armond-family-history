@@ -17,10 +17,16 @@ name_variants:
   type: other
   source_ids:
   - PAR-0015
+- value: João Muniz Byttencourt
+  type: source
+  source_ids:
+  - PAR-0147
 event_ids:
 - E-0108
+- E-0157
 - E-0074
 - E-0080
+- E-0158
 family_ids:
 - F-0023
 - F-0040
@@ -28,6 +34,9 @@ occupations:
 - value: proprietário
   source_ids:
   - PAR-0015
+- value: camponês
+  source_ids:
+  - PAR-0147
 notes:
 - text: >-
     Father of Manoel Muniz Bytancourt (P-0042); hence the paternal grandfather of
@@ -65,8 +74,14 @@ notes:
     estabelece apenas sua existência, sua condição de proprietário e a
     naturalidade em Povoação. A grafia "Moniz/Bettencourt" é a variante
     abrasileirada do "Muniz Bytancourt" do registro.
+- text: >-
+    2026-12-18 — Baptism and death. He died on 9 August 1876 at Lomba do Botão, Mãe de Deus, a camponês, "de setenta annos", married to Maria Jacintha de Medeiros and son of Manoel Muniz Byttencourt and Theresa de Amaral; no will, four children (PAR-0147, event E-0158, confirmed). His probable baptism is of 8 October 1797, born on the 2nd, as son of "Manoel Moniz de Bitancurt" and "Thereza de Amaral" (PAR-0145, event E-0157; birth E-0108 now dated from it at strong-evidence — no second João of the couple has been ruled out). The death's "seventy years" is understated (it would mean b. c.1806, which his 1819 marriage already excludes). This supersedes the note above that treated "b. 1806, d. 1876" as leads only: the death is now sourced, the 1806 birth stays rejected, and he outlived his son Manoel (P-0042, d. 1866) by ten years. His parents' marriage (1796, PAR-0144) is also now held.
+  text_pt: >-
+    2026-12-18 — Batismo e óbito. Morreu a 9 de agosto de 1876 na Lomba do Botão, Mãe de Deus, camponês, "de setenta annos", casado com Maria Jacintha de Medeiros e filho de Manoel Muniz Byttencourt e de Theresa de Amaral; sem testamento, quatro filhos (PAR-0147, evento E-0158, confirmado). O seu batismo provável é de 8 de outubro de 1797, nascido a 2, como filho de "Manoel Moniz de Bitancurt" e "Thereza de Amaral" (PAR-0145, evento E-0157; o nascimento E-0108 passa a ser datado por ele, em strong-evidence — não se excluiu um segundo João do casal). Os "setenta annos" do óbito estão subestimados (dariam n. c.1806, o que o casamento de 1819 já exclui). Isto substitui a nota acima que tratava "n. 1806, f. 1876" apenas como pistas: o óbito tem agora fonte, o nascimento em 1806 continua rejeitado, e sobreviveu dez anos ao filho Manoel (P-0042, f. 1866). O casamento dos pais (1796, PAR-0144) está também agora guardado.
 profile: >-
   ## Interesting facts
+
+  - **[PROVEN]** He outlived his son. João died on 9 August 1876 at Lomba do Botão, a *camponês*, leaving four children and no will (PAR-0147) — ten years after his son Manoel (P-0042) drowned off the Garajau (PAR-0015). His probable baptism, on 8 October 1797 (PAR-0145), would make him seventy-eight, not the "setenta annos" the death record gives.
 
   - **[PROVEN]** He was recorded as a proprietário ("landowner") at Mãe de Deus, Povoação — and his son Manoel (P-0042) held the same proprietário status in the same parish. Two successive generations of Azorean smallholders in the same Mãe de Deus parish, the same small plot supporting father and then son until partible inheritance and emigration broke the continuity (PAR-0015).
 
@@ -74,7 +89,7 @@ profile: >-
 
   - **[CONTEXTUAL]** His marriage in 1819 coincided exactly with the founding of the Nova Friburgo colony in Brazil — the same year Dom João VI was recruiting Swiss colonists for the Serra Fluminense highlands. While Jacob Borer (P-0050) was crossing the Atlantic to start a new life in Brazil, João Muniz was marrying and settling into his father's São Miguel smallholding.
 
-  - **[INFERRED]** Secondary sources give approximate dates of birth 1806 and death 1876 — but a man born in 1806 cannot father a son born about 1820, showing that secondary-source circulation on this person needs critical scrutiny. PAR-0015 establishes only his existence, proprietário status and Povoação naturalidade; the exact dates are not primary-confirmed.
+  - **[PROVEN — correction]** Secondary sources gave "b. 1806, d. 1876". Half was right: his death record confirms 1876 (PAR-0147). The 1806 birth came from that record's understated age, "setenta annos"; a man born in 1806 could not have married in 1819 or fathered a son in 1821, and his probable baptism is of 1797 (PAR-0145).
 
   - **[CONTEXTUAL]** The Mãe de Deus parish at Povoação was the seat parish of the municipality, on São Miguel's southeastern coast — one of the most exposed and economically marginal parts of the island, where the mix of farming and coastal fishing was the same combination that killed his son Manoel in 1866.
 
@@ -89,7 +104,8 @@ profile: >-
   - **Origin:** native of Nossa Senhora Mãe de Deus, Villa da Povoação, Ilha de São Miguel
   (Açores) — "natural desta freguesia" (PAR-0015); Portuguese (Açorean). [PROVEN]
 
-  - **Occupation:** proprietário (landowner) at Mãe de Deus. [PROVEN via PAR-0015]
+  - **Occupation:** proprietário (landowner) at Mãe de Deus in his son's 1866 death (PAR-0015);
+  *camponês* (peasant farmer) in his own 1876 death (PAR-0147). [PROVEN]
 
   - **Spouse:** Maria Jacintha de Medeiros (P-0049; family F-0023), also of the parish;
   married 7 October 1819 at N.S. Mãe de Deus (PAR-0037). [PROVEN]
@@ -97,10 +113,15 @@ profile: >-
   - **Child:** Manoel Muniz Bytancourt (P-0042), through whom he is the paternal grandfather
   of the immigrant João Muniz Bittencourt (P-0019). [PROVEN]
 
-  - **Birth and death:** undocumented. Secondary sources circulate "b. 1806, d. 1876", but
-  those are leads only and are not asserted — a man born 1806 could not father a son born
-  about 1820; PAR-0015 establishes only his existence, landowner status and Povoação
-  origin. [LEAD]
+  - **Birth:** probably 2 October 1797, baptised 8 October at Mãe de Deus as "João, son of
+  Manoel Moniz de Bitancurt and Thereza de Amaral" (PAR-0145) — the right parents and parish,
+  a year after their 1796 marriage (PAR-0144); no second João of the couple has yet been ruled
+  out. [PROVEN record; identity STRONG]
+
+  - **Death:** 9 August 1876, 4 p.m., in a house without number at Lomba do Botão, Mãe de Deus;
+  "de setenta annos" (understated), married to Maria Jacintha de Medeiros, son of Manoel Muniz
+  Byttencourt and Theresa de Amaral; made no will, left four children, buried in the parish's
+  public cemetery (PAR-0147). [PROVEN]
 
   ## Standing and profession
 
@@ -187,9 +208,9 @@ profile: >-
 
   ## Open questions
 
-  - His own baptism and death (Mãe de Deus) — would fix his dates; his 1819 marriage and his
-  parents are now documented (PAR-0037). The pre-1818 baptism books are not digitised online.
-  [OPEN]
+  - Proving the 1797 baptism is his: a sweep of his parents' children's baptisms to 1818 for a
+  second João (requested of the retrieval agent, 2026-12-18). His death (1876, PAR-0147), his
+  1819 marriage and his parents are documented. [OPEN]
 
   ## Sources held (this repository)
 
@@ -197,7 +218,11 @@ profile: >-
   Bitancourt" and his parents) · PAR-0015 (his son Manoel's 1866 Povoação death — names him
   proprietário, "natural desta freguesia") · PAR-0022 (the 1845 baptism of Manoel's children
   — paternal grandparents) · PAR-0044 (his son Agostinho's 1843 baptism — names him the
-  father and both grandparent couples).
+  father and both grandparent couples) · PAR-0145 (his probable baptism, 8 October 1797 — son of
+  "Manoel Moniz de Bitancurt" and "Thereza de Amaral"; identity strong) · PAR-0147 (his own
+  death, 9 August 1876, Lomba do Botão — camponês, married to Maria Jacintha de Medeiros, son of
+  Manoel Muniz Byttencourt and Theresa de Amaral) · PAR-0144 (his parents' marriage, 21 September
+  1796).
 
   ## Regional and migration context
 
@@ -212,13 +237,15 @@ profile: >-
 profile_pt: >-
   ## Fatos interessantes
 
+  - **[PROVEN]** Sobreviveu ao filho. João morreu a 9 de agosto de 1876 na Lomba do Botão, *camponês*, deixando quatro filhos e sem testamento (PAR-0147) — dez anos depois de o filho Manoel (P-0042) se afogar ao largo do Garajau (PAR-0015). O seu batismo provável, a 8 de outubro de 1797 (PAR-0145), dar-lhe-ia setenta e oito anos, e não os "setenta annos" do óbito.
+
   - **[PROVEN]** Foi registrado como proprietário em Mãe de Deus, Povoação — e seu filho Manoel (P-0042) deteve a mesma condição de proprietário na mesma freguesia. Duas gerações sucessivas de minifundiários açorianos na mesma freguesia de Mãe de Deus, o mesmo pequeno lote sustentando pai e depois filho, até que a herança partível e a emigração romperam a continuidade (PAR-0015).
 
   - **[PROVEN]** Seu registro de casamento de 1819 (PAR-0037) fornece seu nome mais completo "João Francisco Muniz Bitancourt" e nomeia seus pais — Manoel Muniz Bitancourt (P-0082) × Tereza do Amaral (P-0083) — estendendo a linha documentada uma geração acima dele no lado açoriano.
 
   - **[CONTEXTUAL]** Seu casamento em 1819 coincidiu exatamente com a fundação da colônia de Nova Friburgo no Brasil — o mesmo ano em que Dom João VI recrutava colonos suíços para os altos da Serra Fluminense. Enquanto Jacob Borer (P-0050) cruzava o Atlântico para iniciar uma nova vida no Brasil, João Muniz se casava e se estabelecia no minifúndio de seu pai em São Miguel.
 
-  - **[INFERRED]** Fontes secundárias fornecem datas aproximadas de nascimento em 1806 e óbito em 1876 — mas um homem nascido em 1806 não poderia ser pai de um filho nascido por volta de 1820, mostrando que a circulação de fontes secundárias sobre esta pessoa precisa de escrutínio crítico. PAR-0015 estabelece apenas sua existência, condição de proprietário e naturalidade em Povoação; as datas exatas não estão confirmadas por fonte primária.
+  - **[PROVEN — correção]** Fontes secundárias davam "n. 1806, f. 1876". Metade estava certa: o óbito confirma 1876 (PAR-0147). O nascimento em 1806 veio da idade subestimada desse registo, "setenta annos"; um homem nascido em 1806 não poderia ter casado em 1819 nem ter um filho em 1821, e o seu batismo provável é de 1797 (PAR-0145).
 
   - **[CONTEXTUAL]** A freguesia de Mãe de Deus, em Povoação, era a freguesia-sede do município, no litoral sudeste de São Miguel — uma das partes mais expostas e economicamente marginais da ilha, onde a mistura de agricultura e pesca costeira era a mesma combinação que matou seu filho Manoel em 1866.
 
@@ -234,7 +261,8 @@ profile_pt: >-
   - **Origem:** natural de Nossa Senhora Mãe de Deus, Villa da Povoação, Ilha de São Miguel
   (Açores) — "natural desta freguesia" (PAR-0015); português (açoriano). [PROVEN]
 
-  - **Ocupação:** proprietário em Mãe de Deus. [PROVEN via PAR-0015]
+  - **Ocupação:** proprietário em Mãe de Deus no óbito do filho em 1866 (PAR-0015); *camponês*
+  no seu próprio óbito de 1876 (PAR-0147). [PROVEN]
 
   - **Cônjuge:** Maria Jacintha de Medeiros (P-0049; família F-0023), também da freguesia;
   casaram-se em 7 de outubro de 1819, em N.S. Mãe de Deus (PAR-0037). [PROVEN]
@@ -242,10 +270,15 @@ profile_pt: >-
   - **Filho:** Manoel Muniz Bytancourt (P-0042), por meio de quem é o avô paterno do
   imigrante João Muniz Bittencourt (P-0019). [PROVEN]
 
-  - **Nascimento e óbito:** não documentados. Fontes secundárias fazem circular "n. 1806, f.
-  1876", mas são apenas pistas e não são afirmadas — um homem nascido em 1806 não poderia ser
-  pai de um filho nascido por volta de 1820; PAR-0015 estabelece apenas sua existência, sua
-  condição de proprietário e a origem em Povoação. [LEAD]
+  - **Nascimento:** provavelmente a 2 de outubro de 1797, batizado a 8 de outubro em Mãe de Deus
+  como "João, filho de Manoel Moniz de Bitancurt e de Thereza de Amaral" (PAR-0145) — os pais e a
+  freguesia certos, um ano depois do casamento deles em 1796 (PAR-0144); ainda não se excluiu um
+  segundo João do casal. [PROVEN record; identidade STRONG]
+
+  - **Óbito:** 9 de agosto de 1876, às quatro da tarde, numa casa sem número da Lomba do Botão,
+  Mãe de Deus; "de setenta annos" (subestimado), casado com Maria Jacintha de Medeiros, filho de
+  Manoel Muniz Byttencourt e de Theresa de Amaral; não fez testamento, deixou quatro filhos,
+  sepultado no cemitério público da freguesia (PAR-0147). [PROVEN]
 
   ## Posição social e profissão
 
@@ -334,9 +367,9 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - Seu próprio batismo e óbito (Mãe de Deus) — fixariam suas datas; seu casamento de 1819 e
-  seus pais estão agora documentados (PAR-0037). Os livros de batismo anteriores a 1818 não
-  estão digitalizados online. [OPEN]
+  - Provar que o batismo de 1797 é o dele: uma varredura dos batismos dos filhos dos pais até
+  1818 à procura de um segundo João (pedido ao agente de recolha, 2026-12-18). O óbito (1876,
+  PAR-0147), o casamento de 1819 e os pais estão documentados. [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
@@ -344,7 +377,11 @@ profile_pt: >-
   Francisco Muniz Bitancourt" e a seus pais) · PAR-0015 (o óbito de 1866 em Povoação de seu
   filho Manoel — nomeia-o proprietário, "natural desta freguesia") · PAR-0022 (o batismo de
   1845 dos filhos de Manoel — avós paternos) · PAR-0044 (o batismo de 1843 de seu filho
-  Agostinho — nomeia-o como pai e ambos os casais de avós).
+  Agostinho — nomeia-o como pai e ambos os casais de avós) · PAR-0145 (o seu batismo provável, 8
+  de outubro de 1797 — filho de "Manoel Moniz de Bitancurt" e "Thereza de Amaral"; identidade
+  forte) · PAR-0147 (o seu próprio óbito, 9 de agosto de 1876, Lomba do Botão — camponês, casado
+  com Maria Jacintha de Medeiros, filho de Manoel Muniz Byttencourt e de Theresa de Amaral) ·
+  PAR-0144 (o casamento dos pais, 21 de setembro de 1796).
 
   ## Contexto regional e migratório
 

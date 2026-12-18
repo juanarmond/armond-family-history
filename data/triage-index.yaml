@@ -1316,9 +1316,11 @@ entries:
   size: 880941
   media_type: image/jpeg
   producer_path: evidence/images/rec-muniz-manoel-elder-tereza-amaral-marriage-1796-maededeus.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
+  disposition: promoted
+  target_ids:
+  - PAR-0144
   decided: '2026-12-18'
+  authorisation_ref: "owner 2026-12-18: 'please yes to this' — authorised promoting the four Muniz records (the 1796 marriage, the 1797 and 1799 baptisms and the 1876 death) as strong-evidence"
   source: value-gate-2026-12-18
 - sha256: 167f18dc222744f42eaa4964a42f61540015ec8cd1a0f79eee2746be06ea091d
   size: 412355
@@ -5895,9 +5897,11 @@ entries:
   size: 780387
   media_type: image/jpeg
   producer_path: evidence/images/rec-muniz-joaofrancisco-obito-1876-maededeus.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
-  decided: '2026-12-17'
+  disposition: promoted
+  target_ids:
+  - PAR-0147
+  decided: '2026-12-18'
+  authorisation_ref: "owner 2026-12-18: 'please yes to this' — authorised promoting the four Muniz records (the 1796 marriage, the 1797 and 1799 baptisms and the 1876 death) as strong-evidence"
   source: value-gate-2026-12-17
 - sha256: 601f1188ed661905183ea20e1ca3abfcb732b2f72a360a348fb5c832bc44a6c8
   size: 534660
@@ -9148,9 +9152,11 @@ entries:
   size: 923495
   media_type: image/jpeg
   producer_path: evidence/images/rec-muniz-joaofrancisco-baptism-1797-maededeus.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
+  disposition: promoted
+  target_ids:
+  - PAR-0145
   decided: '2026-12-18'
+  authorisation_ref: "owner 2026-12-18: 'please yes to this' — authorised promoting the four Muniz records (the 1796 marriage, the 1797 and 1799 baptisms and the 1876 death) as strong-evidence"
   source: value-gate-2026-12-18
 - sha256: 94ea0c63989578cb3764d4cbe36c696e404d6b7d1e5b99669c09c553490ba82c
   size: 580212
@@ -13529,9 +13535,11 @@ entries:
   size: 746054
   media_type: image/jpeg
   producer_path: evidence/images/rec-muniz-maria-baptism-1799-maededeus.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
+  disposition: promoted
+  target_ids:
+  - PAR-0146
   decided: '2026-12-18'
+  authorisation_ref: "owner 2026-12-18: 'please yes to this' — authorised promoting the four Muniz records (the 1796 marriage, the 1797 and 1799 baptisms and the 1876 death) as strong-evidence"
   source: value-gate-2026-12-18
 - sha256: dfaba9541c952c073011836dd92f578773e81cf881349fdac2598b5f35cedb97
   size: 810940

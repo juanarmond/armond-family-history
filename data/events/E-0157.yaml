@@ -1,0 +1,24 @@
+schema_version: 1
+id: E-0157
+event_type: baptism
+date:
+  kind: exact
+  value: "1797-10-08"
+  original_text: nasceo em os doij dias do mes de outubro de mil sete centos noventa e sete foi batizado em os oito dias do d.º mes e anno
+place_text: >-
+  Igreja paroquial de Nossa Senhora Mãe de Deus, lugar da Povoação, Ilha de São Miguel, Açores, Portugal
+participants:
+- person_id: P-0048
+  role: principal
+- person_id: P-0082
+  role: parent
+- person_id: P-0083
+  role: parent
+status: strong-evidence
+source_ids:
+- PAR-0145
+notes:
+- text: >-
+    Baptism on 8 October 1797 (born 2 October) of João, legitimate son of Manoel Moniz de Bitancurt and Thereza de Amaral (PAR-0145). Status strong-evidence: identified with João Francisco Muniz Bitancourt (P-0048) by both parents' names and the parish, without proof that the couple had no second João.
+  text_pt: >-
+    Batismo a 8 de outubro de 1797 (nascido a 2 de outubro) de João, filho legítimo de Manoel Moniz de Bitancurt e de Thereza de Amaral (PAR-0145). Estatuto strong-evidence: identificado com João Francisco Muniz Bitancourt (P-0048) pelos nomes de ambos os pais e pela freguesia, sem prova de que o casal não teve um segundo João.

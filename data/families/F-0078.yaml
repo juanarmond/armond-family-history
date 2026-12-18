@@ -1,0 +1,42 @@
+schema_version: 1
+id: F-0078
+partners:
+- person_id: P-0154
+  role: spouse
+- person_id: P-0155
+  role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+  - PAR-0144
+  notes:
+  - text: >-
+      Manoel do Amaral (P-0154) and Maria de Medeiros (P-0155) are named together as the parents of Thereza do Amaral (Tereza do Amaral) in the 21 September 1796 Mãe de Deus marriage (PAR-0144), which attests the couple; their own marriage record is not located. Maria de Medeiros was already dead ("ja defuncta") by then; Manoel do Amaral was living. This Maria de Medeiros is not the groom's mother of the same name (P-0153, F-0077) — never merge.
+    text_pt: >-
+      Manoel do Amaral (P-0154) e Maria de Medeiros (P-0155) são nomeados juntos como pais de Thereza do Amaral (Tereza do Amaral) no casamento de 21 de setembro de 1796 em Mãe de Deus (PAR-0144), que atesta o casal; o seu próprio registo de casamento não foi localizado. Maria de Medeiros já era falecida ("ja defuncta"); Manoel do Amaral vivia. Esta Maria de Medeiros não é a mãe homónima do noivo (P-0153, F-0077) — nunca fundir.
+children:
+- person_id: P-0083
+  parent_relationships:
+  - parent_id: P-0154
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0144
+    notes:
+    - text: >-
+        Strong-evidence, not confirmed: the 1796 act states the parentage directly ("filho/filha de ..."), but it is the only record naming these parents, and its identification with P-0083 is itself strong rather than proven (see E-0156 and PAR-0144).
+  - parent_id: P-0155
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0144
+    notes:
+    - text: >-
+        Strong-evidence, not confirmed, on the same single record and identification as the paternal link (PAR-0144, E-0156).
+  notes: []
+event_ids: []
+notes:
+- text: >-
+    Parents of Thereza do Amaral (Tereza do Amaral) (P-0083), established by the 1796 Mãe de Deus marriage (PAR-0144), all "naturaes e freguezes" of Nossa Senhora Mãe de Deus, Povoação, Ilha de São Miguel (Açores). Extends the Muniz Bittencourt line one further generation. Only P-0083 is modelled as a child here.
+  text_pt: >-
+    Pais de Thereza do Amaral (Tereza do Amaral) (P-0083), estabelecidos pelo casamento de 1796 em Mãe de Deus (PAR-0144), todos "naturaes e freguezes" de Nossa Senhora Mãe de Deus, Povoação, Ilha de São Miguel (Açores). Estende a linha Muniz Bittencourt mais uma geração. Apenas P-0083 é modelado como filho aqui.
