@@ -526,10 +526,6 @@ additional_pages:
   sha256: 37aa339e0d30987018512c82bc4022ab4b3ec403a40ed18fba9d0e25c780face
 - path: evidence/probate/PRB-0009-ladislao-toledo-inventario-1881-audiencia-ago-fl186-p4.jpg
   sha256: 898642a0e1a52fd51a3ffc2a447113e2705bd0cbc49beb88a6c4296701d66224
-- path: evidence/probate/PRB-0009-ladislao-toledo-inventario-1889-audiencia-jc-partilha-fl61-p1.jpg
-  sha256: b78767886689b4de4950709ffec252449a55e3539560ec67f89966a2d5356177
-- path: evidence/probate/PRB-0009-ladislao-toledo-inventario-1889-audiencia-jc-partilha-fl61-p2.jpg
-  sha256: 85467621accf8aae848374491e416293525368af983a67266939c52d12842c81
 linked_people:
 - P-0056
 - P-0027
@@ -639,7 +635,19 @@ notes:
     each). The earlier embargos supplement image (PRB-0009-ladislao-toledo-inventario-1881-embargos-audiencia.jpg)
     was a partial crop of folio 185; the four fl.185–186 images now supersede it as the complete set.
 - text: >-
-    1889 AUDIÊNCIA JC PARTILHA (folio 61, 2 images promoted 2026-09-23). A "Termo de audiência" of
+    SUPERSEDED 2026-12-18 (owner-approved PRB-0008 corrections): the two images described in the
+    next note are NOT part of this record. They are byte-identical to the producer's
+    rec-toledo-jose-cesario-inventario-1867-ord00098.jpg and -ord00099.jpg (SHA-256 b7876788… and
+    85467621…), fl.60v–61 of José Cesário de Toledo Lima's OWN inventário: "Audiencia em que se
+    accusaõ as citações feitas á meeira e herdeiros do finado José Cesario de Tolledo Lima para o
+    procedimento da partilha", dated "Aos vinte nove dias do mes de Maio do anno de mil oito centos
+    e sessenta e nove" (29 May 1869, not 1889), before Coronel Joaquim Antonio de Almeida e Gama,
+    1º substituto of the Juiz Municipal e de Órfãos. Neither page names Ladisláo or Matilde. The
+    files were renamed and moved to PRB-0008's additional_pages (PRB-0008-jose-cesario-inventario-
+    1867-ord00098.jpg / -ord00099.jpg). The note below is kept as research history; the "1889"
+    date and the Ladisláo attribution were misreadings, and no 1889 page of this estate is held.
+- text: >-
+    [Superseded — see the note above.] 1889 AUDIÊNCIA JC PARTILHA (folio 61, 2 images promoted 2026-09-23). A "Termo de audiência" of
     29 [month] 1889 at Leopoldina, within the Ladisláo estate autos, recording the formal accusation
     of citations served on the heirs of José Cesário de Toledo for the partilha proceedings.
     Presiding: Coronel Joaquim António de Almeida e Gama, Juíz Substituto Municipal e de Orfhãos.

@@ -5,6 +5,22 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Fixed — PRB-0008 (José Cezário's inventário) re-read in full and corrected (2026-12-18)
+
+- On the owner's approval, PRB-0008 re-read on the images with the producer's full re-read as a draft, and extended by
+  33 pages (the 1859 crédito, the May 1869 summons and sign-off, the Auto de Partilha of 20 Sep 1869, the ten folhas,
+  the sentença of 28 May 1870 and the intimação; DOC-0058, change set `prb-0008-corrections-2026-12-18`). One
+  continuous transcription replaces the 2026-08/09 readings. Corrected: Claudina was alive through 1870 (not dead by
+  1867); JC died 2 Sep 1866 "sem testamento" (no testament, year written); judge Dr. Martiniano de Souza Lintz;
+  partidores Angelo Lopes dos Reis and Antonio Felicio de Miranda Ribeiro; the 3:885$000 is Francisco Leocádio's debt
+  TO the estate ("meu Irmão"); heir 6 takes his own legítima; Eliza is named nowhere in the inventário.
+- The two "1889" pages filed under PRB-0009 (fl61-p1/p2) are fl. 60v–61 of JC's inventário, 29 May 1869: renamed and
+  moved to PRB-0008. The "1889 partilha audiência" / "twenty-two years of litigation" claims in P-0027, P-0054, P-0056,
+  P-0057, P-0061, P-0063 and the family story corrected (fifteen years, 1867–1882).
+- E-0161 (Claudina's death, 1870–1879). P-0054, P-0055, P-0061 profiles rewritten where they rested on the wrong
+  readings (EN/PT); P-0016, P-0017, F-0026, E-0054, PRB-0006, PRB-0009, record coverage, STATUS (conflicts 15, 16),
+  the family story and a What's-new correction updated.
+
 ### Added — The elder Muniz couple's burials and a third child; FAN-0003 corrected (2026-12-18)
 
 - PAR-0148 (Tereza do Amaral's burial, 6 Oct 1818; E-0159, strong-evidence), PAR-0149 (Manoel Muniz Bitancurt's burial,

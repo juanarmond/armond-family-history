@@ -13,6 +13,11 @@ name_variants:
   type: source
   source_ids:
   - GOV-0003
+  - PRB-0008
+- value: Francisco Leocadio de Tolledo
+  type: source
+  source_ids:
+  - PRB-0008
 event_ids:
 - E-0073
 family_ids:
@@ -75,6 +80,25 @@ notes:
     NÃO reestruturar F-0027 ou P-0061 até que a imagem da p.383 seja verificada
     contra essa leitura da transcrição.
 - text: >-
+    2026-12-18 — CORRECTION (owner-approved PRB-0008 corrections): he was the DEBTOR of
+    the 3:885$000, not its creditor. His own note of 4 September 1859 ("Devo que pagarei a
+    meu Irmão o S.r José Cesario de Tolledo Lima a quantia de trez Contos e oito centos e
+    oitenta e cinco mil r.s", PRB-0008 fl.46) and the 1869 partilha, which divides "a
+    divida de Francisco Liocadio" and its premiums among the widow and heirs as an asset,
+    settle the reading of the widow's 1867 declaration (fl.8r). Earlier profile text that
+    made him the estate's hypothecary creditor is superseded. The note's "meu Irmão" also
+    bears on conflict #15 (son vs son-in-law of Ladisláo): it agrees with PRB-0009.
+  text_pt: >-
+    2026-12-18 — CORREÇÃO (correções de PRB-0008 aprovadas pelo proprietário): ele era o
+    DEVEDOR dos 3:885$000, não o credor. Seu próprio crédito de 4 de setembro de 1859
+    ("Devo que pagarei a meu Irmão o S.r José Cesario de Tolledo Lima a quantia de trez
+    Contos e oito centos e oitenta e cinco mil r.s", PRB-0008 fl.46) e a partilha de 1869,
+    que divide "a divida de Francisco Liocadio" e seus prêmios entre a viúva e os herdeiros
+    como ativo, resolvem a leitura da declaração da viúva de 1867 (fl.8r). O texto anterior
+    do perfil que fazia dele o credor hipotecário do espólio fica superado. O "meu Irmão" do
+    crédito pesa também no conflito nº 15 (filho ou genro de Ladisláo): concorda com
+    PRB-0009.
+- text: >-
     Landholder at the Fazenda da Concórdia: the 1856 Lei de Terras registry (GOV-0003,
     entry Nº 144, event E-0073) records him as a co-possessor within the Concórdia,
     confirming him alive in April 1856. This does not bear on the child-vs-son-in-law
@@ -90,12 +114,18 @@ profile: >-
   - **[PROVEN]** In April 1856 he registered only a small co-possession inside the Fazenda
   da Concórdia (GOV-0003, Nº 144; the alqueire figure is an uncertain read), while his
   relative José Cezário declared the whole 200 alqueires for the household in the adjacent
-  entry Nº 145. Eleven years later it is *his* house that holds the mortgage over José
-  Cezário's entire estate.
+  entry Nº 145. Three years later, at the Concórdia on 4 September 1859, he signed a note
+  promising to repay "meu Irmão o S.r José Cesario de Tolledo Lima" 3:885$000 that José
+  Cezário had paid to various people on his behalf, at one per cent a month (PRB-0008,
+  fl.46).
 
-  - **[PROVEN]** The debt the widow Claudina declared on oath in 1867 — 3:885$000 at one
-  per cent a month, running since September 1859 — was owed to him (PRB-0008 fl.8r). He
-  was his own family's creditor, and had been for seven and a half years.
+  - **[PROVEN]** The debt the widow Claudina declared on oath in 1867 is that note — owed
+  *to* José Cezário's estate, with interest running from September 1859 (PRB-0008 fl.8r).
+  It was still unpaid at the partilha of 20 September 1869, which shared his debt and its
+  premiums out as assets: the widow's meação alone took 1:942$500 of the principal and
+  1:811$049 of the premiums (PRB-0008). Until 2026-12-18 this profile, reading fl.8r on
+  its own, made him the estate's creditor; his own signed note and the partilha show the
+  reverse.
 
   - **[CONTEXTUAL]** The Fazenda da Concórdia where he held land sat in the Leopoldina
   coffee-frontier zone — a district that by 1883 held the second-largest enslaved
@@ -123,7 +153,8 @@ profile: >-
   child of Ladisláo Egídio Ferreira de Toledo (P-0056) × Mathilde Maria de Jesus (P-0027),
   family F-0027 — a brother of the direct-line José Cezário (P-0054) and so an uncle of
   Eliza Balbina de Toledo (P-0017); a collateral, not a direct ancestor. That parentage is
-  held at strong-evidence, not confirmed, because of the open conflict below.
+  held at strong-evidence, not confirmed, because of the open conflict below. His own 1859
+  note calls José Cezário "meu Irmão" (PRB-0008, fl.46), which agrees with it.
 
   - **Marriage:** ⚭ Maria Joaquina de Jesus (P-0062), family F-0030; she predeceased him
   and, on the PRB-0009 reading, predeceased Ladisláo.
@@ -135,12 +166,13 @@ profile: >-
 
   ## Standing and profession
 
-  - **A small landholder, and a large creditor** [PROVEN]. The two roles do not match in
-  scale, and that is the point. His 1856 declaration covers a modest share held *em
-  commum* within the Concórdia; his 1867 appearance is as the holder of a 3:885$000
-  hypothec over the whole of his relative's estate, at one per cent a month. Retrieval
-  research names the lender as the "Casa Francisco Leocádio de Toledo", a commercial house
-  [LEAD — the held record names only him and the debt].
+  - **A small landholder, and his brother's debtor** [PROVEN]. His 1856 declaration covers
+  a modest share held *em commum* within the Concórdia; his 1859 note shows him owing his
+  brother 3:885$000, a sum José Cezário had paid to various people on his behalf, at one
+  per cent a month (PRB-0008, fl.46). The words "a Casa Francisco Leocadio de Tolledo" on
+  fl.8r stand in the clause that names him as the one who owes the debt; nothing held shows
+  him lending to anyone. (This profile and the retrieval research earlier read a lending
+  "Casa Francisco Leocádio de Toledo" there — superseded 2026-12-18.)
 
   - No office, rank or title is recorded for him in any held source.
 
@@ -154,10 +186,12 @@ profile: >-
   - Wife: Maria Joaquina de Jesus (P-0062), family F-0030. No children of the couple are
   named in the catalogued pages of PRB-0009.
 
-  - His creditor relationship ran to his brother's household (PRB-0008); his brother
-  Aureliano served as curador of that same brother's orphaned children in the same 1867
-  proceedings. The estate's money and the estate's guardianship were both supplied from
-  inside the family.
+  - His debt ran to his brother's household (PRB-0008). On 8 May 1869 he signed, with the
+  widow and the heirs, the "Ficamos Scientes" to the summons to the partilha in which that
+  debt would be divided ("Fran.co Leocadio de Toledo", PRB-0008, fl.62v), and his brother
+  Aureliano de Sales Toledo was sworn curador of the same brother's minor children in 1867.
+  The estate's guardianship came from inside the family, and so did one of its largest
+  receivables.
 
   ## Material conflict [OPEN]
 
@@ -170,51 +204,51 @@ profile: >-
   Ladisláo; that reading of PRB-0009 item 4 ("falleceu antes da morte da inventariado") in
   fact refers to his wife Maria Joaquina, corrected 7 August 2026.
 
+  A primary record in his own name now bears on the question: his 1859 note calls José
+  Cezário "meu Irmão" (PRB-0008, fl.46) — in the usage of the period a brother; a
+  brother-in-law is a *cunhado*. It agrees with PRB-0009's child #4 and not with the p.383
+  transcript reading. It does not close conflict #15, which turns on that unverified page,
+  but it moves the weight toward his being Ladisláo's son [INFERRED weighting].
+
   ## What we can extrapolate
 
-  - **He is the family's counter-example: the Toledo who held credit rather than land, and
-  outlasted those who held land** [PROVEN facts / INFERRED reading]. Every analysis of
-  this line turns on heritable land worked by enslaved labour. He is the branch that did
-  the opposite. In 1856 his stake in the family's flagship property is small enough that
-  the register does not clearly record its size; by 1867 he is the single largest creditor
-  of the household that held the rest of it, at a compounding rate; by 1879 he is still
-  standing while the men who held the land are dead and their estates are in litigation.
-  Within one landed clan, the branch that converted its position into **credit and
-  commerce** proved more durable than the branch that kept it in **land and enslaved
-  people**.
+  - **He was the family's debtor, not its banker** [PROVEN facts / INFERRED reading]. Until
+  2026-12-18 this profile told the opposite story — the Toledo who held credit rather than
+  land, the single largest creditor of his brother's household — on a reading of fl.8r
+  alone. His own note and the partilha supersede it. What the record shows: in 1856 a small
+  co-possession inside the Concórdia; in 1859 his brother paid 3:885$000 of his debts and
+  took his note at one per cent a month; at José Cezário's death in 1866 the note was
+  unpaid; and in 1869 the partition handed it, with the accrued premiums, to the widow and
+  the eight heirs — so that his sister-in-law and his nephews and nieces became his
+  creditors (PRB-0008).
 
-  - **What that credit was worth** [INFERRED arithmetic]. At one per cent a month from
-  September 1859, a 3:885$000 principal accrues roughly its own value again in premium by
-  the March 1867 inventory — so the claim against José Cezário's estate plausibly
-  approached seven contos, against a total appraised estate of about nineteen and a half.
-  (If the declared figure already includes accrued premium, the original advance was about
-  half; either way it is one of the largest single items in the estate.) One Toledo branch
-  had a lien over roughly a third of another Toledo branch's entire wealth. [PROVEN base
-  figures — PRB-0008 fl.8r; the interest treatment is not stated in the held folios]
+  - **What the debt was worth** [PROVEN figures / INFERRED arithmetic]. The partilha shares
+  out the principal and "os premios da mesma": the widow's half alone is 1:942$500 of
+  principal and 1:811$049 of premiums (PRB-0008), so the whole claim stood at roughly 7:507$
+  by September 1869 — over a quarter of the 27:824$120 monte. The debts owed to the estate,
+  his above all, are the main reason the monte exceeds the appraised goods by some eight
+  contos. [INFERRED arithmetic on PRB-0008]
 
   - **Credit inside a family is a different instrument from credit outside one**
   [CONTEXTUAL]. Nineteenth-century rural Minas had no local banking network to speak of;
-  agricultural credit came from commission houses, merchants and relatives. Lending to kin
-  at a stated monthly premium is not charity and was not read as such: it is the standard
-  mechanism by which liquid capital inside an extended family moved toward whoever had
-  cash and away from whoever had only crops. It also means the family's internal accounts
-  were not separable from its internal politics — which is part of why the same clan spent
-  1880 to 1889 litigating its own partitions.
+  agricultural credit came from commission houses, merchants and relatives. A brother
+  paying another's creditors and taking his note at a stated monthly premium is not
+  charity and was not read as such: it is the standard mechanism by which liquid capital
+  inside an extended family moved toward whoever needed cash. It also means the family's
+  internal accounts were not separable from its internal politics — part of why the same
+  clan spent 1867 to 1882 litigating its own partitions.
 
-  - **His survival is itself evidence about risk** [INFERRED]. Land in this economy was
-  illiquid, mortgageable, seizable, divisible among many heirs and, in its largest
-  component, about to be abolished. A credit claim was none of those things: it was a
-  fixed nominal sum owed to one named person, and it survived the debtor. That is an
-  unglamorous but decisive difference in the mechanics of nineteenth-century wealth, and
-  this family contains both halves of the experiment.
+  - **A debt outlives its creditor** [INFERRED]. A note owed to a dead man does not lapse;
+  it enters his monte and is divided like land. Whether Francisco Leocádio ever paid his
+  sister-in-law and his nephews and nieces is not in the held record; his own inventário
+  would show it. [OPEN]
 
   - **The unresolved conflict changes the reading materially, and should not be quietly
-  closed** [OPEN]. If he was Ladisláo's son, he is a landed heir who diversified into
-  commerce. If he was Ladisláo's son-in-law, he is an outsider who married into the clan
-  and then became its creditor — a different and sharper story about how capital entered
-  and left this family. The held records support the first; the unverified 1882 judgment
-  supports the second. Nothing decides it, and nothing here should be written as if
-  something did.
+  closed** [OPEN]. If he was Ladisláo's son, he is a landed heir who borrowed from his
+  brother. If he was Ladisláo's son-in-law, he is an outsider who married into the clan and
+  borrowed from it. PRB-0009 and his own 1859 note ("meu Irmão") support the first; the
+  unverified 1882 judgment transcript supports the second. Nothing yet decides it, and
+  nothing here should be written as if something did.
 
   ## Open questions
 
@@ -222,23 +256,24 @@ profile: >-
   the 1882 embargos image. [OPEN]
 
   - His death date — after 1879; a retrieval reading gives September 1883 [LEAD] — and his
-  own inventário, which would size the commercial house and show whether the José Cezário
-  mortgage was ever paid or offset against a co-ownership share. [OPEN]
+  own inventário, which would show whether he ever paid José Cezário's widow and heirs the
+  1859 debt. [OPEN]
 
   - Any children of his marriage to Maria Joaquina de Jesus. [OPEN]
 
-  - The nature and scale of the "Casa Francisco Leocádio de Toledo" — whether it was a
-  general store, a coffee commission house or simply the style used for his personal
-  lending. [OPEN]
+  - What "a Casa Francisco Leocadio de Tolledo" of fl.8r denotes — a house of commerce or
+  simply his household. The held pages show him only as a debtor. [OPEN]
 
   ## Sources held (this repository)
 
   - PRB-0009 (1867 Ladisláo inventário — listed as child #4, ⚭ Maria Joaquina de Jesus;
   also carries the 1881 embargos supplement in the same autos) · GOV-0003 (1856 Lei de
-  Terras, entry Nº 144 — Concórdia co-possessor, alive April 1856) · PRB-0008 (1867 José
-  Cezário inventário — the widow's sworn declaration names him as the estate's hypothecary
-  creditor) · PRB-0004, PRB-0006, PRB-0007, PRB-0010 (the wider Concórdia and Barbacena
-  Toledo succession, in which he appears as heir #2 in Mathilde's 1879 estate).
+  Terras, entry Nº 144 — Concórdia co-possessor, alive April 1856) · PRB-0008 (1866–1870
+  José Cezário inventário — his own 1859 note to "meu Irmão" for 3:885$000, the widow's
+  declaration of that debt as owed to the estate, the 1869 partilha dividing it, and his
+  signature to the heirs' "Ficamos Scientes" of May 1869) · PRB-0004, PRB-0006, PRB-0007,
+  PRB-0010 (the wider Concórdia and Barbacena Toledo succession, in which he appears as
+  heir #2 in Mathilde's 1879 estate).
 
   ## Regional and migration context
 
@@ -262,12 +297,18 @@ profile_pt: >-
   - **[PROVEN]** Em abril de 1856 registrou apenas uma pequena copossessão dentro da
   Fazenda da Concórdia (GOV-0003, Nº 144; a cifra de alqueires é leitura incerta),
   enquanto seu parente José Cezário declarou os 200 alqueires inteiros pela casa na
-  entrada vizinha, Nº 145. Onze anos depois, é a casa *dele* que detém a hipoteca sobre
-  todo o espólio de José Cezário.
+  entrada vizinha, Nº 145. Três anos depois, na Concórdia, em 4 de setembro de 1859,
+  assinou um crédito prometendo pagar a "meu Irmão o S.r José Cesario de Tolledo Lima"
+  3:885$000 que José Cezário pagara por ele a diversos, a um por cento ao mês (PRB-0008,
+  fl.46).
 
-  - **[PROVEN]** A dívida que a viúva Claudina declarou sob juramento em 1867 — 3:885$000
-  a um por cento ao mês, corrente desde setembro de 1859 — era devida a ele (PRB-0008
-  fl.8r). Era o credor da própria família, e havia sete anos e meio.
+  - **[PROVEN]** A dívida que a viúva Claudina declarou sob juramento em 1867 é esse
+  crédito — devida *ao* espólio de José Cezário, com prêmio correndo desde setembro de 1859
+  (PRB-0008 fl.8r). Continuava sem pagamento na partilha de 20 de setembro de 1869, que
+  repartiu sua dívida e os prêmios como ativo: só a meação da viúva levou 1:942$500 do
+  principal e 1:811$049 dos prêmios (PRB-0008). Até 2026-12-18 este perfil, lendo o fl.8r
+  isoladamente, fazia dele o credor do espólio; o crédito que ele mesmo assinou e a
+  partilha mostram o inverso.
 
   - **[CONTEXTUAL]** A Fazenda da Concórdia, onde detinha terras, situava-se na zona de
   fronteira cafeeira de Leopoldina — distrito que em 1883 tinha a segunda maior população
@@ -295,7 +336,9 @@ profile_pt: >-
   filho de Ladisláo Egídio Ferreira de Toledo (P-0056) × Mathilde Maria de Jesus (P-0027),
   família F-0027 — irmão do José Cezário da linha direta (P-0054) e, portanto, tio de
   Eliza Balbina de Toledo (P-0017); um colateral, não ancestral direto. Essa filiação é
-  mantida como evidência forte, não confirmada, por causa do conflito aberto abaixo.
+  mantida como evidência forte, não confirmada, por causa do conflito aberto abaixo. Seu
+  próprio crédito de 1859 chama José Cezário de "meu Irmão" (PRB-0008, fl.46), o que
+  concorda com ela.
 
   - **Casamento:** ⚭ Maria Joaquina de Jesus (P-0062), família F-0030; ela faleceu antes
   dele e, na leitura de PRB-0009, antes de Ladisláo.
@@ -308,12 +351,13 @@ profile_pt: >-
 
   ## Posição social e profissão
 
-  - **Pequeno proprietário e grande credor** [PROVEN]. Os dois papéis não têm a mesma
-  escala, e é esse o ponto. Sua declaração de 1856 cobre uma parte modesta detida *em
-  commum* dentro da Concórdia; sua aparição em 1867 é como detentor de uma hipoteca de
-  3:885$000 sobre todo o espólio de seu parente, a um por cento ao mês. A pesquisa de
-  recuperação nomeia o credor como a "Casa Francisco Leocádio de Toledo", uma casa
-  comercial [LEAD — o registro disponível nomeia apenas ele e a dívida].
+  - **Pequeno proprietário e devedor do irmão** [PROVEN]. Sua declaração de 1856 cobre uma
+  parte modesta detida *em commum* dentro da Concórdia; seu crédito de 1859 mostra-o
+  devendo ao irmão 3:885$000, quantia que José Cezário pagara por ele a diversos, a um por
+  cento ao mês (PRB-0008, fl.46). As palavras "a Casa Francisco Leocadio de Tolledo" do
+  fl.8r estão na oração que o nomeia como quem deve a dívida; nada do que se guarda o
+  mostra emprestando a alguém. (Este perfil e a pesquisa de recuperação liam ali uma "Casa
+  Francisco Leocádio de Toledo" credora — superado em 2026-12-18.)
 
   - Nenhum cargo, posto ou título lhe é registrado em qualquer fonte disponível.
 
@@ -327,9 +371,12 @@ profile_pt: >-
   - Esposa: Maria Joaquina de Jesus (P-0062), família F-0030. Nenhum filho do casal é
   nomeado nas páginas catalogadas de PRB-0009.
 
-  - Sua relação de crédito corria para a casa de seu irmão (PRB-0008); seu irmão Aureliano
-  serviu como curador dos filhos órfãos desse mesmo irmão nos autos de 1867. O dinheiro do
-  espólio e a tutela do espólio foram ambos fornecidos de dentro da família.
+  - Sua dívida corria para a casa de seu irmão (PRB-0008). Em 8 de maio de 1869 assinou,
+  com a viúva e os herdeiros, o "Ficamos Scientes" da citação para a partilha em que essa
+  dívida seria dividida ("Fran.co Leocadio de Toledo", PRB-0008, fl.62v), e seu irmão
+  Aureliano de Sales Toledo foi juramentado curador dos filhos menores desse mesmo irmão em
+  1867. A tutela do espólio veio de dentro da família, e um de seus maiores créditos a
+  receber também.
 
   ## Conflito material [OPEN]
 
@@ -343,52 +390,52 @@ profile_pt: >-
   PRB-0009 item 4 ("falleceu antes da morte da inventariado") refere-se, na verdade, à sua
   esposa Maria Joaquina, corrigida em 7 de agosto de 2026.
 
+  Um registro primário em nome dele próprio pesa agora na questão: seu crédito de 1859 chama
+  José Cezário de "meu Irmão" (PRB-0008, fl.46) — no uso da época, irmão; o irmão da
+  esposa é *cunhado*. Concorda com o filho nº 4 de PRB-0009 e não com a leitura da
+  transcrição da p.383. Não encerra o conflito nº 15, que depende dessa página não
+  verificada, mas desloca o peso para sua condição de filho de Ladisláo [INFERRED quanto ao
+  peso].
+
   ## O que podemos extrapolar
 
-  - **Ele é o contraexemplo da família: o Toledo que deteve crédito em vez de terra, e
-  sobreviveu aos que detiveram terra** [PROVEN os fatos / INFERRED a leitura]. Toda
-  análise desta linha gira em torno de terra hereditária trabalhada por pessoas
-  escravizadas. Ele é o ramo que fez o contrário. Em 1856 sua parte na
-  propriedade-carro-chefe da família é pequena o bastante para que o registro não anote
-  com clareza seu tamanho; em 1867 é o maior credor isolado da casa que detinha o resto
-  dela, a juros compostos; em 1879 continua de pé, enquanto os homens que detinham a terra
-  estão mortos e seus espólios em litígio. Dentro de um mesmo clã fundiário, o ramo que
-  converteu sua posição em **crédito e comércio** mostrou-se mais durável do que o ramo
-  que a manteve em **terra e pessoas escravizadas**.
+  - **Era o devedor da família, não seu banqueiro** [PROVEN os fatos / INFERRED a
+  leitura]. Até 2026-12-18 este perfil contava a história oposta — o Toledo que deteve
+  crédito em vez de terra, o maior credor isolado da casa do irmão — com base numa leitura
+  isolada do fl.8r. O crédito que ele mesmo assinou e a partilha a superam. O que o
+  registro mostra: em 1856, uma pequena copossessão dentro da Concórdia; em 1859, o irmão
+  pagou 3:885$000 de suas dívidas e tomou-lhe um crédito a um por cento ao mês; na morte de
+  José Cezário, em 1866, o crédito estava por pagar; e em 1869 a partilha entregou-o, com
+  os prêmios vencidos, à viúva e aos oito herdeiros — de modo que a cunhada e os sobrinhos
+  se tornaram seus credores (PRB-0008).
 
-  - **Quanto valia esse crédito** [INFERRED aritmética]. A um por cento ao mês desde
-  setembro de 1859, um principal de 3:885$000 acumula em prêmio algo próximo do próprio
-  valor até o inventário de março de 1867 — de modo que o crédito contra o espólio de José
-  Cezário plausivelmente beirava sete contos, contra um espólio total avaliado em cerca de
-  dezenove e meio. (Se a cifra declarada já incluir o prêmio acumulado, o adiantamento
-  original foi cerca de metade; de qualquer modo, é um dos maiores itens isolados do
-  espólio.) Um ramo Toledo tinha garantia sobre cerca de um terço de toda a riqueza de
-  outro ramo Toledo. [PROVEN os valores de base — PRB-0008 fl.8r; o tratamento dos juros
-  não consta dos fólios disponíveis]
+  - **Quanto valia a dívida** [PROVEN os valores / INFERRED a aritmética]. A partilha
+  reparte o principal e "os premios da mesma": só a metade da viúva é de 1:942$500 de
+  principal e 1:811$049 de prêmios (PRB-0008), de modo que o crédito inteiro chegava a cerca
+  de 7:507$ em setembro de 1869 — mais de um quarto do monte de 27:824$120. As dívidas
+  devidas ao espólio, a dele acima de todas, são a principal razão pela qual o monte excede
+  os bens avaliados em cerca de oito contos. [INFERRED aritmética sobre PRB-0008]
 
   - **Crédito dentro de uma família é instrumento diferente de crédito fora dela**
   [CONTEXTUAL]. As Minas rurais do século XIX não tinham rede bancária local digna do
-  nome; o crédito agrícola vinha de casas comissárias, comerciantes e parentes. Emprestar
-  a parentes a um prêmio mensal declarado não é caridade e não era lido como tal: é o
-  mecanismo padrão pelo qual o capital líquido dentro de uma família extensa se movia em
-  direção a quem tinha dinheiro e para longe de quem só tinha safra. Significa também que
-  as contas internas da família não eram separáveis de sua política interna — parte da
-  razão pela qual o mesmo clã passou de 1880 a 1889 litigando as próprias partilhas.
+  nome; o crédito agrícola vinha de casas comissárias, comerciantes e parentes. Um irmão
+  que paga os credores do outro e lhe toma um crédito a prêmio mensal declarado não faz
+  caridade, e não era lido assim: é o mecanismo padrão pelo qual o capital líquido dentro
+  de uma família extensa se movia para quem precisava de dinheiro. Significa também que as
+  contas internas da família não eram separáveis de sua política interna — parte da razão
+  pela qual o mesmo clã passou de 1867 a 1882 litigando as próprias partilhas.
 
-  - **Sua sobrevivência é, ela mesma, evidência sobre risco** [INFERRED]. A terra nesta
-  economia era ilíquida, hipotecável, penhorável, divisível entre muitos herdeiros e, em
-  seu maior componente, prestes a ser abolida. Um crédito não era nada disso: era uma soma
-  nominal fixa devida a uma pessoa nomeada, e sobreviveu ao devedor. É uma diferença sem
-  glamour, mas decisiva, na mecânica da riqueza oitocentista — e esta família contém as
-  duas metades do experimento.
+  - **Uma dívida sobrevive ao credor** [INFERRED]. Um crédito devido a um morto não
+  caduca; entra em seu monte e divide-se como a terra. Se Francisco Leocádio chegou a pagar
+  a cunhada e os sobrinhos não consta do registro disponível; seu próprio inventário o
+  mostraria. [OPEN]
 
   - **O conflito não resolvido altera a leitura de modo material e não deve ser encerrado
-  em silêncio** [OPEN]. Se era filho de Ladisláo, é um herdeiro fundiário que diversificou
-  para o comércio. Se era genro de Ladisláo, é um estranho que se casou dentro do clã e
-  depois se tornou seu credor — história diferente e mais aguda sobre como o capital
-  entrou e saiu desta família. Os registros disponíveis apoiam a primeira; a sentença não
-  verificada de 1882 apoia a segunda. Nada decide a questão, e nada aqui deve ser escrito
-  como se algo decidisse.
+  em silêncio** [OPEN]. Se era filho de Ladisláo, é um herdeiro fundiário que tomou
+  emprestado do irmão. Se era genro de Ladisláo, é um estranho que se casou dentro do clã e
+  tomou emprestado dele. PRB-0009 e seu próprio crédito de 1859 ("meu Irmão") apoiam a
+  primeira; a transcrição não verificada da sentença de 1882 apoia a segunda. Nada ainda
+  decide a questão, e nada aqui deve ser escrito como se algo decidisse.
 
   ## Questões em aberto
 
@@ -396,24 +443,25 @@ profile_pt: >-
   dos embargos de 1882. [OPEN]
 
   - Sua data de óbito — depois de 1879; uma leitura da recuperação dá setembro de 1883
-  [LEAD] — e seu próprio inventário, que dimensionaria a casa comercial e mostraria se a
-  hipoteca de José Cezário foi alguma vez paga ou compensada contra uma quota de
-  copropriedade. [OPEN]
+  [LEAD] — e seu próprio inventário, que mostraria se chegou a pagar à viúva e aos
+  herdeiros de José Cezário a dívida de 1859. [OPEN]
 
   - Eventuais filhos de seu casamento com Maria Joaquina de Jesus. [OPEN]
 
-  - A natureza e a escala da "Casa Francisco Leocádio de Toledo" — se era venda, casa
-  comissária de café ou apenas a forma usada para seus empréstimos pessoais. [OPEN]
+  - O que designa "a Casa Francisco Leocadio de Tolledo" do fl.8r — uma casa de comércio
+  ou simplesmente sua casa. As páginas disponíveis mostram-no apenas como devedor. [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
   - PRB-0009 (inventário de Ladisláo de 1867 — listado como filho nº 4, ⚭ Maria Joaquina
   de Jesus; traz também o suplemento dos embargos de 1881 nos mesmos autos) · GOV-0003
   (Lei de Terras de 1856, entrada Nº 144 — copossuidor da Concórdia, vivo em abril de
-  1856) · PRB-0008 (inventário de José Cezário de 1867 — a declaração juramentada da viúva
-  o nomeia como credor hipotecário do espólio) · PRB-0004, PRB-0006, PRB-0007, PRB-0010 (a
-  sucessão Toledo mais ampla da Concórdia e de Barbacena, na qual figura como herdeiro nº
-  2 no espólio de Mathilde em 1879).
+  1856) · PRB-0008 (inventário de José Cezário, 1866–1870 — seu próprio crédito de 1859 a
+  "meu Irmão" por 3:885$000, a declaração da viúva dessa dívida como devida ao espólio, a
+  partilha de 1869 que a divide e sua assinatura no "Ficamos Scientes" dos herdeiros de
+  maio de 1869) · PRB-0004, PRB-0006, PRB-0007, PRB-0010 (a sucessão Toledo mais ampla da
+  Concórdia e de Barbacena, na qual figura como herdeiro nº 2 no espólio de Mathilde em
+  1879).
 
   ## Contexto regional e migratório
 

@@ -9,7 +9,20 @@ name_variants:
   type: source
   source_ids:
   - PRB-0006
-event_ids: []
+- value: Claudina Brandina de Jesus
+  type: source
+  source_ids:
+  - PRB-0008
+  - PRB-0009
+- value: Claudina Bulandina de Jezus
+  type: source
+  source_ids:
+  - PRB-0008
+  note: >-
+    Her own signature, written variously "Claudina Bulandinadezus" (fl.8r), "Claudina
+    Bulandina dizus" (fl.4v) and "Cladina Bulandina de je zus" (fl.62v, 8 May 1869).
+event_ids:
+- E-0161
 family_ids:
 - F-0026
 notes:
@@ -41,12 +54,19 @@ notes:
     declaration): "a mae destes Dona Claudina Brandina de Jesus é viúva." Prior to
     this, the full name was inferred from the daughter's name "Maria Bulandina
     (Brandina) de Toledo" in PRB-0006. The record form "Claudina" (PRB-0006) is
-    preserved as a source variant. She was alive on 7 March 1867 — PRB-0008 p5
+    preserved as a source variant. She was alive on 7 March 1867 — PRB-0008 fl.2
     records her physically present and taking the inventariante oath for JC's estate:
     "Dona Claudina Brandini de Jesus" appears as inventariante before the judge
-    and swears to the estate facts on oath ("jurou aos Santos Evangelhos"). She died
-    after 7 March 1867 and before 1879 (PRB-0006 refers to her as "tambem fallecida").
-    Nationality Brazilian; no explicit birthplace is stated.
+    and swears to the estate facts on oath ("jurou aos Santos Evangelhos"). She was still
+    alive through the partilha: she signs the heirs' "Ficamos Scientes" on 8 May 1869,
+    takes her meação in the partilha of 20 September 1869, and the sentença is intimated to
+    "a Meeira" in 1870 (PRB-0008). She died between 1870 and 1879 (PRB-0006 refers to her as
+    "tambem fallecida"): event E-0161. The separate 1882 tutela accounts, read on the images
+    2026-12-18 but not catalogued, narrow this to June 1872 – 24 July 1876 [LEAD].
+    SUPERSEDED CONFLICT: until 2026-12-18 PRB-0008's abstract said she was deceased by the
+    inventory's opening (4 March 1867), contradicting this note; PRB-0008's own pages show
+    her alive, and the abstract had misread the modern archival cover slip, which names both
+    spouses. Nationality Brazilian; no explicit birthplace is stated.
   text_pt: >-
     O nome completo "Claudina Brandina de Jesus" é CONFIRMADO POR REGISTRO
     PRIMÁRIO por dois registros primários independentes de 1867: (1) a capa de
@@ -55,25 +75,33 @@ notes:
     mae destes Dona Claudina Brandina de Jesus é viúva." Antes disso, o nome
     completo era inferido a partir do nome da filha "Maria Bulandina (Brandina)
     de Toledo" em PRB-0006. A forma de registro "Claudina" (PRB-0006) é preservada
-    como variante de fonte. Ela estava viva em 7 de março de 1867 — PRB-0008 p5
+    como variante de fonte. Ela estava viva em 7 de março de 1867 — PRB-0008 fl.2
     registra sua presença física e a tomada do juramento de inventariante para o
     espólio de JC: "Dona Claudina Brandini de Jesus" aparece como inventariante
     perante o juiz e jura sobre os fatos do espólio sob juramento ("jurou aos
-    Santos Evangelhos"). Ela morreu depois de 7 de março de 1867 e antes de 1879
-    (PRB-0006 refere-se a ela como "tambem fallecida"). Nacionalidade brasileira;
-    nenhum local de nascimento explícito é declarado.
+    Santos Evangelhos"). Continuava viva durante a partilha: assina o "Ficamos
+    Scientes" dos herdeiros em 8 de maio de 1869, recebe sua meação na partilha de 20
+    de setembro de 1869, e a sentença é intimada "a Meeira" em 1870 (PRB-0008). Morreu
+    entre 1870 e 1879 (PRB-0006 refere-se a ela como "tambem fallecida"): evento
+    E-0161. A prestação de contas da tutela de 1882, autos à parte, lida nas imagens em
+    2026-12-18 mas não catalogada, estreita isso a junho de 1872 – 24 de julho de 1876
+    [LEAD]. CONFLITO SUPERADO: até 2026-12-18 o resumo de PRB-0008 dizia que ela já estava
+    falecida na abertura do inventário (4 de março de 1867), contradizendo esta nota; as
+    próprias páginas de PRB-0008 mostram-na viva, e o resumo lera mal a capa arquivística
+    moderna, que nomeia os dois cônjuges. Nacionalidade brasileira; nenhum local de
+    nascimento explícito é declarado.
 profile: >-
   ## Interesting facts
 
   - **[PROVEN]** She personally signed the inventariante's oath and her own sworn
   declarations before the Juiz Municipal e de Órfãos in March 1867 — her autograph
   "Claudina B[r]a[n]dina de Jezus" closes the *Termo de declaração da Inventariante*
-  (PRB-0008 fl.8r), and she signs again on fl.4v and p6, self-spelling her name variously
+  (PRB-0008 fl.8r), and she signs again on fl.4v and fl.2v, self-spelling her name variously
   (Bulandina / Brandina).
 
   - **[CONTEXTUAL]** Widowed in late 1866, she served as cabeça-de-casal and administered
-  a coffee fazenda of some 32,000 trees with livestock, ten enslaved people and an active
-  mortgage — in a legal world where widows were the default estate administrators and very
+  a coffee fazenda of some 32,000 trees with livestock, ten enslaved people and an unpaid
+  family debt owed to it — in a legal world where widows were the default estate administrators and very
   often the only women with direct legal agency.
 
   - **[INFERRED]** The "Brandina" element of her name is almost certainly a saint's name
@@ -83,12 +111,19 @@ profile: >-
 
   - **[PROVEN]** The estate she administered enslaved ten people, five of them children
   aged 9 to 14, and explicitly listed iron stocks and shackles among the household goods.
-  Abolition came in 1888, at least a decade after her own death; the children she left as
+  Abolition came in 1888, at least nine years after her own death; the children she left as
   wards lived to see it.
+
+  - **[PROVEN]** She outlived the inventory: she signed the heirs' acknowledgement of the
+  summons to the partilha on 8 May 1869 ("Cladina Bulandina de je zus"), took her meação of
+  13:912$060 in the partilha of 20 September 1869, and was intimated of the sentença as
+  meeira in 1870 (PRB-0008). Until 2026-12-18 the catalogue entry for that inventory said
+  she was already dead when it opened in 1867.
 
   - **[PROVEN]** She is the person who had to state, on oath and in her own hand, what the
   family was worth and what it owed: it is her declaration, not any male relative's, that
-  records the 3:885$000 mortgage running at one per cent a month since 1859.
+  records the 3:885$000 her brother-in-law Francisco Leocádio owed the estate, at one per
+  cent a month since 1859.
 
   - **[PROVEN]** She was not the only Toledo woman of her generation who could write: the
   same estate's signature folio (PRB-0008 fl.4v) carries the autographs of Mathildes
@@ -110,10 +145,12 @@ profile: >-
   by roughly 1842 [INFERRED].
 
   - **Life span:** born ~1831 [LEAD — collaborative-tree estimate; no baptism held]. Alive
-  on 7 March 1867 — PRB-0008 p5 records her physically present, taking the inventariante
-  oath for her late husband's estate before the judge ("jurou aos Santos Evangelhos")
-  [PROVEN]. She died after 7 March 1867 and before 1879 (PRB-0006 names her "tambem
-  fallecida", wife of heir #4).
+  on 7 March 1867, taking the inventariante oath for her late husband's estate before the
+  judge, and still alive as meeira through the partilha of 1869 and the intimação of the
+  sentença in 1870 [PROVEN — PRB-0008]. She died between 1870 and 1879 (PRB-0006 names her
+  "tambem fallecida", wife of heir #4; event E-0161). Two pages of the separate 1882 tutela
+  accounts, read here but not catalogued, show her signing a declaration at Leopoldina in
+  June 1872 and "já fallecida" by 24 July 1876 [LEAD until that record is catalogued].
 
   - **Parents:** unknown [OPEN]. Nationality Brazilian; no birthplace stated.
 
@@ -134,14 +171,15 @@ profile: >-
   and roughly 32,000 coffee trees, plus livestock, a shod cart, canoes and household goods
   (a gold watch, silver, tools). [PROVEN — PRB-0008 avaliação, fl.5r–7r]
 
-  - **The estate's principal debt, which she declared [PROVEN].** In the *Termo de
-  declaração da Inventariante* (fl.8r) she declared the estate's chief liability — a
-  hypothecary debt of **3:885$000** already due, at one per cent a month since 12
-  September 1859 [uncertain year], owed to (the house of) Francisco Leocádio de Toledo, a
-  Toledo-family creditor. The José-Cezário sub-estate was thus debt-encumbered at the
-  1866–67 death and inventory — part of why the Toledo land converted into the modest cash
-  shares of the next generation. [PROVEN — PRB-0008 fl.8r; the within-family character of
-  the credit line is CONTEXTUAL]
+  - **The debt owed to the estate, which she declared [PROVEN].** In the *Termo de
+  declaração ao Monte* (fl.8r) she left the dívidas activas e passivas for later and
+  described only "a divida que por hypotheca deve a Casa Francisco Leocadio de Tolledo" —
+  **3:885$000** already due, at one per cent a month since 12 September 1859: the sum her
+  brother-in-law Francisco Leocádio owed her husband on his own note of 1859 (fl.46). In
+  the 1869 partilha that debt and its premiums were shared out as assets, her own meação
+  taking 1:942$500 of principal and 1:811$049 of premiums [PROVEN — PRB-0008]. (Until
+  2026-12-18 this paragraph read the clause the other way, as the estate's principal
+  liability owed to Francisco Leocádio; superseded.)
 
   ## Family and social network
 
@@ -159,9 +197,11 @@ profile: >-
   late husband's estate: on 7 March 1867 at the Fazenda da Concórdia she was sworn before
   the Juiz Municipal e de Órfãos, presented the whole estate for appraisal, and personally
   made the inventariante's sworn declarations — including the number of heirs, the date of
-  her husband's death and the estate's debts. Aureliano de Sales Toledo, her husband's
-  brother, was sworn as curador of the minor children the same week. She died herself
-  while the estate was still in process. [PROVEN — PRB-0008]
+  her husband's death and the debt owed to the estate. Aureliano de Sales Toledo, her
+  husband's brother, was sworn as curador of the minor children the same week. She saw the
+  process through: she was still the meeira when the partilha was drawn on 20 September
+  1869, taking half the monte of 27:824$120, and the sentença of 28 May 1870 was intimated
+  to her. [PROVEN — PRB-0008]
 
   ## The enslaved people held in the estate
 
@@ -190,14 +230,14 @@ profile: >-
   [INFERRED]. Nothing is documented of her own origins: no baptism, no parents, no
   property brought to the marriage. Everything recorded about her position comes from the
   household she married into — and the only moment at which she appears as a legal actor
-  in her own name is the eleven-or-more years between her husband's death and her own. In
+  in her own name is the years between her husband's death in 1866 and her own in the 1870s. In
   imperial Brazil widowhood was the single reliable route by which a woman acquired direct
   legal agency: as *cabeça-de-casal* she swore, declared, appraised and signed. That
   agency was borrowed from a dead man and extinguished with her; it transmitted nothing to
   her daughters, who reappear in the 1879 proceedings named through their husbands.
 
   - **She is the point where the estate's true condition was put on the record** [PROVEN
-  act / INFERRED significance]. The mortgage, the number of heirs, the date of death — the
+  act / INFERRED significance]. The debt owed to it, the number of heirs, the date of death — the
   facts that determined what each child would receive — enter the archive through her
   sworn word. In practical terms the family's whole accounting for its transition
   generation rests on the testimony of a woman about whom nothing else is known.
@@ -246,20 +286,20 @@ profile: >-
 
   - Her parents — the decisive gap. [OPEN]
 
-  - Her exact death date (after 7 March 1867, before 1879). [OPEN] A collaborative
-  FamilySearch tree and her appearances as a named party in husband's-side estate actions
-  of 1869, 1870 and an 1876 Fazenda do Retiro division point toward a death nearer ~1876;
-  but estates litigate in a deceased's name for years, so these may name her posthumously
-  and do not firmly fix the year. [LEAD]
+  - Her exact death date: between the 1870 intimação (PRB-0008) and 1879 (PRB-0006),
+  event E-0161. The separate 1882 tutela accounts (DGS 108695991 images 00146–00208), read
+  here on two pages but not catalogued, narrow it to June 1872 – 24 July 1876 [LEAD]; that
+  auto's 1882 petition speaks of her "espolio", so her own inventário should exist. [OPEN]
 
   - Her marriage act, which would name her parents and date the union now only inferred to
   ~1842. [OPEN]
 
   ## Sources held (this repository)
 
-  - PRB-0008 (1867 joint inventário — cover states her full name; she takes the
-  inventariante oath, signs her own declarations, declares the 3:885$000 hypothecary debt,
-  and the avaliação registers the estate's ten enslaved people) · PRB-0009 (1867 Ladisláo
+  - PRB-0008 (her husband's inventário, 1866–1870 — the cover slip states her full name;
+  she takes the inventariante oath, signs her own declarations, declares the 3:885$000 her
+  brother-in-law owed the estate, signs again in May 1869 and takes her meação in the 1869
+  partilha; the avaliação registers the estate's ten enslaved people) · PRB-0009 (1867 Ladisláo
   inventário, p2 — declares her a living widow) · PRB-0006 (1879 Mathilde inventário — "D.
   Claudina, tambem fallecida", wife of heir #4) · PRB-0004 (Concórdia / São Bento deed —
   Toledo succession context).
@@ -275,7 +315,7 @@ profile: >-
 
   ## Where to go today
 
-  - **Lived and died (1867×1876):** Fazenda da Concórdia, distrito de Tebas (Leopoldina),
+  - **Lived and died (d. 1870×1879):** Fazenda da Concórdia, distrito de Tebas (Leopoldina),
   MG [APPROX] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)
 
@@ -288,12 +328,12 @@ profile_pt: >-
   - **[PROVEN]** Assinou pessoalmente o juramento de inventariante e suas próprias
   declarações juramentadas perante o Juiz Municipal e de Órfãos em março de 1867 — seu
   autógrafo "Claudina B[r]a[n]dina de Jezus" encerra o *Termo de declaração da
-  Inventariante* (PRB-0008 fl.8r), e ela assina novamente nos fólios 4v e p6, grafando o
+  Inventariante* (PRB-0008 fl.8r), e ela assina novamente nos fólios 4v e 2v, grafando o
   próprio nome de modos variados (Bulandina / Brandina).
 
   - **[CONTEXTUAL]** Viúva no fim de 1866, atuou como cabeça-de-casal e administrou uma
   fazenda de café de cerca de 32.000 pés, com gado, dez pessoas escravizadas e uma
-  hipoteca em curso — num mundo jurídico em que as viúvas eram as administradoras naturais
+  dívida de família por cobrar — num mundo jurídico em que as viúvas eram as administradoras naturais
   dos espólios e, muitas vezes, as únicas mulheres com capacidade jurídica direta.
 
   - **[INFERRED]** O elemento "Brandina" de seu nome é quase certamente um nome de santa
@@ -304,12 +344,19 @@ profile_pt: >-
 
   - **[PROVEN]** O espólio que administrou escravizava dez pessoas, cinco delas crianças
   de 9 a 14 anos, e arrolava explicitamente um tronco de ferro e algemas entre os bens da
-  casa. A abolição veio em 1888, ao menos uma década após sua própria morte; as crianças
+  casa. A abolição veio em 1888, ao menos nove anos após sua própria morte; as crianças
   que deixou sob tutela chegaram a vê-la.
+
+  - **[PROVEN]** Sobreviveu ao inventário: assinou o ciente dos herdeiros da citação para a
+  partilha em 8 de maio de 1869 ("Cladina Bulandina de je zus"), recebeu sua meação de
+  13:912$060 na partilha de 20 de setembro de 1869 e foi intimada da sentença como meeira
+  em 1870 (PRB-0008). Até 2026-12-18 o registro de catálogo desse inventário dizia que ela
+  já estava morta quando ele foi aberto, em 1867.
 
   - **[PROVEN]** Foi ela quem teve de declarar, sob juramento e de próprio punho, quanto a
   família valia e quanto devia: é a declaração dela, e não a de qualquer parente homem,
-  que registra a hipoteca de 3:885$000 correndo a um por cento ao mês desde 1859.
+  que registra os 3:885$000 que seu cunhado Francisco Leocádio devia ao espólio, a um por
+  cento ao mês desde 1859.
 
   - **[PROVEN]** Não era a única mulher Toledo de sua geração que sabia escrever: o fólio
   de assinaturas do mesmo espólio (PRB-0008 fl.4v) traz os autógrafos de Mathildes
@@ -331,11 +378,14 @@ profile_pt: >-
   1867, de modo que o casal se casou por volta de 1842 [INFERRED].
 
   - **Período de vida:** nascida por volta de 1831 [LEAD — estimativa de árvore
-  colaborativa; nenhum batismo disponível]. Viva em 7 de março de 1867 — PRB-0008 p5
-  registra sua presença física, prestando o juramento de inventariante do espólio do
-  falecido marido perante o juiz ("jurou aos Santos Evangelhos") [PROVEN]. Morreu depois
-  de 7 de março de 1867 e antes de 1879 (PRB-0006 a nomeia "D. Claudina, tambem
-  fallecida", esposa do herdeiro nº 4).
+  colaborativa; nenhum batismo disponível]. Viva em 7 de março de 1867, prestando o
+  juramento de inventariante do espólio do falecido marido perante o juiz, e ainda viva
+  como meeira durante a partilha de 1869 e a intimação da sentença em 1870 [PROVEN —
+  PRB-0008]. Morreu entre 1870 e 1879 (PRB-0006 a nomeia "D. Claudina, tambem fallecida",
+  esposa do herdeiro nº 4; evento E-0161). Duas páginas da prestação de contas da tutela de
+  1882, autos à parte, lidas aqui mas não catalogadas, mostram-na assinando uma declaração
+  em Leopoldina em junho de 1872 e "já fallecida" em 24 de julho de 1876 [LEAD até que esse
+  registro seja catalogado].
 
   - **Pais:** desconhecidos [OPEN]. Nacionalidade brasileira; nenhum local de nascimento
   declarado.
@@ -358,14 +408,15 @@ profile_pt: >-
   domésticos (relógio de ouro, prata, ferramentas). [PROVEN — PRB-0008 avaliação,
   fl.5r–7r]
 
-  - **A principal dívida do espólio, que ela declarou [PROVEN].** No *Termo de declaração
-  da Inventariante* (fl.8r) declarou o principal passivo do espólio — uma dívida
-  hipotecária de **3:885$000** já vencida, a um por cento ao mês desde 12 de setembro de
-  1859 [ano incerto], devida a (a casa de) Francisco Leocádio de Toledo, credor da própria
-  família Toledo. O sub-espólio de José Cezário estava, portanto, onerado por dívida na
-  morte e no inventário de 1866–67 — parte da razão pela qual a terra Toledo se converteu
-  nas modestas quotas em dinheiro da geração seguinte. [PROVEN — PRB-0008 fl.8r; o caráter
-  intrafamiliar da linha de crédito é CONTEXTUAL]
+  - **A dívida devida ao espólio, que ela declarou [PROVEN].** No *Termo de declaração ao
+  Monte* (fl.8r) deixou as dívidas activas e passivas para depois e descreveu apenas "a
+  divida que por hypotheca deve a Casa Francisco Leocadio de Tolledo" — **3:885$000** já
+  vencidos, a um por cento ao mês desde 12 de setembro de 1859: a quantia que seu cunhado
+  Francisco Leocádio devia ao marido por seu próprio crédito de 1859 (fl.46). Na partilha
+  de 1869 essa dívida e seus prêmios foram repartidos como ativo, levando sua própria
+  meação 1:942$500 de principal e 1:811$049 de prêmios [PROVEN — PRB-0008]. (Até
+  2026-12-18 este parágrafo lia a oração ao contrário, como o principal passivo do espólio,
+  devido a Francisco Leocádio; superado.)
 
   ## Família e rede social
 
@@ -383,9 +434,11 @@ profile_pt: >-
   espólio do falecido marido: em 7 de março de 1867, na Fazenda da Concórdia, foi
   juramentada perante o Juiz Municipal e de Órfãos, apresentou todo o espólio à avaliação
   e prestou pessoalmente as declarações juramentadas de inventariante — incluindo o número
-  de herdeiros, a data da morte do marido e as dívidas do espólio. Aureliano de Sales
+  de herdeiros, a data da morte do marido e a dívida devida ao espólio. Aureliano de Sales
   Toledo, irmão do marido, foi juramentado curador dos filhos menores na mesma semana. Ela
-  própria morreu enquanto o espólio ainda corria. [PROVEN — PRB-0008]
+  levou o processo até o fim: ainda era a meeira quando se lavrou a partilha, em 20 de
+  setembro de 1869, recebendo metade do monte de 27:824$120, e a sentença de 28 de maio de
+  1870 foi-lhe intimada. [PROVEN — PRB-0008]
 
   ## As pessoas escravizadas no espólio
 
@@ -414,14 +467,14 @@ profile_pt: >-
   [INFERRED]. Nada está documentado sobre suas origens: nenhum batismo, nenhum pai, nenhum
   bem levado ao casamento. Tudo o que se registra sobre sua posição vem da casa em que
   entrou pelo matrimônio — e o único momento em que aparece como sujeito de direito em
-  nome próprio são os onze ou mais anos entre a morte do marido e a sua. No Brasil
+  nome próprio são os anos entre a morte do marido, em 1866, e a sua, na década de 1870. No Brasil
   imperial, a viuvez era a única via segura pela qual uma mulher adquiria capacidade
   jurídica direta: como *cabeça-de-casal* ela jurou, declarou, fez avaliar e assinou. Essa
   capacidade era emprestada de um morto e extinguiu-se com ela; não transmitiu nada às
   filhas, que reaparecem nos autos de 1879 nomeadas através dos maridos.
 
   - **É o ponto em que a real condição do espólio entrou para o registro** [PROVEN o ato /
-  INFERRED o significado]. A hipoteca, o número de herdeiros, a data da morte — os fatos
+  INFERRED o significado]. A dívida devida ao espólio, o número de herdeiros, a data da morte — os fatos
   que determinariam o que cada filho receberia — entram no arquivo pela palavra
   juramentada dela. Na prática, toda a contabilidade familiar da geração de transição
   repousa no testemunho de uma mulher sobre a qual nada mais se sabe.
@@ -472,20 +525,22 @@ profile_pt: >-
 
   - Seus pais — a lacuna decisiva. [OPEN]
 
-  - Sua data exata de óbito (depois de 7 de março de 1867, antes de 1879). [OPEN] Uma
-  árvore colaborativa do FamilySearch e suas aparições como parte nomeada em ações do
-  espólio do marido em 1869, 1870 e numa divisão da Fazenda do Retiro em 1876 apontam para
-  uma morte mais próxima de ~1876; mas os espólios litigam em nome do falecido por anos,
-  de modo que essas menções podem ser póstumas e não fixam o ano com segurança. [LEAD]
+  - Sua data exata de óbito: entre a intimação de 1870 (PRB-0008) e 1879 (PRB-0006),
+  evento E-0161. A prestação de contas da tutela de 1882 (DGS 108695991 imagens
+  00146–00208), lida aqui em duas páginas mas não catalogada, estreita-a a junho de 1872 –
+  24 de julho de 1876 [LEAD]; a petição de 1882 desses autos fala de seu "espolio", de modo
+  que seu próprio inventário deve existir. [OPEN]
 
   - Seu assento de casamento, que nomearia seus pais e dataria a união hoje apenas
   inferida para ~1842. [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
-  - PRB-0008 (inventário conjunto de 1867 — a capa declara seu nome completo; ela presta o
-  juramento de inventariante, assina as próprias declarações, declara a dívida hipotecária
-  de 3:885$000, e a avaliação registra as dez pessoas escravizadas do espólio) · PRB-0009
+  - PRB-0008 (inventário do marido, 1866–1870 — a capa arquivística declara seu nome
+  completo; ela presta o juramento de inventariante, assina as próprias declarações,
+  declara os 3:885$000 que o cunhado devia ao espólio, assina de novo em maio de 1869 e
+  recebe sua meação na partilha de 1869; a avaliação registra as dez pessoas escravizadas
+  do espólio) · PRB-0009
   (inventário de Ladisláo de 1867, p2 — declara-a viúva viva) · PRB-0006 (inventário de
   Mathilde de 1879 — "D. Claudina, tambem fallecida", esposa do herdeiro nº 4) · PRB-0004
   (escritura da Concórdia / São Bento — contexto da sucessão Toledo).
@@ -501,7 +556,7 @@ profile_pt: >-
 
   ## Onde ir hoje
 
-  - **Viveu e morreu (1867×1876):** Fazenda da Concórdia, distrito de Tebas (Leopoldina),
+  - **Viveu e morreu (f. 1870×1879):** Fazenda da Concórdia, distrito de Tebas (Leopoldina),
   MG [APPROX] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)
 

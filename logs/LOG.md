@@ -6,6 +6,49 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-18 (e) — PRB-0008 corrected: José Cezário's inventário re-read in full, with its partilha
+
+Question: does the producer's full re-read of José Cezário de Toledo Lima's inventário (drop `98dd4132…`, §6 of
+`findings/CONSUMER-REQUESTS-2026-12-18.md` and `findings/transcriptions/rec-toledo-jose-cesario-inventario-1867.md`)
+hold on the images, and what in this repository rests on the earlier readings? Owner approval of the PRB-0008
+corrections given in the session of 2026-12-18. Images read by path in the producer repository (DGS 108695991).
+
+Checked here on the images, each quoted:
+- **Partilha:** "Auto de partilha / Aos vinte dias do mes de Setembro … mil oito centos e sessenta e nove … em a Casa da
+  residencia do Doutor Martiniano de Souza Lintz … com os Partidores do Juizo Angelo Lopes dos Reis, e Antonio Felicio
+  de Miranda Ribeiro" (img 00117); monte-mór 27:824$120; meação 13:912$060; eight heirs at 1:651$507 (00118); sentença
+  "Leopoldina 28 de Maio de 1870 / Fran.co J.e de Freitas L.a" (00144), the order to proceed by Almeida e Gama 17 Jul
+  1869 (00116).
+- **Heir 6:** "Pagamento feito ao herdeiro / Simplicio José de Tolledo / de sua legitima paterna" (00133–00135). Título
+  (held p8 = fl. 3): nine children, none Eliza; no folha names her. In the heirs' "Ficamos Scientes" of 8 May 1869 a
+  signature reads "Simplicio [a] José Ferr.a e [Armonde?]" (00101). Eliza appears once, in the separate 1882 tutela auto:
+  "Por mim i Minha Mulher / Elizza Balbina de Tolledo / Simplicio Jozé Ferr.a Armonde" (00163; not catalogued).
+- **Debt:** fl. 8 "a divida que por hypotheca deve a Casa Francisco Leocadio de Tolledo … 3:885$000"; FL's crédito "Devo
+  que pagarei a meu Irmão o S.r José Cesario de Tolledo Lima a quantia de trez Contos e oito centos e oitenta e cinco
+  mil r.s … Concordia 4 de 7br.o de 1859" (00078); the meeira's folha "na divida de Francisco Liocadio … 1:942$500. Nos
+  premios da mesma … 1:811$049" (00122). Owed TO the estate.
+- **Claudina:** signs "Cladina Bulandina de je zus" 8 May 1869 (00101); meeira in the partilha; the sentença intimated
+  "a Meeira" 1870 (00145). In the 1882 auto: "Leopold.a … de junho de 1872 / Claudina Blandina de Jezus" (00167) and
+  "Claudina Bulandina de Jesus, já fallecida … 24 de Julho de 1876" (00176) — not catalogued.
+- **ord00098/99:** byte-identical to PRB-0009's "1889" fl61-p1/p2; "Aos vinte nove dias do mes de Maio do anno de mil
+  oito centos e sessenta e nove", before "Coronel Joaquim Antonio de Almeida e Gama Primeiro Substituto" — JC's case.
+- **Death:** fl. 2v "de Setembro do anno proximo passado sem testamento, deixando nove filhos" — the "testament of
+  October 1866" was a misreading; year written.
+
+Done: PRB-0008 rewritten (one continuous transcription of 55 images, verified page by page by five parallel checks
+plus the decisive pages read directly; abstract, notes with every superseded reading); 33 pages transferred under
+"owner approval 2026-12-18: PRB-0008 corrections"; the two "1889" files renamed into PRB-0008; E-0161 (Claudina's death,
+1870–1879). Profiles corrected: P-0054, P-0055, P-0061 (debtor, not creditor), P-0016, P-0017, and the 1889 claims in
+P-0027, P-0056, P-0057, P-0063; F-0026, E-0054, PRB-0006, PRB-0009, coverage, family story, What's new.
+
+Where this differs from the producer: Geraldo's age in the título is read [uncertain: seis / dous] (the producer: "dous";
+our check: formed like the next line's "seis"; PRB-0009 and the 1879 título support 2). Nothing else material.
+
+Not done / next: owner adjudication of conflict 16 (the full inventário weighs against the two-Simplícios model and
+Eliza-as-daughter; F-0026's "confirmed" child link rests on PRB-0006 alone); catalogue the 1882 tutela auto (images
+00146–00208) as its own source with the owner's transfer authorisation; images 00022–00077, 00079–00097, 00102–00115 of
+PRB-0008 remain uncatalogued (tutela, receipts, alvará).
+
 ## 2026-12-18 (d) — Second 2026-12-18 drop: the retrieval agent's answers; the elder Muniz couple's burials; FAN-0003 corrected
 
 Intake: the producer's intake instructions changed (a new "promotion-ready sync" note: each record presented for promotion

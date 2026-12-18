@@ -13,9 +13,11 @@ partner_relationship:
   - PRB-0009
   notes:
   - text: >-
-      The couple is named on the cover of their joint 1867 inventário (PRB-0008):
-      "INVENTÁRIO / José Cesario de Tolledo Lima / Claudina Brandina de Jesus" —
-      the first primary record to state Claudina's full name. PRB-0006 (1879 Matilde
+      The couple is named on the modern archival cover slip of José Cesário's inventário
+      (PRB-0008): "INVENTÁRIO / José Cesario de Tolledo Lima / Claudina Brandina de
+      Jesus"; inside, Claudina is "a inventariante Dona Claudina Brandina de Jesus", his
+      widow, and the meeira of the 1869 partilha — the first primary record to state her
+      full name. PRB-0006 (1879 Matilde
       inventário, heir #4) names them as "José Cezario de Tolledo Lima, fallecido,
       cazado que foi com D. Claudina, tambem fallecida." PRB-0009-p2 (1867 Ladisláo
       inventário) declares "a mae destes Dona Claudina Brandina de Jesus é viúva."
@@ -50,35 +52,45 @@ children:
 documented_children:
 - name: José Augusto de Toledo Lima
   source_ids:
+  - PRB-0008
   - PRB-0009
   note: >-
     Sibling of Eliza (representante #1 in the 1867 Ladisláo inventário, PRB-0009);
-    solteiro, aged 24 in 1867 (born ~1843). Not listed in the 1879 Matilde inventário
+    solteiro, aged 24 in 1867 (born ~1843); item 1 of the PRB-0008 título and an heir
+    of the 1869 partilha (1:651$507). Not listed in the 1879 Matilde inventário
     (PRB-0006), so presumably died without surviving issue between 1867 and 1879.
 - name: Maria Dulcelina de Toledo
   source_ids:
   - PRB-0006
+  - PRB-0008
   - PRB-0009
   note: >-
     Sibling of Eliza (representante #1 in PRB-0006, 1879; representante #2 in
     PRB-0009 Ladisláo inventário 1867 as "Maria Adulcelina de Toledo", solteira, 22
-    anos). Single, "de trinta e tantos annos" in 1879. Name read as "Dulcelina" and
+    anos). Item 2 of the PRB-0008 título ("D. Maria Adulcina de Tolledo, solteira de
+    vinte dous annos") and an heir of the 1869 partilha ("Maria Dulcelina de Tolledo").
+    Single, "de trinta e tantos annos" in 1879. Name read as "Dulcelina", "Adulcina" and
     "Adulcelina" across records.
 - name: Mathildes Olympia da Paixão
   source_ids:
   - PRB-0006
+  - PRB-0008
   - PRB-0009
   note: >-
     Sibling of Eliza (representante #2 in PRB-0006, 1879; representante #3 in
     PRB-0009 Ladisláo inventário 1867, "Mathildes Olympia da Paixão, Solteira de
-    vinte annos"). Widow of the late Manoel Antonio Caza[nna?] by 1879.
+    vinte annos"; the same, item 3, in the PRB-0008 título, and an heir of the 1869
+    partilha). Widow of the late Manoel Antonio Caza[nna?] by 1879.
 - name: Josephina Christina da Silva Lima
   source_ids:
   - PRB-0006
+  - PRB-0008
   - PRB-0009
   note: >-
     Sibling of Eliza (representante #3 in PRB-0006, 1879; representante #4 in
-    PRB-0009 Ladisláo inventário 1867 as "Josefina Cristina de [Acevedo?]"). Already
+    PRB-0009 Ladisláo inventário 1867 as "Josefina Cristina de [Acevedo?]"; item 4 of the
+    PRB-0008 título, "D. Josefina Christina de Azevedo casada Com Aureliano Christino da
+    Silva Lima", and an heir of the 1869 partilha). Already
     deceased by 1879; married to Aureliano Christino da Silva Lima (Termo do Rio Novo,
     lugar Piau); their children Cezário and Joanna da Silva Lima represent her in 1879.
 - name: Maria Bulandina (or Claudina) de Toledo
@@ -89,7 +101,10 @@ documented_children:
   note: >-
     Sibling of Eliza (representante #4 in PRB-0006 1879 as "Maria Bulandina";
     item 5 among JC's representantes in PRB-0009 1867 as "Maria Claudina de Toledo";
-    end of item on PRB-0008-p8). Married Manoel Marques Jorge. The name varies between
+    item 5 of the PRB-0008 título, "Dona Maria Claudina de Tolledo casada Com Manoel
+    Marques Jorge"). Married Manoel Marques Jorge, who renounced her share in 1867 as
+    satisfied by her dowry (the enslaved boy Eugenio), so she has no folha in the 1869
+    partilha (PRB-0008). The name varies between
     "Bulandina" (1879) and "Claudina" (1867) — both are the same person; the
     Bulandina/Claudina/Brandina cluster reflects the same naming pattern as the
     mother Claudina Brandina de Jesus.
@@ -100,8 +115,9 @@ documented_children:
   - PRB-0009
   note: >-
     Sibling of Eliza (representante #6 in PRB-0006 1879, solteiro, 23 anos;
-    item 7 in PRB-0008 1867, "Ladislao Egydio de Tolledo, Solteiro de doze annos";
-    item 7 in PRB-0009-p2 1867). The YOUNGER Ladisláo — distinct from his grandfather
+    item 7 in PRB-0008 1867, "Ladislao Egydio de Tolledo solteiro de doze annos", and
+    an heir of its 1869 partilha as "Ladisláo Emigdio de Tolledo"; item 7 in PRB-0009-p2
+    1867). The YOUNGER Ladisláo — distinct from his grandfather
     P-0056 (Mathilde's husband of the same name).
 - name: Geraldo Augusto de Toledo Lima
   source_ids:
@@ -110,8 +126,8 @@ documented_children:
   - PRB-0009
   note: >-
     Sibling of Eliza (representante #7 in PRB-0006 1879, solteiro, 15 anos, at
-    the Corte; item 8 in PRB-0008 1867, "Geraldo, de dois annos de idade"; item 8
-    in PRB-0009-p2 1867).
+    the Corte; item 8 in PRB-0008 1867, "Geraldo de dous annos de idade", and an heir of
+    its 1869 partilha; item 8 in PRB-0009-p2 1867).
 - name: Josefa (Josepha Olympia da Paixão)
   source_ids:
   - PRB-0006
@@ -119,22 +135,26 @@ documented_children:
   - PRB-0009
   note: >-
     Sibling of Eliza (representante #8 in PRB-0006 1879 as "Josepha Olympia da
-    Paixão", solteira, 12 anos; item 9 in PRB-0008 1867 as "Uma pha [filha] de seis
-    meses"; item 9 in PRB-0009-p2 1867 as "Josefa, idade de seis meses"). The infant
+    Paixão", solteira, 12 anos; item 9 in PRB-0008 1867 as "Josepha de seis mezes de
+    idade", and an heir of its 1869 partilha as "Josephina, de seis mezes"; item 9 in
+    PRB-0009-p2 1867 as "Josefa, idade de seis meses"). The infant
     Josefa of 1867 is the same person as "Josepha Olympia da Paixão" of 1879.
 - name: Simplício José Ferreira de Toledo
   source_ids:
   - PRB-0008
   - PRB-0009
   note: >-
-    JC's own son (item 6 in PRB-0008 1867 as "Simplicio José Ferrara [Ferreira] de
-    Tolledo, Solteiro de quatorze annos"; item 6 in PRB-0009-p2 1867 as "Simplicio
-    José Perrura [Ferreira] de Tolledo, Solteiro de quatorze annos"). Born ~1853;
-    solteiro at age ~14 in 1867; ABSENT from the 1879 Matilde inventário (PRB-0006),
-    so presumably died without issue between 1867 and 1879. IMPORTANT: this person is
-    DISTINCT from our Simplício José Ferreira ARMOND (P-0016), who has the Armond
-    surname and married Eliza (P-0017). The identical given name "Simplício Ferreira"
-    caused a prior misidentification (corrected 7 August 2026).
+    JC's own son (item 6 in PRB-0008 1867 as "Simplicio José Ferreira de Tolledo
+    solteiro de quatorze annos"; item 6 in PRB-0009-p2 1867 as "Simplicio José Perrura
+    [Ferreira] de Tolledo, Solteiro de quatorze annos"). Born ~1853; paid his folha in the
+    1869 partilha as "Simplicio José de Tolledo de sua legitima paterna" (1:651$507,
+    PRB-0008). No Toledo-surnamed Simplício appears in the 1879 Matilde inventário
+    (PRB-0006), so he is modelled as having died without issue between 1869 and 1879.
+    He is modelled as DISTINCT from Simplício José Ferreira ARMOND (P-0016), who married
+    Eliza (P-0017); a 7 August 2026 reading that merged them was withdrawn. That model
+    awaits the owner's adjudication (STATUS conflict 16): the heirs' "Ficamos Scientes" of
+    8 May 1869 carries a signature read "Simplicio [uncertain: a] José Ferr.a e
+    [uncertain: Armonde]" where the minor heir would sign (PRB-0008, fl.62v).
 - name: Cesário José de Toledo
   source_ids:
   - PRB-0009
@@ -175,6 +195,24 @@ notes:
     evidence" clause — the partner_relationship P-0054 × P-0055 rests on three
     independent Toledo inventários (PRB-0006, PRB-0008, PRB-0009) consistently
     naming the couple; no marriage act, but no material conflict.
+- text: >-
+    2026-12-18 — PRB-0008 now catalogues the título of 7 March 1867 (nine children, sworn
+    by Claudina: "deixando nove filhos") and the whole 1869 partilha (a folha for each of
+    the eight heirs who took a share). Eliza is in neither: she is named nowhere in José
+    Cesário's inventário. This is a material conflict with the P-0017 child link above,
+    which rests on PRB-0006 alone; together with CIV-0060 it is STATUS conflict 16, left
+    for the owner's adjudication — no link is changed here. Claudina was alive through the
+    partilha (meeira, 1869–1870): the earlier note that the cover lists her as deceased is
+    superseded.
+  text_pt: >-
+    2026-12-18 — PRB-0008 cataloga agora o título de 7 de março de 1867 (nove filhos,
+    jurado por Claudina: "deixando nove filhos") e toda a partilha de 1869 (uma folha para
+    cada um dos oito herdeiros que tomaram parte). Eliza não está em nenhum dos dois: não é
+    nomeada em parte alguma do inventário de José Cesário. É um conflito material com o
+    vínculo de filha de P-0017 acima, que repousa apenas em PRB-0006; com CIV-0060, é o
+    conflito 16 do STATUS, deixado para a decisão do proprietário — nenhum vínculo é
+    alterado aqui. Claudina estava viva durante a partilha (meeira, 1869–1870): a nota
+    anterior de que a capa a lista como falecida fica superada.
 - text: >-
     2026-12-17 — conflicting record: Aurora's 1892 civil birth (CIV-0060) names this couple as her
     PATERNAL grandparents, i.e. as Simplício's parents, not Eliza's. F-0026 keeps Eliza as the
