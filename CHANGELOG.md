@@ -5,6 +5,12 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Retrieval intake (2026-12-18)
+
+- `scripts/intake.py` accepts the producer's optional `privacy_screen` summary (redaction counts only) in v0
+  manifests; any other unexpected key is still refused. The 2026-12-18 handoff (`3b518023…`) was pinned and its 592 new
+  producer scans value-gated (`data/triage-index.yaml`).
+
 ### Changed — Whole-repository simplify pass (2026-12-17)
 
 - Python tooling: one owner each for YAML loading (libyaml C loader/dumper when available), entity loading, evidence

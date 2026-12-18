@@ -6,6 +6,24 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-18 — The 2026-12-18 handoff ingested; 592 new producer scans value-gated
+
+Handoff `3b518023…` (generated 2026-12-18) pinned after `intake.py` was taught the producer's new `privacy_screen`
+manifest block. Every new scan now has a disposition (triage audit: 1878 scans, 0 untriaged); narrative in the private
+ledger. Read on the images here: the 1871 Rio provisão, the three Mãe de Deus Muniz acts, one page of each Nova Friburgo
+inventory, and the 1875 Leopoldina passivo; the producer's readings agree with them.
+- **Candidates for promotion (571):** the 27 Nov 1871 Rio Câmara Eclesiástica provisão dispensing Simplício (P-0016) and
+  Eliza (P-0017) from consanguinity "no 2º grão de linha transversal igual" (first cousins); the 21 Sep 1796 Mãe de Deus
+  marriage of Manoel Munis × Thereza do Amaral, naming both sets of parents (fits F-0040; identity strong, not proven),
+  João's 12 Oct 1797 baptism (P-0048's candidate birth) and Maria's 8 Sep 1799 baptism; and three whole Nova Friburgo
+  inventories — Joseph Moser 1838 (64 pp.), Jacob Borer (P-0050) 1851–64 (74 pp.) and Francisco José Bohrer (P-0034)
+  1888–90 (429 pp.).
+- **FAN (17) / reviewed (4):** Simplício's Muriaé and Leopoldina court appearances 1875–1915 and the 1894 Boa Família
+  cessions — functional roles or co-ownership; none states his age, naturalidade or filiação (bounded negative).
+- Conflicts to carry into the inventories' catalogues: Francisco José's death 5 Jul (widow) vs 6 Jul 1888 (óbito);
+  Catharina Moser's mother "Maria B[i]rart / Bosart" (1838) vs "Maria Veisse" (1825); Jacob's heir "Augusta" (1852) vs
+  "Augusto" (1864).
+
 ## 2026-12-17 (c) — Four flagged corrections checked on the images; GOV-0007 re-read
 
 On the owner's go-ahead ("yes please" to the recommendations, including bringing in the higher-resolution GOV-0007

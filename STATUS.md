@@ -28,8 +28,10 @@ drops as AGENTS.md ("Processing a retrieval drop") sets out and works the ungate
 _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives in
 `data/record-coverage.yaml`, archive replies in `logs/correspondence-log.md`.
 
-0. **Next:** promote the next triage-index candidates (owner's selection; Itaboraí set and the 1892 Aurora birth done
-   2026-12-17); Muriaé 1905 images 682/688 (retrieval); a paid 300-dpi BPAR order (owner's go-ahead) for C-1673-1766 pp.0036/0044 and
+0. **Next:** promote the 2026-12-18 candidates — the Muniz elder-couple trio (the 1796 marriage for F-0040, naming four
+   ancestors; P-0048's 1797 baptism; Maria's 1799 baptism) and the three Nova Friburgo inventories (Joseph Moser 1838, Jacob
+   Borer P-0050 1851–64, Francisco José Bohrer P-0034 1888–90; each a whole-record catalogue); then the older triage-index
+   candidates (owner's selection; Itaboraí set and the 1892 Aurora birth done 2026-12-17); Muriaé 1905 images 682/688 (retrieval); a paid 300-dpi BPAR order (owner's go-ahead) for C-1673-1766 pp.0036/0044 and
    O-1642-1696 p.0080; the Manoel Machado de Armende × Maria Pacheca marriage, the next test of PAR-0105's identity
    (the 1694 witness list did not settle it — LOG 2026-12-17).
 
@@ -65,10 +67,8 @@ _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives
 
 ## Current blockers and dependencies
 
-- **Handoff sync lag (2026-12-03):** the drop dates from 2026-10-13 (`8f74dcc0…`, an echo of the
-  2026-10-12 re-reads), but the producer holds later work, by file date to 2026-11-24 (correspondence
-  on Geraldo's 1915 baptism and civil birth, a Sapucaia parish reply). Ask for a sync before the next
-  value gate; nothing unsynced has been folded in.
+- **Handoff (2026-12-18):** synced and pinned (`3b518023…`, generated 2026-12-18) and value-gated the
+  same day: 592 new producer scans, 0 untriaged (LOG 2026-12-18).
 - **Simplício (P-0016) parentage bridge:** the decisive Simplício × Eliza marriage book is at the Argirita parish
   (C-014), not digitised; access is being pursued by the retrieval side, and any paid search needs the owner's
   authorisation. Juiz de Fora holds the Mar de Espanha and Taruaçu registers (Mar de Espanha 1864–69 queued as
