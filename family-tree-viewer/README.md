@@ -35,7 +35,8 @@ family-tree-viewer/app.js
 family-tree-viewer/i18n.js
 family-tree-viewer/static-api.js
 family-tree-viewer/data-loader.js
-data/**/*.yaml
+data/**/*.yaml        (a local checkout)
+data/bundle.json      (the deployed site)
 ```
 
 Do not publish the site publicly while it contains private family data. GitHub Pages access control depends on the account and organisation plan.
@@ -55,7 +56,9 @@ Do not publish the site publicly while it contains private family data. GitHub P
 - Links each non-private evidence file and external record from the detail panel, and surfaces each source's form, quality, transcription, abstract and reliability limitations.
 - Opens a record in a reader: the scan beside its transcription. A multi-page record shows every page in a scrolling column (tap a page to enlarge it); a page that fails to download is retried once, then offers a tap to try again. The deployed site renders a multi-page PDF into page images, because an iPhone shows only a PDF's first page — every page of a short PDF, and for a book or thesis the pages its record lists in `show_pages` (the cover, then the cited pages, captioned "p. 312"). The PDF itself stays downloadable.
 - Lists the FAN / context references a person appears in (witness, appraiser, creditor, attorney, party or co-owner), with the person's role, record category, place, image link and transcription.
-- Shows each person's nationality on the card (below the name, lifespan and birthplace) and in the details overview, from the person record's `nationality` field.
+- Shows each person's nationality on the card (a flag after the name, above the lifespan and birthplace) and in the details overview, from the person record's `nationality` field. Tree cards are slim (name, years, place, evidence and source count), so four generations fit a 1440-pixel screen at about 90% zoom; a living person is a one-line "Private living person" placeholder.
+- On desktop the masthead is one slim bar (title, tagline, the archive's people, families and sources counts, logo) above a one-row toolbar, so the tree fills the rest of the screen.
+- Keeps What's new entries short: each starts with a 4-line headline and its first three links (a record link leads with its ID, clipped to one line), and "Read more" opens the whole entry. The button appears only when something is actually cut.
 - Encodes the current root, generation depth, hypothesis toggle and selected person in the URL hash, so a view is bookmarkable and shareable.
 - Minimises details shown for living people, and never lists a living person's sources.
 - Lets a viewer follow one family branch, several, or everything ("the four rivers": each of the subject's four grandparents heads a branch of their ancestors, plus the deceased children of every couple in it and those children's spouses). A first-visit question offers Everything first and pre-selected; afterwards a chip (beside the search box on a phone, in the toolbar on desktop) opens a sheet to switch branches and share a link (`#branch=muniz,bohrer`); Send… adds a short message in the app's language naming the families, how many people and how far back. The choice scopes search (with a count of matches elsewhere), the tree's starting person, the phone home screen and its surname index, What's new and the Family Story's chapter order. The branch roots, labels and colours live in `branches.js`; membership is derived from the tree.
@@ -65,7 +68,7 @@ Do not publish the site publicly while it contains private family data. GitHub P
 ## Architecture
 
 ```text
-data/**/*.yaml
+data/**/*.yaml (data/bundle.json on the deployed site)
       ↓
 data-loader.js (read-only browser projection; parses YAML with the vendored js-yaml)
       ↓
@@ -79,6 +82,8 @@ The browser builds the presentation model in memory. YAML remains the sole persi
 ## Entity discovery
 
 The loader reads `entity-index.json`, which enumerates every entity ID. Regenerate it from the canonical directories with `python3 scripts/build_viewer_index.py`. `tests/test_viewer_index.py` fails the build if the committed index drifts from the YAML files in `data/`.
+
+The deployed site loads the archive in one request instead: the site build writes every published entity to `data/bundle.json` and points the loader's `DATA_BUNDLE` at it (a local checkout leaves it `null` and reads the index and the YAML files). The per-entity YAML files still ship beside it. `tests/test_pages_site.py` checks that the bundle holds exactly the published YAML.
 
 ## Security
 

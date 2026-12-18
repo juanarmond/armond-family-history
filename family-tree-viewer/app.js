@@ -193,7 +193,6 @@ const elements = {
   personCount: document.querySelector("#person-count"),
   familyCount: document.querySelector("#family-count"),
   sourceCount: document.querySelector("#source-count"),
-  visibleCount: document.querySelector("#visible-count"),
   detailsPanel: document.querySelector("#details-panel"),
   backdrop: document.querySelector("#panel-backdrop"),
   closeDetails: document.querySelector("#close-details"),
@@ -260,15 +259,6 @@ const statusColours = {
 
 function text(value, fallback = t("text.unknown")) {
   return typeof value === "string" && value.trim() ? value.trim() : fallback;
-}
-
-function initials(name) {
-  return name
-    .split(/\s+/)
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((part) => part[0]?.toUpperCase() || "")
-    .join("");
 }
 
 function dateLabel(event) {
@@ -473,33 +463,31 @@ function createPersonCard(person, relationship, options = {}) {
   button.style.setProperty("--edge", statusColours[status] || statusColours.unknown);
   button.setAttribute("aria-label", t("card.aria", { name: person.name }));
 
-  const avatar = el("span", "avatar", initials(person.name));
-
-  const main = document.createElement("span");
   const name = el("strong", "person-name", person.name);
-  const flag = nationalityFlag(person.nationality);
-  if (flag) name.append(" ", flag);
-  const years = el("span", "person-years", lifespan(person));
-  const place = el("span", "person-place", primaryPlace(person));
-  main.append(name, years, place);
-  // Fall back to a text label only for a recorded nationality that has no flag.
-  if (person.nationality && !flag) {
-    const nationality = el("span", "person-nationality", person.nationality);
-    main.append(nationality);
-  }
+  if (isLiving(person)) {
+    // A living person is a one-line placeholder: every detail is withheld, so the card shrinks to
+    // the name stub and the tree leads with the deceased generations.
+    button.classList.add("is-private");
+    button.append(name);
+  } else {
+    const main = document.createElement("span");
+    const flag = nationalityFlag(person.nationality);
+    if (flag) name.append(" ", flag);
+    main.append(name, el("span", "person-years", lifespan(person)), el("span", "person-place", primaryPlace(person)));
+    // Fall back to a text label only for a recorded nationality that has no flag.
+    if (person.nationality && !flag) main.append(el("span", "person-nationality", person.nationality));
 
-  const meta = document.createElement("span");
-  meta.className = "card-meta";
-  if (relationship) {
-    const label = person.hasConflict ? `${vocab("status", status)} ⚠` : vocab("status", status);
-    meta.append(createBadge(label, status));
-  } else if (person.hasConflict) {
-    meta.append(createBadge(t("badge.conflict"), "conflict"));
+    const meta = document.createElement("span");
+    meta.className = "card-meta";
+    if (relationship) {
+      const label = person.hasConflict ? `${vocab("status", status)} ⚠` : vocab("status", status);
+      meta.append(createBadge(label, status));
+    } else if (person.hasConflict) {
+      meta.append(createBadge(t("badge.conflict"), "conflict"));
+    }
+    if (person.sourceCount) meta.append(createBadge(tn("badge.source", person.sourceCount, { n: person.sourceCount })));
+    button.append(main, meta);
   }
-  if (person.sourceCount) meta.append(createBadge(tn("badge.source", person.sourceCount, { n: person.sourceCount })));
-  if (isLiving(person)) meta.append(createBadge(t("badge.private")));
-
-  button.append(avatar, main, meta);
   button.title = t("card.title");
   button.addEventListener("click", () => {
     if (suppressClick) return;
@@ -705,7 +693,6 @@ function renderTree() {
   grid.append(svg);
 
   elements.tree.append(grid);
-  elements.visibleCount.textContent = String(nodes.length);
   drawPedigreeLines(grid, svg, nodes);
   refreshZoom();
 }
@@ -2674,9 +2661,33 @@ function resolveUpdateLink(id) {
     };
   }
   if (target?.source) {
-    return { label: localeText(target.source.title, target.source.titlePt) || id, open: () => openReader(target.source) };
+    // The ID leads, so a long record title clipped to one line still says which record it is.
+    const title = localeText(target.source.title, target.source.titlePt);
+    return { label: title ? `${id} · ${title}` : id, source: true, open: () => openReader(target.source) };
   }
   return null;
+}
+
+// A What's new entry starts clamped (a 4-line headline, its first three chips, each on one line);
+// "Read more" appears only once the entry is laid out and something is actually cut, and toggles it.
+const CLAMPED_CHIPS = 3; // matches .update-chip:nth-child(n + 4) in styles.css
+let clampObserver = null;
+function watchClamp(item, more) {
+  clampObserver ||= new ResizeObserver((records) => {
+    for (const { target } of records) {
+      if (!target.classList.contains("is-clamped")) continue;
+      const chips = target.querySelectorAll(".update-chip");
+      const cut = chips.length > CLAMPED_CHIPS || [target.querySelector(".update-title"), ...chips]
+        .some((node) => node && (node.scrollHeight > node.clientHeight + 1 || node.scrollWidth > node.clientWidth + 1));
+      target.querySelector(".update-more").hidden = !cut;
+    }
+  });
+  more.addEventListener("click", () => {
+    const open = item.classList.toggle("is-clamped") === false;
+    more.textContent = t(open ? "updates.less" : "updates.more");
+    more.setAttribute("aria-expanded", String(open));
+  });
+  clampObserver.observe(item);
 }
 
 // The curated entries this device has seen. The first time, everything already published
@@ -2757,7 +2768,7 @@ function renderUpdates(container, entries, unseen = new Set()) {
     }
 
     const item = document.createElement("article");
-    item.className = "update-item";
+    item.className = "update-item is-clamped";
 
     const meta = document.createElement("div");
     meta.className = "update-meta";
@@ -2790,9 +2801,18 @@ function renderUpdates(container, entries, unseen = new Set()) {
     if (chips.length) {
       const links = document.createElement("div");
       links.className = "update-links";
-      for (const chip of chips) links.appendChild(button(chip.label, "update-chip", chip.open));
+      for (const chip of chips) {
+        const node = button(chip.label, chip.source ? "update-chip update-chip--source" : "update-chip", chip.open);
+        if (chip.source) node.title = chip.label;
+        links.appendChild(node);
+      }
       item.appendChild(links);
     }
+    const more = button(t("updates.more"), "update-more", null);
+    more.hidden = true;
+    more.setAttribute("aria-expanded", "false");
+    item.appendChild(more);
+    watchClamp(item, more);
     container.appendChild(item);
   }
 }

@@ -13,8 +13,9 @@
   --card-2: #f6efdd;
   --ink: #29241a;
   --ink-2: #4c4535;
-  --muted: #857a63;
-  --faint: #a99d84;
+  /* Text greys meet WCAG AA (4.5:1) on every parchment and card background. */
+  --muted: #5d5545;
+  --faint: #6e644d;
 
   /* Rules & frames */
   --rule: #ddd0b2;
@@ -26,6 +27,8 @@
   --green-deep: #234833;
   --green-soft: #e6efe6;
   --gold: #a9843f;
+  /* Gold for text: --gold itself is too light to read (under 3.5:1); keep it for rules and frames. */
+  --gold-ink: #7a5f2d;
   --gold-bright: #c9a24b;
   --gold-soft: #f0e6cc;
   --ring: rgba(47, 93, 67, .3);
@@ -124,7 +127,7 @@ h1, h2, h3, p { margin-top: 0; }
   align-items: center;
   gap: .6rem;
   margin: 0 0 .75rem;
-  color: var(--gold);
+  color: var(--gold-ink);
   font-size: .7rem;
   font-weight: 700;
   letter-spacing: .22em;
@@ -164,6 +167,21 @@ h1 {
   filter: drop-shadow(0 8px 18px rgba(48, 38, 18, .22));
 }
 .emblem { display: block; width: 100%; height: 100%; }
+
+/* Desktop: one slim bar (title, tagline, the archive's counts, logo) and a tighter toolbar, so the
+   tree gets most of the screen. The phone bar keeps its own rules (phone section). */
+@media (min-width: 701px) {
+  .site-header { gap: 1.5rem; padding: .8rem 1.5rem .7rem; }
+  .site-title { display: flex; flex: 1 1 auto; align-items: baseline; gap: .25rem 1.1rem; min-width: 0; }
+  .site-title .eyebrow { display: none; }
+  .site-header h1 { flex: 0 0 auto; margin: 0; font-size: 1.85rem; line-height: 1.1; }
+  .subtitle { min-width: 0; overflow: hidden; font-size: .95rem; line-height: 1.4; text-overflow: ellipsis; white-space: nowrap; }
+  .brand-emblem { width: 3rem; height: 3rem; }
+}
+/* Too narrow for the tagline beside the title and counts. */
+@media (min-width: 701px) and (max-width: 1279px) {
+  .subtitle { display: none; }
+}
 
 /* ---------- Main / toolbar ---------- */
 
@@ -303,30 +321,13 @@ a:focus-visible {
 .toolbar > button:hover { background: var(--green-deep); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
 .toolbar > button:active { transform: translateY(1px); }
 
-/* ---------- Summary tiles ---------- */
+/* ---------- Archive counts (inline in the desktop masthead) ---------- */
 
-.summary {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: .9rem;
-  margin: 0 0 1.5rem;
-}
-
-.summary article {
-  display: flex;
-  flex-direction: column;
-  gap: .25rem;
-  padding: 1.1rem 1.2rem .95rem;
-  border: 1px solid var(--rule);
-  border-top: 2px solid var(--gold);
-  border-radius: var(--radius);
-  background: var(--card);
-  box-shadow: var(--shadow-xs);
-}
+.summary { display: flex; flex: 0 0 auto; gap: 1.1rem; margin: 0; }
+.summary p { margin: 0; white-space: nowrap; }
 .summary strong {
-  font-size: 2.1rem;
+  font-size: 1.15rem;
   font-weight: 600;
-  line-height: 1;
   color: var(--green-deep);
   font-variant-numeric: tabular-nums;
 }
@@ -429,6 +430,19 @@ a:focus-visible {
 .tree-sizer { position: relative; margin-inline: auto; }
 .tree-stage { position: absolute; top: 0; left: 0; transform-origin: 0 0; will-change: transform; }
 
+/* Desktop: a one-row toolbar and a tree that fills the rest of the screen (with the slim
+   masthead above). After the base rules, so these win. */
+@media (min-width: 701px) {
+  main { padding-top: .85rem; }
+  .toolbar { gap: .6rem; margin-bottom: .85rem; padding: .7rem 1rem; }
+  .toolbar .search-field { flex-basis: 8rem; }
+  .toolbar .field-person { min-width: 16.5rem; }
+  .toolbar .field-gen { flex-basis: 5.5rem; }
+  .toolbar .field-lang { flex-basis: 8rem; }
+  .toolbar > button { padding-inline: 1rem; }
+  .tree-viewport { max-height: max(30rem, calc(100vh - 13rem)); padding: 2.25rem 2rem 3rem; }
+}
+
 /* Marriage marker between a couple, sitting on the lineage junction */
 .marriage-badge {
   position: absolute;
@@ -440,7 +454,7 @@ a:focus-visible {
   border: 1px solid var(--rule-strong);
   border-radius: 999px;
   background: var(--card);
-  color: var(--gold);
+  color: var(--gold-ink);
   font-family: var(--sans);
   font-size: .64rem;
   font-weight: 700;
@@ -519,9 +533,9 @@ a:focus-visible {
 .pedigree-inner {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(var(--pedigree-cols), minmax(18rem, 1fr));
+  grid-template-columns: repeat(var(--pedigree-cols), minmax(11.5rem, 1fr));
   grid-auto-rows: min-content;
-  row-gap: 5.5rem;
+  row-gap: 5rem;
   align-items: start;
   justify-items: center;
 }
@@ -562,7 +576,7 @@ a:focus-visible {
 }
 .pedigree-toggle:hover { background: var(--gold-soft); border-color: var(--gold); }
 .pedigree-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-.pedigree-toggle-expand { color: var(--gold); }
+.pedigree-toggle-expand { color: var(--gold-ink); }
 
 .pedigree-unknown {
   display: grid;
@@ -603,11 +617,11 @@ a:focus-visible {
 .person-card {
   position: relative;
   display: grid;
-  grid-template-columns: 2.9rem minmax(9.5rem, 1fr);
-  gap: .3rem .85rem;
-  width: 17rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .2rem;
+  width: 10.75rem;
   margin-inline: auto;
-  padding: 1rem 1.1rem 1.05rem;
+  padding: .75rem .85rem .8rem;
   border: 1px solid var(--rule-strong);
   border-top: 3px solid var(--edge, var(--unknown));
   border-radius: var(--radius);
@@ -636,7 +650,7 @@ a:focus-visible {
 }
 
 .person-card.root-card {
-  width: 18.5rem;
+  width: 11.75rem;
   border-color: var(--gold);
   border-top-color: var(--gold);
   box-shadow: 0 0 0 1px var(--gold-soft), var(--shadow-md);
@@ -650,25 +664,13 @@ a:focus-visible {
   transform: translateX(-50%);
   padding: 0 .4rem;
   background: linear-gradient(180deg, var(--card), var(--card));
-  color: var(--gold);
+  color: var(--gold-ink);
   font-size: .9rem;
 }
 
-.avatar {
-  display: grid;
-  grid-row: span 2;
-  width: 2.9rem;
-  height: 2.9rem;
-  place-items: center;
-  border: 1px solid var(--gold);
-  border-radius: 50%;
-  background: radial-gradient(circle at 50% 32%, #fff9ec, var(--gold-soft));
-  box-shadow: inset 0 0 0 2px var(--card);
-  color: var(--green-deep);
-  font-family: var(--serif);
-  font-size: .92rem;
-  font-weight: 700;
-}
+/* A living person: a one-line placeholder, since every detail is withheld. */
+.person-card.is-private { width: auto; min-width: 9.5rem; padding: .55rem 1rem; }
+.person-card.is-private .person-name { color: var(--muted); font-size: .9rem; font-style: italic; font-weight: 500; text-align: center; }
 
 .person-name {
   align-self: end;
@@ -691,18 +693,17 @@ a:focus-visible {
 }
 
 .person-years, .person-place, .person-nationality {
-  grid-column: 2;
   display: block;
   color: var(--muted);
   line-height: 1.4;
 }
 .person-years {
   font-family: var(--sans);
-  font-size: .72rem;
+  font-size: .8rem;
   letter-spacing: .02em;
   font-variant-numeric: tabular-nums;
 }
-.person-place { font-size: .78rem; font-style: italic; }
+.person-place { font-size: .8rem; font-style: italic; }
 .person-nationality {
   margin-top: .12rem;
   font-family: var(--sans);
@@ -710,7 +711,7 @@ a:focus-visible {
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 
 .card-meta {
@@ -719,8 +720,8 @@ a:focus-visible {
   flex-wrap: wrap;
   gap: .35rem;
   align-items: center;
-  margin-top: .7rem;
-  padding-top: .6rem;
+  margin-top: .45rem;
+  padding-top: .45rem;
   border-top: 1px solid var(--rule);
 }
 
@@ -859,7 +860,7 @@ a:focus-visible {
   font-weight: 700;
   letter-spacing: .18em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 .story-title { margin: 0; font-size: 1.6rem; line-height: 1.15; color: var(--ink); }
 .story-subtitle { margin: .35rem 0 0; font-style: italic; color: var(--ink-2); }
@@ -874,7 +875,7 @@ a:focus-visible {
   margin: 1.9rem 0 .6rem;
   padding-top: 1.1rem;
   border-top: 1px solid var(--rule-strong);
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 .story-content h4.portrait-h:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
 .story-content h5.portrait-h { font-size: .98rem; color: var(--ink); margin: 1.35rem 0 .4rem; letter-spacing: 0; text-transform: none; }
@@ -890,7 +891,7 @@ a:focus-visible {
   background: none;
   padding: 0;
   font: inherit;
-  color: var(--gold);
+  color: var(--gold-ink);
   font-weight: 600;
   cursor: pointer;
   text-align: left;
@@ -1055,7 +1056,7 @@ a:focus-visible {
 .assistant-msg .portrait-list { margin: .2rem 0 .65rem; padding-left: 1.25rem; }
 .assistant-msg .portrait-list li { margin: 0 0 .35rem; padding-left: .15rem; }
 .assistant-msg .portrait-list li:last-child { margin-bottom: 0; }
-.assistant-msg .portrait-list li::marker { color: var(--gold); }
+.assistant-msg .portrait-list li::marker { color: var(--gold-ink); }
 .assistant-msg .portrait-h {
   font-family: var(--sans);
   font-weight: 700;
@@ -1066,7 +1067,7 @@ a:focus-visible {
 .assistant-msg .portrait-h:first-child { margin-top: 0; }
 .assistant-msg strong { font-weight: 700; }
 .assistant-msg em { font-style: italic; color: var(--ink-2); }
-.assistant-msg .portrait-link { color: var(--gold); font-weight: 600; }
+.assistant-msg .portrait-link { color: var(--gold-ink); font-weight: 600; }
 .assistant-msg hr { border: 0; border-top: 1px solid var(--rule-strong); margin: .7rem 0; }
 
 /* Clickable entity reference (a P-#### / PAR-#### … id) inside an answer — opens the
@@ -1077,7 +1078,7 @@ a:focus-visible {
   background: none;
   padding: 0;
   font: inherit;
-  color: var(--gold);
+  color: var(--gold-ink);
   font-weight: 600;
   cursor: pointer;
   text-decoration: underline;
@@ -1091,7 +1092,7 @@ a:focus-visible {
 .assistant-ref-name strong, .assistant-ref-name em { color: inherit; }
 .assistant-msg.pending::after {
   content: " …";
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 @media (prefers-reduced-motion: no-preference) {
   .assistant-msg.pending::after { animation: assistant-blink 1.2s steps(3, end) infinite; }
@@ -1140,7 +1141,7 @@ a:focus-visible {
   font-weight: 700;
   letter-spacing: .18em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 .assistant-suggest {
   display: flex;
@@ -1169,7 +1170,7 @@ a:focus-visible {
 .assistant-suggest-item::after {
   content: "›";
   flex: 0 0 auto;
-  color: var(--gold);
+  color: var(--gold-ink);
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 1;
@@ -1293,7 +1294,7 @@ a:focus-visible {
 /* Nested list under a def: the Sources sub-groups, and the portrait's tag / code keys. */
 .guide-def-groups { margin: .5rem 0 0; padding-left: 1.1rem; display: grid; gap: .35rem; }
 .guide-def-groups li { font-size: .88rem; line-height: 1.5; color: var(--muted); }
-.guide-def-groups li::marker { color: var(--gold); }
+.guide-def-groups li::marker { color: var(--gold-ink); }
 .guide-def-groups strong { color: var(--ink); font-weight: 600; }
 
 .guide-legend {
@@ -1310,7 +1311,7 @@ a:focus-visible {
   font-weight: 700;
   letter-spacing: .14em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 .guide-legend-row { margin: 0 0 .5rem; font-size: .88rem; line-height: 1.5; color: var(--ink-2); }
 .guide-legend-row:last-child { margin-bottom: 0; }
@@ -1387,6 +1388,23 @@ a:focus-visible {
 .updates-notify-button:disabled { opacity: .6; cursor: progress; }
 .update-item { padding: 1.05rem 0; border-bottom: 1px solid var(--rule-strong); }
 .update-item:last-child { border-bottom: 0; }
+/* A long entry starts clamped (watchClamp in app.js): a 4-line headline and its first three
+   chips, each on one line, until "Read more" (styled like "More details") opens it. */
+.update-item.is-clamped .update-title {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}
+.update-item.is-clamped .update-chip--source { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.update-item.is-clamped .update-chip:nth-child(n + 4) { display: none; }
+.update-more {
+  display: inline-flex; align-items: center; min-height: 2.75rem; margin-bottom: -.5rem;
+  border: 0; background: transparent; color: var(--gold-ink); cursor: pointer;
+  font: inherit; font-size: .9rem; padding: .1rem 0; text-decoration: underline; text-underline-offset: 3px;
+}
+.update-more:hover { color: var(--ink); }
 .update-meta { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; margin-bottom: .45rem; }
 /* Mirror the project's .badge component (used for the confidence tiers) so the kind
    labels read as the same family, reusing its exact tint palette. */
@@ -1419,7 +1437,7 @@ a:focus-visible {
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius-sm);
   background: var(--card);
-  color: var(--gold);
+  color: var(--gold-ink);
   font-weight: 600;
   cursor: pointer;
   text-align: left;
@@ -1433,7 +1451,7 @@ a:focus-visible {
   font-weight: 700;
   letter-spacing: .13em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-ink);
   border-bottom: 1px solid var(--rule-strong);
   padding-bottom: .3rem;
 }
@@ -1450,7 +1468,7 @@ a:focus-visible {
   text-align: left;
   touch-action: manipulation;
 }
-.update-title-link:hover { color: var(--gold); text-decoration: underline; }
+.update-title-link:hover { color: var(--gold-ink); text-decoration: underline; }
 
 @media (max-width: 700px) {
   .updates-panel {
@@ -1511,7 +1529,7 @@ a:focus-visible {
 
 .detail-id {
   margin-bottom: .5rem;
-  color: var(--gold);
+  color: var(--gold-ink);
   font-family: var(--sans);
   font-size: .66rem;
   font-weight: 700;
@@ -1558,7 +1576,7 @@ a:focus-visible {
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-ink);
 }
 .relationship-chain {
   margin: 0;
@@ -1586,7 +1604,7 @@ a:focus-visible {
 .relationship-link:hover { color: var(--green-deep); text-decoration-color: var(--gold); }
 .detail-section h3 {
   margin-bottom: .8rem;
-  color: var(--gold);
+  color: var(--gold-ink);
   font-size: .68rem;
   font-weight: 700;
   letter-spacing: .14em;
@@ -1601,7 +1619,7 @@ a:focus-visible {
 .detail-list { margin: 0; padding-left: 1.15rem; color: var(--ink-2); }
 .detail-list li { line-height: 1.5; }
 .detail-list li + li { margin-top: .5rem; }
-.detail-list li::marker { color: var(--gold); }
+.detail-list li::marker { color: var(--gold-ink); }
 
 .empty-note { margin: 0; color: var(--faint); font-style: italic; }
 
@@ -1853,7 +1871,7 @@ button.source-link { cursor: pointer; }
 
 /* Portrait / Retrato — evidence-tiered narrative */
 .portrait { font-family: var(--serif); font-size: .94rem; line-height: 1.6; color: var(--ink); }
-.portrait .portrait-h { font-family: var(--sans); font-weight: 700; text-transform: uppercase; color: var(--gold); }
+.portrait .portrait-h { font-family: var(--sans); font-weight: 700; text-transform: uppercase; color: var(--gold-ink); }
 /* "## " major section heading — matches the detail panel's .detail-section h3,
    with a dividing rule above each section (mirrors .detail-section border) */
 .portrait h4.portrait-h {
@@ -1885,7 +1903,7 @@ button.source-link { cursor: pointer; }
 /* Profile/story inline links; Google Maps links (the "Where to go today" section)
    render as tappable 📍 map chips on desktop and mobile. */
 .portrait .portrait-link, .story-content .portrait-link { color: var(--green-deep); text-underline-offset: 2px; }
-.portrait .portrait-link:hover, .story-content .portrait-link:hover { color: var(--gold); }
+.portrait .portrait-link:hover, .story-content .portrait-link:hover { color: var(--gold-ink); }
 .portrait a.portrait-maplink, .story-content a.portrait-maplink {
   display: inline-flex; align-items: center; gap: .15em;
   font-family: var(--sans); font-size: .82em; font-weight: 600; text-decoration: none;
@@ -1899,7 +1917,7 @@ body.is-mobile .portrait a.portrait-maplink, body.is-mobile .story-content a.por
 /* "More details" link under the biography → opens the Portrait layer */
 .portrait-more { margin: -.35rem 0 .1rem; }
 .portrait-more-btn {
-  border: 0; background: transparent; color: var(--gold); cursor: pointer;
+  border: 0; background: transparent; color: var(--gold-ink); cursor: pointer;
   font: inherit; font-size: .9rem; padding: .1rem 0; text-decoration: underline; text-underline-offset: 3px;
 }
 .portrait-more-btn::after { content: " \203A"; text-decoration: none; }
@@ -1969,7 +1987,7 @@ body.is-mobile .portrait a.portrait-maplink, body.is-mobile .story-content a.por
   letter-spacing: .04em;
   border-top: 3px double var(--rule-strong);
 }
-.site-footer::before { content: "\2726\00a0\00a0"; color: var(--gold); }
+.site-footer::before { content: "\2726\00a0\00a0"; color: var(--gold-ink); }
 .footer-copy {
   display: block;
   margin-top: .45rem;
@@ -2024,7 +2042,6 @@ body.is-mobile .portrait a.portrait-maplink, body.is-mobile .story-content a.por
 
 @media (max-width: 900px) {
   .toolbar .search-field { flex-basis: 100%; }
-  .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 620px) {
@@ -2037,7 +2054,6 @@ body.is-mobile .portrait a.portrait-maplink, body.is-mobile .story-content a.por
   .toolbar #reset-view,
   .toolbar .updates-button,
   .toolbar .story-button { flex-basis: 100%; }
-  .summary { grid-template-columns: 1fr 1fr; }
   .tree-viewport { padding: 2rem 1rem 3rem; }
 }
 
@@ -2138,7 +2154,7 @@ button.mobile-row { cursor: pointer; }
 button.mobile-row:hover { border-color: var(--gold); }
 button.mobile-row:active { transform: translateY(1px); background: var(--card-2); }
 .mobile-row.is-static { color: var(--ink-2); background: transparent; border-style: dashed; }
-.mobile-row-chevron { color: var(--gold); font-size: 1.3rem; line-height: 1; }
+.mobile-row-chevron { color: var(--gold-ink); font-size: 1.3rem; line-height: 1; }
 .mobile-empty { margin: 0; color: var(--faint); font-style: italic; font-size: .9rem; }
 .mobile-hint { margin: 1.8rem 0 0; text-align: center; color: var(--faint); font-size: .78rem; }
 

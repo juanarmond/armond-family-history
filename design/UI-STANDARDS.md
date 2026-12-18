@@ -36,7 +36,11 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 ## Desktop layout (> 700px)
 
 - Masthead → toolbar (Families · Start person · Generations · Find a person · Language · Reset view ·
-  What's new · Family Story) → tree.
+  What's new · Family Story) → tree. The masthead is one slim bar (title, tagline, the archive's
+  counts, logo) and the toolbar one row at 1440px in both languages, so the tree fills the rest of
+  the screen.
+- Tree cards stay slim (name and flag, years, place, evidence and source count); a living person
+  is a one-line "Private living person" placeholder.
 - Panels keep their desktop controls (×, ?, robot): the person page and What's new are side drawers;
   the Story is a centred card; ? and the Ask AI pill float at the bottom.
 - The phone frame must not leak into desktop: phone rules live inside `@media (max-width: 700px)`.
@@ -45,7 +49,9 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 
 - Parchment `--paper` / `--paper-2`; cards `--card` / `--card-2`; text `--ink` / `--ink-2` /
   `--muted` / `--faint`; lines `--rule` / `--rule-strong`.
-- Brand `--green` / `--green-deep` and `--gold` / `--gold-soft`.
+- Brand `--green` / `--green-deep` and `--gold` / `--gold-soft`. Gold *text* uses `--gold-ink`: `--gold` is
+  too light to read (under 3.5:1) and is kept for rules, frames and fills. Text colours meet WCAG AA
+  (4.5:1) on every parchment and card background.
 - Evidence colours — **only** for how well something is proven: `--confirmed`, `--strong`,
   `--hypothesis`, `--conflict`.
 - Family colours live only in `BRANCHES` (`branches.js`), applied as `--b`, and must never resemble

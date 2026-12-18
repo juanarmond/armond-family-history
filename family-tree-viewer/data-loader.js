@@ -18,6 +18,10 @@ const DATA_ROOT = "../data";
 // the site root with evidence/ beside it.
 const EVIDENCE_ROOT = "..";
 const INDEX_PATH = "./entity-index.json";
+// The Pages build ships every published entity in one file and sets this to "./data/bundle.json",
+// so a visit loads the archive in one request; a local checkout has no bundle and reads the
+// index and one YAML file per entity.
+const DATA_BUNDLE = null;
 
 // Sources live in category subfolders (data/sources/<category>/); map the ID
 // prefix back to its folder so the viewer fetches the right file.
@@ -123,11 +127,30 @@ function sourceIdsFromPerson(person) {
   return ids;
 }
 
+// Every kind's entities from the site's bundle, checked as strictly as the per-file path.
+async function loadBundle() {
+  const response = await fetch(DATA_BUNDLE, { cache: "no-cache" });
+  if (!response.ok) {
+    throw new Error(`Unable to read ${DATA_BUNDLE}: HTTP ${response.status}`);
+  }
+  const bundle = await response.json();
+  return ENTITY_KINDS.map((kind) => {
+    const entities = bundle?.[kind];
+    if (!entities || typeof entities !== "object" || Array.isArray(entities)) {
+      throw new Error(`The data bundle does not contain a valid ${kind} map.`);
+    }
+    for (const [id, entity] of Object.entries(entities)) {
+      if (!entity || entity.id !== id) throw new Error(`Entity ${id} does not match its bundled identifier.`);
+    }
+    return entities;
+  });
+}
+
 export async function loadTreeData() {
-  const index = await loadEntityIndex();
-  const [people, families, events, places, sources, fan] = await Promise.all(
-    ENTITY_KINDS.map((kind) => loadEntityType(kind, index)),
-  );
+  const kinds = DATA_BUNDLE
+    ? await loadBundle()
+    : await loadEntityIndex().then((index) => Promise.all(ENTITY_KINDS.map((kind) => loadEntityType(kind, index))));
+  const [people, families, events, places, sources, fan] = kinds;
   return projectTreeData({ people, families, events, places, sources, fan });
 }
 

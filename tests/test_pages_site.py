@@ -155,6 +155,22 @@ class PagesSiteEvidenceTest(unittest.TestCase):
         self.assertFalse((self.site / "private").exists(), "the private store was copied")
         self.assertEqual(leaked, [], f"published files leak private material: {leaked}")
 
+    def test_data_bundle_matches_the_published_yaml(self) -> None:
+        # The viewer reads every entity from data/bundle.json in one request, so the bundle must be
+        # exactly the published YAML files, and the shipped loader must point at it.
+        loader = (self.site / "data-loader.js").read_text(encoding="utf-8")
+        self.assertIn('const DATA_BUNDLE = "./data/bundle.json";', loader)
+        bundle = json.loads((self.site / "data" / "bundle.json").read_text(encoding="utf-8"))
+        index = json.loads((self.site / "entity-index.json").read_text(encoding="utf-8"))
+        self.assertEqual({kind: sorted(entities) for kind, entities in bundle.items()}, index)
+        mismatched = [
+            entity_id
+            for entities in bundle.values()
+            for entity_id, entity in entities.items()
+            if safe_load(self.site_yaml[entity_id].read_text(encoding="utf-8")) != entity
+        ]
+        self.assertEqual(mismatched, [], "bundled entities differ from their published YAML")
+
     def test_withheld_records_ship_no_scan_or_transcription(self) -> None:
         withheld = [rec for rec in self.records if rec.get("withhold_from_site") is True]
         leaked: list[str] = []

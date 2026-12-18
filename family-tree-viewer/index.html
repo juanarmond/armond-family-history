@@ -35,6 +35,12 @@
       <h1><button id="title-button" class="title-button" type="button" data-i18n="page.title" data-i18n-title="header.start">Four Rivers</button></h1>
       <p class="subtitle" data-i18n="header.subtitle">Four family lines, from four continents — every ancestor traced to an original record.</p>
     </div>
+    <!-- Desktop only: the archive's counts, inline in the slim masthead (hidden on phones). -->
+    <section class="summary desktop-only" data-i18n-aria="summary.aria" aria-label="Repository summary">
+      <p><strong id="person-count">—</strong> <span data-i18n="summary.people">people</span></p>
+      <p><strong id="family-count">—</strong> <span data-i18n="summary.families">families</span></p>
+      <p><strong id="source-count">—</strong> <span data-i18n="summary.sources">sources</span></p>
+    </section>
     <div id="header-lang" class="header-lang phone-only"></div>
     <button id="header-help" class="round-help header-help phone-only" type="button" data-i18n-aria="guide.button" data-i18n-title="guide.button" aria-label="Help" title="Help">?</button>
     <button id="home-button" class="brand-emblem" type="button" data-i18n-aria="header.start" data-i18n-title="header.start" aria-label="Choose your families" title="Choose your families">
@@ -106,13 +112,6 @@
       <button id="reset-view" type="button" data-i18n="control.reset">Reset view</button>
       <button id="open-updates" type="button" class="updates-button"><span data-i18n="control.updates">What's new</span><span class="count-badge" data-updates-badge hidden></span></button>
       <button id="open-story" type="button" class="story-button" data-i18n="control.story">Family Story</button>
-    </section>
-
-    <section class="summary" data-i18n-aria="summary.aria" aria-label="Repository summary">
-      <article><strong id="person-count">—</strong><span data-i18n="summary.people">people</span></article>
-      <article><strong id="family-count">—</strong><span data-i18n="summary.families">families</span></article>
-      <article><strong id="source-count">—</strong><span data-i18n="summary.sources">sources</span></article>
-      <article><strong id="visible-count">—</strong><span data-i18n="summary.visible">visible nodes</span></article>
     </section>
 
     <section class="tree-shell">

@@ -5,6 +5,19 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Viewer: room for the tree, readable colours, one data file (2026-12-18)
+
+- Desktop: the masthead is one slim bar (title, tagline, the people/families/sources counts, logo) and the toolbar one
+  row in English and Portuguese, so at 1440×900 the tree starts about 200 px down instead of 490 px. The "visible
+  nodes" tile is gone. Tree cards are slimmer (no initials circle), so four generations fit at about 88% zoom instead
+  of 57% (names about 15 px instead of 10 px); a living person is a one-line placeholder.
+- Contrast: `--muted` and `--faint` darkened and a new `--gold-ink` for gold text, all at least 4.5:1 (WCAG AA) on
+  every background (were 3.3–3.9, 2.1–2.6 and 2.7–3.4:1); `--gold` stays for rules and frames.
+- What's new: each entry starts with a 4-line headline and its first three links (record links lead with their ID,
+  on one line); "Read more" opens the rest. Long entries went from up to 780 px to about 310 px on a phone.
+- The deployed site loads every entity from one `data/bundle.json` (about 1.8 MB gzipped) instead of one request
+  per YAML file (667 requests on a cold load, now 13); `tests/test_pages_site.py` checks it matches the published YAML.
+
 ### Changed — Family assistant models and free-tier personalisation (2026-12-18, not deployed)
 
 - `workers/family-assistant`: pinned free-tier models `gemini-helium` → `gemini-3.8-flash` → `gemini-3.5-flash-lite`
