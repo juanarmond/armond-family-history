@@ -3202,7 +3202,8 @@ entries:
   media_type: image/jpeg
   producer_path: evidence/images/rec-armond-simplicio-testemunha-escritura-transferencia-divida-hipoteca-muriae-1889-p3.jpg
   disposition: fan
-  target_ids: []
+  target_ids:
+  - FAN-0003
   decided: '2026-12-18'
   source: value-gate-2026-12-18
 - sha256: 3429e24e529ddd8c88fec1126133a54da80dd81dd3caa4a282a6dc25dbd517a0
@@ -3494,7 +3495,8 @@ entries:
   media_type: image/jpeg
   producer_path: evidence/images/rec-armond-simplicio-testemunha-escritura-transferencia-divida-hipoteca-muriae-1889-p5.jpg
   disposition: fan
-  target_ids: []
+  target_ids:
+  - FAN-0003
   decided: '2026-12-18'
   source: value-gate-2026-12-18
 - sha256: 3934defb1a60f8fa563120d07cbadd9ab09f160644f0f5c90ba52734f36493ef
@@ -5171,7 +5173,8 @@ entries:
   media_type: image/jpeg
   producer_path: evidence/images/rec-armond-simplicio-testemunha-escritura-transferencia-divida-hipoteca-muriae-1889-p1.jpg
   disposition: fan
-  target_ids: []
+  target_ids:
+  - FAN-0003
   decided: '2026-12-18'
   source: value-gate-2026-12-18
 - sha256: 52ff85be9587fa806a961c49e3a39be19de59569a9896e48b0f866c0a53abc97
@@ -7108,7 +7111,8 @@ entries:
   media_type: image/jpeg
   producer_path: evidence/images/rec-armond-simplicio-testemunha-escritura-transferencia-divida-hipoteca-muriae-1889-p2.jpg
   disposition: fan
-  target_ids: []
+  target_ids:
+  - FAN-0003
   decided: '2026-12-18'
   source: value-gate-2026-12-18
 - sha256: 736e86f262261113d3f03acdc8fe92dfbe12e90bc510d40d3c9af1e2948e7960
@@ -7777,7 +7781,8 @@ entries:
   media_type: image/jpeg
   producer_path: evidence/images/rec-armond-simplicio-testemunha-escritura-transferencia-divida-hipoteca-muriae-1889-p4.jpg
   disposition: fan
-  target_ids: []
+  target_ids:
+  - FAN-0003
   decided: '2026-12-18'
   source: value-gate-2026-12-18
 - sha256: 7ede7ea1a4ceade96d7dbb49b5f4be63035cf2adbccb1de1821b7ec3974247f4
@@ -8801,9 +8806,11 @@ entries:
   size: 2075480
   media_type: image/jpeg
   producer_path: evidence/images/rec-armond-simplicio-eliza-dispensa-consanguinidade-camara-eclesiastica-rio-1871.jpg
-  disposition: candidate-for-promotion
-  target_ids: []
+  disposition: promoted
+  target_ids:
+  - PAR-0143
   decided: '2026-12-18'
+  authorisation_ref: "owner 2026-12-18: 'please do your work' (retrieval-drop cycle, AGENTS.md 'Processing a retrieval drop'; promotion of the top-ranked candidate of the 2026-12-18 value gate)"
   source: value-gate-2026-12-18
 - sha256: 8fa5bcdd65c56f34f59475c2fddbf74dc82dbbe4b35a856ad89fa65a230bcb8a
   size: 3107614

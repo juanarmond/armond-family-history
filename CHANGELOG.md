@@ -9,7 +9,8 @@ also remain traceable through source records and research logs.
 
 - `scripts/intake.py` accepts the producer's optional `privacy_screen` summary (redaction counts only) in v0
   manifests; any other unexpected key is still refused. The 2026-12-18 handoff (`3b518023…`) was pinned and its 592 new
-  producer scans value-gated (`data/triage-index.yaml`).
+  producer scans value-gated (`data/triage-index.yaml`). PAR-0143 (the 1871 Rio marriage dispensation of P-0016 × P-0017)
+  promoted through a change set with E-0155.
 
 ### Changed — Whole-repository simplify pass (2026-12-17)
 

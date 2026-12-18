@@ -15,7 +15,7 @@ drops as AGENTS.md ("Processing a retrieval drop") sets out and works the ungate
 
 ### Objective completion signal
 
-- Simplício's marriage to Eliza (Argirita, ~1868–72) or his baptism is read and names his parents,
+- Simplício's marriage to Eliza (Argirita, from late Nov 1871 — PAR-0143) or his baptism is read and names his parents,
   or the searched books and bounds are recorded as negatives.
 - A record naming Liliosa's parents (her óbito, her marriage, a child's civil birth naming the
   grandparents) is read, or the searched series are recorded as negatives.
@@ -28,10 +28,9 @@ drops as AGENTS.md ("Processing a retrieval drop") sets out and works the ungate
 _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives in
 `data/record-coverage.yaml`, archive replies in `logs/correspondence-log.md`.
 
-0. **Next:** promote the 2026-12-18 candidates — the Muniz elder-couple trio (the 1796 marriage for F-0040, naming four
-   ancestors; P-0048's 1797 baptism; Maria's 1799 baptism) and the three Nova Friburgo inventories (Joseph Moser 1838, Jacob
-   Borer P-0050 1851–64, Francisco José Bohrer P-0034 1888–90; each a whole-record catalogue); then the older triage-index
-   candidates (owner's selection; Itaboraí set and the 1892 Aurora birth done 2026-12-17); Muriaé 1905 images 682/688 (retrieval); a paid 300-dpi BPAR order (owner's go-ahead) for C-1673-1766 pp.0036/0044 and
+0. **Next:** promote the 2026-12-18 candidates (LOG): the Muniz trio 1796–99 for F-0040/P-0048 (PAR-0144 reserved), then
+   the Nova Friburgo inventories of Moser 1838, Jacob Borer 1851–64 and Francisco José Bohrer 1888–90 (whole records); add
+   the producer's missing pages to FAN-0003 ("party" vs "witness"), FAN-0012, GOV-0008, PRB-0009; then older candidates; Muriaé 1905 images 682/688 (retrieval); a paid 300-dpi BPAR order (owner's go-ahead) for C-1673-1766 pp.0036/0044 and
    O-1642-1696 p.0080; the Manoel Machado de Armende × Maria Pacheca marriage, the next test of PAR-0105's identity
    (the 1694 witness list did not settle it — LOG 2026-12-17).
 
@@ -41,8 +40,10 @@ _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives
    re-reads confirm his **Armond** surname separates him from all three Toledo "Simplícios". _Leading unproven
    hypothesis:_ descent from the Barbacena/Azorean Ferreira Armonde trunk — one of the six adult "Ferreira Armonde"
    heirs of Honório's 1845 inventário (Manoel Ignácio, Simão José, Pedro José Joaquim, Flávio José, Marcelino, Padre
-   Francisco Antonio); circumstantial only, mint no trunk nodes. _Three decisive records, all needing
-   physical/authorised retrieval:_ (a) the Simplício × Eliza marriage (~1868–72, Argirita) — best test; book 1
+   Francisco Antonio); circumstantial only, mint no trunk nodes. _2026-12-18:_ their 1871 Rio dispensation (PAR-0143) makes them **first cousins** — one of his parents a sibling of
+   P-0054 or P-0055 [INFERRED; nothing modelled; conflict 16 open]. _Three decisive records, all needing
+   physical/authorised retrieval:_ (a) the Simplício × Eliza marriage (Argirita book 1, Dec 1871 – 1872) — best test
+   (the dispensation process, naming the common grandparents, may be at the Rio archdiocesan archive [LEAD]); book 1
    (1860–1882) is at the Argirita parish itself, undigitised; access is with the retrieval side (C-014); (b) his ~1853
    baptism; (c) the Barbacena Ferreira Armonde _principal_ autos (off-tool, AHMPAJS) and the Pitanguy inventário
    (proc. 39803183/39803190, COARPE BH via the C-006 form).
@@ -67,8 +68,7 @@ _Resume checkpoint refreshed 2026-12-17._ Ordered queue; per-record detail lives
 
 ## Current blockers and dependencies
 
-- **Handoff (2026-12-18):** synced and pinned (`3b518023…`, generated 2026-12-18) and value-gated the
-  same day: 592 new producer scans, 0 untriaged (LOG 2026-12-18).
+- **Handoff (2026-12-18):** synced, pinned (`3b518023…`) and value-gated the same day; 0 untriaged (LOG 2026-12-18).
 - **Simplício (P-0016) parentage bridge:** the decisive Simplício × Eliza marriage book is at the Argirita parish
   (C-014), not digitised; access is being pursued by the retrieval side, and any paid search needs the owner's
   authorisation. Juiz de Fora holds the Mar de Espanha and Taruaçu registers (Mar de Espanha 1864–69 queued as

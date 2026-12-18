@@ -20,9 +20,17 @@ name_variants:
   - PRB-0002
   - PRB-0006
   - CIV-0023
+- value: Simplicio José Ferreira Almandes
+  type: source
+  source_ids:
+  - PAR-0143
+  note: >-
+    "Simplicio José Fer.a Al[m]andes" in the 1871 Rio dispensation (PAR-0143); the third letter is
+    uncertain. An L-form of Armond, as in "Almond" elsewhere.
 event_ids:
 - E-0005
 - E-0153
+- E-0155
 family_ids:
 - F-0006
 occupations:
@@ -285,6 +293,24 @@ notes:
     DESCONHECIDOS. Teste da troca: a leitura que prevalecer tem de explicar também o "natural de
     Thebas" de Eliza e o lugar dela como representante sob o herdeiro n.º 4 de José Cezário em
     1879 (PRB-0006).
+- text: >-
+    2026-12-18 — First cousins. The Rio Câmara Eclesiástica dispensed Simplício and Eliza (P-0017),
+    "moradores no Curato do Senhor Bom Jesus do Rio Pardo", from consanguinity in the second degree
+    of the equal collateral line on 27 November 1871 (PAR-0143, event E-0155; identity strong, not
+    proven). One of his parents was therefore a sibling or half-sibling of José Cezário de Toledo
+    Lima (P-0054) or of Claudina Brandina de Jesus (P-0055) [INFERRED]. The provisão names no
+    parent; no parentage is modelled from it, and conflict 16 (CIV-0060) stays open. The marriage
+    act should follow at Rio Pardo from late November 1871: the Argirita book 1 search narrows to
+    December 1871 – 1872.
+  text_pt: >-
+    2026-12-18 — Primos-irmãos. A Câmara Eclesiástica do Rio dispensou Simplício e Eliza (P-0017),
+    "moradores no Curato do Senhor Bom Jesus do Rio Pardo", do impedimento de consanguinidade em
+    segundo grau da linha transversal igual a 27 de novembro de 1871 (PAR-0143, evento E-0155;
+    identidade forte, não provada). Um dos pais dele era portanto irmão ou meio-irmão de José
+    Cezário de Toledo Lima (P-0054) ou de Claudina Brandina de Jesus (P-0055) [INFERRED]. A provisão
+    não nomeia pais; nenhuma filiação é modelada a partir dela, e o conflito 16 (CIV-0060) continua
+    em aberto. O assento de casamento deve seguir-se no Rio Pardo a partir do fim de novembro de
+    1871: a busca no livro 1 de Argirita estreita-se a dezembro de 1871 – 1872.
 profile: >-
   ## Interesting facts
 
@@ -418,6 +444,14 @@ profile: >-
   (Zona da Mata Mineira).
 
   ## Family and social network
+
+  **[PROVEN record; identity STRONG]** Simplício and Eliza were first cousins. The Rio de Janeiro
+  Câmara Eclesiástica dispensed "Simplicio José Fer.a Al[m]andes" and "Eli[z]a Bal-duina de Toledo",
+  "moradores no Curato do Senhor Bom Jesus do Rio Pardo", from consanguinity "no 2º grão de linha
+  transversal igual" on 27 November 1871 (PAR-0143). [INFERRED] One of Simplício's parents was a
+  sibling of one of Eliza's parents (José Cezário de Toledo Lima or Claudina Brandina de Jesus); the
+  provisão names no parent, so it does not say which, and no parentage is modelled from it. It also
+  dates the marriage: at Rio Pardo, from late November 1871 [INFERRED].
 
   Married into the landed Toledo clan of the Fazenda da Concórdia; Eliza was a
   granddaughter of Ladisláo Egídio Ferreira de Toledo and Matilde Maria de Jesus. A
@@ -650,6 +684,9 @@ profile: >-
 
   ## Sources held (this repository)
 
+  - PAR-0143 (Rio Câmara Eclesiástica provisão, 27 Nov 1871 — dispensation from consanguinity in the
+  second degree: Simplício and Eliza were first cousins; residents of Rio Pardo).
+
   - CIV-0005 (Aristão's 1957 death, names Simplício) · CIV-0013 (Marfiza's 1962 death,
   names Simplício and Eliza) · CIV-0023 (1894 Aristides × João Braga marriage —
   Simplício named as father and witness) · CIV-0060 (1892 civil birth of his daughter Aurora — "commerciante, de quarenta annos, natural de Thebas"; its grandparent clause conflicts with F-0026, see notes).
@@ -851,6 +888,14 @@ profile_pt: >-
   (Zona da Mata Mineira).
 
   ## Família e rede social
+
+  **[PROVEN record; identity STRONG]** Simplício e Eliza eram primos-irmãos. A Câmara Eclesiástica do
+  Rio de Janeiro dispensou "Simplicio José Fer.a Al[m]andes" e "Eli[z]a Bal-duina de Toledo",
+  "moradores no Curato do Senhor Bom Jesus do Rio Pardo", do impedimento de consanguinidade "no 2º
+  grão de linha transversal igual" a 27 de novembro de 1871 (PAR-0143). [INFERRED] Um dos pais de
+  Simplício era irmão de um dos pais de Eliza (José Cezário de Toledo Lima ou Claudina Brandina de
+  Jesus); a provisão não nomeia pais, pelo que não diz qual, e nenhuma filiação é modelada a partir
+  dela. Também data o casamento: no Rio Pardo, a partir do fim de novembro de 1871 [INFERRED].
 
   Casou-se com a família Toledo, proprietária da Fazenda da Concórdia; Eliza era neta de
   Ladisláo Egídio Ferreira de Toledo e Matilde Maria de Jesus. Um possível SEGUNDO
@@ -1087,6 +1132,9 @@ profile_pt: >-
   - Seus próprios registros de nascimento/batismo e óbito — nenhum localizado. [OPEN]
 
   ## Fontes disponíveis (neste repositório)
+
+  - PAR-0143 (provisão da Câmara Eclesiástica do Rio, 27 nov. 1871 — dispensa de consanguinidade em
+  2.º grau: Simplício e Eliza eram primos-irmãos; moradores no Rio Pardo).
 
   - CIV-0005 (óbito de 1957 de Aristão, nomeia Simplício) · CIV-0013 (óbito de 1962 de
   Marfiza, nomeia Simplício e Eliza) · CIV-0023 (casamento de 1894 de Aristides × João

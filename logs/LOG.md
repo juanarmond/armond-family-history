@@ -6,6 +6,18 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-18 (b) — PAR-0143 promoted: Simplício and Eliza were first cousins
+
+On the owner's instruction ("please do your work"), the top-ranked candidate of the value gate below, re-read on the image
+with an enlarged crop: the Rio Câmara Eclesiástica's provisão of 27 Nov 1871 dispensing "Simplicio José Fer.a Al[m]andes"
+and "Eli[z]a Bal-duina de Toledo", "moradores no Curato do S.r Bom Jesus do Rio Pardo", from consanguinity "no 2º grão de
+linha transversal igual" (FS DGS 004626363 img 89, fl. 82). Catalogued as **PAR-0143** with event **E-0155** (other —
+marriage dispensation; strong-evidence: primary record, identity strong). P-0016, P-0017 and F-0006 linked, with name
+variants, notes and EN/PT profile paragraphs; family story (EN/PT) and a What's-new milestone added; record-coverage P-0016
+marriage narrowed to Argirita book 1, Dec 1871 – 1872. [INFERRED] one of Simplício's parents was a sibling of P-0054 or
+P-0055; no parentage modelled, conflict 16 unchanged. Not promoted (remaining candidates, ranked): the Muniz trio
+(PAR-0144 reserved for the 1796 marriage), then the three Nova Friburgo inventories.
+
 ## 2026-12-18 — The 2026-12-18 handoff ingested; 592 new producer scans value-gated
 
 Handoff `3b518023…` (generated 2026-12-18) pinned after `intake.py` was taught the producer's new `privacy_screen`

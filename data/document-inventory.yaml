@@ -8699,3 +8699,44 @@ documents:
     resolution: max-res
     authorisation: "owner 2026-12-17: 'yes please' — authorised bringing in the producer's higher-resolution scans as GOV-0007's images"
     transferred_at: "2026-12-17"
+- inventory_id: DOC-0182
+  status: catalogued
+  added_date: "2026-12-18"
+  apparent_record_type: Ecclesiastical register of provisões (Câmara Eclesiástica, Rio de Janeiro) — FamilySearch
+    native image, two-page spread
+  apparent_people:
+  - Simplicio José Ferreira Al[m]andes (P-0016)
+  - Eliza Bal[duina] de Toledo (P-0017)
+  apparent_event: other
+  image_quality: adequate
+  provenance: >-
+    FamilySearch DGS 004626363, image 89 of 318 (collection 1719212, "Rio de Janeiro > Santíssimo Sacramento >
+    Matrimônios 1870, Ago-1872, Nov"), delivered to the retrieval side on 2026-12-18. Authorised by the owner for
+    promotion on 2026-12-18; read in place at
+    ~/Documents/meu/armond-genealogy-retrieval/research/evidence/images/rec-armond-simplicio-eliza-dispensa-consanguinidade-camara-eclesiastica-rio-1871.jpg
+    and copied byte-for-byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0143-dispensation-simplicio-jose-ferreira-armond-eliza-balbina-de-toledo-1871-rio.jpg
+    sha256: 8fa4f9b4ba2cdafbad874ca3a4bc5ff7deb5d40f0db88d7f92f92dcf312106f3
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 5561
+      pixel_height: 4169
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0143
+  notes:
+  - The entry is the fourth block on folio 82 (right-hand page); the rest of the spread lists unrelated dispensations
+    and licences of November 1871.
+  transfer:
+    producer_path: evidence/images/rec-armond-simplicio-eliza-dispensa-consanguinidade-camara-eclesiastica-rio-1871.jpg
+    producer_sha256: 8fa4f9b4ba2cdafbad874ca3a4bc5ff7deb5d40f0db88d7f92f92dcf312106f3
+    handoff_digest: 3b51802311b2e8e8ee1872dbcd1a25b2044681632310f6fa39a81f7779639a3f
+    resolution: max-res
+    authorisation: "owner 2026-12-18: 'please do your work' (retrieval-drop cycle, AGENTS.md 'Processing a retrieval drop'; promotion of the top-ranked candidate of the 2026-12-18 value gate)"
+    transferred_at: "2026-12-18"

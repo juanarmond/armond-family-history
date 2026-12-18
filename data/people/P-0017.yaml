@@ -22,6 +22,13 @@ name_variants:
   type: source
   source_ids:
   - CIV-0023
+- value: Eliza Balduina de Toledo
+  type: source
+  source_ids:
+  - PAR-0143
+  note: >-
+    "Eli[z]a Bal-duina [de] Toledo" in the 1871 Rio dispensation (PAR-0143): the clerk's rendering of
+    Balbina.
 occupations:
 - value: serviços domesticos
   source_ids:
@@ -32,6 +39,7 @@ occupations:
 event_ids:
 - E-0005
 - E-0154
+- E-0155
 family_ids:
 - F-0006
 - F-0026
@@ -121,6 +129,18 @@ notes:
     de Jesus os pais dela e de José Cezario de Toledo × "Blandina" Maria de Jesus os do marido — o
     inverso da F-0026 (PRB-0006, confirmada). Registado como conflito, não aplicado (conflito 16
     do STATUS; ver P-0016).
+- text: >-
+    2026-12-18 — First cousins. The Rio Câmara Eclesiástica dispensed Eliza and Simplício (P-0016),
+    "moradores no Curato do Senhor Bom Jesus do Rio Pardo", from consanguinity in the second degree
+    of the equal collateral line on 27 November 1871 (PAR-0143, event E-0155; identity strong, not
+    proven): one of her parents (P-0054, P-0055) was a sibling or half-sibling of one of Simplício's
+    parents [INFERRED]. The provisão names no parent; F-0026 is unchanged.
+  text_pt: >-
+    2026-12-18 — Primos-irmãos. A Câmara Eclesiástica do Rio dispensou Eliza e Simplício (P-0016),
+    "moradores no Curato do Senhor Bom Jesus do Rio Pardo", do impedimento de consanguinidade em
+    segundo grau da linha transversal igual a 27 de novembro de 1871 (PAR-0143, evento E-0155;
+    identidade forte, não provada): um dos pais dela (P-0054, P-0055) era irmão ou meio-irmão de um
+    dos pais de Simplício [INFERRED]. A provisão não nomeia pais; a F-0026 não muda.
 profile: >-
   ## Interesting facts
 
@@ -212,6 +232,14 @@ profile: >-
   police delegate of São Paulo do Muriaé, NWS-0003).
 
   ## Family and social network
+
+  **[PROVEN record; identity STRONG]** Eliza and Simplício were first cousins. The Rio de Janeiro
+  Câmara Eclesiástica dispensed "Simplicio José Fer.a Al[m]andes" and "Eli[z]a Bal-duina de Toledo",
+  "moradores no Curato do Senhor Bom Jesus do Rio Pardo", from consanguinity "no 2º grão de linha
+  transversal igual" on 27 November 1871 (PAR-0143). [INFERRED] One of Simplício's parents was a
+  sibling of one of Eliza's parents (José Cezário de Toledo Lima or Claudina Brandina de Jesus); the
+  provisão names no parent, so it does not say which, and no parentage is modelled from it. It also
+  dates the marriage: at Rio Pardo, from late November 1871 [INFERRED].
 
   She is the **Toledo → Armond hinge**: by marrying the Armond Simplício she carried into
   the Armond line the primary-documented Toledo ancestry. Her parents were José Cezário ×
@@ -342,6 +370,9 @@ profile: >-
   unverified against a held record.
 
   ## Sources held (this repository)
+
+  - PAR-0143 (Rio Câmara Eclesiástica provisão, 27 Nov 1871 — dispensation from consanguinity in the
+  second degree: Simplício and Eliza were first cousins; residents of Rio Pardo).
 
   - PRB-0006 (1879 Matilde inventário — Eliza as representante #5 under heir #4 José
   Cezário × Claudina; the parentage proof) · PRB-0001 (1881 Toledo heir list — "cazado
@@ -485,6 +516,14 @@ profile_pt: >-
 
   ## Família e rede social
 
+  **[PROVEN record; identity STRONG]** Eliza e Simplício eram primos-irmãos. A Câmara Eclesiástica do
+  Rio de Janeiro dispensou "Simplicio José Fer.a Al[m]andes" e "Eli[z]a Bal-duina de Toledo",
+  "moradores no Curato do Senhor Bom Jesus do Rio Pardo", do impedimento de consanguinidade "no 2º
+  grão de linha transversal igual" a 27 de novembro de 1871 (PAR-0143). [INFERRED] Um dos pais de
+  Simplício era irmão de um dos pais de Eliza (José Cezário de Toledo Lima ou Claudina Brandina de
+  Jesus); a provisão não nomeia pais, pelo que não diz qual, e nenhuma filiação é modelada a partir
+  dela. Também data o casamento: no Rio Pardo, a partir do fim de novembro de 1871 [INFERRED].
+
   Ela é o **elo Toledo → Armond**: ao casar-se com o Armond Simplício, levou para a
   linhagem Armond a ascendência Toledo documentada em fontes primárias. Seus pais foram
   José Cezário × Claudina (F-0026); seus avós paternos foram **Ladisláo Egídio Ferreira de
@@ -617,6 +656,9 @@ profile_pt: >-
   verificados contra um registro disponível.
 
   ## Fontes disponíveis (neste repositório)
+
+  - PAR-0143 (provisão da Câmara Eclesiástica do Rio, 27 nov. 1871 — dispensa de consanguinidade em
+  2.º grau: Simplício e Eliza eram primos-irmãos; moradores no Rio Pardo).
 
   - PRB-0006 (inventário de Matilde de 1879 — Eliza como representante nº 5 sob o herdeiro
   nº 4 José Cezário × Claudina; a prova da filiação) · PRB-0001 (lista de herdeiros Toledo
