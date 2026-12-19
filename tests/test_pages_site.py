@@ -73,22 +73,6 @@ class PagesSiteEvidenceTest(unittest.TestCase):
         """Records published with their scans: they name no living person and are not withheld."""
         return [rec for rec in self.records if _published(rec, self.living)]
 
-    def test_knowledge_base_drops_rejected_child_links(self) -> None:
-        """A child whose every parent link is rejected is history, not a tie the assistant is told."""
-        base = json.loads((self.site / "kb" / "knowledge-base.json").read_text(encoding="utf-8"))
-        checked = 0
-        for fam in _load_dir(ROOT / "data" / "families"):
-            for child in fam.get("children") or []:
-                rels = child.get("parent_relationships") or []
-                if not rels or any(r.get("status") != "rejected" for r in rels):
-                    continue
-                pid, fid = child["person_id"], fam["id"]
-                self.assertNotIn(pid, base["families"][fid]["children"], f"{pid} on {fid}")
-                if pid in base["people"]:
-                    self.assertNotIn(fid, base["people"][pid]["family_ids"], f"{fid} for {pid}")
-                checked += 1
-        self.assertGreater(checked, 0, "the data holds at least one rejected child link")
-
     def test_publishable_multipage_documents_ship_every_page(self) -> None:
         missing: list[str] = []
         checked_pages = 0
@@ -221,7 +205,7 @@ class PagesSiteFailsClosedTest(unittest.TestCase):
         data = root / "data"
         _write_yaml(data / "people" / "P-0001.yaml", {
             "id": "P-0001", "preferred_name": "Maria Deceased Example", "privacy": "deceased",
-            "family_ids": ["F-0001"],
+            "family_ids": ["F-0001", "F-0002"],
             "notes": [{"text": f"Married {cls.UNSURE_NAME}."}],
         })
         _write_yaml(data / "people" / "P-0002.yaml", {
@@ -232,6 +216,20 @@ class PagesSiteFailsClosedTest(unittest.TestCase):
             "id": "F-0001",
             "partners": [{"person_id": "P-0001"}, {"person_id": "P-0002"}],
             "notes": [{"text": "A note about the couple."}],
+        })
+        # F-0002: one kept child and one whose only parent link is rejected (history).
+        for pid, name in (("P-0003", "Kept Child"), ("P-0004", "Rejected Child")):
+            _write_yaml(data / "people" / f"{pid}.yaml", {
+                "id": pid, "preferred_name": name, "privacy": "deceased",
+                "family_ids": ["F-0002"], "notes": [],
+            })
+        _write_yaml(data / "families" / "F-0002.yaml", {
+            "id": "F-0002",
+            "partners": [{"person_id": "P-0001"}],
+            "children": [
+                {"person_id": pid, "parent_relationships": [{"parent_id": "P-0001", "status": status}]}
+                for pid, status in (("P-0003", "strong-evidence"), ("P-0004", "rejected"))
+            ],
         })
         _write_yaml(data / "events" / "E-0001.yaml", {
             "id": "E-0001", "event_type": "birth",
@@ -286,6 +284,12 @@ class PagesSiteFailsClosedTest(unittest.TestCase):
         # The control record about the deceased person still ships in full.
         self.assertIn("transcription", self._site_yaml("data/sources/civil/CIV-0003.yaml"))
         self.assertTrue((self.site / "evidence/civil/CIV-0003.jpg").exists())
+
+    def test_knowledge_base_drops_rejected_child_links(self) -> None:
+        base = json.loads((self.site / "kb" / "knowledge-base.json").read_text(encoding="utf-8"))
+        self.assertEqual(base["families"]["F-0002"]["children"], ["P-0003"])
+        self.assertEqual(base["people"]["P-0004"]["family_ids"], [])
+        self.assertEqual(base["people"]["P-0003"]["family_ids"], ["F-0002"])
 
     def test_knowledge_base_applies_the_same_rules(self) -> None:
         kb = self.site / "kb"

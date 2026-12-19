@@ -266,11 +266,16 @@ export function projectTreeData({ people, families, events, places, sources, fan
     }
   }
 
+  // Each family's modelled children on a link that is not rejected (a child whose every
+  // parent link is rejected is kept in the data as history, never on a roster).
+  const visibleChildIdsByFamily = {};
   for (const [familyId, family] of Object.entries(families)) {
+    visibleChildIdsByFamily[familyId] = [];
     for (const child of family.children || []) {
       const childId = child?.person_id;
       if (!childId) continue;
       if (!parentsByChild[childId]) parentsByChild[childId] = [];
+      const linksBefore = parentsByChild[childId].length;
 
       const relationships = child.parent_relationships || [];
       if (relationships.length) {
@@ -291,6 +296,8 @@ export function projectTreeData({ people, families, events, places, sources, fan
           parentsByChild[childId].push({ familyId, parentId, status: child.status || "unknown" });
         }
       }
+      const links = parentsByChild[childId].slice(linksBefore);
+      if (!links.length || links.some(isVisibleRelationship)) visibleChildIdsByFamily[familyId].push(childId);
     }
   }
 
@@ -419,18 +426,9 @@ export function projectTreeData({ people, families, events, places, sources, fan
     siblingsByPerson[personId] = [];
     childrenByPerson[personId] = [];
   }
-  for (const family of Object.values(families)) {
+  for (const [familyId, family] of Object.entries(families)) {
     const partnerIds = partnerIdsOf(family);
-    // A child whose every parent link is rejected is kept for the record but is not
-    // on the roster: it must not surface as its former parents' child or as a sibling.
-    const modelledChildIds = stringIds(
-      (family.children || [])
-        .filter((child) => {
-          const rels = Array.isArray(child?.parent_relationships) ? child.parent_relationships : [];
-          return !rels.length || rels.some(isVisibleRelationship);
-        })
-        .map((child) => child?.person_id),
-    );
+    const modelledChildIds = stringIds(visibleChildIdsByFamily[familyId]);
     const documented = (family.documented_children || [])
       .filter((entry) => entry && typeof entry.name === "string" && entry.name.trim())
       .map((entry) => ({

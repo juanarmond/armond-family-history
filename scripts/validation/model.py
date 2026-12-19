@@ -156,6 +156,16 @@ def is_withheld(record: Mapping[str, Any]) -> bool:
     return record.get("withhold_from_site") is True or record.get("held_privately") is True
 
 
+def is_rejected_child(child: Mapping[str, Any]) -> bool:
+    """Whether every parent link of a family's child entry is rejected.
+
+    Such an entry stays in the data as history, but the viewer, the assistant's knowledge
+    base, the GEDCOM export and the audits treat it as no child of that family.
+    """
+    links = child.get("parent_relationships") or []
+    return bool(links) and all(link.get("status") == "rejected" for link in links)
+
+
 def display_path(path: Path, root: Path) -> str:
     try:
         return str(path.resolve().relative_to(root.resolve()))

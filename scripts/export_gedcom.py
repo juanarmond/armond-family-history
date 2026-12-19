@@ -30,10 +30,10 @@ from typing import Any
 
 if __package__:
     from .validation.identifiers import merged_sources
-    from .validation.model import is_living, load_entities, load_yaml
+    from .validation.model import is_living, is_rejected_child, load_entities, load_yaml
 else:  # run as a script, or imported with scripts/ on sys.path
     from validation.identifiers import merged_sources
-    from validation.model import is_living, load_entities, load_yaml
+    from validation.model import is_living, is_rejected_child, load_entities, load_yaml
 
 MONTHS = ["", "JAN", "FEB", "MAR", "APR", "MAY", "JUN",
           "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
@@ -310,8 +310,7 @@ class GedcomBuilder:
         """Whether the child is written as CHIL/FAMC: never when every parent link is
         rejected (a note keeps it instead), nor when the best link is a hypothesis
         and hypotheses are excluded."""
-        status = self.child_link_status(child)
-        return status != "rejected" and self.allowed(status)
+        return not is_rejected_child(child) and self.allowed(self.child_link_status(child))
 
     def resn_privacy(self, level: int) -> None:
         self.emit(level, "RESN", "PRIVACY" if self.version != "5.5.1" else "privacy")
@@ -494,7 +493,7 @@ class GedcomBuilder:
                 continue
             if self.child_linked(child):
                 self.pointer(1, "CHIL", child_id)
-            elif self.child_link_status(child) == "rejected":
+            elif is_rejected_child(child):
                 rejected_children.append(child)
         for index, _documented in enumerate(family.get("documented_children", []), 1):
             self.lines.append(

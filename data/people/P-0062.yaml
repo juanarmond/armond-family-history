@@ -26,6 +26,16 @@ event_ids:
 - E-0162
 family_ids:
 - F-0030
+deliberate_omissions:
+- field: parents
+  reason: >-
+    Parents not named in any held record. Her death event (E-0162) rests on the 1880 declaration
+    and the 1866 funeral-mass certidão in Ladisláo's inventário (PRB-0009), which name her husband
+    but not her parents; her baptism and marriage act are not held.
+  reason_pt: >-
+    Pais não nomeados em nenhum registo guardado. O evento de óbito (E-0162) assenta na declaração
+    de 1880 e na certidão da missa de 1866 do inventário de Ladisláo (PRB-0009), que nomeiam o
+    marido mas não os pais; o batismo e o casamento dela não estão guardados.
 notes:
 - text: >-
     Wife of Francisco Leocádio de Toledo (P-0061), family F-0030. [SUPERSEDED 2026-12-19 — see

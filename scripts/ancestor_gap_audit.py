@@ -36,7 +36,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from validation.model import is_declared_living, safe_load  # noqa: E402
+from validation.model import is_declared_living, is_rejected_child, safe_load  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PEOPLE_DIR = os.path.join(ROOT, "data", "people")
@@ -112,13 +112,14 @@ def main() -> int:
         if data and data.get("id"):
             people[data["id"]] = data
 
-    # Person ids that already have a parentage family (appear as a child).
+    # Person ids that already have a parentage family (appear as a child on a link that
+    # is not rejected).
     have_parents: set[str] = set()
     for path in glob.glob(os.path.join(FAMILY_DIR, "*.yaml")):
         fam = load(path) or {}
         for child in fam.get("children") or []:
             pid = child.get("person_id")
-            if pid:
+            if pid and not is_rejected_child(child):
                 have_parents.add(pid)
 
     # Subject-of-own-vital-record: person id -> [(event id, type, source ids)]
