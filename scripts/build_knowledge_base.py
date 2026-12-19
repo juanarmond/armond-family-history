@@ -60,6 +60,24 @@ def participant_ids(participants: object) -> list[str]:
     ]
 
 
+def visible_child_ids(children: object) -> list[str]:
+    """The modelled children of a family, less any whose every parent link is rejected.
+
+    A rejected child link is kept in the data as history; it must not reach the assistant
+    as an asserted parent-child tie.
+    """
+    kept = []
+    for item in children or []:
+        if not isinstance(item, dict):
+            continue
+        rels = item.get("parent_relationships")
+        rels = [r for r in rels if isinstance(r, dict)] if isinstance(rels, list) else []
+        if rels and all(r.get("status") == "rejected" for r in rels):
+            continue
+        kept.append(item)
+    return participant_ids(kept)
+
+
 def involves_living(participants: object, living: set[str]) -> bool:
     """Whether a participants / partners list names a living person."""
     return any(pid in living for pid in participant_ids(participants))
@@ -227,7 +245,7 @@ def build(
     for fid, fam in families.items():
         public_families[fid] = {
             "partners": participant_ids(fam.get("partners")),
-            "children": participant_ids(fam.get("children")),
+            "children": visible_child_ids(fam.get("children")),
             "documented_children": [
                 {
                     "name": dc.get("name"),
@@ -238,6 +256,17 @@ def build(
                 if isinstance(dc, dict)
             ],
         }
+
+    # A person's families as the assistant sees them: only those that still list the person
+    # as a partner or as a child on a link that is not rejected (a rejected link stays in
+    # the data, and in the person's family_ids, as history).
+    def visible_family_ids(pid: str, person: dict) -> list[str]:
+        kept = []
+        for fid in person.get("family_ids") or []:
+            fam = public_families.get(fid)
+            if fam is None or pid in fam["partners"] or pid in fam["children"]:
+                kept.append(fid)
+        return kept
 
     # --- People: Tier A summaries + Tier B full records (deceased only) -----------
     tier_a_people: dict[str, dict] = {}
@@ -252,7 +281,7 @@ def build(
             "nationality": person.get("nationality"),
             "summary": summarize(person.get("profile")),
             "source_ids": src_ids,
-            "family_ids": person.get("family_ids") or [],
+            "family_ids": visible_family_ids(pid, person),
             "event_ids": person.get("event_ids") or [],
         }
         tier_b[pid] = {
@@ -270,7 +299,7 @@ def build(
                 for oc in person.get("occupations") or []
                 if isinstance(oc, dict)
             ],
-            "family_ids": person.get("family_ids") or [],
+            "family_ids": visible_family_ids(pid, person),
             "event_ids": person.get("event_ids") or [],
             "source_ids": src_ids,
             "notes": [

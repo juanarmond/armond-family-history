@@ -581,6 +581,35 @@ test("a rejected parentage edge neither links a person to the subject nor names 
   assert.equal(data.people["P-0002"].connection, null, "a connected person shows its relationship, not a connection note");
 });
 
+test("a child whose every parent link is rejected is left out of the children and siblings rosters", () => {
+  const rel = (parent, status) => ({ parent_id: parent, relationship_type: "biological", status, source_ids: [] });
+  const input = {
+    people: {
+      "P-0010": { id: "P-0010", preferred_name: "Father", privacy: "deceased" },
+      "P-0011": { id: "P-0011", preferred_name: "Son", privacy: "deceased" },
+      "P-0012": { id: "P-0012", preferred_name: "Son's Wife", privacy: "deceased" },
+    },
+    families: {
+      "F-1": {
+        id: "F-1",
+        partners: [{ person_id: "P-0010", role: "spouse" }],
+        children: [
+          { person_id: "P-0011", parent_relationships: [rel("P-0010", "strong-evidence")] },
+          { person_id: "P-0012", parent_relationships: [rel("P-0010", "rejected")] },
+        ],
+      },
+    },
+    events: {},
+    places: {},
+    sources: {},
+    fan: {},
+  };
+  const data = projectTreeData(input);
+  const ids = (list) => list.filter((s) => s.type === "person").map((s) => s.id);
+  assert.deepEqual(ids(data.people["P-0010"].children), ["P-0011"], "the rejected child is not a child");
+  assert.deepEqual(ids(data.people["P-0011"].siblings), [], "nor a sibling of the kept child");
+});
+
 test("a connection note shows only for someone the tree does not connect", () => {
   const input = {
     people: {

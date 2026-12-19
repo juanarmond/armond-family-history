@@ -421,7 +421,16 @@ export function projectTreeData({ people, families, events, places, sources, fan
   }
   for (const family of Object.values(families)) {
     const partnerIds = partnerIdsOf(family);
-    const modelledChildIds = stringIds((family.children || []).map((child) => child?.person_id));
+    // A child whose every parent link is rejected is kept for the record but is not
+    // on the roster: it must not surface as its former parents' child or as a sibling.
+    const modelledChildIds = stringIds(
+      (family.children || [])
+        .filter((child) => {
+          const rels = Array.isArray(child?.parent_relationships) ? child.parent_relationships : [];
+          return !rels.length || rels.some(isVisibleRelationship);
+        })
+        .map((child) => child?.person_id),
+    );
     const documented = (family.documented_children || [])
       .filter((entry) => entry && typeof entry.name === "string" && entry.name.trim())
       .map((entry) => ({

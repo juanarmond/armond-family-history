@@ -73,6 +73,22 @@ class PagesSiteEvidenceTest(unittest.TestCase):
         """Records published with their scans: they name no living person and are not withheld."""
         return [rec for rec in self.records if _published(rec, self.living)]
 
+    def test_knowledge_base_drops_rejected_child_links(self) -> None:
+        """A child whose every parent link is rejected is history, not a tie the assistant is told."""
+        base = json.loads((self.site / "kb" / "knowledge-base.json").read_text(encoding="utf-8"))
+        checked = 0
+        for fam in _load_dir(ROOT / "data" / "families"):
+            for child in fam.get("children") or []:
+                rels = child.get("parent_relationships") or []
+                if not rels or any(r.get("status") != "rejected" for r in rels):
+                    continue
+                pid, fid = child["person_id"], fam["id"]
+                self.assertNotIn(pid, base["families"][fid]["children"], f"{pid} on {fid}")
+                if pid in base["people"]:
+                    self.assertNotIn(fid, base["people"][pid]["family_ids"], f"{fid} for {pid}")
+                checked += 1
+        self.assertGreater(checked, 0, "the data holds at least one rejected child link")
+
     def test_publishable_multipage_documents_ship_every_page(self) -> None:
         missing: list[str] = []
         checked_pages = 0
