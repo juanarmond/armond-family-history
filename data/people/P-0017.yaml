@@ -29,13 +29,21 @@ name_variants:
   note: >-
     "Eli[z]a Bal-duina [de] Toledo" in the 1871 Rio dispensation (PAR-0143): the clerk's rendering of
     Balbina.
+- value: Elizia Balbina de Toledo
+  type: source
+  source_ids:
+  - PRB-0017
+  note: >-
+    "sua mulher Elizia Balbina de Toledo" (oficial's certidão, 11 May 1876) and "Por mim e minha Mulher
+    Elizia Balbina de Tolledo" (her husband's signature, 22 October 1877) in the divisão of the Fazenda
+    do Retiro (PRB-0017, fl.6 and fl.114).
 - value: Elisa Baldoina de Toledo
   type: source
   source_ids:
   - PRB-0006
   note: >-
-    The partilha of 1 August 1885 in Mathilde's inventário (PRB-0006, f.375–375v, f.378, f.454v; read
-    in the producer's copy, not yet held): "Dona Elisa Baldoina de Toledo e seu marido Simplicio José
+    The partilha of 1 August 1885 in Mathilde's inventário (PRB-0006, f.375–375v, f.378, f.454v; held
+    since 2026-12-19): "Dona Elisa Baldoina de Toledo e seu marido Simplicio José
     Ferreira Armond"; f.372 of the same cálculo writes "Elisa Balbina de Toledo". PRB-0011, a later
     extract of the couple's folha, writes "Eliza Baldoina de Tollêdo".
 occupations:
@@ -50,13 +58,25 @@ event_ids:
 - E-0154
 - E-0155
 family_ids:
+- F-0030
 - F-0006
 - F-0026
+deliberate_omissions:
+- field: death
+  reason: >-
+    No death event: her óbito is unlocated. She is last shown alive at her daughter's 1894 marriage,
+    held in her house (CIV-0023), and was dead by 1 November 1957 (CIV-0005); a span that wide is
+    not an evidenced date. See the profile (Identity, Death) and Open questions.
+  reason_pt: >-
+    Sem evento de óbito: seu óbito não foi localizado. Aparece viva pela última vez no casamento da
+    filha em 1894, celebrado em sua casa (CIV-0023), e já tinha falecido em 1 de novembro de 1957
+    (CIV-0005); um intervalo tão largo não é uma data comprovada. Ver o perfil (Identidade, Óbito) e
+    as Questões em aberto.
 notes:
 - text: Ahnentafel position 17.
   text_pt: Posição 17 no Ahnentafel.
 - text: >-
-    [SUPERSEDED 2026-12-18 (f) — this reading is withdrawn and the F-0026 link is a hypothesis; see
+    [SUPERSEDED 2026-12-19 — see the note of that date] [SUPERSEDED 2026-12-18 (f) — this reading is withdrawn and the F-0026 link is a hypothesis; see
     the note of that date below.] PARENTAGE CONFIRMED (7 August 2026, PRB-0006 Film 2 triage): Eliza is a daughter
     of José Cezário de Toledo Lima (P-0054) and Claudina Brandina de Jesus (P-0055),
     family F-0026. Evidence: the 1879 Matilde inventário (PRB-0006), Film 2 triage,
@@ -70,7 +90,7 @@ notes:
     (PRB-0008 item 6; PRB-0009 item 6) is JC's OWN SON with the Toledo surname — a
     DIFFERENT person from our Simplício Armond who has the Armond surname.
   text_pt: >-
-    [SUPERADO em 2026-12-18 (f) — esta leitura fica retirada e o vínculo à F-0026 é hipótese; ver a
+    [SUPERADO em 2026-12-19 — ver a nota dessa data] [SUPERADO em 2026-12-18 (f) — esta leitura fica retirada e o vínculo à F-0026 é hipótese; ver a
     nota dessa data abaixo.] FILIAÇÃO CONFIRMADA (7 de agosto de 2026, triagem do Filme 2 do PRB-0006): Eliza
     é filha de José Cezário de Toledo Lima (P-0054) e Claudina Brandina de Jesus
     (P-0055), família F-0026. Evidência: o inventário de Matilde de 1879 (PRB-0006),
@@ -102,16 +122,16 @@ notes:
     Namesake caution (do NOT treat as a variant of Eliza): the 13 November 1880
     citation audience in the Ladisláo Toledo estate names "Simplicio José Ferreira
     Armond e sua mulher Maria Dulcelina de Toledo" — a scribe's slip substituting the
-    name of Eliza's sister Maria Dulcelina de Toledo (a documented child on F-0026)
+    name of [SUPERSEDED 2026-12-19 — see the note of that date] Eliza's sister Maria Dulcelina de Toledo (a documented child on F-0026)
     for Eliza. It does not indicate a second wife of Simplício.
   text_pt: >-
     Cuidado com homônimo (NÃO tratar como variante de Eliza): a audiência de citação de
     13 de novembro de 1880 no inventário de Ladisláo Toledo nomeia "Simplicio José
     Ferreira Armond e sua mulher Maria Dulcelina de Toledo" — um lapso do escrivão que
-    substituiu Eliza pelo nome de sua irmã Maria Dulcelina de Toledo (uma filha
+    substituiu Eliza pelo nome de [SUPERADO em 2026-12-19 — ver a nota dessa data] sua irmã Maria Dulcelina de Toledo (uma filha
     documentada em F-0026). Isso não indica uma segunda esposa de Simplício.
 - text: >-
-    [SUPERSEDED 2026-12-18 (f): PRB-0011 is a later extract of the couple's folha in Mathilde's
+    [SUPERSEDED 2026-12-19 — see the note of that date] [SUPERSEDED 2026-12-18 (f): PRB-0011 is a later extract of the couple's folha in Mathilde's
     partilha of 1 August 1885 (same figures, PRB-0006 f.455–455v), paid to Simplício "e sua mulher"
     jointly; it is not a c.1919 estate, and "Eliza is the underlying Toledo heir, her share paid to her
     husband" is withdrawn.] 1919 Toledo estate (Leopoldina): the partilha payment folio PRB-0011 allots a fazenda
@@ -122,7 +142,7 @@ notes:
     c.1919. The decedent whose estate is divided, and the date/place, are off the retained
     folio (the 1919/Leopoldina identification is the retrieval agent's).
   text_pt: >-
-    [SUPERADO em 2026-12-18 (f): o PRB-0011 é um extrato posterior da folha do casal na partilha de
+    [SUPERADO em 2026-12-19 — ver a nota dessa data] [SUPERADO em 2026-12-18 (f): o PRB-0011 é um extrato posterior da folha do casal na partilha de
     Mathilde de 1 de agosto de 1885 (mesmos valores, PRB-0006 f.455–455v), paga a Simplício "e sua
     mulher" em conjunto; não é um espólio de c.1919, e "Eliza é a herdeira Toledo de origem, com sua
     quota paga ao marido" fica retirado.] Espólio Toledo de 1919 (Leopoldina): a folha de pagamento de partilha PRB-0011 destina
@@ -137,7 +157,7 @@ notes:
     de Toledo, de trinta e [cinco?] annos de idade, de serviços domesticos, casada, natural de
     Thebas". Its grandparent clause makes Francisco Leocadio de Toledo × Maria Joaquina de Jesus
     her parents and José Cezario de Toledo × "Blandina" Maria de Jesus her husband's — the reverse
-    of F-0026 (PRB-0006, confirmed). Recorded as a conflict, not applied (STATUS conflict 16; see
+    of F-0026 (PRB-0006, confirmed). [SUPERSEDED 2026-12-19 — see the note of that date] Recorded as a conflict, not applied (STATUS conflict 16; see
     P-0016). [2026-12-18 (f): the 1885 partilha in PRB-0006 says the same as CIV-0060; F-0026 is now
     a hypothesis.]
   text_pt: >-
@@ -145,20 +165,20 @@ notes:
     Balbina de Toledo, de trinta e [cinco?] annos de idade, de serviços domesticos, casada,
     natural de Thebas". A cláusula dos avós faz de Francisco Leocadio de Toledo × Maria Joaquina
     de Jesus os pais dela e de José Cezario de Toledo × "Blandina" Maria de Jesus os do marido — o
-    inverso da F-0026 (PRB-0006, confirmada). Registado como conflito, não aplicado (conflito 16
+    inverso da F-0026 (PRB-0006, confirmada). [SUPERADO em 2026-12-19 — ver a nota dessa data] Registado como conflito, não aplicado (conflito 16
     do STATUS; ver P-0016). [2026-12-18 (f): a partilha de 1885 no PRB-0006 diz o mesmo que o
     CIV-0060; a F-0026 é agora hipótese.]
 - text: >-
     2026-12-18 — First cousins. The Rio Câmara Eclesiástica dispensed Eliza and Simplício (P-0016),
     "moradores no Curato do Senhor Bom Jesus do Rio Pardo", from consanguinity in the second degree
     of the equal collateral line on 27 November 1871 (PAR-0143, event E-0155; identity strong, not
-    proven): one of her parents (P-0054, P-0055) was a sibling or half-sibling of one of Simplício's
+    proven): [SUPERSEDED 2026-12-19 — see the note of that date] one of her parents (P-0054, P-0055) was a sibling or half-sibling of one of Simplício's
     parents [INFERRED]. The provisão names no parent; F-0026 is unchanged.
   text_pt: >-
     2026-12-18 — Primos-irmãos. A Câmara Eclesiástica do Rio dispensou Eliza e Simplício (P-0016),
     "moradores no Curato do Senhor Bom Jesus do Rio Pardo", do impedimento de consanguinidade em
     segundo grau da linha transversal igual a 27 de novembro de 1871 (PAR-0143, evento E-0155;
-    identidade forte, não provada): um dos pais dela (P-0054, P-0055) era irmão ou meio-irmão de um
+    identidade forte, não provada): [SUPERADO em 2026-12-19 — ver a nota dessa data] um dos pais dela (P-0054, P-0055) era irmão ou meio-irmão de um
     dos pais de Simplício [INFERRED]. A provisão não nomeia pais; a F-0026 não muda.
 - text: >-
     2026-12-18 (f) — PRB-0006 checked on the images (owner-approved). Held folio 9 of the 1879 título:
@@ -173,7 +193,7 @@ notes:
     equals one share from each line (659$888 + 879$850) [INFERRED arithmetic]. With CIV-0060 (the same
     parents), PRB-0008 (absent from José Cezário's nine children) and PAR-0143 (first cousins), the
     lead researcher's assessment is that she was Francisco Leocádio's daughter. On the owner's approval
-    the F-0026 link is lowered to hypothesis; nothing is restructured (no link to F-0030) until the
+    the F-0026 link is lowered to hypothesis; [SUPERSEDED 2026-12-19 — see the note of that date] nothing is restructured (no link to F-0030) until the
     owner adjudicates STATUS conflict 16. A second estate says the same: Ladisláo's inventário (PRB-0009 process, fl.129, read in the
     producer's copy, not held) lists Maria Joaquina de Jesus's legitimate children by Francisco
     Leocádio as "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de Toledo - Elisa
@@ -191,665 +211,808 @@ notes:
     casal, 1:539$738, é igual a uma parte de cada linha (659$888 + 879$850) [INFERRED, aritmética]. Com
     o CIV-0060 (os mesmos pais), o PRB-0008 (ausente dos nove filhos de José Cezário) e o PAR-0143
     (primos-irmãos), a avaliação do pesquisador principal é que ela era filha de Francisco Leocádio.
-    Com a aprovação do proprietário, o vínculo à F-0026 baixa para hipótese; nada se reestrutura
+    Com a aprovação do proprietário, o vínculo à F-0026 baixa para hipótese; [SUPERADO em 2026-12-19 — ver a nota dessa data] nada se reestrutura
     (nenhum vínculo à F-0030) até o proprietário decidir o conflito 16 do STATUS. Um segundo espólio diz o mesmo: o inventário de Ladisláo (processo do PRB-0009, fl.129, lido
     na cópia do produtor, não guardado) arrola os filhos legítimos de Maria Joaquina de Jesus com
     Francisco Leocádio como "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de
     Toledo - Elisa hoje casada com Simplicio José Ferreira Armond - Adolpho".
+- text: >-
+    2026-12-19 — STATUS conflict 16 resolved; her parents are modelled. On new records in the
+    retrieval drop of 2026-12-19 (snapshot 0abec5f7…), Eliza is a child of Francisco Leocádio de
+    Toledo (P-0061) × Maria Joaquina de Jesus (P-0062) in F-0030, at strong-evidence — not
+    confirmed, since no baptism or marriage act naming her parents is held — and her child link to
+    José Cezário de Toledo Lima × Claudina Brandina de Jesus (F-0026) is rejected, kept in the data
+    as history and hidden in the viewer. Two estates name her parents: the partilha of 1 August 1885
+    in Mathilde's inventário, "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José
+    Ferreira Armond", the fourth of Francisco Leocádio × Maria Joaquina's six children (PRB-0006,
+    fl.375–375v, now held); and the declaration made by Mathilde's inventariante Cezario José de
+    Toledo at a hearing of 14 August 1880 in Ladisláo's inventário, that Maria Joaquina died in 1866
+    leaving "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de Toledo - Elisa
+    hoje casada com Simplicio José Ferreira Armond - Adolfo" (PRB-0009, fl.129, with a joined
+    certidão of a funeral mass said for her at the Fazenda do Socorro on 16 April 1866). CIV-0060
+    (1892) gives the same couple as her daughter's maternal grandparents, and she is absent from
+    José Cezário's nine children of 1867 (PRB-0008). Her husband Simplício (P-0016) is José Cezário
+    × Claudina's son (F-0026); the two fathers were brothers, so she and Simplício were first
+    cousins through their fathers, as the 1871 dispensation states (PAR-0143) — and whether
+    Francisco Leocádio was Ladisláo's son or son-in-law (STATUS conflict 15, "son" favoured) does
+    not change that they were first cousins. Her five siblings are documented children of F-0030:
+    Mathildes Olimpia, Francisca Leocadia, Lindolpho José, Antonia Augusta and Adolpho Benevides.
+    Her father was alive in 1879–1880, is reported dead on 6 September 1883 [LEAD — the producer's
+    reading of PRB-0006, not re-read here] and was "finado" by the partilha of 1 August 1885
+    (PRB-0006). In the 1876–1877 divisão of the Fazenda do Retiro she is "sua mulher Elizia Balbina
+    de Toledo" of Simplício, one of Claudina's children (PRB-0017, fl.6 and fl.114). Kinship: she
+    stays Ahnentafel 17; her parents are 34/35 (Aristão's maternal grandparents); her grandparents
+    Ladisláo × Mathilde, 68/69, are also Simplício's (64/65). Superseded by this note — marked in
+    the notes above and removed from the profile: that she was José Cezário × Claudina's daughter;
+    that she was the heir in Mathilde's estate with her husband named first as her legal
+    representative; and that the 1867 "Simplicio José Ferreira de Tolledo" and Maria Dulcelina de
+    Toledo were her siblings (they were her husband's, her first cousins).
+  text_pt: >-
+    2026-12-19 — Conflito 16 do STATUS resolvido; seus pais estão modelados. Com registros novos da
+    entrega da pesquisa de 2026-12-19 (instantâneo 0abec5f7…), Eliza é filha de Francisco Leocádio
+    de Toledo (P-0061) × Maria Joaquina de Jesus (P-0062) na F-0030, em strong-evidence — não
+    confirmado, porque não se guarda batismo nem assento de casamento que nomeie seus pais — e o seu
+    vínculo de filha com José Cezário de Toledo Lima × Claudina Brandina de Jesus (F-0026) é
+    rejeitado, mantido nos dados como histórico e oculto no visualizador. Dois espólios nomeiam seus
+    pais: a partilha de 1 de agosto de 1885 no inventário de Mathilde, "Quarto. Dona Elisa Baldoina
+    de Toledo e seu marido Simplicio José Ferreira Armond", a quarta dos seis filhos de Francisco
+    Leocádio × Maria Joaquina (PRB-0006, fl.375–375v, agora guardada); e a declaração feita pelo
+    inventariante de Mathilde, Cezario José de Toledo, numa audiência de 14 de agosto de 1880 no
+    inventário de Ladisláo, de que Maria Joaquina morreu em 1866 deixando "Mathilde - Francisca -
+    Lindolpho José de Toledo - Antonia Augusta de Toledo - Elisa hoje casada com Simplicio José
+    Ferreira Armond - Adolfo" (PRB-0009, fl.129, com uma certidão junta de missa de corpo presente
+    rezada por ela na Fazenda do Socorro em 16 de abril de 1866). O CIV-0060 (1892) dá o mesmo casal
+    como avós maternos de sua filha, e ela não está entre os nove filhos de José Cezário de 1867
+    (PRB-0008). Seu marido Simplício (P-0016) é filho de José Cezário × Claudina (F-0026); os dois
+    pais eram irmãos, de modo que ela e Simplício eram primos-irmãos pelos pais, como diz a dispensa
+    de 1871 (PAR-0143) — e se Francisco Leocádio era filho ou genro de Ladisláo (conflito 15 do
+    STATUS, "filho" favorecido) não muda que fossem primos-irmãos. Seus cinco irmãos são filhos
+    documentados da F-0030: Mathildes Olimpia, Francisca Leocadia, Lindolpho José, Antonia Augusta e
+    Adolpho Benevides. Seu pai estava vivo em 1879–1880, é dado como falecido em 6 de setembro de
+    1883 [LEAD — leitura do produtor no PRB-0006, não relida aqui] e já era "finado" na partilha de
+    1 de agosto de 1885 (PRB-0006). Na divisão da Fazenda do Retiro de 1876–1877 ela é "sua mulher
+    Elizia Balbina de Toledo" de Simplício, um dos filhos de Claudina (PRB-0017, fl.6 e fl.114).
+    Parentesco: continua Ahnentafel 17; seus pais são os 34/35 (avós maternos de Aristão); seus avós
+    Ladisláo × Mathilde, 68/69, são também os de Simplício (64/65). Ficam superadas por esta nota —
+    marcadas nas notas acima e retiradas do perfil: que ela era filha de José Cezário × Claudina;
+    que era a herdeira no espólio de Mathilde, com o marido nomeado primeiro como seu representante
+    legal; e que o "Simplicio José Ferreira de Tolledo" de 1867 e Maria Dulcelina de Toledo eram
+    seus irmãos (eram irmãos do marido, primos-irmãos dela).
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN record; parentage under review]** José Cezário de Toledo Lima's 1867 fazenda (PRB-0008) — her father's on the model still in the tree, her uncle's and father-in-law's on the 1885 evidence below — included ten enslaved people — Lucas, Pedro and Luiza ("de nação", African-born) and seven crioulo/a individuals — appraised at roughly 800$000 to 1:700$000 each, alongside ~32,000 coffee plants. On either reading she grew up inside the slaveholding coffee economy of the Toledo Concórdia; the Lei Áurea abolishing slavery came more than a decade after her birth.
+  - **[PROVEN records]** Two estates name her parents. At a hearing in her grandfather Ladisláo's
+  inventário on 14 August 1880, Mathilde's inventariante Cezario José de Toledo declared that her
+  mother, Maria Joaquina de Jesus, wife of Francisco Leocádio de Toledo, had died in 1866 leaving
+  six children, among them "Elisa hoje casada com Simplicio José Ferreira Armond" (PRB-0009,
+  fl.129); a priest's certidão of a funeral mass said for Maria Joaquina at the Fazenda do Socorro
+  on 16 April 1866 was joined to it. Five years later the partilha of her grandmother Mathilde's
+  estate named her "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira
+  Armond" — the fourth of Francisco Leocádio and Maria Joaquina's six children (PRB-0006,
+  fl.375–375v).
 
-  - **[PROVEN]** She is named twice in her grandmother Mathilde's Leopoldina estate (PRB-0006): in the 1879 título as the wife of Simplício, José Cezário's fifth representante ("Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo"); and in the partilha of 1 August 1885 as "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira Armond" — the fourth of the six children of Francisco Leocádio de Toledo and Maria Joaquina de Jesus. The couple drew one joint share of 1:539$738, which equals a share from each line (659$888 + 879$850) [INFERRED arithmetic]. (Read in the producer's copy of the 1885 pages, not yet held here.)
+  - **[PROVEN record; identity strong]** She married her first cousin, Simplício José Ferreira
+  Armond (P-0016), a son of her father's brother José Cezário de Toledo Lima: the Rio de Janeiro
+  Câmara Eclesiástica dispensed them from consanguinity in the second degree of the equal collateral
+  line on 27 November 1871 (PAR-0143). Her grandparents, Ladisláo Egídio Ferreira de Toledo and
+  Mathilde Maria de Jesus, were therefore his too, and they stand twice in this family's pedigree
+  [INFERENCE from the modelled family chain].
 
-  - **[INFERRED]** On the model still in the tree, every documented ancestor before Simplício enters through Eliza's Toledo line. On the 1885 evidence the same Toledo grandparents, Ladisláo and Mathilde, stand behind both of them: she and Simplício were first cousins, grandchildren of the same couple.
+  - **[PROVEN figures; INFERENCE arithmetic]** The couple's share in Mathilde's estate was two
+  shares in one: 1:539$738 = 659$888, what each of José Cezário's children received, plus 879$850,
+  what each of Francisco Leocádio's received (PRB-0006, fl.378). In José Cezário's line the couple
+  is "Simplicio José Ferreira Armond e sua mulher Dona Eliza Balbina de Toledo"; in her father's,
+  "Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira Armond" — the blood heir first
+  in each.
 
-  - **[PROVEN]** Part of the Concórdia was sold out of the Toledo family in 1877 (PRB-0003): a set of her co-heirs sold their shares held "em commum" to Capitão Antonio Belizandro dos Reis Meirelles, several of them signing from São João del-Rei and Rio de Janeiro. Eliza is not named among those sellers; her share was assigned only in the partilha of 1 August 1885, paid jointly with her husband's (PRB-0006). (The payment folio PRB-0011, once dated c.1919, is a later extract of that 1885 folha.)
+  - **[PROVEN record]** José Cezário de Toledo Lima's 1867 fazenda (PRB-0008) — her uncle's, and
+  later her father-in-law's — included ten enslaved people — Lucas, Pedro and Luiza ("de nação",
+  African-born) and seven crioulo/a individuals — appraised at roughly 800$000 to 1:700$000 each,
+  alongside ~32,000 coffee plants. Her father was a declared co-possessor of the family's Concórdia
+  lands in 1856 (GOV-0003) and owed his brother 3:885$000 on a note of 1859 (PRB-0008). She grew up
+  inside the slaveholding coffee economy of the Toledo holdings; the Lei Áurea abolishing slavery
+  came some three decades after her birth.
 
-  - **[CONTEXTUAL]** The Zona da Mata coffee boom that made her family's wealth was already passing its peak at the time of her 1879 inheritance: the Lei Áurea (1888) would end the enslaved-labour system on which the fazendas depended, and global overproduction was beginning to erode coffee prices. The landed wealth she inherited was real but fragile.
+  - **[PROVEN]** Part of the Concórdia was sold out of the Toledo family in 1877 (PRB-0003): a set
+  of her co-heirs sold their shares held "em commum" to Capitão Antonio Belizandro dos Reis
+  Meirelles, several of them signing from São João del-Rei and Rio de Janeiro. Eliza is not named
+  among those sellers; her share was assigned only in the partilha of 1 August 1885, paid jointly
+  with her husband's (PRB-0006). (The payment folio PRB-0011, once dated c.1919, is a later extract
+  of that 1885 folha.)
 
-  - **[INFERRED]** She is recorded under several name forms across the documents — Eliza Balbina de Toledo, Eliza Balbina de Tolledo, Elisa Baldoina de Toledo (1885), Eliza Balduina de Toledo (1871), Elisa Balbina de Jesus, Eliza Ferreira Armand, Eliza Ferreira Toledo — reflecting both the married/maiden name conventions of 19th-century Brazil and clerks' varying interpretations of the same woman across sixty years of records.
+  - **[CONTEXTUAL]** The Zona da Mata coffee boom that made her family's wealth was already passing
+  its peak when her grandmother died in 1879: the Lei Áurea (1888) would end the enslaved-labour
+  system on which the fazendas depended, and global overproduction was beginning to erode coffee
+  prices. The landed wealth she inherited was real but fragile.
+
+  - **[INFERRED]** She is recorded under several name forms across the documents — Eliza Balbina de
+  Toledo or Tolledo, Elizia Balbina de Toledo (1876–1877, 1892), Elisa Baldoina de Toledo (1885),
+  Eliza Balduina de Toledo (1871), Elisa Balbina de Jesus (1894), Eliza Ferreira Armand, Eliza
+  Ferreira Toledo — reflecting both the married/maiden name conventions of 19th-century Brazil and
+  clerks' varying interpretations of the same woman across sixty years of records.
 
   ## Identity
 
-  Recorded under both her Toledo maiden name and her Armond married name. In her
-  grandmother Mathilde's estate she is **Eliza Balbina de Tolledo** (the 1879 título,
-  PRB-0006; the 1881 heir list, PRB-0001) and **Elisa Balbina / Elisa Baldoina de Toledo**
-  (the 1885 partilha, PRB-0006) [PROVEN]; on her daughter
-  Aristides's 1894 marriage she carries her mother's surname as **Elisa Balbina de
-  Jesus** (CIV-0023) [PROVEN]; and on her children's mid-20th-century civil deaths as
-  **Eliza Ferreira Armand** (Aristão's 1957 death, CIV-0005) and **Eliza Ferreira
-  Toledo** (Marfiza's 1962 death, CIV-0013). All are the same woman; the married and
-  maiden forms are both preserved.
+  Recorded under both her Toledo maiden name and her Armond married name. In her grandmother
+  Mathilde's estate she is **Eliza Balbina de Tolledo** (the 1879 título, PRB-0006; the 1881 heir
+  list, PRB-0001) and **Elisa Balbina / Elisa Baldoina de Toledo** (the 1885 partilha, PRB-0006)
+  [PROVEN]; in the 1876–1877 divisão of the Fazenda do Retiro and on her daughter Aurora's 1892
+  birth, **Elizia Balbina de Toledo** (PRB-0017, CIV-0060); on her daughter Aristides's 1894
+  marriage she carries her mother's surname as **Elisa Balbina de Jesus** (CIV-0023) [PROVEN]; and
+  on her children's mid-20th-century civil deaths she is **Eliza Ferreira Armand** (Aristão's 1957
+  death, CIV-0005) and **Eliza Ferreira Toledo** (Marfiza's 1962 death, CIV-0013). All are the same
+  woman; the married and maiden forms are both preserved.
 
-  - **Parents — under review (STATUS conflict 16):** modelled on family F-0026 as a
-  daughter of José Cezário de Toledo Lima (P-0054) × Claudina Brandina de Jesus (P-0055).
-  That link was "confirmed" from 7 August 2026 and is a **hypothesis** since 2026-12-18.
-  Re-read on the images, the 1879 título does not name her as José Cezário's child: among
-  his representantes it lists "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina
-  de Tolledo. 5º", with "N" (neto) pencilled over Simplício's name, while the married
-  granddaughters on the same folios are entered under their own names ("Maria Bulandina de
-  Tolledo, cazada com Manoel Marques Jorge") [PROVEN]. The earlier reading — that Simplício
-  was named first as her legal representative and that she was the heir — is withdrawn. The
-  partilha of 1 August 1885 in the same estate names her as the fourth of the six children
-  of **Francisco Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (P-0062)**, José
-  Cezário's brother and his wife [PROVEN record; read in the producer's copy, not yet held].
-  Aurora's 1892 birth names the same couple as her parents (CIV-0060), and she is absent
-  from José Cezário's nine children of 1867 (PRB-0008). The combined evidence favours
-  Francisco Leocádio × Maria Joaquina [INFERRED — the lead researcher's assessment]; the
-  tree is unchanged until the owner decides.
+  - **Parents: Francisco Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (P-0062)**, family
+  F-0030 — strong-evidence since 2026-12-19 (STATUS conflict 16, resolved). The 1880 declaration
+  (PRB-0009, fl.129) and the 1885 partilha (PRB-0006, fl.375–375v) name her their daughter; her
+  daughter Aurora's 1892 birth gives the same couple as Aurora's maternal grandparents (CIV-0060);
+  and she is absent from José Cezário's nine children of 1867 and from every folha of his 1869
+  partilha (PRB-0008). The link is held at strong-evidence, not confirmed, because no baptism or
+  marriage act naming her parents is held. Her mother died in 1866, when Eliza was a child; her
+  father was alive in 1879–1880, is reported dead on 6 September 1883 [LEAD — the producer's reading
+  of PRB-0006, not re-read here] and was "finado" by the partilha of 1 August 1885 (PRB-0006). The
+  earlier model, which made her a daughter of José Cezário de Toledo Lima × Claudina Brandina de
+  Jesus (F-0026), is rejected; its history is kept in the notes.
 
-  - **Simplício de Toledo (1867) — her brother or her husband?** The two 1867 inventários
-  (PRB-0008 item 6; PRB-0009 item 6) list "Simplicio José Ferreira de Tolledo, solteiro de
-  quatorze annos", José Cezário's sixth child; the tree has modelled him as her brother,
-  distinct from her husband. The 1879 título and the 1885 partilha put her husband exactly
-  in that place among José Cezário's children, and her husband's age in 1892 (forty,
-  CIV-0060) fits; the assessment is that he is her husband [INFERRED, strong], which is
-  also what makes them first cousins (PAR-0143).
+  - **Her husband was her cousin.** The 1867 "Simplicio José Ferreira de Tolledo, solteiro de
+  quatorze annos", José Cezário's sixth child, whom the tree once modelled as her brother, was her
+  husband (P-0016) [strong-evidence]: in the 1876 divisão the oficial cites "Simplicio Joze Ferreira
+  [uncertain: Almondes / Armondes] [e] sua mulher Elizia Balbina de Toledo", and he signs "Por mim e
+  minha Mulher Elizia Balbina de Tolledo" (PRB-0017, fl.6 and fl.114).
 
-  - **Birth:** c.1857 by her age at Aurora's 1892 birth registration, "de trinta e [cinco?] annos … natural de Thebas" (CIV-0060, E-0154) [hypothesis — a son's declaration; the units word is uncertain and her daughter Marfiza was born c.1873, so the age may be low]. Earlier estimate: c.1850–1855 [INFERRED] — no baptism located; she was already bearing
-  children by the early 1870s (Marfiza b.~1873, CIV-0013; Aristides b.~1875, CIV-0023).
+  - **Birth:** c.1857 by her age at Aurora's 1892 birth registration, "de trinta e [cinco?] annos …
+  natural de Thebas" (CIV-0060, E-0154) [hypothesis — a son's declaration; the units word is
+  uncertain, and with Marfiza born c.1873 and the dispensation of 1871 the age may be low]. Earlier
+  estimate: c.1850–1855 [INFERRED] — no baptism located; she was already bearing children by the
+  early 1870s (Marfiza b.~1873, CIV-0013; Aristides b.~1875, CIV-0023). Her parents' parish in the
+  1850s is not established (her mother's funeral mass was said at the Fazenda do Socorro in 1866);
+  "Thebas" names a district formed only in 1880–83.
 
-  - **Marriage:** married Simplício José Ferreira Armond (P-0016), family F-0006,
-  c.1868–1872, at Bom Jesus do Rio Pardo (Argirita) [LEAD] — the marriage act, which
-  would also name Simplício's parents, is not held; the union itself is proven by every
-  downstream record that names her as his wife.
+  - **Marriage:** married her first cousin Simplício José Ferreira Armond (P-0016), family F-0006,
+  after the Rio dispensation of 27 November 1871 (PAR-0143, E-0155), at Bom Jesus do Rio Pardo
+  (Argirita) [INFERENCE for the place and window]. The act, which may name both sets of parents, is
+  not held: it should be in Argirita marriage book 1, between December 1871 and the end of 1872. The
+  union itself is proven by every later record that names her his wife.
 
-  - **Children:** Aristão Ferreira Armond (P-0008, b.~1879, d.1957, CIV-0005); Marfiza
-  Ferreira Armond (b.~1873, d.1962, CIV-0013); and Aristides Ferreira Armand (a daughter,
-  b.~1875 at Rio Pardo da Leopoldina, m. João Rodrigues Braga 1894, CIV-0023) [PROVEN].
-  FamilySearch-tree profiles add further children (e.g. Júlia) as unverified leads [LEAD].
+  - **Children:** Marfiza Ferreira Armond (b.~1873, d.1962, CIV-0013); Aristides Ferreira Armand (a
+  daughter, b.~1875 at Rio Pardo da Leopoldina, m. João Rodrigues Braga 1894, CIV-0023); Venancio
+  José Ferreira Armond, who registered his sister Aurora's birth and called Eliza "sua Mãe"
+  (CIV-0060); Aristão Ferreira Armond (P-0008, b.~1879, d.1957, CIV-0005); and Aurora, born at Boa
+  Família on 10 September 1892 (CIV-0060) [PROVEN]. FamilySearch-tree profiles add further children
+  (e.g. Júlia) as unverified leads [LEAD].
 
-  - **Death:** exact date and place not found, but she was already deceased by 1 November
-  1957 — Aristão's death register (CIV-0005) records both his parents as "falecido /
-  falecida" [PROVEN]. Her being named as a parent on Marfiza's 1962 death (CIV-0013) is
-  standard practice and does not imply she was then living.
+  - **Death:** exact date and place not found, but she was already deceased by 1 November 1957 —
+  Aristão's death register (CIV-0005) records both his parents as "falecido / falecida" [PROVEN].
+  Her being named as a parent on Marfiza's 1962 death (CIV-0013) is standard practice and does not
+  imply she was then living. The latest held record that shows her alive is her daughter's 1894
+  marriage, celebrated in the house where she lived (CIV-0023).
 
   ## Standing and profession
 
-  - **Named in a substantial landed Toledo estate** [PROVEN] — in her grandmother D.
-  Mathilde Maria de Jesus's Leopoldina inventário (PRB-0006) she appears in 1879 as the wife
-  of José Cezário's representante #5, Simplício, and in the 1885 partilha as Francisco
-  Leocádio's fourth child, the couple's two shares paid as one (1:539$738). The companion
-  1881 heir list (PRB-0001) and Simplício's 1884
-  petition to complete the partition (PRB-0002, in his own hand, "herdeiro da finada D.
-  Mathilde Maria de Jezus") document the same estate.
+  - **Named in her family's estates** [PROVEN records]. In her grandmother D. Mathilde Maria de
+  Jesus's Leopoldina inventário (PRB-0006) she appears in 1879 as the wife of José Cezário's
+  representante no. 5, Simplício, and in the 1885 partilha as Francisco Leocádio's fourth child, the
+  couple's two shares paid as one (1:539$738); the companion 1881 heir list (PRB-0001) and
+  Simplício's 1884 petition to complete the partition (PRB-0002, in his own hand, "herdeiro da
+  finada D. Mathilde Maria de Jezus") document the same estate. In the papers of her grandfather
+  Ladisláo's inventário (PRB-0009) she is named in the 1880 declaration of her mother's children
+  and, as Simplício's wife, in the 1881 certidão of heirs. In the 1876–1877 divisão of the Fazenda
+  do Retiro she is cited with her husband, one of Claudina's children, and he signs for both
+  (PRB-0017).
 
-  - **Born into the landed Toledo clan of the Fazenda da Concórdia** (Rio Pardo, Villa
-  Leopoldina) [PROVEN] — José Cezário de Toledo Lima registered Concórdia land in 1856 "por
-  minha Mãe, irmãos e cunhados", with Francisco Leocádio among the declared co-possessors
-  (GOV-0003) and the Toledo grandchildren sold their inherited Concórdia shares in
-  1877 (PRB-0003); a further undated Concórdia / Ribeirão de São Bento deed (PRB-0004)
-  traces the same holding through her grandparents.
+  - **Born into the landed Toledo clan of the Fazenda da Concórdia** (Rio Pardo, Villa Leopoldina)
+  [PROVEN] — José Cezário de Toledo Lima registered Concórdia land in 1856 "por minha Mãe, irmãos e
+  cunhados", with her father Francisco Leocádio among the declared co-possessors (GOV-0003); the
+  Toledo grandchildren sold inherited Concórdia shares in 1877 (PRB-0003); and an undated Concórdia
+  / Ribeirão de São Bento deed (PRB-0004) traces the same holding through her grandparents.
 
-  - **José Cezário's fully catalogued 1867 estate shows the slaveholding coffee
-  household of the Concórdia** [PROVEN] — her father's on the model, her uncle's and
-  father-in-law's on the 1885 evidence. José Cezário's Concórdia inventário (PRB-0008),
-  whose avaliação folios were catalogued on 2 September 2026, appraises a working coffee
-  fazenda: coffee groves totalling roughly 32,000 pés, a casa de morada, paiol, engenho
-  and a roadside casa de negócio, livestock, and **ten enslaved people** held as the
-  estate's largest single asset — Lucas, Pedro and Luiza (recorded "de nação",
-  African-born) and Miguel, Thobias, Benedicto, Faustina, Virgiliana, Joana and Eugênio
-  ("crioulo/a", Brazil-born), named here as the record names them and appraised at roughly
-  800$000 to 1:700$000 each — and, among its assets, a 3:885$000 note owed to the estate
-  since 1859 by José Cezário's brother Francisco Leocádio. The partilha of 20 September 1869,
-  catalogued 2026-12-18, divides the monte of 27:824$120 between the widow and eight heirs
-  at 1:651$507 each — and **Eliza is not one of them**: she is named nowhere in the
-  inventário, neither in the título of nine children nor in any folha (PRB-0008). Her
-  absence is what the 1885 partilha of Mathilde's estate explains: there she is Francisco
-  Leocádio's daughter, not José Cezário's (STATUS conflict 16, for the owner's decision).
+  - **Her uncle's estate shows the slaveholding coffee household of the Concórdia** [PROVEN]. José
+  Cezário's inventário (PRB-0008) appraises a working coffee fazenda: coffee groves of roughly
+  32,000 pés, a casa de morada, paiol, engenho and a roadside casa de negócio, livestock, and **ten
+  enslaved people** held as the estate's largest single asset — Lucas, Pedro and Luiza (recorded "de
+  nação", African-born) and Miguel, Thobias, Benedicto, Faustina, Virgiliana, Joana and Eugênio
+  ("crioulo/a", Brazil-born), named here as the record names them and appraised at roughly 800$000
+  to 1:700$000 each — and, among its assets, the 3:885$000 note owed since 1859 by her father. The
+  partilha of 20 September 1869 divides the monte of 27:824$120 between the widow and eight heirs at
+  1:651$507 each; Eliza, his niece, is not one of them, and is named nowhere in that inventário
+  (PRB-0008).
 
-  - **No occupation or office of her own is documented** [CONTEXTUAL] — expected for a
-  woman of her time and class; her standing is expressed through inheritance and through
-  her husband's public roles (court arbitrador / curador and, in 1902, 3rd substitute
-  police delegate of São Paulo do Muriaé, NWS-0003).
+  - **Occupation:** "de serviços domesticos", as her son declared in 1892 (CIV-0060) — the only
+  occupation recorded for her. No office of her own is documented [CONTEXTUAL] — expected for a
+  woman of her time and class; her standing is expressed through inheritance and through her
+  husband's public roles (police suplente in 1899 and 1902, GOV-0005, GOV-0006; court louvado and
+  arbitrador, FAN context).
 
   ## Family and social network
 
   **[PROVEN record; identity STRONG]** Eliza and Simplício were first cousins. The Rio de Janeiro
   Câmara Eclesiástica dispensed "Simplicio José Fer.a Al[m]andes" and "Eli[z]a Bal-duina de Toledo",
   "moradores no Curato do Senhor Bom Jesus do Rio Pardo", from consanguinity "no 2º grão de linha
-  transversal igual" on 27 November 1871 (PAR-0143). The provisão names no parent. On the 1885
-  evidence the kinship is direct: Simplício's father José Cezário and Eliza's father Francisco
-  Leocádio were brothers — Francisco Leocádio's 1859 note calls José Cezário "meu Irmão" (PRB-0008),
-  and both are sons of Mathilde in PRB-0006 [INFERRED from the records]. It also dates the marriage:
-  at Rio Pardo, from late November 1871 [INFERRED].
+  transversal igual" on 27 November 1871 (PAR-0143). The provisão names no parent, but the records
+  do: her father Francisco Leocádio and Simplício's father José Cezário were brothers — Francisco
+  Leocádio's 1859 note calls José Cezário "meu Irmão" (PRB-0008, fl.46), and in 1877 he signs "por
+  M.a Mãi Matildes Maria de Jezus" (PRB-0017, fl.114). Whether Francisco Leocádio was Ladisláo ×
+  Mathilde's son, as modelled (F-0027) and as those records favour, or their son-in-law, as one 1882
+  transcript reads (STATUS conflict 15), is not closed; on either reading Eliza was a granddaughter
+  of Ladisláo and Simplício's first cousin [INFERENCE]. The provisão also dates the marriage: at Rio
+  Pardo, from late November 1871 [INFERENCE].
 
-  On the model in the tree she is the **Toledo → Armond hinge**, carrying the primary-documented
-  Toledo ancestry into the Armond line. On the 1885 evidence the hinge is a marriage inside one
-  family: her paternal grandparents **Ladisláo Egídio Ferreira de Toledo (P-0056) × Mathilde Maria
-  de Jesus (P-0027)** — hers on either reading, since José Cezário and Francisco Leocádio were both
-  their sons [PROVEN] — were Simplício's paternal grandparents too, and the Concórdia land the
-  family had held since at least 1856 (GOV-0003, PRB-0003, PRB-0004) reached the couple through
-  both of them.
+  Her paternal grandparents **Ladisláo Egídio Ferreira de Toledo (P-0056) × Mathilde Maria de Jesus
+  (P-0027)**, married at São João del-Rei in 1810 (PAR-0023), were Simplício's paternal grandparents
+  too, and the Concórdia land the family had held since at least 1856 (GOV-0003, PRB-0003, PRB-0004)
+  reached the couple through both of them.
 
-  Her **mother's surname "de Jesus"** — Claudina Brandina de Jesus on the model, Maria Joaquina de
-  Jesus on the 1885 evidence — explains why she is recorded as "Elisa Balbina de Jesus" on her
-  daughter's 1894 marriage (CIV-0023) [PROVEN record; the mother's identity under review].
+  Her **mother's surname "de Jesus"** — Maria Joaquina de Jesus — is the likely reason she is
+  recorded as "Elisa Balbina de Jesus" on her daughter's 1894 marriage (CIV-0023) [PROVEN record for
+  the form; the reason INFERRED].
 
-  Her **siblings**, on the model, are José Cezário × Claudina's children (F-0026) named in the
-  1879 título: Maria Dulcelina de Toledo, Mathildes Olympia da Paixão, Josephina Christina da Silva
-  Lima, Maria Bulandina de Toledo (m. Manoel Marques Jorge), Ladisláo Egydio Ferreira de Toledo,
-  Geraldo Augusto de Toledo Lima and Josepha Olympia da Paixão (on the 1885 evidence, her husband's
-  siblings). On the 1885 evidence her own siblings are Francisco Leocádio's other children:
-  Mathildes Olimpia de Toledo (m. Francisco André de Vasconcellos), Francisca Leocadia de Toledo
-  (widow of Hermenegildo Ferreira de Vasconcellos), [uncertain: Sindolpho / Lindolpho] José de
-  Toledo (m. Carlota Baldoina de Toledo), Antonia Augusta de Toledo and Adolpho Benevides (17 in
-  1885) [PROVEN record, PRB-0006].
+  Her **siblings** — Francisco Leocádio × Maria Joaquina's other children, recorded as documented
+  children of F-0030 — were Mathildes Olimpia de Toledo (m. Francisco André de Vasconcellos; both
+  dead by 1885), Francisca Leocadia de Toledo (widow of Hermenegildo Pereira de Vasconcellos by
+  1885), Lindolpho José de Toledo (read "Sindolpho" in 1885; m. Carlota Baldoina de Toledo), Antonia
+  Augusta de Toledo and Adolpho Benevides (17 in 1885) [PROVEN records, PRB-0006, PRB-0009]. Her
+  husband's siblings, José Cezário × Claudina's children (F-0026), were her first cousins and her
+  siblings-in-law: José Augusto, Maria Dulcelina, Mathildes Olympia da Paixão, Josephina Christina
+  da Silva Lima, Maria Bulandina (m. Manoel Marques Jorge), Ladisláo Egydio, Geraldo Augusto and
+  Josepha Olympia da Paixão.
 
-  - **Namesake caution:** a citation audience of 13 November 1880 in the Ladisláo Toledo
-  estate proceedings names "Simplicio José Ferreira Armond e sua mulher Maria Dulcelina de
-  Toledo" — a scribe's slip substituting the name of Eliza's sister Maria Dulcelina for
-  Eliza. It does NOT indicate a second wife of Simplício [PROVEN — flagged in this
-  repository].
+  **Kinship to the owner** (derived from the family_ids chain). Eliza is Juan's
+  great-great-grandmother (Ahnentafel 17), through Aristão (P-0008, 8) and Geraldo Paz Armond
+  (P-0004, 4), on the paternal side. Her parents Francisco Leocádio × Maria Joaquina are Ahnentafel
+  34/35 — Aristão's maternal grandparents and Juan's 3×-great-grandparents. Her grandparents
+  Ladisláo × Mathilde are 68/69 through her and 64/65 through Simplício — a pedigree collapse.
+
+  - **Namesake caution:** a reading of the audiência of 13 November 1880 in Ladisláo's inventário
+  gives "Simplicio José Ferreira Armond e sua mulher Maria Dulcelina de Toledo" (PRB-0009, fl.136) —
+  a slip of the scribe or of the reader: Maria Dulcelina, unmarried in 1879 and 1881, was her
+  husband's sister (her first cousin), not hers. It does NOT indicate a second wife of Simplício.
 
   ## What we can extrapolate
 
-  Eliza is the hinge on which this family's documented depth and its landed past both turn. She
-  carried into the Armond line the only heritable capital it ever touched — and the held records
-  show that capital arriving encumbered, undivided, slow and, in the end, small. [INFERRED]
+  Eliza is not, as this profile once had it, the hinge through which a Toledo ancestry entered an
+  Armond line: she and her husband were grandchildren of the same Toledo couple, and the family's
+  "Armond" is a name Simplício took, for reasons unknown. What she brought to the household was her
+  own small share of the same landed commons — and the held records show it arriving encumbered,
+  undivided, slow and, in the end, small. [INFERRED]
 
-  - **She is why this line has any deep tree at all — on the model in the tree** [INFERRED]. As
-  modelled, the Armond side dead-ends at Simplício (P-0016) and every documented ancestor before him
-  enters through Eliza's Toledo line. On the 1885 evidence that is no longer so: Simplício was José
-  Cezário's son, and the family's paper ancestry is Toledo on both sides (STATUS conflict 16).
+  - **The landed base she was born into was real, but shared and leveraged from the start** [PROVEN
+  records; INFERRED reading]. The Fazenda da Concórdia is declared in 1856 by José Cesário de Toledo
+  Lima (her uncle, later her father-in-law) as a 200-alqueire holding "por minha Mãe, irmãos e
+  cunhados" — registered for his mother, siblings and brothers-in-law together (GOV-0003), an
+  undivided family commons rather than one man's estate. His own 1867 inventário (PRB-0008) shows
+  what that commons produced: coffee groves of roughly 32,000 pés, a casa de morada, paiol and
+  engenho, a roadside casa de negócio, livestock — and, as its single largest asset, ten enslaved
+  people, appraised at roughly 800$000 to 1:700$000 each. Among its assets was a note for 3:885$000,
+  running since 1859, owed to José Cezário by her father Francisco Leocádio, himself a declared
+  co-possessor of the same fazenda (GOV-0003). The class position was genuinely proprietary; it was
+  also held in common with cousins, and its credit was owed inside the family.
 
-  - **The landed base she was born into was real, but shared and leveraged from the start**
-  [PROVEN records; INFERRED reading]. The Fazenda da Concórdia is declared in 1856 by José Cesário
-  de Toledo Lima (her father on the model; her uncle and father-in-law on the 1885 evidence) as a
-  200-alqueire holding "por minha Mãe, irmãos e cunhados" —
-  registered for his mother, siblings and brothers-in-law together (GOV-0003), an undivided family
-  commons rather than one man's estate. His own 1867 inventário (PRB-0008) shows what that commons
-  produced: coffee groves of roughly 32,000 pés, a casa de morada, paiol and engenho, a roadside
-  casa de negócio, livestock — and, as its single largest asset, ten enslaved people, Lucas, Pedro
-  and Luiza (recorded "de nação") and Miguel, Thobias, Benedicto, Faustina, Virgiliana, Joana and
-  Eugênio ("crioulo/a"), appraised at roughly 800$000 to 1:700$000 each. Among its assets was a
-  note for 3:885$000, running since 1859, owed to José Cezário by his brother Francisco Leocádio de
-  Toledo, himself a declared co-possessor of the same fazenda (GOV-0003). The class position was
-  genuinely proprietary; it was also held in common with cousins, and its credit was owed inside
-  the family.
+  - **Her inheritance came late, through two dead parents** [PROVEN records; INFERRED reading]. Her
+  mother died in 1866 (PRB-0009); her grandmother Mathilde in 1879; and her father — reported dead
+  in 1883 [LEAD], and "finado" by 1885 (PRB-0006) — did not live to see Mathilde's estate divided.
+  When it was, on 1 August 1885, his share went to his six children, 879$850 to a child (PRB-0006) —
+  Eliza's part, joined to her husband's share as a child of José Cezário, in one folha.
 
-  - **Her inheritance was heritable in kind but contingent in practice** [PROVEN documents;
-  INFERRED reading]. Unlike her husband's offices, land and enslaved labour were capital that
-  could in principle pass to children — that is the structural difference between the two lines
-  that met in her marriage. But three things emptied it before it reached hers. Partible
+  - **Her inheritance was heritable in kind but contingent in practice** [PROVEN documents; INFERRED
+  reading]. Land and enslaved labour were capital that could in principle pass to children, unlike
+  her husband's unpaid offices. But three things emptied it before it reached hers. Partible
   succession divided it: her grandmother Mathilde's estate is an heir list of "Primeiros Nettos"
   (PRB-0001), each entitled to an equal slice of the same commons. Liquidation began early: in 1877
   a set of Toledo grandchildren sold "duas sortes de terras de cultura em commum na Fazenda da
-  Concordia" to Capitão Antonio Belizandro dos Reis Meirelles, several signing from São João
-  del-Rei and Rio de Janeiro (PRB-0003) — Eliza is not named among those sellers, so her share
-  appears to have stayed in the undivided estate. And abolition removed the rest: the estates were
-  still unpartitioned in 1888, so whatever enslaved people they counted as assets — the woman
-  Martinha in Mathilde's (PRB-0006), ten in José Cezário's (PRB-0008) — ceased to be property while
-  the heirs waited.
+  Concordia" to Capitão Antonio Belizandro dos Reis Meirelles, several signing from São João del-Rei
+  and Rio de Janeiro (PRB-0003) — Eliza is not named among those sellers, so her share appears to
+  have stayed in the undivided estate. And abolition removed part of what the partition did assign:
+  the 1885 folha paid the couple fractions of four enslaved people (PRB-0006), who ceased to be
+  property in 1888.
 
-  - **What finally reached her household, in figures** [PROVEN]. The couple's folha in the
-  partilha of 1 August 1885 — "Pagamento feito a Simplicio José Ferreira Armond e sua mulher Dona
-  Elisa Baldoina de Toledo", 1:539$738 in all (PRB-0006, f.454v–455v; PRB-0011 is a later extract
-  of it) — allots it as value fractions rather than property: shares of two debts owed to the
-  estate, of four enslaved people (Antonio 7$291, [uncertain: Honorio / Canonico] 32$809, Martinha
-  with the ingênua Henriqueta 25$518, Raymundo 36$455), then 72$910 in the casa de morada, 9$113
-  in the paiol, 3$645 in the moinho, 14$582 in the halves of the engenho and ventilador, coffee
-  trees, a maize field and tracts of matta virgem and capoeira. On the family's own benchmark — an
-  enslaved person in José Cezário's 1867 estate appraised at 800$000 to 1:700$000 (PRB-0008) — the
-  couple's whole joint inheritance, his share and hers together, sits inside the price range of a
-  single person in that estate, and the comparison is nominal. [PROVEN figures; the benchmark
-  comparison INFERRED and nominal] (The earlier reading of these figures as her share alone, paid
-  c.1919, is withdrawn: PRB-0011 copies the 1885 folha.)
+  - **What finally reached her household, in figures** [PROVEN]. The couple's folha in the partilha
+  of 1 August 1885 — "Pagamento feito a Simplicio José Ferreira Armond e sua mulher Dona Elisa
+  Baldoina de Toledo", 1:539$738 in all (PRB-0006, fl.454v–457; PRB-0011 is a later extract of it) —
+  allots it as value fractions rather than property: shares of two debts owed to the estate, of four
+  enslaved people (Antonio 7$291, [uncertain: Honorio / Canonico] 32$809, Martinha with the ingênua
+  Henriqueta 25$518, Raymundo 36$455), then 72$910 in the casa de morada, 9$113 in the paiol, 3$645
+  in the moinho, 14$582 in the halves of the engenho and ventilador, coffee trees, a maize field and
+  tracts of matta virgem and capoeira. On the family's own benchmark — an enslaved person in José
+  Cezário's 1867 estate appraised at 800$000 to 1:700$000 (PRB-0008) — the couple's whole joint
+  inheritance, his share and hers together, sits inside the price range of a single person in that
+  estate, and the comparison is nominal. [PROVEN figures; the benchmark comparison INFERRED and
+  nominal]
 
-  - **And it arrived late** [PROVEN]. Mathilde's inventário opened in April 1879; her husband was
-  still petitioning in 1884 to force the partition, recording in his own hand that co-heirs of this
-  propertied family were "em estado de indigencia" while they waited (PRB-0002); the partilha was
-  made only on 1 August 1885, and part of what it assigned was enslaved people who ceased to be
-  property in 1888. (The "forty years late" of earlier versions rested on the c.1919 date once
-  given to PRB-0011 and is withdrawn.) [PROVEN documents; consequence INFERRED]
+  - **And it arrived late** [PROVEN documents; consequence INFERRED]. Mathilde's inventário opened
+  in April 1879; her husband was still petitioning in 1884 to force the partition, recording in his
+  own hand that co-heirs of this propertied family were "em estado de indigencia" while they waited
+  (PRB-0002); the partilha was made only on 1 August 1885, and part of what it assigned was enslaved
+  people who ceased to be property in 1888.
 
   - **The fragmentation was visible in the heir list itself** [PROVEN; reading INFERRED]. The same
-  1881 folio that names Eliza records her 15-year-old co-heir Geraldo Augusto de Toledo Lima as
-  "rezidente na côrte, empregado em uma caza de negocio" on the Rua do Visconde de Inhaúma
-  (PRB-0001). A landed family that places a boy heir behind a Rio shop counter is a family whose
-  land can no longer absorb its own children — the urban move the Armonds made two generations
-  later had already begun among her Toledo cousins.
+  1881 folio that names Eliza records her husband's 15-year-old brother, her cousin Geraldo Augusto
+  de Toledo Lima, as "rezidente na côrte, empregado em uma caza de negocio" on the Rua do Visconde
+  de Inhaúma (PRB-0001). A landed family that places a boy heir behind a Rio shop counter is a
+  family whose land can no longer absorb its own children — the urban move the Armonds made two
+  generations later had already begun among the Toledo cousins.
 
-  - **Her marriage was a match between peers, but not between fortunes** [INFERRED]. On the 1885
-  evidence it was a marriage inside the Toledo family — two grandchildren of Ladisláo and Mathilde,
-  first cousins dispensed in 1871 (PAR-0143) — rather than an alliance between two lines. What
-  crossed in it was standing, not capital: his offices paid nothing (see P-0016) and both their
-  shares of the Concórdia arrived late, shared and reduced. Neither fed a working estate into their
-  children's generation.
+  - **Her marriage was a match inside one family, and between peers rather than fortunes**
+  [INFERRED]. It joined two grandchildren of Ladisláo and Mathilde, first cousins dispensed in 1871
+  (PAR-0143), rather than two lines. What it kept together was standing and a claim on the same
+  commons, not capital: his offices paid nothing (see P-0016), and both their shares of the Toledo
+  estates arrived late, shared and reduced. Neither fed a working estate into their children's
+  generation.
 
   - **Her property produced a paper trail in her husband's name** [PROVEN; reading CONTEXTUAL]. In
-  1879 (PRB-0006) and 1881 (PRB-0001) she appears as the wife of Simplício, who was named as José
-  Cezário's grandchild-heir in his own right; in the 1885 partilha the couple's two shares were
-  paid as one folha in both names (PRB-0006, and its later extract PRB-0011); his 1884 petition
-  (PRB-0002) is his alone. (The earlier explanation — that she was the heir and he her legal
-  actor — is withdrawn: the 1879 título enters married granddaughters under their own names.) No
-  held record carries her signature; at her daughter's 1894 wedding, celebrated in her own house,
+  1879 (PRB-0006) and 1881 (PRB-0001, PRB-0009) she appears as the wife of Simplício, who was named
+  as José Cezário's grandchild-heir in his own right; in 1877 he signed "Por mim e minha Mulher"
+  (PRB-0017); in the 1885 partilha the couple's two shares were paid as one folha in both names
+  (PRB-0006, and its later extract PRB-0011); his 1884 petition (PRB-0002) is his alone. No held
+  record shows her signing for herself; at her daughter's 1894 wedding, celebrated in her own house,
   the signatories are her husband, the bride, the officials and the witnesses, and she is named only
   as a resident parent (CIV-0023). Her literacy is therefore untestable from what we hold — the
   expected footprint of a married woman whose legal acts were performed for her, not evidence that
   she could not write. It is also why her name is unstable across the archive: the clerks recorded
   whichever surname the occasion called for.
 
-  - **She is the junction of two opposite trajectories — as the tree is modelled** [INFERRED /
-  CONTEXTUAL]. As modelled, the landed, slaveholding maternal Toledo line — heritable capital, but
-  common, mortgaged, fragmented and finally overtaken by abolition — meets the office-and-status
-  paternal Armond line, self-made and without heritable capital. On the 1885 evidence both sides were
-  Toledo, and what is "Armond" about the family is a name Simplício used, whose origin is unknown. One generation on, her son
-  Aristão was a padeiro in Rio de Janeiro state (CIV-0005) and her grandson Geraldo a padeiro in
-  Volta Redonda (CIV-0002). Eliza is the point where the maternal land wealth is spent funding that
-  transition rather than arresting it.
+  - **Two Toledo branches, one unexplained name** [INFERRED / CONTEXTUAL]. The old picture — a
+  landed, slaveholding maternal Toledo line meeting a self-made paternal Armond line in her marriage
+  — does not survive the records: both sides were Toledo, both shares came out of the same commons,
+  and what is "Armond" about the family is the name her husband adopted c.1869–1872, whose origin is
+  unknown. One generation on, her son Aristão was a padeiro in Rio de Janeiro state (CIV-0005) and
+  her grandson Geraldo a padeiro in Volta Redonda (CIV-0002). The land shares she and Simplício
+  received in 1885 did not carry the family through that transition.
 
   ## Open questions
 
-  - **Her death date and place** [OPEN] — proven deceased by 1957 (CIV-0005), but her
-  óbito is unlocated.
+  - **Her death date and place** [OPEN] — proven deceased by 1957 (CIV-0005), but her óbito is
+  unlocated.
 
-  - **Her parentage** [OPEN — the owner's decision, STATUS conflict 16] — modelled as José
-  Cezário × Claudina (hypothesis since 2026-12-18); named by the 1885 partilha as Francisco
-  Leocádio × Maria Joaquina's fourth child. Next records: the authorised transfer of the 1885
-  partilha pages (PRB-0006, producer copy pp.547–593 and 740–742), and her marriage act or the
-  Rio dispensation process, which would name the common grandparents.
+  - **Her own baptism / birth record** [OPEN] — not found; it would pin her birth year, and her
+  parents' parish in the 1850s is not established. She is, as expected of a niece, not in José
+  Cezário's inventário: the título of 7 March 1867 names nine children and the 1869 partilha eight
+  heirs, none of them Eliza (PRB-0008).
 
-  - **Her own baptism / birth record** [OPEN] — not found; would pin her exact birth year.
-  She is not in José Cezário's inventário at all: the título of 7 March 1867 names nine
-  children (item 5 is Maria Claudina, wife of Manoel Marques Jorge) and the 1869 partilha
-  eight heirs, none of them Eliza (PRB-0008, catalogued 2026-12-18). (The earlier guess that
-  she was "the uncatalogued item 5 on p7" is withdrawn.) She is named once in the separate
-  1882 tutela accounts, as "Minha Mulher Elizza Balbina de Tolledo" of the signer "Simplicio
-  Jozé Ferr.a Armonde" among "herdeiros da finada Claudina" [read on the image 2026-12-18;
-  record not catalogued — LEAD].
+  - **Her marriage to Simplício** (from late November 1871, Argirita book 1, December 1871 – 1872)
+  [OPEN] — the act may name both their parents; the Rio processo de dispensa at the ACMRJ would
+  state the kinship tree and the shared grandparents. Both requests are the owner's to make.
 
-  - **Her marriage to Simplício** (from late November 1871, Argirita) [OPEN] — the same off-tool
-  record would name both their parents.
+  - **Her father's place in the family** [OPEN] — Ladisláo × Mathilde's son (modelled; favoured) or
+  son-in-law through Maria Joaquina (STATUS conflict 15) — and his death date, reported as 6
+  September 1883 [LEAD — to be read on PRB-0006].
 
-  - **Additional children** attributed on collaborative trees (Júlia and others) [LEAD] —
-  unverified against a held record.
+  - **The 1882 tutela accounts** [LEAD] — read on the image on 2026-12-18 but not catalogued:
+  "Simplicio Jozé Ferr.a Armonde" signs "Por mim i Minha Mulher Elizza Balbina de Tolledo" among the
+  "herdeiros da finada Claudina", her mother-in-law.
+
+  - **Additional children** attributed on collaborative trees (Júlia and others) [LEAD] — unverified
+  against a held record.
+
+  - [RESOLVED 2026-12-19] Her parentage — Francisco Leocádio de Toledo × Maria Joaquina de Jesus
+  (F-0030, strong-evidence); see Identity and the note of 2026-12-19.
 
   ## Sources held (this repository)
 
   - PAR-0143 (Rio Câmara Eclesiástica provisão, 27 Nov 1871 — dispensation from consanguinity in the
   second degree: Simplício and Eliza were first cousins; residents of Rio Pardo).
 
-  - PRB-0006 (Mathilde's inventário — the 1879 título, held, with "Simplicio José Ferreira Armond,
-  cazado com D. Eliza Balbina de Tolledo" as José Cezário's representante #5; and the 1885 partilha,
-  read in the producer's copy but not yet held, naming her Francisco Leocádio's fourth child) ·
-  PRB-0001 (1881 Toledo heir list — "cazado com D. Eliza Balbina de Tolledo") · PRB-0002 (1884
-  petition of Simplício as heir of D. Mathilde Maria de Jezus) · PRB-0011 (a later extract of the
-  couple's 1885 folha, once dated c.1919).
+  - PRB-0006 (Mathilde's inventário — the 1879 título, with "Simplicio José Ferreira Armond, cazado
+  com D. Eliza Balbina de Tolledo" as José Cezário's representante no. 5; and the partilha of 1
+  August 1885, naming her Francisco Leocádio's fourth child, with the couple's folha, fl.454v–457) ·
+  PRB-0009 (Ladisláo's inventário process — the declaration of 14 August 1880 of Maria Joaquina's
+  children, with the 1866 funeral-mass certidão; the 1881 certidão of heirs) · PRB-0017 (divisão of
+  the Fazenda do Retiro, 1876–1877 — "sua mulher Elizia Balbina de Toledo"; her husband signs for
+  both) · PRB-0001 (1881 Toledo heir list — "cazado com D. Eliza Balbina de Tolledo") · PRB-0002
+  (1884 petition of Simplício as heir of D. Mathilde Maria de Jezus) · PRB-0011 (a later extract of
+  the couple's 1885 folha, once dated c.1919).
 
-  - PRB-0008 / PRB-0009 (1867 Concórdia inventários of José Cezário and of her grandfather
-  Ladisláo — José Cezário's nine children and ~1866 death, his son "Simplicio José Ferreira de
-  Tolledo", and, from the avaliação folios catalogued 2026-09-02, his slaveholding coffee fazenda:
-  ten enslaved people, the coffee groves and buildings, and the 3:885$000 his brother Francisco
-  Leocádio owed him; the 1869 partilha, catalogued 2026-12-18, in which she is not an heir) · PRB-0003 / PRB-0004 (1877 and undated Concórdia deeds — the
-  family's landholding through her grandmother Mathilde).
+  - PRB-0008 (José Cezário's 1866–1870 inventário — her uncle's and father-in-law's: his nine
+  children, his slaveholding coffee fazenda and the 3:885$000 her father owed him; the 1869
+  partilha, in which she is not an heir) · PRB-0003 / PRB-0004 (1877 and undated Concórdia deeds —
+  the family's landholding through her grandmother Mathilde).
 
   - GOV-0003 (1856 Rio Pardo land registry — José Cezário's Concórdia holding, Francisco Leocádio
-  among the co-possessors) · CIV-0023
-  (1894 marriage of her daughter Aristides — "Elisa Balbina de Jesus") · CIV-0005
-  (Aristão's 1957 death — "Eliza Ferreira Armand", both parents deceased) · CIV-0013
+  among the co-possessors) · CIV-0060 (1892 civil birth of her daughter Aurora — "Dona Elizia
+  Balbina de Toledo … natural de Thebas"; maternal grandparents Francisco Leocadio de Toledo × Maria
+  Joaquina de Jesus) · CIV-0023 (1894 marriage of her daughter Aristides — "Elisa Balbina de Jesus")
+  · CIV-0005 (Aristão's 1957 death — "Eliza Ferreira Armand", both parents deceased) · CIV-0013
   (Marfiza's 1962 death — "Eliza Ferreira Toledo").
 
-  - NWS-0003 (1902 O Pharol — her husband Simplício as 3rd substitute delegate of Muriaé;
-  context for the couple's later years).
+  - GOV-0005 · GOV-0006 · NWS-0003 (1899 and 1902 — her husband Simplício's police appointments in
+  the Muriaé comarca; context for the couple's later years).
 
   ## Regional and migration context
 
-  Her whole recorded life sits in the **Zona da Mata Mineira** — born and raised in the
-  Rio Pardo / Leopoldina district, into the landed Toledo clan of the **Fazenda da
-  Concórdia**, and married at **Bom Jesus do Rio Pardo (Argirita)** [LEAD for the exact
-  place]; her children were born at Rio Pardo da Leopoldina (CIV-0023). No move out of the
-  Mata is documented for her [CONTEXTUAL]. Her Toledo forebears had come down from the
-  Barbacena / São João del-Rei highlands into the once Crown-forbidden eastern forest as
-  the 19th-century coffee frontier opened — a highland origin that the held records touch
-  only at the edges (PRB-0003 places some Toledo relatives resident at São João del-Rei)
-  and that remains, above her grandparents, a [LEAD]. The deep "Toledo / Barbacena /
-  Sephardic" ancestry asserted on collaborative trees is not supported by any source held
-  here [LEAD].
+  Her whole recorded life sits in the **Zona da Mata Mineira** — born and raised in the Rio Pardo /
+  Leopoldina district, into the landed Toledo clan of the **Fazenda da Concórdia**, and married at
+  **Bom Jesus do Rio Pardo (Argirita)** [INFERENCE for the exact place]; her daughter Aristides was
+  born at Rio Pardo da Leopoldina c.1875 (CIV-0023), and her daughter Aurora at Boa Família, in the
+  Muriaé district, in 1892 (CIV-0060). No move out of the Mata is documented for her [CONTEXTUAL].
+  Her Toledo grandparents had come down from the São João del-Rei / Barbacena highlands into the
+  once Crown-forbidden eastern forest as the 19th-century coffee frontier opened: they married at
+  São João del-Rei in 1810 (PAR-0023), had a daughter baptised at Barbacena in 1821 (PAR-0017), and
+  Ladisláo bought the Fazenda da Concórdia in 1848 (PRB-0017, title papers, as read by the
+  producer). The deep "Toledo / Barbacena / Sephardic" ancestry asserted on collaborative trees is
+  not supported by any source held here [LEAD].
 
   ## Where to go today
 
-  - **Marriage (~1868–72):** Matriz do Senhor Bom Jesus, Argirita, MG (historically Bom
+  - **Marriage (December 1871 – 1872):** Matriz do Senhor Bom Jesus, Argirita, MG (historically Bom
   Jesus do Rio Pardo) — Rua Catulino Vasconcelos 204, Centro [RESOLVED] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=-21.61000,-42.83583)
 
-  - **Born and raised:** the Toledo Fazenda da Concórdia, distrito de Tebas (Leopoldina),
-  MG [APPROX] — still remembered locally; go to Tebas and ask ·
+  - **Born and raised:** the Toledo lands of the Rio Pardo district — the Fazenda da Concórdia,
+  distrito de Tebas (Leopoldina), MG [APPROX] — still remembered locally; go to Tebas and ask ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)
 
-  - **Mathilde's inventário (1879–1885):** Catedral de São Sebastião and Fórum da
-  Comarca de Leopoldina, MG [RESOLVED] ·
+  - **Mathilde's inventário (1879–1885):** Catedral de São Sebastião and Fórum da Comarca de
+  Leopoldina, MG [RESOLVED] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Sao%20Sebastiao%2C%20Leopoldina%2C%20MG)
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN record; filiação em revisão]** A fazenda de 1867 de José Cezário de Toledo Lima (PRB-0008) — do pai dela no modelo que ainda está na árvore, do tio e sogro dela pela evidência de 1885 abaixo — incluía dez pessoas escravizadas — Lucas, Pedro e Luiza ("de nação", nascidos na África) e sete crioulos/crioulas — avaliadas em cerca de 800$000 a 1:700$000 cada uma, ao lado de aproximadamente 32.000 pés de café. Em qualquer das leituras, ela cresceu dentro da economia cafeeira escravista da Concórdia dos Toledo; a Lei Áurea, que aboliu a escravidão, viria mais de uma década após seu nascimento.
+  - **[PROVEN records]** Dois espólios nomeiam seus pais. Numa audiência do inventário de seu avô
+  Ladisláo, em 14 de agosto de 1880, o inventariante de Mathilde, Cezario José de Toledo, declarou
+  que a mãe dela, Maria Joaquina de Jesus, mulher de Francisco Leocádio de Toledo, morrera em 1866
+  deixando seis filhos, entre eles "Elisa hoje casada com Simplicio José Ferreira Armond" (PRB-0009,
+  fl.129); juntou-se-lhe uma certidão de um padre de missa de corpo presente rezada por Maria
+  Joaquina na Fazenda do Socorro em 16 de abril de 1866. Cinco anos depois, a partilha do espólio de
+  sua avó Mathilde nomeou-a "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José
+  Ferreira Armond" — a quarta dos seis filhos de Francisco Leocádio e Maria Joaquina (PRB-0006,
+  fl.375–375v).
 
-  - **[PROVEN]** É nomeada duas vezes no inventário de sua avó Mathilde, em Leopoldina (PRB-0006): no título de 1879, como mulher de Simplício, o quinto representante de José Cezário ("Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo"); e na partilha de 1 de agosto de 1885, como "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira Armond" — a quarta dos seis filhos de Francisco Leocádio de Toledo e Maria Joaquina de Jesus. O casal recebeu uma parte conjunta de 1:539$738, igual a uma parte de cada linha (659$888 + 879$850) [INFERRED, aritmética]. (Lido na cópia do produtor das páginas de 1885, ainda não guardadas aqui.)
+  - **[PROVEN record; identidade forte]** Casou-se com seu primo-irmão, Simplício José Ferreira
+  Armond (P-0016), filho do irmão de seu pai, José Cezário de Toledo Lima: a Câmara Eclesiástica do
+  Rio de Janeiro dispensou-os do impedimento de consanguinidade em segundo grau da linha transversal
+  igual em 27 de novembro de 1871 (PAR-0143). Os avós dela, Ladisláo Egídio Ferreira de Toledo e
+  Mathilde Maria de Jesus, eram portanto também os dele, e aparecem duas vezes na ascendência desta
+  família [INFERENCE a partir da cadeia de famílias modelada].
 
-  - **[INFERRED]** No modelo que ainda está na árvore, todo ancestral documentado anterior a Simplício entra pela linha Toledo de Eliza. Pela evidência de 1885, os mesmos avós Toledo, Ladisláo e Mathilde, estão por trás dos dois: ela e Simplício eram primos-irmãos, netos do mesmo casal.
+  - **[PROVEN figures; aritmética INFERENCE]** A parte do casal no espólio de Mathilde eram duas
+  partes numa: 1:539$738 = 659$888, o que recebeu cada filho de José Cezário, mais 879$850, o que
+  recebeu cada filho de Francisco Leocádio (PRB-0006, fl.378). Na linha de José Cezário o casal é
+  "Simplicio José Ferreira Armond e sua mulher Dona Eliza Balbina de Toledo"; na do pai dela, "Dona
+  Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira Armond" — o herdeiro de sangue
+  primeiro em cada uma.
 
-  - **[PROVEN]** Parte da Concórdia foi vendida para fora da família Toledo em 1877 (PRB-0003): um conjunto de seus coerdeiros vendeu as quotas que detinham "em commum" ao Capitão Antonio Belizandro dos Reis Meirelles, vários deles assinando de São João del-Rei e do Rio de Janeiro. Eliza não é nomeada entre esses vendedores; a quota dela só foi atribuída na partilha de 1 de agosto de 1885, paga em conjunto com a do marido (PRB-0006). (A folha de pagamento PRB-0011, antes datada de c.1919, é um extrato posterior dessa folha de 1885.)
+  - **[PROVEN record]** A fazenda de 1867 de José Cezário de Toledo Lima (PRB-0008) — de seu tio e,
+  mais tarde, sogro — incluía dez pessoas escravizadas — Lucas, Pedro e Luiza ("de nação", nascidos
+  na África) e sete crioulos/crioulas — avaliadas em cerca de 800$000 a 1:700$000 cada uma, ao lado
+  de aproximadamente 32.000 pés de café. Seu pai era compossuidor declarado das terras da Concórdia
+  da família em 1856 (GOV-0003) e devia ao irmão 3:885$000 por um crédito de 1859 (PRB-0008). Ela
+  cresceu dentro da economia cafeeira escravista das terras Toledo; a Lei Áurea, que aboliu a
+  escravidão, viria umas três décadas após seu nascimento.
 
-  - **[CONTEXTUAL]** O boom cafeeiro da Zona da Mata que gerou a riqueza de sua família já estava passando do auge no momento de sua herança de 1879: a Lei Áurea (1888) encerraria o sistema de trabalho escravizado do qual as fazendas dependiam, e a superprodução global começava a corroer os preços do café. A riqueza fundiária que ela herdou era real, mas frágil.
+  - **[PROVEN]** Parte da Concórdia foi vendida para fora da família Toledo em 1877 (PRB-0003): um
+  conjunto de seus coerdeiros vendeu as quotas que detinham "em commum" ao Capitão Antonio
+  Belizandro dos Reis Meirelles, vários deles assinando de São João del-Rei e do Rio de Janeiro.
+  Eliza não é nomeada entre esses vendedores; a quota dela só foi atribuída na partilha de 1 de
+  agosto de 1885, paga em conjunto com a do marido (PRB-0006). (A folha de pagamento PRB-0011, antes
+  datada de c.1919, é um extrato posterior dessa folha de 1885.)
 
-  - **[INFERRED]** Está registrada sob várias formas de nome nos documentos — Eliza Balbina de Toledo, Eliza Balbina de Tolledo, Elisa Baldoina de Toledo (1885), Eliza Balduina de Toledo (1871), Elisa Balbina de Jesus, Eliza Ferreira Armand, Eliza Ferreira Toledo — refletindo tanto as convenções de nome de casada/solteira do Brasil oitocentista quanto as interpretações variadas de escrivães sobre a mesma mulher ao longo de sessenta anos de registros.
+  - **[CONTEXTUAL]** O boom cafeeiro da Zona da Mata que gerou a riqueza de sua família já estava
+  passando do auge quando sua avó morreu, em 1879: a Lei Áurea (1888) encerraria o sistema de
+  trabalho escravizado do qual as fazendas dependiam, e a superprodução global começava a corroer os
+  preços do café. A riqueza fundiária que ela herdou era real, mas frágil.
+
+  - **[INFERRED]** Está registrada sob várias formas de nome nos documentos — Eliza Balbina de
+  Toledo ou Tolledo, Elizia Balbina de Toledo (1876–1877, 1892), Elisa Baldoina de Toledo (1885),
+  Eliza Balduina de Toledo (1871), Elisa Balbina de Jesus (1894), Eliza Ferreira Armand, Eliza
+  Ferreira Toledo — refletindo tanto as convenções de nome de casada/solteira do Brasil oitocentista
+  quanto as interpretações variadas de escrivães sobre a mesma mulher ao longo de sessenta anos de
+  registros.
 
   ## Identidade
 
-  Registrada tanto com seu nome de solteira Toledo quanto com o nome de casada Armond. No
-  inventário de sua avó Mathilde ela é **Eliza Balbina de Tolledo** (o título de 1879,
-  PRB-0006; a lista de herdeiros de 1881, PRB-0001) e **Elisa Balbina / Elisa Baldoina de
-  Toledo** (a partilha de 1885, PRB-0006) [PROVEN]; no
-  casamento de 1894 de sua filha Aristides leva o sobrenome de sua mãe, como **Elisa
-  Balbina de Jesus** (CIV-0023) [PROVEN]; e nos óbitos civis de meados do século XX de
-  seus filhos como **Eliza Ferreira Armand** (óbito de 1957 de Aristão, CIV-0005) e
-  **Eliza Ferreira Toledo** (óbito de 1962 de Marfiza, CIV-0013). Todas são a mesma
-  mulher; tanto a forma de casada quanto a de solteira são preservadas.
+  Registrada tanto com seu nome de solteira Toledo quanto com o nome de casada Armond. No espólio de
+  sua avó Mathilde ela é **Eliza Balbina de Tolledo** (o título de 1879, PRB-0006; a lista de
+  herdeiros de 1881, PRB-0001) e **Elisa Balbina / Elisa Baldoina de Toledo** (a partilha de 1885,
+  PRB-0006) [PROVEN]; na divisão da Fazenda do Retiro de 1876–1877 e no nascimento de sua filha
+  Aurora em 1892, **Elizia Balbina de Toledo** (PRB-0017, CIV-0060); no casamento de 1894 de sua
+  filha Aristides leva o sobrenome de sua mãe, como **Elisa Balbina de Jesus** (CIV-0023) [PROVEN];
+  e nos óbitos civis de meados do século XX de seus filhos é **Eliza Ferreira Armand** (óbito de
+  1957 de Aristão, CIV-0005) e **Eliza Ferreira Toledo** (óbito de 1962 de Marfiza, CIV-0013). Todas
+  são a mesma mulher; tanto a forma de casada quanto a de solteira são preservadas.
 
-  - **Pais — em revisão (conflito 16 do STATUS):** modelada na família F-0026 como filha de
-  José Cezário de Toledo Lima (P-0054) × Claudina Brandina de Jesus (P-0055). Esse vínculo foi
-  "confirmado" a partir de 7 de agosto de 2026 e é **hipótese** desde 2026-12-18. Relido nas
-  imagens, o título de 1879 não a nomeia como filha de José Cezário: entre os representantes
-  dele arrola "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo. 5º", com
-  um "N" (neto) a lápis sobre o nome de Simplício, enquanto as netas casadas dos mesmos fólios
-  são lançadas com o próprio nome ("Maria Bulandina de Tolledo, cazada com Manoel Marques
-  Jorge") [PROVEN]. A leitura anterior — de que Simplício era nomeado primeiro como seu
-  representante legal e de que ela era a herdeira — fica retirada. A partilha de 1 de agosto de
-  1885 do mesmo espólio a nomeia como a quarta dos seis filhos de **Francisco Leocádio de Toledo
-  (P-0061) × Maria Joaquina de Jesus (P-0062)**, irmão de José Cezário e sua mulher [PROVEN
-  record; lido na cópia do produtor, ainda não guardado]. O nascimento de Aurora em 1892 nomeia
-  o mesmo casal como pais dela (CIV-0060), e ela não está entre os nove filhos de José Cezário
-  de 1867 (PRB-0008). A evidência conjunta favorece Francisco Leocádio × Maria Joaquina
-  [INFERRED — avaliação do pesquisador principal]; a árvore fica inalterada até a decisão do
-  proprietário.
+  - **Pais: Francisco Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (P-0062)**, família
+  F-0030 — strong-evidence desde 2026-12-19 (conflito 16 do STATUS, resolvido). A declaração de 1880
+  (PRB-0009, fl.129) e a partilha de 1885 (PRB-0006, fl.375–375v) nomeiam-na filha do casal; o
+  nascimento de sua filha Aurora em 1892 dá o mesmo casal como avós maternos de Aurora (CIV-0060); e
+  ela não está entre os nove filhos de José Cezário de 1867 nem em folha alguma de sua partilha de
+  1869 (PRB-0008). O vínculo fica em strong-evidence, não confirmado, porque não se guarda batismo
+  nem assento de casamento que nomeie seus pais. Sua mãe morreu em 1866, quando Eliza era criança;
+  seu pai estava vivo em 1879–1880, é dado como falecido em 6 de setembro de 1883 [LEAD — leitura do
+  produtor no PRB-0006, não relida aqui] e já era "finado" na partilha de 1 de agosto de 1885
+  (PRB-0006). O modelo anterior, que a fazia filha de José Cezário de Toledo Lima × Claudina
+  Brandina de Jesus (F-0026), fica rejeitado; seu histórico é mantido nas notas.
 
-  - **Simplício de Toledo (1867) — irmão ou marido?** Os dois inventários de 1867 (PRB-0008
-  item 6; PRB-0009 item 6) arrolam "Simplicio José Ferreira de Tolledo, solteiro de quatorze
-  annos", o sexto filho de José Cezário; a árvore o modelou como irmão dela, distinto do
-  marido. O título de 1879 e a partilha de 1885 põem o marido dela exatamente nesse lugar
-  entre os filhos de José Cezário, e a idade do marido em 1892 (quarenta anos, CIV-0060)
-  confere; a avaliação é que ele é o marido dela [INFERRED, forte], o que também os faz
-  primos-irmãos (PAR-0143).
+  - **O marido era seu primo.** O "Simplicio José Ferreira de Tolledo, solteiro de quatorze annos"
+  de 1867, sexto filho de José Cezário, que a árvore chegou a modelar como irmão dela, era o seu
+  marido (P-0016) [strong-evidence]: na divisão de 1876 o oficial cita "Simplicio Joze Ferreira
+  [uncertain: Almondes / Armondes] [e] sua mulher Elizia Balbina de Toledo", e ele assina "Por mim e
+  minha Mulher Elizia Balbina de Tolledo" (PRB-0017, fl.6 e fl.114).
 
-  - **Nascimento:** c.1857 pela idade declarada no registro de nascimento de Aurora em 1892, "de trinta e [cinco?] annos … natural de Thebas" (CIV-0060, E-0154) [hipótese — declaração de um filho; a palavra das unidades é incerta e a filha Marfiza nasceu c.1873, pelo que a idade pode ser baixa]. Estimativa anterior: c.1850–1855 [INFERRED] — nenhum batismo localizado; já tinha filhos no
-  início da década de 1870 (Marfiza n.~1873, CIV-0013; Aristides n.~1875, CIV-0023).
+  - **Nascimento:** c.1857 pela idade declarada no registro de nascimento de Aurora em 1892, "de
+  trinta e [cinco?] annos … natural de Thebas" (CIV-0060, E-0154) [hipótese — declaração de um
+  filho; a palavra das unidades é incerta, e com Marfiza nascida c.1873 e a dispensa de 1871 a idade
+  pode ser baixa]. Estimativa anterior: c.1850–1855 [INFERRED] — nenhum batismo localizado; já tinha
+  filhos no início da década de 1870 (Marfiza n.~1873, CIV-0013; Aristides n.~1875, CIV-0023). A
+  paróquia de seus pais na década de 1850 não está estabelecida (a missa de corpo presente de sua
+  mãe foi rezada na Fazenda do Socorro em 1866); "Thebas" designa um distrito formado só em 1880–83.
 
-  - **Casamento:** casou-se com Simplício José Ferreira Armond (P-0016), família F-0006,
-  c.1868–1872, em Bom Jesus do Rio Pardo (Argirita) [LEAD] — o assento de casamento, que
-  também nomearia os pais de Simplício, não está disponível; a união em si é provada por
-  todos os registros posteriores que a nomeiam como esposa dele.
+  - **Casamento:** casou-se com seu primo-irmão Simplício José Ferreira Armond (P-0016), família
+  F-0006, depois da dispensa do Rio de 27 de novembro de 1871 (PAR-0143, E-0155), em Bom Jesus do
+  Rio Pardo (Argirita) [INFERENCE quanto ao lugar e ao intervalo]. O assento, que pode nomear os
+  dois pares de pais, não está guardado: deve estar no livro 1 de casamentos de Argirita, entre
+  dezembro de 1871 e o fim de 1872. A união em si é provada por todos os registros posteriores que a
+  nomeiam como esposa dele.
 
-  - **Filhos:** Aristão Ferreira Armond (P-0008, n.~1879, f.1957, CIV-0005); Marfiza
-  Ferreira Armond (n.~1873, f.1962, CIV-0013); e Aristides Ferreira Armand (uma filha,
-  n.~1875 no Rio Pardo da Leopoldina, casou-se com João Rodrigues Braga em 1894, CIV-0023)
-  [PROVEN]. Perfis da árvore do FamilySearch acrescentam outros filhos (p.ex. Júlia) como
-  pistas não verificadas [LEAD].
+  - **Filhos:** Marfiza Ferreira Armond (n.~1873, f.1962, CIV-0013); Aristides Ferreira Armand (uma
+  filha, n.~1875 no Rio Pardo da Leopoldina, casou-se com João Rodrigues Braga em 1894, CIV-0023);
+  Venancio José Ferreira Armond, que registrou o nascimento da irmã Aurora e chamou Eliza de "sua
+  Mãe" (CIV-0060); Aristão Ferreira Armond (P-0008, n.~1879, f.1957, CIV-0005); e Aurora, nascida em
+  Boa Família em 10 de setembro de 1892 (CIV-0060) [PROVEN]. Perfis da árvore do FamilySearch
+  acrescentam outros filhos (p.ex. Júlia) como pistas não verificadas [LEAD].
 
-  - **Óbito:** data e lugar exatos não localizados, mas ela já estava falecida em 1º de
-  novembro de 1957 — o assento de óbito de Aristão (CIV-0005) registra ambos os pais como
-  "falecido / falecida" [PROVEN]. Ser nomeada como mãe no óbito de 1962 de Marfiza
-  (CIV-0013) é prática padrão e não implica que estivesse então viva.
+  - **Óbito:** data e lugar exatos não localizados, mas ela já estava falecida em 1º de novembro de
+  1957 — o registro de óbito de Aristão (CIV-0005) dá ambos os pais como "falecido / falecida"
+  [PROVEN]. Ser nomeada como mãe no óbito de Marfiza em 1962 (CIV-0013) é prática corrente e não
+  implica que estivesse então viva. O registro guardado mais recente que a mostra viva é o casamento
+  da filha em 1894, celebrado na casa onde morava (CIV-0023).
 
   ## Posição social e profissão
 
-  - **Nomeada num substancial espólio fundiário Toledo** [PROVEN] — no inventário de sua avó
-  D. Mathilde Maria de Jesus, em Leopoldina (PRB-0006), aparece em 1879 como mulher do quinto
-  representante de José Cezário, Simplício, e na partilha de 1885 como a quarta filha de
-  Francisco Leocádio, com as duas partes do casal pagas como uma só (1:539$738). A lista de
-  herdeiros complementar de 1881 (PRB-0001)
-  e a petição de 1884 de Simplício para concluir a partilha (PRB-0002, de próprio punho,
-  "herdeiro da finada D. Mathilde Maria de Jezus") documentam o mesmo espólio.
+  - **Nomeada nos espólios da família** [PROVEN records]. No inventário de sua avó D. Mathilde Maria
+  de Jesus, em Leopoldina (PRB-0006), aparece em 1879 como mulher do representante n.º 5 de José
+  Cezário, Simplício, e na partilha de 1885 como a quarta filha de Francisco Leocádio, com as duas
+  partes do casal pagas como uma (1:539$738); a lista de herdeiros companheira de 1881 (PRB-0001) e
+  a petição de Simplício de 1884 para concluir a partilha (PRB-0002, de próprio punho, "herdeiro da
+  finada D. Mathilde Maria de Jezus") documentam o mesmo espólio. Nos papéis do inventário de seu
+  avô Ladisláo (PRB-0009) é nomeada na declaração de 1880 dos filhos de sua mãe e, como mulher de
+  Simplício, na certidão de herdeiros de 1881. Na divisão da Fazenda do Retiro de 1876–1877 é citada
+  com o marido, um dos filhos de Claudina, e ele assina pelos dois (PRB-0017).
 
-  - **Nascida na família Toledo, proprietária da Fazenda da Concórdia** (Rio Pardo, Villa
-  Leopoldina) [PROVEN] — José Cezário de Toledo Lima registrou terras da Concórdia em 1856
-  "por minha Mãe, irmãos e cunhados", com Francisco Leocádio entre os copossuidores declarados
-  (GOV-0003) e os netos Toledo venderam suas partes herdadas na Concórdia em 1877
-  (PRB-0003); uma escritura adicional, sem data, da Concórdia / Ribeirão de São Bento
-  (PRB-0004) traça a mesma posse através de seus avós.
+  - **Nascida no clã Toledo, de terras, da Fazenda da Concórdia** (Rio Pardo, Villa Leopoldina)
+  [PROVEN] — José Cezário de Toledo Lima registrou terras da Concórdia em 1856 "por minha Mãe,
+  irmãos e cunhados", com o pai dela, Francisco Leocádio, entre os compossuidores declarados
+  (GOV-0003); os netos Toledo venderam quotas herdadas da Concórdia em 1877 (PRB-0003); e uma
+  escritura sem data da Concórdia / Ribeirão de São Bento (PRB-0004) acompanha a mesma posse pelos
+  avós dela.
 
-  - **O inventário de 1867 de José Cezário, integralmente catalogado, mostra o lar cafeeiro
-  e escravista da Concórdia** [PROVEN] — do pai dela no modelo, do tio e sogro dela pela
-  evidência de 1885. O inventário da Concórdia de José Cezário (PRB-0008), cujos fólios de avaliação foram catalogados em 2 de setembro de 2026,
-  avalia uma fazenda de café em atividade: cafezais que somam cerca de 32.000 pés, uma casa
-  de morada, paiol, engenho e uma casa de negócio à beira da estrada, animais, e **dez
-  pessoas escravizadas** como o maior bem isolado do espólio — Lucas, Pedro e Luiza
-  (registrados "de nação", nascidos na África) e Miguel, Thobias, Benedicto, Faustina,
-  Virgiliana, Joana e Eugênio ("crioulo/a", nascidos no Brasil), aqui nomeados como o
-  registro os nomeia e avaliados em cerca de 800$000 a 1:700$000 cada — e, entre os ativos,
-  um crédito de 3:885$000 devido ao espólio desde 1859 por Francisco Leocádio, irmão de José
-  Cezário. A partilha de 20 de setembro de 1869, catalogada em 2026-12-18, divide o monte de
-  27:824$120 entre a viúva e oito herdeiros, a 1:651$507 cada — e **Eliza não é um deles**:
-  não é nomeada em parte alguma do inventário, nem no título dos nove filhos nem em folha
-  alguma (PRB-0008). Essa ausência é o que a partilha de 1885 do espólio de Mathilde explica:
-  ali ela é filha de Francisco Leocádio, e não de José Cezário (conflito 16 do STATUS, para a
-  decisão do proprietário).
+  - **O espólio de seu tio mostra o domicílio cafeeiro escravista da Concórdia** [PROVEN]. O
+  inventário de José Cezário (PRB-0008) avalia uma fazenda de café em funcionamento: cafezais de
+  cerca de 32.000 pés, casa de morada, paiol, engenho e uma casa de negócio à beira da estrada,
+  criação e **dez pessoas escravizadas** mantidas como o maior bem isolado do espólio — Lucas, Pedro
+  e Luiza (registrados "de nação", nascidos na África) e Miguel, Thobias, Benedicto, Faustina,
+  Virgiliana, Joana e Eugênio ("crioulo/a", nascidos no Brasil), nomeados aqui como o registro os
+  nomeia e avaliados em cerca de 800$000 a 1:700$000 cada um — e, entre seus ativos, o crédito de
+  3:885$000 devido desde 1859 pelo pai dela. A partilha de 20 de setembro de 1869 divide o monte de
+  27:824$120 entre a viúva e oito herdeiros a 1:651$507 cada; Eliza, sobrinha dele, não está entre
+  eles, e não é nomeada em parte alguma desse inventário (PRB-0008).
 
-  - **Nenhuma ocupação ou cargo próprio está documentado** [CONTEXTUAL] — esperado para
-  uma mulher de sua época e classe; sua posição se expressa pela herança e pelos papéis
-  públicos do marido (arbitrador / curador nomeado pela justiça e, em 1902, 3.º suplente
-  do delegado de polícia de São Paulo do Muriaé, NWS-0003).
+  - **Ocupação:** "de serviços domesticos", segundo declarou o filho em 1892 (CIV-0060) — a única
+  ocupação registrada para ela. Nenhum cargo próprio está documentado [CONTEXTUAL] — o esperado para
+  uma mulher de sua época e classe; sua posição se expressa pela herança e pelos papéis públicos do
+  marido (suplente policial em 1899 e 1902, GOV-0005, GOV-0006; louvado e arbitrador judicial,
+  contexto FAN).
 
   ## Família e rede social
 
-  **[PROVEN record; identity STRONG]** Eliza e Simplício eram primos-irmãos. A Câmara Eclesiástica do
-  Rio de Janeiro dispensou "Simplicio José Fer.a Al[m]andes" e "Eli[z]a Bal-duina de Toledo",
+  **[PROVEN record; identidade FORTE]** Eliza e Simplício eram primos-irmãos. A Câmara Eclesiástica
+  do Rio de Janeiro dispensou "Simplicio José Fer.a Al[m]andes" e "Eli[z]a Bal-duina de Toledo",
   "moradores no Curato do Senhor Bom Jesus do Rio Pardo", do impedimento de consanguinidade "no 2º
-  grão de linha transversal igual" a 27 de novembro de 1871 (PAR-0143). A provisão não nomeia pais.
-  Pela evidência de 1885, o parentesco é direto: o pai de Simplício, José Cezário, e o pai de Eliza,
-  Francisco Leocádio, eram irmãos — o crédito de 1859 de Francisco Leocádio chama José Cezário de "meu
-  Irmão" (PRB-0008), e ambos são filhos de Mathilde no PRB-0006 [INFERRED a partir dos registros].
-  Também data o casamento: no Rio Pardo, a partir do fim de novembro de 1871 [INFERRED].
+  grão de linha transversal igual" em 27 de novembro de 1871 (PAR-0143). A provisão não nomeia pais,
+  mas os registros nomeiam: o pai dela, Francisco Leocádio, e o pai de Simplício, José Cezário, eram
+  irmãos — o crédito de Francisco Leocádio de 1859 chama José Cezário de "meu Irmão" (PRB-0008,
+  fl.46), e em 1877 ele assina "por M.a Mãi Matildes Maria de Jezus" (PRB-0017, fl.114). Se
+  Francisco Leocádio era filho de Ladisláo × Mathilde, como está modelado (F-0027) e como esses
+  registros favorecem, ou genro deles, como lê uma transcrição de 1882 (conflito 15 do STATUS), não
+  está fechado; em qualquer das leituras Eliza era neta de Ladisláo e prima-irmã de Simplício
+  [INFERENCE]. A provisão também data o casamento: no Rio Pardo, a partir do fim de novembro de 1871
+  [INFERENCE].
 
-  No modelo da árvore, ela é o **elo Toledo → Armond**, levando para a linhagem Armond a
-  ascendência Toledo documentada em fontes primárias. Pela evidência de 1885, o elo é um casamento
-  dentro de uma só família: seus avós paternos, **Ladisláo Egídio Ferreira de Toledo (P-0056) ×
-  Mathilde Maria de Jesus (P-0027)** — dela em qualquer das leituras, pois José Cezário e Francisco
-  Leocádio eram ambos filhos deles [PROVEN] —, eram também os avós paternos de Simplício, e a terra da
-  Concórdia que a família detinha desde pelo menos 1856 (GOV-0003, PRB-0003, PRB-0004) chegou ao casal
-  pelos dois.
+  Seus avós paternos, **Ladisláo Egídio Ferreira de Toledo (P-0056) × Mathilde Maria de Jesus
+  (P-0027)**, casados em São João del-Rei em 1810 (PAR-0023), eram também os avós paternos de
+  Simplício, e a terra da Concórdia que a família detinha desde pelo menos 1856 (GOV-0003, PRB-0003,
+  PRB-0004) chegou ao casal por meio dos dois.
 
-  O **sobrenome "de Jesus" de sua mãe** — Claudina Brandina de Jesus no modelo, Maria Joaquina de
-  Jesus pela evidência de 1885 — explica por que ela é registrada como "Elisa Balbina de Jesus" no
-  casamento de 1894 de sua filha (CIV-0023) [PROVEN record; a identidade da mãe em revisão].
+  O **sobrenome "de Jesus" de sua mãe** — Maria Joaquina de Jesus — é a razão provável de ela
+  aparecer como "Elisa Balbina de Jesus" no casamento de sua filha em 1894 (CIV-0023) [PROVEN record
+  quanto à forma; a razão INFERRED].
 
-  Seus **irmãos**, no modelo, são os filhos de José Cezário × Claudina (F-0026) nomeados no título
-  de 1879: Maria Dulcelina de Toledo, Mathildes Olympia da Paixão, Josephina Christina da Silva Lima,
-  Maria Bulandina de Toledo (casada com Manoel Marques Jorge), Ladisláo Egydio Ferreira de Toledo,
-  Geraldo Augusto de Toledo Lima e Josepha Olympia da Paixão (pela evidência de 1885, irmãos do
-  marido dela). Pela evidência de 1885, os irmãos dela são os outros filhos de Francisco Leocádio:
-  Mathildes Olimpia de Toledo (casada com Francisco André de Vasconcellos), Francisca Leocadia de
-  Toledo (viúva de Hermenegildo Ferreira de Vasconcellos), [uncertain: Sindolpho / Lindolpho] José
-  de Toledo (casado com Carlota Baldoina de Toledo), Antonia Augusta de Toledo e Adolpho Benevides
-  (17 anos em 1885) [PROVEN record, PRB-0006].
+  Seus **irmãos** — os outros filhos de Francisco Leocádio × Maria Joaquina, registrados como filhos
+  documentados da F-0030 — eram Mathildes Olimpia de Toledo (casada com Francisco André de
+  Vasconcellos; ambos falecidos em 1885), Francisca Leocadia de Toledo (viúva de Hermenegildo
+  Pereira de Vasconcellos em 1885), Lindolpho José de Toledo (lido "Sindolpho" em 1885; casado com
+  Carlota Baldoina de Toledo), Antonia Augusta de Toledo e Adolpho Benevides (17 anos em 1885)
+  [PROVEN records, PRB-0006, PRB-0009]. Os irmãos do marido, filhos de José Cezário × Claudina
+  (F-0026), eram seus primos-irmãos e seus cunhados: José Augusto, Maria Dulcelina, Mathildes
+  Olympia da Paixão, Josephina Christina da Silva Lima, Maria Bulandina (casada com Manoel Marques
+  Jorge), Ladisláo Egydio, Geraldo Augusto e Josepha Olympia da Paixão.
 
-  - **Cuidado com homônimo:** uma audiência de citação de 13 de novembro de 1880 nos autos
-  do espólio de Ladisláo Toledo nomeia "Simplicio José Ferreira Armond e sua mulher Maria
-  Dulcelina de Toledo" — um lapso do escrivão que substituiu Eliza pelo nome de sua irmã
-  Maria Dulcelina. NÃO indica uma segunda esposa de Simplício [PROVEN — sinalizado neste
-  repositório].
+  **Parentesco com o dono** (derivado da cadeia de family_ids). Eliza é trisavó de Juan (Ahnentafel
+  17), por Aristão (P-0008, 8) e Geraldo Paz Armond (P-0004, 4), do lado paterno. Seus pais,
+  Francisco Leocádio × Maria Joaquina, são os Ahnentafel 34/35 — avós maternos de Aristão e tetravós
+  de Juan. Seus avós Ladisláo × Mathilde são os 68/69 por ela e os 64/65 por Simplício — um colapso
+  de ascendência.
+
+  - **Cuidado com homônimo:** uma leitura da audiência de 13 de novembro de 1880 no inventário de
+  Ladisláo dá "Simplicio José Ferreira Armond e sua mulher Maria Dulcelina de Toledo" (PRB-0009,
+  fl.136) — um lapso do escrivão ou do leitor: Maria Dulcelina, solteira em 1879 e em 1881, era irmã
+  do marido (prima-irmã dela), não irmã dela. Isso NÃO indica uma segunda esposa de Simplício.
 
   ## O que podemos extrapolar
 
-  Eliza é a articulação sobre a qual giram tanto a profundidade documentada desta família quanto seu
-  passado fundiário. Foi ela quem levou para a linha Armond o único capital transmissível que esta
-  chegou a tocar — e os registros em mãos mostram esse capital chegando onerado, indiviso, lento e,
-  ao final, pequeno. [INFERRED]
+  Eliza não é, como este perfil já disse, a dobradiça pela qual uma ascendência Toledo entrou numa
+  linha Armond: ela e o marido eram netos do mesmo casal Toledo, e o "Armond" da família é um nome
+  que Simplício adotou, por razões desconhecidas. O que ela trouxe para a casa foi sua própria
+  pequena parte do mesmo bem comum de terras — e os registros disponíveis mostram essa parte
+  chegando onerada, indivisa, lenta e, no fim, pequena. [INFERRED]
 
-  - **É por causa dela que esta linha tem alguma árvore profunda — no modelo da árvore** [INFERRED].
-  Como modelado, o lado Armond termina em Simplício (P-0016) e todo ancestral documentado anterior a
-  ele entra pela linha Toledo de Eliza. Pela evidência de 1885, já não é assim: Simplício era filho
-  de José Cezário, e a ancestralidade documental da família é Toledo dos dois lados (conflito 16 do
-  STATUS).
+  - **A base fundiária em que nasceu era real, mas comum e alavancada desde o início** [PROVEN
+  records; leitura INFERRED]. A Fazenda da Concórdia é declarada em 1856 por José Cesário de Toledo
+  Lima (seu tio, mais tarde seu sogro) como uma posse de 200 alqueires "por minha Mãe, irmãos e
+  cunhados" — registrada para a mãe, os irmãos e os cunhados em conjunto (GOV-0003), um bem comum
+  familiar indiviso e não o espólio de um só homem. Seu próprio inventário de 1867 (PRB-0008) mostra
+  o que esse bem comum produzia: cafezais de cerca de 32.000 pés, casa de morada, paiol e engenho,
+  uma casa de negócio à beira da estrada, criação — e, como maior bem isolado, dez pessoas
+  escravizadas, avaliadas em cerca de 800$000 a 1:700$000 cada uma. Entre seus ativos havia um
+  crédito de 3:885$000, correndo desde 1859, devido a José Cezário pelo pai dela, Francisco
+  Leocádio, ele próprio compossuidor declarado da mesma fazenda (GOV-0003). A posição de classe era
+  genuinamente proprietária; era também detida em comum com primos, e seu crédito era devido dentro
+  da família.
 
-  - **A base fundiária em que nasceu era real, mas compartilhada e alavancada desde o início**
-  [registros PROVEN; leitura INFERRED]. A Fazenda da Concórdia é declarada em 1856 por José Cesário
-  de Toledo Lima (pai dela no modelo; tio e sogro dela pela evidência de 1885) como uma posse de 200
-  alqueires "por minha Mãe, irmãos e cunhados" —
-  registrada em conjunto para a mãe, os irmãos e os cunhados (GOV-0003), uma posse familiar indivisa,
-  e não o espólio de um só homem. O inventário dele, de 1867 (PRB-0008), mostra o que essa posse
-  produzia: cafezais de cerca de 32.000 pés, casa de morada, paiol e engenho, uma casa de negócio à
-  beira da estrada, animais — e, como seu maior bem isolado, dez pessoas escravizadas: Lucas, Pedro e
-  Luiza (registrados "de nação") e Miguel, Thobias, Benedicto, Faustina, Virgiliana, Joana e Eugênio
-  ("crioulo/a"), avaliadas entre cerca de 800$000 e 1:700$000 cada uma. Entre os ativos havia um
-  crédito de 3:885$000, correndo desde 1859, devido a José Cezário por seu irmão Francisco Leocádio
-  de Toledo, ele próprio copossuidor declarado da mesma fazenda (GOV-0003). A posição de classe era
-  genuinamente proprietária; também era comum com primos, e seu crédito era devido dentro da
-  família.
+  - **Sua herança chegou tarde, por dois pais mortos** [PROVEN records; leitura INFERRED]. Sua mãe
+  morreu em 1866 (PRB-0009); sua avó Mathilde em 1879; e seu pai — dado como falecido em 1883
+  [LEAD], e já "finado" em 1885 (PRB-0006) — não viveu para ver o espólio de Mathilde dividido.
+  Quando foi, em 1 de agosto de 1885, a parte dele foi para os seus seis filhos, 879$850 por filho
+  (PRB-0006) — a parte de Eliza, junto com a do marido como filho de José Cezário, numa só folha.
 
-  - **Sua herança era transmissível na espécie, mas contingente na prática** [documentos PROVEN;
-  leitura INFERRED]. Diferentemente dos cargos do marido, terra e trabalho escravizado eram capital
-  que, em princípio, podia passar aos filhos — é essa a diferença estrutural entre as duas linhas que
-  se encontraram nesse casamento. Mas três coisas o esvaziaram antes que chegasse aos dela. A sucessão
-  partível o dividiu: o espólio de sua avó Mathilde é uma lista de herdeiros, os "Primeiros Nettos"
-  (PRB-0001), cada um com direito a uma fatia igual do mesmo bem comum. A liquidação começou cedo: em
-  1877 um conjunto de netos Toledo vendeu "duas sortes de terras de cultura em commum na Fazenda da
-  Concordia" ao Capitão Antonio Belizandro dos Reis Meirelles, vários assinando de São João del-Rei e
-  do Rio de Janeiro (PRB-0003) — Eliza não é nomeada entre esses vendedores, de modo que sua quota
-  parece ter permanecido no espólio indiviso. E a abolição levou o resto: os espólios ainda estavam
-  indivisos em 1888, de modo que quaisquer pessoas escravizadas que contabilizassem como bens — a
-  mulher Martinha no de Mathilde (PRB-0006), dez no de José Cezário (PRB-0008) — deixaram de ser
-  propriedade enquanto os herdeiros esperavam.
+  - **Sua herança era transmissível em espécie, mas contingente na prática** [PROVEN documents;
+  leitura INFERRED]. Terra e trabalho escravizado eram capital que, em princípio, podia passar aos
+  filhos, ao contrário dos cargos não remunerados do marido. Mas três coisas o esvaziaram antes de
+  chegar aos dela. A sucessão partível o dividiu: o espólio de sua avó Mathilde é uma lista de
+  herdeiros de "Primeiros Nettos" (PRB-0001), cada um com direito a uma fatia igual do mesmo bem
+  comum. A liquidação começou cedo: em 1877 um conjunto de netos Toledo vendeu "duas sortes de
+  terras de cultura em commum na Fazenda da Concordia" ao Capitão Antonio Belizandro dos Reis
+  Meirelles, vários assinando de São João del-Rei e do Rio de Janeiro (PRB-0003) — Eliza não é
+  nomeada entre esses vendedores, de modo que sua parte parece ter ficado no espólio indiviso. E a
+  abolição levou parte do que a partilha atribuiu: a folha de 1885 pagou ao casal frações de quatro
+  pessoas escravizadas (PRB-0006), que deixaram de ser propriedade em 1888.
 
-  - **O que enfim chegou à sua casa, em números** [PROVEN]. A folha do casal na partilha de 1 de
-  agosto de 1885 — "Pagamento feito a Simplicio José Ferreira Armond e sua mulher Dona Elisa Baldoina
-  de Toledo", 1:539$738 ao todo (PRB-0006, f.454v–455v; o PRB-0011 é um extrato posterior dela) —
-  destina-a como frações de valor e não como bens: partes de duas dívidas ativas do espólio, de quatro
-  pessoas escravizadas (Antonio 7$291, [uncertain: Honorio / Canonico] 32$809, Martinha com a ingênua
-  Henriqueta 25$518, Raymundo 36$455), depois 72$910 na casa de morada, 9$113 no paiol, 3$645 no
-  moinho, 14$582 nas metades do engenho e do ventilador, cafeeiros, uma roça de milho e glebas de
-  matta virgem e capoeira. Pelo parâmetro dos próprios papéis da família — uma pessoa escravizada no
-  espólio de José Cezário de 1867, avaliada entre 800$000 e 1:700$000 (PRB-0008) —, toda a herança
-  conjunta do casal, a parte dele e a dela somadas, cabe na faixa de preço de uma só pessoa daquele
-  espólio; e a comparação é nominal. [cifras PROVEN; a comparação é INFERRED e nominal] (A leitura
-  anterior destes valores como a quota só dela, paga c.1919, fica retirada: o PRB-0011 copia a folha
-  de 1885.)
+  - **O que finalmente chegou à sua casa, em cifras** [PROVEN]. A folha do casal na partilha de 1 de
+  agosto de 1885 — "Pagamento feito a Simplicio José Ferreira Armond e sua mulher Dona Elisa
+  Baldoina de Toledo", 1:539$738 ao todo (PRB-0006, fl.454v–457; o PRB-0011 é um extrato posterior
+  dela) — atribui-a como frações de valor e não como bens: partes de duas dívidas devidas ao
+  espólio, de quatro pessoas escravizadas (Antonio 7$291, [uncertain: Honorio / Canonico] 32$809,
+  Martinha com a ingênua Henriqueta 25$518, Raymundo 36$455), depois 72$910 na casa de morada, 9$113
+  no paiol, 3$645 no moinho, 14$582 nas metades do engenho e do ventilador, cafeeiros, um milharal e
+  terras de matta virgem e capoeira. Pela referência da própria família — uma pessoa escravizada do
+  espólio de 1867 de José Cezário avaliada em 800$000 a 1:700$000 (PRB-0008) —, toda a herança
+  conjunta do casal, a parte dele e a dela juntas, cabe na faixa de preço de uma única pessoa
+  daquele espólio, e a comparação é nominal. [PROVEN figures; a comparação de referência INFERRED e
+  nominal]
 
-  - **E chegou tarde** [PROVEN]. O inventário de Mathilde abriu em abril de 1879; o marido ainda
-  peticionava em 1884 para forçar a partilha, registrando de próprio punho que coerdeiros desta
-  família proprietária estavam "em estado de indigencia" enquanto esperavam (PRB-0002); a partilha só
-  foi feita em 1 de agosto de 1885, e parte do que atribuiu eram pessoas escravizadas que deixaram de
-  ser propriedade em 1888. (Os "quarenta anos de atraso" das versões anteriores assentavam na data de
-  c.1919 antes dada ao PRB-0011 e ficam retirados.) [documentos PROVEN; consequência INFERRED]
+  - **E chegou tarde** [PROVEN documents; consequência INFERRED]. O inventário de Mathilde abriu-se
+  em abril de 1879; o marido dela ainda peticionava em 1884 para forçar a partilha, registrando de
+  próprio punho que coerdeiros dessa família proprietária estavam "em estado de indigencia" enquanto
+  esperavam (PRB-0002); a partilha só se fez em 1 de agosto de 1885, e parte do que atribuiu eram
+  pessoas escravizadas que deixaram de ser propriedade em 1888.
 
-  - **A fragmentação estava visível na própria lista de herdeiros** [PROVEN; leitura INFERRED]. A mesma
-  folha de 1881 que nomeia Eliza registra seu coerdeiro Geraldo Augusto de Toledo Lima, de 15 anos,
-  como "rezidente na côrte, empregado em uma caza de negocio" na Rua do Visconde de Inhaúma (PRB-0001).
-  Uma família proprietária que coloca um menino herdeiro atrás de um balcão no Rio é uma família cuja
-  terra já não absorve os próprios filhos — a mudança urbana que os Armond fariam duas gerações depois
-  já havia começado entre seus primos Toledo.
+  - **A fragmentação era visível na própria lista de herdeiros** [PROVEN; leitura INFERRED]. A mesma
+  folha de 1881 que nomeia Eliza registra o irmão de 15 anos do marido, seu primo Geraldo Augusto de
+  Toledo Lima, como "rezidente na côrte, empregado em uma caza de negocio" na Rua do Visconde de
+  Inhaúma (PRB-0001). Uma família de terras que coloca um herdeiro menino atrás de um balcão de loja
+  no Rio é uma família cuja terra já não consegue absorver os próprios filhos — o movimento urbano
+  que os Armond fizeram duas gerações depois já tinha começado entre os primos Toledo.
 
-  - **Seu casamento foi entre iguais, mas não entre fortunas** [INFERRED]. Pela evidência de 1885, foi
-  um casamento dentro da família Toledo — dois netos de Ladisláo e Mathilde, primos-irmãos dispensados
-  em 1871 (PAR-0143) —, e não uma aliança entre duas linhas. O que se cruzou nele foi posição, não
-  capital: os cargos dele não pagavam nada (ver P-0016) e as partes de ambos na Concórdia chegaram
-  tarde, divididas e reduzidas. Nenhum dos dois entregou uma fazenda em operação à geração dos filhos.
+  - **Seu casamento foi uma união dentro de uma só família, e entre pares, não entre fortunas**
+  [INFERRED]. Uniu dois netos de Ladisláo e Mathilde, primos-irmãos dispensados em 1871 (PAR-0143),
+  e não duas linhagens. O que manteve junto foi posição e um direito sobre o mesmo bem comum, não
+  capital: os cargos dele nada rendiam (ver P-0016), e as partes de ambos nos espólios Toledo
+  chegaram tarde, repartidas e reduzidas. Nenhuma alimentou uma propriedade produtiva na geração dos
+  filhos.
 
-  - **Seu patrimônio produziu rastro de papel em nome do marido** [PROVEN; leitura CONTEXTUAL]. Em 1879
-  (PRB-0006) e 1881 (PRB-0001) ela aparece como mulher de Simplício, nomeado como neto-herdeiro de José
-  Cezário por direito próprio; na partilha de 1885, as duas partes do casal foram pagas numa só folha,
-  em nome dos dois (PRB-0006, e o seu extrato posterior PRB-0011); a petição de 1884 (PRB-0002) é só
-  dele. (A explicação anterior — de que ela era a herdeira e ele o seu ator jurídico — fica retirada:
-  o título de 1879 lança as netas casadas com o próprio nome.) Nenhum registro em mãos traz a
-  assinatura dela; no casamento de sua filha, em 1894, celebrado em sua própria
-  casa, quem assina são o marido, a noiva, os oficiais e as testemunhas, e ela é nomeada apenas como
-  mãe residente no distrito (CIV-0023). Seu letramento é, portanto, intestável com o que temos — o
-  rastro esperado de uma mulher casada cujos atos jurídicos eram praticados por outrem, e não prova de
-  que não soubesse escrever. É também por isso que seu nome é instável no arquivo: os escrivães
-  registravam o sobrenome que a ocasião pedia.
+  - **Sua propriedade produziu um rastro documental em nome do marido** [PROVEN; leitura
+  CONTEXTUAL]. Em 1879 (PRB-0006) e 1881 (PRB-0001, PRB-0009) ela aparece como mulher de Simplício,
+  que era nomeado em direito próprio como neto herdeiro de José Cezário; em 1877 ele assinou "Por
+  mim e minha Mulher" (PRB-0017); na partilha de 1885 as duas partes do casal foram pagas numa só
+  folha, em nome de ambos (PRB-0006, e seu extrato posterior PRB-0011); a petição dele de 1884
+  (PRB-0002) é só dele. Nenhum registro guardado a mostra assinando por si; no casamento da filha em
+  1894, celebrado em sua própria casa, os signatários são o marido, a noiva, os oficiais e as
+  testemunhas, e ela é nomeada apenas como mãe residente (CIV-0023). Seu letramento é, portanto,
+  impossível de testar com o que temos — a pegada esperada de uma mulher casada cujos atos legais
+  eram praticados em seu nome por outrem, não prova de que não soubesse escrever. É também por isso
+  que seu nome é instável no arquivo: os escrivães registravam o sobrenome que a ocasião pedia.
 
-  - **Ela é o entroncamento de duas trajetórias opostas — tal como a árvore está modelada** [INFERRED /
-  CONTEXTUAL]. Como modelado, a linha materna Toledo, proprietária de terra e de pessoas escravizadas —
-  capital transmissível, mas comum, hipotecado, fragmentado e por fim ultrapassado pela abolição —,
-  encontra a linha paterna Armond, de cargo e posição, feita por si e sem capital transmissível. Pela
-  evidência de 1885, os dois lados eram Toledo, e o que há de "Armond" na família é um nome que
-  Simplício usava, de origem desconhecida.
-  Uma geração depois, seu filho Aristão era padeiro no estado do Rio de Janeiro (CIV-0005) e seu neto
-  Geraldo, padeiro em Volta Redonda (CIV-0002). Eliza é o ponto em que a riqueza fundiária materna é
-  gasta para financiar essa transição, em vez de detê-la.
+  - **Dois ramos Toledo, um nome sem explicação** [INFERRED / CONTEXTUAL]. O retrato antigo — uma
+  linha materna Toledo, de terras e escravista, encontrando no casamento dela uma linha paterna
+  Armond, feita por si — não sobrevive aos registros: os dois lados eram Toledo, as duas partes
+  saíram do mesmo bem comum, e o que há de "Armond" na família é o nome que o marido adotou
+  c.1869–1872, de origem desconhecida. Uma geração depois, seu filho Aristão era padeiro no estado
+  do Rio de Janeiro (CIV-0005) e seu neto Geraldo padeiro em Volta Redonda (CIV-0002). As partes de
+  terra que ela e Simplício receberam em 1885 não sustentaram a família nessa transição.
 
   ## Questões em aberto
 
-  - **Sua data e lugar de óbito** [OPEN] — comprovadamente falecida até 1957 (CIV-0005),
-  mas seu óbito não está localizado.
+  - **Data e lugar de seu óbito** [OPEN] — comprovadamente falecida em 1957 (CIV-0005), mas seu
+  óbito não foi localizado.
 
-  - **Sua filiação** [OPEN — decisão do proprietário, conflito 16 do STATUS] — modelada como José
-  Cezário × Claudina (hipótese desde 2026-12-18); nomeada pela partilha de 1885 como a quarta filha de
-  Francisco Leocádio × Maria Joaquina. Próximos registros: a transferência autorizada das páginas da
-  partilha de 1885 (PRB-0006, cópia do produtor pp.547–593 e 740–742) e o assento de casamento dela
-  ou o processo de dispensa do Rio, que nomeariam os avós comuns.
+  - **Seu próprio batismo / registro de nascimento** [OPEN] — não localizado; fixaria seu ano de
+  nascimento, e a paróquia de seus pais na década de 1850 não está estabelecida. Ela não está, como
+  é de esperar de uma sobrinha, no inventário de José Cezário: o título de 7 de março de 1867 nomeia
+  nove filhos e a partilha de 1869 oito herdeiros, nenhum deles Eliza (PRB-0008).
 
-  - **Seu próprio registro de batismo / nascimento** [OPEN] — não localizado; fixaria seu
-  ano exato de nascimento. Ela não está no inventário de José Cezário: o título de 7 de
-  março de 1867 nomeia nove filhos (o item 5 é Maria Claudina, mulher de Manoel Marques
-  Jorge) e a partilha de 1869 oito herdeiros, nenhum deles Eliza (PRB-0008, catalogado em
-  2026-12-18). (A suposição anterior de que fosse "o item 5, não catalogado, da p7" fica
-  retirada.) É nomeada uma vez na prestação de contas da tutela de 1882, autos à parte, como
-  "Minha Mulher Elizza Balbina de Tolledo" do signatário "Simplicio Jozé Ferr.a Armonde",
-  entre os "herdeiros da finada Claudina" [lido na imagem em 2026-12-18; registro não
-  catalogado — LEAD].
+  - **Seu casamento com Simplício** (a partir do fim de novembro de 1871; livro 1 de Argirita,
+  dezembro de 1871 – 1872) [OPEN] — o assento pode nomear os pais de ambos; o processo de dispensa
+  do Rio, no ACMRJ, declararia a árvore de parentesco e os avós comuns. Os dois pedidos cabem ao
+  proprietário.
 
-  - **Seu casamento com Simplício** (a partir do fim de novembro de 1871, Argirita) [OPEN] — o
-  mesmo registro fora do alcance nomearia os pais dos dois.
+  - **O lugar do pai na família** [OPEN] — filho de Ladisláo × Mathilde (modelado; favorecido) ou
+  genro por meio de Maria Joaquina (conflito 15 do STATUS) — e sua data de óbito, dada como 6 de
+  setembro de 1883 [LEAD — a ler no PRB-0006].
 
-  - **Filhos adicionais** atribuídos em árvores colaborativas (Júlia e outros) [LEAD] — não
-  verificados contra um registro disponível.
+  - **A prestação de contas da tutela de 1882** [LEAD] — lida na imagem em 2026-12-18, mas não
+  catalogada: "Simplicio Jozé Ferr.a Armonde" assina "Por mim i Minha Mulher Elizza Balbina de
+  Tolledo" entre os "herdeiros da finada Claudina", a sogra dela.
+
+  - **Outros filhos** atribuídos em árvores colaborativas (Júlia e outros) [LEAD] — não verificados
+  contra um registro guardado.
+
+  - [RESOLVIDO 2026-12-19] Sua filiação — Francisco Leocádio de Toledo × Maria Joaquina de Jesus
+  (F-0030, strong-evidence); ver Identidade e a nota de 2026-12-19.
 
   ## Fontes disponíveis (neste repositório)
 
   - PAR-0143 (provisão da Câmara Eclesiástica do Rio, 27 nov. 1871 — dispensa de consanguinidade em
   2.º grau: Simplício e Eliza eram primos-irmãos; moradores no Rio Pardo).
 
-  - PRB-0006 (inventário de Mathilde — o título de 1879, guardado, com "Simplicio José Ferreira
-  Armond, cazado com D. Eliza Balbina de Tolledo" como quinto representante de José Cezário; e a
-  partilha de 1885, lida na cópia do produtor mas ainda não guardada, que a nomeia quarta filha de
-  Francisco Leocádio) · PRB-0001 (lista de herdeiros Toledo de 1881 — "cazado com D. Eliza Balbina
-  de Tolledo") · PRB-0002 (petição de 1884 de Simplício como herdeiro de D. Mathilde Maria de Jezus)
-  · PRB-0011 (extrato posterior da folha do casal de 1885, antes datado de c.1919).
+  - PRB-0006 (inventário de Mathilde — o título de 1879, com "Simplicio José Ferreira Armond, cazado
+  com D. Eliza Balbina de Tolledo" como representante n.º 5 de José Cezário; e a partilha de 1 de
+  agosto de 1885, que a nomeia quarta filha de Francisco Leocádio, com a folha do casal,
+  fl.454v–457) · PRB-0009 (processo do inventário de Ladisláo — a declaração de 14 de agosto de 1880
+  dos filhos de Maria Joaquina, com a certidão da missa de corpo presente de 1866; a certidão de
+  herdeiros de 1881) · PRB-0017 (divisão da Fazenda do Retiro, 1876–1877 — "sua mulher Elizia
+  Balbina de Toledo"; o marido assina pelos dois) · PRB-0001 (lista de herdeiros Toledo de 1881 —
+  "cazado com D. Eliza Balbina de Tolledo") · PRB-0002 (petição de 1884 de Simplício como herdeiro
+  de D. Mathilde Maria de Jezus) · PRB-0011 (um extrato posterior da folha do casal de 1885, antes
+  datado de c.1919).
 
-  - PRB-0008 / PRB-0009 (inventários de 1867, na Concórdia, de José Cezário e de seu avô
-  Ladisláo — os nove filhos de José Cezário e a morte dele em ~1866, o filho "Simplicio José
-  Ferreira de Tolledo" e, dos fólios de avaliação catalogados em 2026-09-02, a fazenda cafeeira
-  escravista dele: dez pessoas escravizadas, os cafezais e as benfeitorias, e os 3:885$000 que o
-  irmão Francisco Leocádio lhe devia; a partilha de 1869, catalogada em 2026-12-18, na qual ela
-  não é herdeira) · PRB-0003 / PRB-0004 (escrituras da Concórdia de 1877 e sem data — a posse
-  fundiária da família através de sua avó Mathilde).
+  - PRB-0008 (inventário de 1866–1870 de José Cezário — de seu tio e sogro: os nove filhos, a
+  fazenda cafeeira escravista e os 3:885$000 que o pai dela lhe devia; a partilha de 1869, em que
+  ela não é herdeira) · PRB-0003 / PRB-0004 (escrituras da Concórdia, de 1877 e sem data — a posse
+  de terras da família por meio de sua avó Mathilde).
 
-  - GOV-0003 (registro de terras do Rio Pardo de 1856 — a posse da Concórdia por José Cezário,
-  com Francisco Leocádio entre os copossuidores) ·
-  CIV-0023 (casamento de 1894 de sua filha Aristides — "Elisa Balbina de Jesus") · CIV-0005
-  (óbito de 1957 de Aristão — "Eliza Ferreira Armand", ambos os pais falecidos) · CIV-0013
-  (óbito de 1962 de Marfiza — "Eliza Ferreira Toledo").
+  - GOV-0003 (registro de terras do Rio Pardo, 1856 — a posse da Concórdia de José Cezário, com
+  Francisco Leocádio entre os compossuidores) · CIV-0060 (nascimento civil de 1892 da filha Aurora —
+  "Dona Elizia Balbina de Toledo … natural de Thebas"; avós maternos Francisco Leocadio de Toledo ×
+  Maria Joaquina de Jesus) · CIV-0023 (casamento de 1894 de sua filha Aristides — "Elisa Balbina de
+  Jesus") · CIV-0005 (óbito de 1957 de Aristão — "Eliza Ferreira Armand", ambos os pais falecidos) ·
+  CIV-0013 (óbito de 1962 de Marfiza — "Eliza Ferreira Toledo").
 
-  - NWS-0003 (O Pharol de 1902 — seu marido Simplício como 3.º suplente do delegado de
-  Muriaé; contexto dos últimos anos do casal).
+  - GOV-0005 · GOV-0006 · NWS-0003 (1899 e 1902 — as nomeações policiais de seu marido Simplício na
+  comarca de Muriaé; contexto para os últimos anos do casal).
 
   ## Contexto regional e migratório
 
-  Toda a sua vida documentada situa-se na **Zona da Mata Mineira** — nascida e criada no
-  distrito do Rio Pardo / Leopoldina, na família fundiária Toledo da **Fazenda da
-  Concórdia**, e casada em **Bom Jesus do Rio Pardo (Argirita)** [LEAD quanto ao lugar
-  exato]; seus filhos nasceram no Rio Pardo da Leopoldina (CIV-0023). Nenhuma saída da Mata
-  está documentada para ela [CONTEXTUAL]. Seus antepassados Toledo haviam descido das
-  terras altas de Barbacena / São João del-Rei para a floresta antes proibida do leste à
-  medida que a fronteira cafeeira do século XIX se abria — uma origem serrana que os
-  registros disponíveis tocam apenas de raspão (PRB-0003 situa alguns parentes Toledo
-  residentes em São João del-Rei) e que permanece, acima de seus avós, um [LEAD]. A
-  ascendência profunda "Toledo / Barbacena / Sefardita" afirmada em árvores colaborativas
-  não é sustentada por nenhuma fonte aqui disponível [LEAD].
+  Toda a sua vida registrada se passa na **Zona da Mata Mineira** — nascida e criada no distrito do
+  Rio Pardo / Leopoldina, no clã Toledo, de terras, da **Fazenda da Concórdia**, e casada em **Bom
+  Jesus do Rio Pardo (Argirita)** [INFERENCE quanto ao lugar exato]; sua filha Aristides nasceu no
+  Rio Pardo da Leopoldina c.1875 (CIV-0023), e sua filha Aurora em Boa Família, no distrito de
+  Muriaé, em 1892 (CIV-0060). Nenhuma saída da Mata está documentada para ela [CONTEXTUAL]. Seus
+  avós Toledo tinham descido das terras altas de São João del-Rei / Barbacena para a floresta
+  oriental antes proibida pela Coroa, à medida que se abria a fronteira cafeeira do século XIX:
+  casaram-se em São João del-Rei em 1810 (PAR-0023), tiveram uma filha batizada em Barbacena em 1821
+  (PAR-0017), e Ladisláo comprou a Fazenda da Concórdia em 1848 (PRB-0017, papéis de título, segundo
+  a leitura do produtor). A ascendência profunda "Toledo / Barbacena / sefardita" afirmada em
+  árvores colaborativas não é sustentada por nenhuma fonte guardada aqui [LEAD].
 
   ## Onde ir hoje
 
-  - **Casamento (c.1868–72):** Matriz do Senhor Bom Jesus, Argirita, MG (historicamente
-  Bom Jesus do Rio Pardo) — Rua Catulino Vasconcelos 204, Centro [RESOLVED] ·
+  - **Casamento (dezembro de 1871 – 1872):** Matriz do Senhor Bom Jesus, Argirita, MG
+  (historicamente Bom Jesus do Rio Pardo) — Rua Catulino Vasconcelos 204, Centro [RESOLVED] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=-21.61000,-42.83583)
 
-  - **Onde nasceu e foi criada:** a Fazenda da Concórdia dos Toledo, distrito de Tebas
-  (Leopoldina), MG [APPROX] — ainda lembrada localmente; vá a Tebas e pergunte ·
+  - **Nasceu e cresceu:** as terras Toledo do distrito do Rio Pardo — a Fazenda da Concórdia,
+  distrito de Tebas (Leopoldina), MG [APPROX] — ainda lembrada localmente; vá a Tebas e pergunte ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)
 
-  - **Inventário de Mathilde (1879–1885):** Catedral de São Sebastião e
-  Fórum da Comarca de Leopoldina, MG [RESOLVED] ·
+  - **Inventário de Mathilde (1879–1885):** Catedral de São Sebastião e Fórum da Comarca de
+  Leopoldina, MG [RESOLVED] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Sao%20Sebastiao%2C%20Leopoldina%2C%20MG)

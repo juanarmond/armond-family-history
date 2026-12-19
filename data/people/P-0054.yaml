@@ -9,15 +9,26 @@ name_variants:
   type: source
   source_ids:
   - PRB-0006
+  - PRB-0019
 - value: José Cesario de Tolledo Lima
   type: source
   source_ids:
   - PRB-0008
   - PRB-0009
+  - PRB-0018
 - value: José Cesario de Toledo Lima
   type: source
   source_ids:
   - GOV-0003
+- value: José Cezario de Toledo Lima
+  type: source
+  source_ids:
+  - PRB-0006
+  - PRB-0019
+- value: José Cezario de Toledo
+  type: source
+  source_ids:
+  - CIV-0060
 event_ids:
 - E-0077
 - E-0078
@@ -99,465 +110,567 @@ notes:
     de Tolledo Lima, fallecido, cazado que foi com D. Claudina tambem fallecida" (folio 8)
     and, on folio 9, his representante #5 as "Simplicio José Ferreira Armond, cazado com D.
     Eliza Balbina de Tolledo. 5º", with a pencilled "N" (neto) above Simplício's name. The
-    grandchild of Mathilde entered there is Simplício himself, and Eliza is named only as
-    his wife, whereas married granddaughters in the same list are entered under their own
-    names ("Maria Bulandina de Tolledo, cazada com Manoel Marques Jorge"). The 7 August 2026
-    reading that Eliza is the heir and her husband is named first as her legal
-    representative has no support in the document and is withdrawn. (B) The cálculo of the
-    auto de partilha of 1 August 1885 in the same process (not held in this repository; read
-    by the lead researcher on the producer's copy) enters "José Cezario de Toledo Lima e sua
-    mulher Dona Claudina de Jezus, finados depois do inventariado e antes da inventariada
-    deixando oito filhos", the eight including "Simplicio José Ferreira Armond e sua mulher
-    Dona Elisa Balbina de Toledo" (f.371–372). It lists Eliza instead as the fourth child of
-    Francisco Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (P-0062): "Quarto. Dona
-    Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira Armond" (f.374–375v). The
-    couple's single entry in the recapitulação, 1:539$738, equals a share in José Cezário's
-    line (659$888, the sum paid to his daughter Maria Baldoina and Manoel Marques Jorge)
-    plus a share in Francisco Leocádio's (879$850, paid to each of his other children)
-    [INFERRED arithmetic]. Assessment (the lead researcher's): with PRB-0008 (this couple's
-    son "Simplicio José Ferreira de Tolledo", 14 in March 1867, in the birth-order slot
-    Simplício Armond holds in 1879), CIV-0060 (Aurora's 1892 birth: Simplício "de quarenta
-    annos"; paternal grandparents José Cezario de Toledo × "Blandina" Maria de Jesus;
-    maternal grandparents Francisco Leocadio de Toledo × Maria Joaquina de Jesus) and
-    PAR-0143 (Simplício and Eliza dispensed as first cousins in 1871), this is a coherent
-    body of primary evidence with no surviving contrary record, and it favours Eliza as
-    Francisco Leocádio's daughter and Simplício as this couple's son. That P-0016 is their
-    documented son "Simplicio José Ferreira de Tolledo" is a strong inference from name,
-    slot, age and the 1885 list, not proven; why he wrote "Armond(e)" is unexplained. What
-    changed: F-0026's child links to Eliza (P-0017) were lowered from confirmed to
-    hypothesis (owner approval of 2026-12-18). Nothing is restructured: Eliza remains
-    F-0026's modelled child, P-0016 is not added to the family, and the owner's adjudication
-    is pending (STATUS conflict 16). On either model José Cezário is a direct-line ancestor
-    — through Eliza on the current model, through Simplício on the alternative [INFERRED].
+    grandchild of Mathilde entered there is Simplício himself, and Eliza is named only as his
+    wife, whereas married granddaughters in the same list are entered under their own names
+    ("Maria Bulandina de Tolledo, cazada com Manoel Marques Jorge"). The 7 August 2026 reading
+    that Eliza is the heir and her husband is named first as her legal representative has no
+    support in the document and is withdrawn. (B) The cálculo of the auto de partilha of 1
+    August 1885 in the same process (not held in this repository; read by the lead researcher
+    on the producer's copy) enters "José Cezario de Toledo Lima e sua mulher Dona Claudina de
+    Jezus, finados depois do inventariado e antes da inventariada deixando oito filhos", the
+    eight including "Simplicio José Ferreira Armond e sua mulher Dona Elisa Balbina de Toledo"
+    (f.371–372). It lists Eliza instead as the fourth child of Francisco Leocádio de Toledo
+    (P-0061) × Maria Joaquina de Jesus (P-0062): "Quarto. Dona Elisa Baldoina de Toledo e seu
+    marido Simplicio José Ferreira Armond" (f.374–375v). The couple's single entry in the
+    recapitulação, 1:539$738, equals a share in José Cezário's line (659$888, the sum paid to
+    his daughter Maria Baldoina and Manoel Marques Jorge) plus a share in Francisco Leocádio's
+    (879$850, paid to each of his other children) [INFERRED arithmetic]. Assessment (the lead
+    researcher's): with PRB-0008 (this couple's son "Simplicio José Ferreira de Tolledo", 14
+    in March 1867, in the birth-order slot Simplício Armond holds in 1879), CIV-0060 (Aurora's
+    1892 birth: Simplício "de quarenta annos"; paternal grandparents José Cezario de Toledo ×
+    "Blandina" Maria de Jesus; maternal grandparents Francisco Leocadio de Toledo × Maria
+    Joaquina de Jesus) and PAR-0143 (Simplício and Eliza dispensed as first cousins in 1871),
+    this is a coherent body of primary evidence with no surviving contrary record, and it
+    favours Eliza as Francisco Leocádio's daughter and Simplício as this couple's son.
+    [SUPERSEDED 2026-12-19 — see the note of that date] That P-0016 is their documented son
+    "Simplicio José Ferreira de Tolledo" is a strong inference from name, slot, age and the
+    1885 list, not proven; why he wrote "Armond(e)" is unexplained. What changed: F-0026's
+    child links to Eliza (P-0017) were lowered from confirmed to hypothesis (owner approval of
+    2026-12-18). Nothing is restructured: Eliza remains F-0026's modelled child, P-0016 is not
+    added to the family, and the owner's adjudication is pending (STATUS conflict 16). On
+    either model José Cezário is a direct-line ancestor — through Eliza on the current model,
+    through Simplício on the alternative [INFERRED].
   text_pt: >-
     2026-12-18 (f) — Conflito 16 do STATUS: o que PRB-0006 mostra. (A) O título de herdeiros
     de Mathilde Maria de Jesus (Leopoldina, abril de 1879; digitalizações guardadas) lança o
     herdeiro nº 4 como "José Cezario de Tolledo Lima, fallecido, cazado que foi com D.
-    Claudina tambem fallecida" (fólio 8) e, no fólio 9, seu representante nº 5 como
-    "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo. 5º", com um "N"
-    (neto) a lápis sobre o nome de Simplício. O neto de Mathilde ali lançado é o próprio
-    Simplício, e Eliza é nomeada apenas como sua mulher, ao passo que as netas casadas da
-    mesma lista são lançadas em nome próprio ("Maria Bulandina de Tolledo, cazada com Manoel
-    Marques Jorge"). A leitura de 7 de agosto de 2026 — Eliza seria a herdeira e o marido
-    viria nomeado primeiro como seu representante legal — não tem apoio no documento e fica
-    retirada. (B) O cálculo do auto de partilha de 1º de agosto de 1885, no mesmo processo
-    (não guardado neste repositório; lido pelo pesquisador responsável na cópia do
-    produtor), lança "José Cezario de Toledo Lima e sua mulher Dona Claudina de Jezus,
-    finados depois do inventariado e antes da inventariada deixando oito filhos", entre os
-    quais "Simplicio José Ferreira Armond e sua mulher Dona Elisa Balbina de Toledo"
-    (f.371–372). Arrola Eliza, em vez disso, como quarta filha de Francisco Leocádio de
-    Toledo (P-0061) × Maria Joaquina de Jesus (P-0062): "Quarto. Dona Elisa Baldoina de
-    Toledo e seu marido Simplicio José Ferreira Armond" (f.374–375v). A verba única do casal
-    na recapitulação, 1:539$738, é igual a um quinhão na linha de José Cezário (659$888, o
-    valor pago à filha dele, Maria Baldoina, e a Manoel Marques Jorge) mais um quinhão na de
-    Francisco Leocádio (879$850, pago a cada um dos outros filhos dele) [INFERRED
-    aritmética]. Avaliação (do pesquisador responsável): com PRB-0008 (o filho do casal
-    "Simplicio José Ferreira de Tolledo", 14 anos em março de 1867, no lugar da ordem de
-    nascimento que Simplício Armond ocupa em 1879), CIV-0060 (nascimento de Aurora, 1892:
-    Simplício "de quarenta annos"; avós paternos José Cezario de Toledo × "Blandina" Maria
-    de Jesus; avós maternos Francisco Leocadio de Toledo × Maria Joaquina de Jesus) e
-    PAR-0143 (Simplício e Eliza dispensados como primos-irmãos em 1871), isto é um conjunto
-    coerente de evidência primária, sem registro contrário remanescente, e favorece Eliza
-    como filha de Francisco Leocádio e Simplício como filho deste casal. Que P-0016 seja o
-    filho documentado "Simplicio José Ferreira de Tolledo" é inferência forte, a partir do
-    nome, do lugar na lista, da idade e da lista de 1885, e não prova; por que ele escrevia
-    "Armond(e)" continua sem explicação. O que mudou: os vínculos de filiação de Eliza
-    (P-0017) em F-0026 baixaram de confirmed para hypothesis (aprovação do proprietário de
-    2026-12-18). Nada é reestruturado: Eliza continua filha modelada de F-0026, P-0016 não é
-    acrescentado à família, e a decisão do proprietário está pendente (conflito 16 do
-    STATUS). Em qualquer dos modelos José Cezário é ancestral da linha direta — por Eliza no
-    modelo atual, por Simplício na alternativa [INFERRED].
+    Claudina tambem fallecida" (fólio 8) e, no fólio 9, seu representante nº 5 como "Simplicio
+    José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo. 5º", com um "N" (neto) a
+    lápis sobre o nome de Simplício. O neto de Mathilde ali lançado é o próprio Simplício, e
+    Eliza é nomeada apenas como sua mulher, ao passo que as netas casadas da mesma lista são
+    lançadas em nome próprio ("Maria Bulandina de Tolledo, cazada com Manoel Marques Jorge").
+    A leitura de 7 de agosto de 2026 — Eliza seria a herdeira e o marido viria nomeado
+    primeiro como seu representante legal — não tem apoio no documento e fica retirada. (B) O
+    cálculo do auto de partilha de 1º de agosto de 1885, no mesmo processo (não guardado neste
+    repositório; lido pelo pesquisador responsável na cópia do produtor), lança "José Cezario
+    de Toledo Lima e sua mulher Dona Claudina de Jezus, finados depois do inventariado e antes
+    da inventariada deixando oito filhos", entre os quais "Simplicio José Ferreira Armond e
+    sua mulher Dona Elisa Balbina de Toledo" (f.371–372). Arrola Eliza, em vez disso, como
+    quarta filha de Francisco Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (P-0062):
+    "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira Armond"
+    (f.374–375v). A verba única do casal na recapitulação, 1:539$738, é igual a um quinhão na
+    linha de José Cezário (659$888, o valor pago à filha dele, Maria Baldoina, e a Manoel
+    Marques Jorge) mais um quinhão na de Francisco Leocádio (879$850, pago a cada um dos
+    outros filhos dele) [INFERRED aritmética]. Avaliação (do pesquisador responsável): com
+    PRB-0008 (o filho do casal "Simplicio José Ferreira de Tolledo", 14 anos em março de 1867,
+    no lugar da ordem de nascimento que Simplício Armond ocupa em 1879), CIV-0060 (nascimento
+    de Aurora, 1892: Simplício "de quarenta annos"; avós paternos José Cezario de Toledo ×
+    "Blandina" Maria de Jesus; avós maternos Francisco Leocadio de Toledo × Maria Joaquina de
+    Jesus) e PAR-0143 (Simplício e Eliza dispensados como primos-irmãos em 1871), isto é um
+    conjunto coerente de evidência primária, sem registro contrário remanescente, e favorece
+    Eliza como filha de Francisco Leocádio e Simplício como filho deste casal. [SUPERADO em
+    2026-12-19 — ver a nota dessa data] Que P-0016 seja o filho documentado "Simplicio José
+    Ferreira de Tolledo" é inferência forte, a partir do nome, do lugar na lista, da idade e
+    da lista de 1885, e não prova; por que ele escrevia "Armond(e)" continua sem explicação. O
+    que mudou: os vínculos de filiação de Eliza (P-0017) em F-0026 baixaram de confirmed para
+    hypothesis (aprovação do proprietário de 2026-12-18). Nada é reestruturado: Eliza continua
+    filha modelada de F-0026, P-0016 não é acrescentado à família, e a decisão do proprietário
+    está pendente (conflito 16 do STATUS). Em qualquer dos modelos José Cezário é ancestral da
+    linha direta — por Eliza no modelo atual, por Simplício na alternativa [INFERRED].
+- text: >-
+    2026-12-19 — STATUS conflict 16 resolved on new records (retrieval drop 0abec5f7…). José
+    Cezário is the father of Simplício José Ferreira Armond (P-0016), now this couple's
+    structured child on F-0026 (strong-evidence), and not of Eliza Balbina de Toledo (P-0017),
+    whose F-0026 link is rejected: she is the daughter of his brother Francisco Leocádio de
+    Toledo (P-0061) × Maria Joaquina de Jesus (F-0030). Decisive is the 1876–1877 divisão of
+    the Fazenda do Retiro (PRB-0017), which lists the married "Simplicio José Ferreira de
+    Tolledo" among "D. Claudina Blandina de Jezus e seus filhos" and in which he signs "Ferr.a
+    Armond[e]" for himself and Elizia Balbina; with the 1867–1871 commercial cases (PRB-0018,
+    PRB-0019), the 1881 certidão (PRB-0009), the 1885 partilha (PRB-0006) and CIV-0060.
+    Kinship from the family_ids chain: Aristão Ferreira Armond's (P-0008) paternal
+    grandfather, Geraldo Paz Armond's (P-0004) great-grandfather, the owner's
+    3×-great-grandfather (Ahnentafel 32). His parents are stated again in PRB-0018 (pp.224,
+    228, per the producer); Francisco Leocádio called him "meu Irmão" (1859) and "seu
+    fallecido irmaõ" (1868). Of his nine children, José Augusto died between April 1876 and
+    April 1879 [INFERENCE]; "Cesário José de Toledo" and "Antonio Ladislau de Toledo" were
+    removed from F-0026 as belonging to another line. Two corrections found on the way and
+    flagged to the lead: PRB-0007 is the 1872 deed ratifying his father's 1848 purchase of the
+    Concórdia, not an 1862 purchase (its text reads "setenta e dois"; it is PRB-0017 image
+    00277), and PRB-0009 p5 shows his mother signed for by her son ("Por m.a Mãi D. Mathildes
+    Maria de Jezus / Aureliano de Sales Toledo"), not signing herself. New: his debts to the
+    Rio house Leal & Santos and the execution against his widow and heirs (PRB-0018,
+    PRB-0019). This supersedes the pending-adjudication sentences of the 2026-12-18 (f) note;
+    the notes above are kept as history. No occupation is stated for him in any record, so no
+    occupations field is set.
+  text_pt: >-
+    2026-12-19 — Conflito 16 do STATUS resolvido com registros novos (entrega da pesquisa
+    0abec5f7…). José Cezário é o pai de Simplício José Ferreira Armond (P-0016), agora filho
+    estruturado deste casal em F-0026 (strong-evidence), e não de Eliza Balbina de Toledo
+    (P-0017), cujo vínculo com F-0026 está rejeitado: ela é filha de seu irmão Francisco
+    Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (F-0030). Decisiva é a divisão de
+    1876–1877 da Fazenda do Retiro (PRB-0017), que arrola o casado "Simplicio José Ferreira de
+    Tolledo" entre "D. Claudina Blandina de Jezus e seus filhos" e na qual ele assina "Ferr.a
+    Armond[e]" por si e por Elizia Balbina; com os processos comerciais de 1867–1871
+    (PRB-0018, PRB-0019), a certidão de 1881 (PRB-0009), a partilha de 1885 (PRB-0006) e o
+    CIV-0060. Parentesco pela cadeia de family_ids: avô paterno de Aristão Ferreira Armond
+    (P-0008), bisavô de Geraldo Paz Armond (P-0004), tetravô do proprietário (Ahnentafel 32).
+    Seus pais são de novo declarados em PRB-0018 (pp.224, 228, segundo o produtor); Francisco
+    Leocádio chamou-o "meu Irmão" (1859) e "seu fallecido irmaõ" (1868). Dos nove filhos, José
+    Augusto morreu entre abril de 1876 e abril de 1879 [INFERENCE]; "Cesário José de Toledo" e
+    "Antonio Ladislau de Toledo" foram retirados de F-0026 por pertencerem a outra linha. Duas
+    correções achadas no caminho e assinaladas ao responsável: PRB-0007 é a escritura de 1872
+    que ratifica a compra da Concórdia pelo pai dele em 1848, e não uma compra de 1862 (o
+    texto diz "setenta e dois"; é a imagem 00277 de PRB-0017), e PRB-0009 p5 mostra que por
+    sua mãe assinou o filho ("Por m.a Mãi D. Mathildes Maria de Jezus / Aureliano de Sales
+    Toledo"), e não ela própria. Novo: suas dívidas com a casa Leal & Santos, do Rio, e a
+    execução contra a viúva e os herdeiros (PRB-0018, PRB-0019). Isto supera as frases de
+    decisão pendente da nota de 2026-12-18 (f); as notas acima ficam como histórico. Nenhuma
+    ocupação lhe é declarada em registro algum, de modo que o campo occupations não é
+    preenchido.
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** The 1867 appraisal of his estate opens with "Ouro" and "Prata" — a gold
-  watch and chain (250$000) and a dozen silver covers (180$000). His grandmother's
-  generation did not: the held pages of the 1833 Barbacena appraisal of Ritta Angélica
-  (PRB-0010) open with three worn copper vats and an iron cauldron. Brazilian inventários
-  were listed in a fixed order, precious metals first, so the difference in opening entry
-  is a difference in what the household actually owned.
+  - **[PROVEN]** The 1867 appraisal of his estate opens with "Ouro" and "Prata" — a gold watch
+  and chain (250$000) and a dozen silver covers (180$000). His grandmother's generation did
+  not: the held pages of the 1833 Barbacena appraisal of Ritta Angélica (PRB-0010) open with
+  three worn copper vats and an iron cauldron. Brazilian inventários were listed in a fixed
+  order, precious metals first, so the difference in opening entry is a difference in what the
+  household actually owned.
 
-  - **[PROVEN]** He declared the 200-alqueire Fazenda da Concórdia "por minha Mãe, irmãos
-  e cunhados" in the 1856 Lei de Terras registry — acting as the family's single legal
-  voice for the whole Toledo household, not merely his own claim (GOV-0003, Nº 145).
+  - **[PROVEN]** He declared the 200-alqueire Fazenda da Concórdia "por minha Mãe, irmãos e
+  cunhados" in the 1856 Lei de Terras registry — acting as the family's single legal voice for
+  the whole Toledo household, not merely his own claim (GOV-0003, Nº 145).
 
   - **[PROVEN]** In the held avaliação of his estate the bare land was appraised at
-  **75$000**; the ten enslaved people at **11:300$000**. The "landed" Toledo fortune was, by value,
-  overwhelmingly human property.
+  **75$000**; the ten enslaved people at **11:300$000**. The "landed" Toledo fortune was, by
+  value, overwhelmingly human property.
 
-  - **[CONTEXTUAL]** The Leopoldina Railway reached the Zona da Mata in 1875, nine years
-  after his death — he farmed the coffee frontier entirely on mule-train and river
-  transport. His son Geraldo Augusto was already working in a Rio de Janeiro shop ("na
-  Corte", Rua do Visconde de Itaúna 74) by 1879, exactly as the railway opened the region
-  to faster transit.
+  - **[CONTEXTUAL]** The Leopoldina Railway reached the Zona da Mata in 1875, nine years after
+  his death — he farmed the coffee frontier entirely on mule-train and river transport. His
+  son Geraldo Augusto was already working in a Rio de Janeiro shop ("na Corte", Rua do
+  Visconde de Itaúna 74) by 1879, exactly as the railway opened the region to faster transit.
 
-  - **[INFERRED]** The naming pattern of his daughters — Eliza Balbina, Maria Bulandina,
-  Claudina Brandina — mirrors his wife's name "Claudina Brandina", a maternal naming
-  signature that is the most reliable tool for picking his children out of mixed heir lists
-  where surnames are unstable. (Eliza's place among them is a hypothesis since 2026-12-18:
-  the 1885 cálculo of Mathilde's inventário names her "Elisa Baldoina de Toledo", a daughter
-  of Francisco Leocádio — STATUS conflict 16.)
+  - **[INFERRED]** His daughter Maria Claudina — written Maria Bulandina, Blandina, Balandina
+  and Baldoina across the records — carries her mother's name "Claudina Brandina/Blandina", a
+  maternal naming signature that helps pick his children out of mixed heir lists where
+  surnames are unstable. (Until 2026-12-19 Eliza Balbina was counted here as a second
+  instance; she was his niece and daughter-in-law, a daughter of his brother Francisco
+  Leocádio — see "Family and social network".)
 
-  - **[PROVEN]** His brother Francisco Leocádio de Toledo owed him 3:885$000 at one per
-  cent a month, on a note of 4 September 1859 for sums José Cezário had paid out on his
-  behalf — "Devo que pagarei a meu Irmão o S.r José Cesario de Tolledo Lima" (PRB-0008,
-  fl.46). The note was still unpaid at his death, and the 1869 partilha divided it and its
-  premiums among his widow and children as an asset. (Until 2026-12-18 this fact was read
-  the other way, as a mortgage his estate owed Francisco Leocádio; superseded.)
+  - **[PROVEN]** His brother Francisco Leocádio de Toledo owed him 3:885$000 at one per cent a
+  month, on a note of 4 September 1859 for sums José Cezário had paid out on his behalf —
+  "Devo que pagarei a meu Irmão o S.r José Cesario de Tolledo Lima" (PRB-0008, fl.46). The
+  note was still unpaid at his death, and the 1869 partilha divided it and its premiums among
+  his widow and children as an asset. (Until 2026-12-18 this fact was read the other way, as a
+  mortgage his estate owed Francisco Leocádio; superseded.) In his own deposition of 15
+  September 1868 Francisco Leocádio called him "seu fallecido irmaõ José Cezario" (PRB-0018
+  p.205, per the producer's transcription).
 
-  - **[CONTEXTUAL]** Brazilian partible succession required equal division among all
-  children; his death in his early fifties, while most of his nine children were still
-  minors, put the estate through court-appointed curatela — the mechanism that converted a
-  working coffee fazenda into modest one-time cash shares for Eliza's generation.
+  - **[CONTEXTUAL]** Brazilian partible succession required equal division among all children;
+  his death in his early fifties, while most of his nine children were still minors, put the
+  estate through court-appointed curatela and tutela — the mechanism that converted a working
+  coffee fazenda into modest one-time shares for his children, among them his son Simplício,
+  the owner's 2×-great-grandfather.
 
   ## Identity
 
-  **José Cezário de Toledo Lima** (source spellings *José Cezario de Tolledo Lima*,
-  PRB-0006; *José Cesario de Tolledo Lima*, PRB-0008 / PRB-0009; *José Cesario de Toledo
-  Lima*, GOV-0003) [PROVEN]. Son of Ladisláo Egídio Ferreira de Toledo (P-0056) and Mathilde
-  Maria de Jesus (P-0027), family F-0027 — item 8 among Ladisláo's children in the 1867
-  inventário (PRB-0009). He is a direct-line ancestor. On the current model he is the father
-  of Eliza Balbina de Toledo (P-0017) — a link held as a hypothesis since 2026-12-18 — and
-  so Aristão Ferreira Armond's (P-0008) maternal grandfather and Geraldo Paz Armond's
-  (P-0004) great-grandfather. The 1885 cálculo of Mathilde's inventário names Eliza instead
-  the fourth child of Francisco Leocádio de Toledo × Maria Joaquina de Jesus, and counts
-  Simplício José Ferreira Armond (P-0016) among José Cezário's eight children, which would
-  make him Aristão's paternal grandfather [INFERRED identification of P-0016 with his son
-  Simplício José Ferreira de Tolledo]; the owner's adjudication is pending (STATUS conflict
-  16).
+  **José Cezário de Toledo Lima** (source spellings *José Cezario de Tolledo Lima*, PRB-0006 /
+  PRB-0019; *José Cesario de Tolledo Lima*, PRB-0008 / PRB-0009 / PRB-0018; *José Cesario de
+  Toledo Lima*, GOV-0003; *José Cezario de Toledo*, CIV-0060) [PROVEN]. Son of Ladisláo Egídio
+  Ferreira de Toledo (P-0056) and Mathilde Maria de Jesus (P-0027), family F-0027 — baptised
+  as their son in 1813 (PAR-0050), item 8 among Ladisláo's children in the 1867 inventário
+  (PRB-0009), and named their son again in the 1867–1870 commercial suit: "nosso filho e irmão
+  José Cesario" in his mother's letter of 1865, his parents "Ladisláo Egidio Ferreira de
+  Toledo e sua mulher Dona Matthildes Maria de Jesus" (PRB-0018 pp.98, 224, 228, per the
+  producer's transcription). **He is a direct-line ancestor through his son Simplício José
+  Ferreira Armond (P-0016)** — a parent link held at strong-evidence since STATUS conflict 16
+  was resolved on 2026-12-19 — and so Aristão Ferreira Armond's (P-0008) paternal grandfather,
+  Geraldo Paz Armond's (P-0004) great-grandfather and the repository owner's
+  3×-great-grandfather (Ahnentafel 32). He is **not** the father of Eliza Balbina de Toledo
+  (P-0017), as the repository modelled until 2026-12-19 (that link is now rejected): Eliza was
+  the daughter of his brother Francisco Leocádio de Toledo (P-0061). His son therefore married
+  his niece — first cousins through their fathers, the consanguinity in the second degree of
+  the 1871 dispensation (PAR-0143).
 
-  - Do NOT conflate with his brother **Cezário José de Toledo** (Mathilde's other son, ⚭
-  Maria José de Jesus), the inventariante of Mathilde's 1879 estate — near-identical
-  names, distinct people (PRB-0006).
+  - Do NOT conflate with his brother **Cezário José de Toledo** (Mathilde's other son, ⚭ Maria
+  José de Jesus), the inventariante of Mathilde's 1879 estate — near-identical names, distinct
+  people (PRB-0006).
 
-  - **Birth / baptism:** baptised 10 March 1813 at the Matriz de N.S. do Pilar, São João
-  del Rei [PROVEN — PAR-0050, events E-0077 (baptism) / E-0078 (birth)], recorded as the
+  - **Birth / baptism:** baptised 10 March 1813 at the Matriz de N.S. do Pilar, São João del
+  Rei [PROVEN — PAR-0050, events E-0077 (baptism) / E-0078 (birth)], recorded as the
   legitimate son of Ladislau Egídio Ferreira (P-0056) and Dona Mathildes Maria de Jesus
   (P-0027); born on or shortly before that date (the register states no birth date). The
-  godparents were Tenente Coronel Caetano José de Almeida and Dona Anna Francisca de Lima
-  (a maternal "de Lima" relative, echoing the "Lima" in his own name), the officiant Pe.
-  Manoel Antônio de Castro [PROVEN — PAR-0050; the godparents' names are partly legible
-  and marked uncertain in the source]. He is entered under the single given name "José",
-  so the identification rests on the exact double-parent match, the parish (where the
-  parents married in 1810, PAR-0023) and the date — consistent with his being alive in
-  April 1856 (GOV-0003) with adult and teenage children by 1867.
+  godparents were Tenente Coronel Caetano José de Almeida and Dona Anna Francisca de Lima (a
+  maternal "de Lima" relative, echoing the "Lima" in his own name), the officiant Pe. Manoel
+  Antônio de Castro [PROVEN — PAR-0050; the godparents' names are partly legible and marked
+  uncertain in the source]. He is entered under the single given name "José", so the
+  identification rests on the exact double-parent match, the parish (where the parents married
+  in 1810, PAR-0023) and the date — consistent with his being alive in April 1856 (GOV-0003)
+  with adult and teenage children by 1867.
 
-  - **Marriage:** ⚭ Claudina Brandina de Jesus (P-0055), family F-0026; the marriage act
-  is not held. Their eldest documented child was about 24 in 1867, so the couple married
-  by roughly 1842 [INFERRED].
+  - **Marriage:** ⚭ Claudina Brandina de Jesus (P-0055), family F-0026; the marriage act is
+  not held. Their eldest son José Augusto was 24 in March 1867 (PRB-0008) and 26 in September
+  1868, "natural de Taballeiro" (PRB-0018 p.199, per the producer's transcription), so the
+  couple married by about 1842 [INFERRED]; Claudina's own stated age, 40 in September 1868,
+  sits badly with that (see P-0055). A web comment claiming that they married on 14 May 1840
+  at an "Igreja Matriz de Nossa Senhora da Conceição, Leopoldina" does not hold up: Leopoldina
+  had no matriz in 1840, the comment cites no archive, and the producer read the Barbacena
+  marriages of 1838–1842 and those of Conceição da Barra page by page without finding it,
+  after a negative read of Prados (bounded negatives, per the producer's report of
+  2026-12-19).
 
   - **Death:** 2 September 1866, intestate [PROVEN — PRB-0008]. On 7 March 1867 his widow
   swore that her husband "fallecera no dia dous de Setembro do anno proximo passado sem
   testamento, deixando nove filhos" (fl.2–2v), and the autuação calls him "fallecido sem
-  testamento" (fl.1). The earlier reading of a testament "de outubro do anno proximo
-  passado" was a misreading of "de Setembro do anno proximo passado", and the year is not
-  cut off: both are superseded (2026-12-18). Aged about 53 (baptised March 1813). PRB-0009
-  records that he died after his father Ladisláo (d. before 2 August 1862).
+  testamento" (fl.1). The earlier reading of a testament "de outubro do anno proximo passado"
+  was a misreading of "de Setembro do anno proximo passado", and the year is not cut off: both
+  are superseded (2026-12-18). Aged about 53 (baptised March 1813). PRB-0009 records that he
+  died after his father Ladisláo, who was dead by 28 September 1863 (PRB-0019, per the
+  producer); the earlier bound "before 2 August 1862" rested on a deed now read as of 1872
+  (see P-0056).
 
   ## Standing and profession
 
-  - **Landholder at the Fazenda da Concórdia** [PROVEN] — in the 1856 Lei de Terras
-  registry (GOV-0003, entry Nº 145, event E-0073) he declared the 200-alqueire Concórdia
-  "por minha Mãe, irmãos e cunhados", i.e. on behalf of his then-living mother, siblings
-  and brothers-in-law. No office, rank or title is recorded for him in any held document:
-  unlike his grandfather the Capitão, his standing is purely propertied.
+  - **Landholder at the Fazenda da Concórdia** [PROVEN] — in the 1856 Lei de Terras registry
+  (GOV-0003, entry Nº 145, event E-0073) he declared the 200-alqueire Concórdia "por minha
+  Mãe, irmãos e cunhados", i.e. on behalf of his then-living mother, siblings and
+  brothers-in-law. No office, rank or title is recorded for him in any held document: unlike
+  his grandfather the Capitão, his standing is purely propertied.
+
+  - **Manager — and borrower — for his mother's household** [record per the producer's
+  transcription of PRB-0018]. His brother Francisco Leocádio testified in September 1868 that
+  José Cezário administered their mother's fazenda from 1855 to 1857 and, living nearest,
+  wrote her letters to Rio; his son-in-law Manoel Marques Jorge said he had handled her
+  house's business for twelve years (PRB-0018 pp.193, 204). On 23 February 1865 Mathilde and
+  her children signed a power of attorney to back with the family's property a debt of
+  61:770$596 in bills that "nosso filho e irmão José Cesario" owed the Rio commission house
+  Leal & Santos, "visto q. a maior parte d'essa divida foi contrahida pelo dito nosso f.o e
+  irmão José Cesario, para pagamento das dividas do Cazal" (pp.98–101). After his death Leal &
+  Santos sued his widow and heirs and his mother's casal for 93:818$461 and premiums (petition
+  stamped 5 June 1867, p.28); the sentence of 19 August 1870 was executed by the Banco do
+  Brasil, as the firm's liquidator, against the widow and heirs (PRB-0019). His widow
+  acknowledged the debt in May 1867 as one "que era responsavel o seu marido" (PRB-0019 p.14).
 
   - **A working coffee fazenda, itemised** [PROVEN — PRB-0008, fl.5r–fl.7r]. The avaliação
   folios of his own inventário register about 32,000 coffee trees across three plots
   (1:800$000 + 3:000$000 + 960$000), a coffee-washing installation (*lavador de café*), a
-  *paiol*, a roadside store (*casa de negócio na estrada*, 300$000), an engenho and
-  dwelling houses (together 1:355$000 in the held folios), canoes, a shod cart (85$000),
-  cattle and pack-animals (338$000), and the gold and silver plate. A part of land bought
-  from a "[Mestra?] Joana" is appraised at 75$000.
+  *paiol*, a roadside store (*casa de negócio na estrada*, 300$000), an engenho and dwelling
+  houses (together 1:355$000 in the held folios), canoes, a shod cart (85$000), cattle and
+  pack-animals (338$000), and the gold and silver plate. A part of land bought from a
+  "[Mestra?] Joana" is appraised at 75$000.
 
-  - **He enslaved ten people, appraised as his property in the avaliação** [PROVEN —
-  PRB-0008, fl.6r–fl.6v]. The estate records each by name, origin, age and price:
-  **Lucas** (de nação — African-born — 32, 1:700$000), **Pedro** (de nação, 33,
-  1:100$000), **Miguel** (crioulo — Brazil-born — 14, 800$000), **Thobias** (crioulo, 12,
-  1:400$000), **Benedicto** (crioulo, 9, 800$000), **Faustina** (crioula, 9, 1:100$000),
-  **Virgiliana** (crioula, 17, 1:400$000), **Luiza** (de nação, 36 [uncertain], 800$000),
-  **Joana** (crioula, 40, 800$000) and **Eugenio** (crioulo, 14, 1:400$000) — three
-  African-born, seven Brazil-born, five of them children of fourteen or under. The same
-  inventory appraises **"um tronco para prisão, de ferro e algemas"** — an iron
-  stocks-and-shackles restraint (4$000) — plainly among the household goods, a documented
-  instrument of the coercion this estate rested on. He had earlier given the boy
-  **Eugenio** as a wedding dowry (*doação*, 11 June 1866) to his daughter Maria Balandina
-  and her husband Manoel Marques Jorge; in the 1867 proceeding Eugenio was brought to
-  collation at half value (700$000) and Manoel Marques Jorge petitioned to renounce his
-  heir's share (*desistência*), being already satisfied by the dowry. [PROVEN — PRB-0008
-  fl.7v, fl.10r]
+  - **He enslaved ten people, appraised as his property in the avaliação** [PROVEN — PRB-0008,
+  fl.6r–fl.6v]. The estate records each by name, origin, age and price: **Lucas** (de nação —
+  African-born — 32, 1:700$000), **Pedro** (de nação, 33, 1:100$000), **Miguel** (crioulo —
+  Brazil-born — 14, 800$000), **Thobias** (crioulo, 12, 1:400$000), **Benedicto** (crioulo, 9,
+  800$000), **Faustina** (crioula, 9, 1:100$000), **Virgiliana** (crioula, 17, 1:400$000),
+  **Luiza** (de nação, 36 [uncertain], 800$000), **Joana** (crioula, 40, 800$000) and
+  **Eugenio** (crioulo, 14, 1:400$000) — three African-born, seven Brazil-born, five of them
+  children of fourteen or under. The same inventory appraises **"um tronco para prisão, de
+  ferro e algemas"** — an iron stocks-and-shackles restraint (4$000) — plainly among the
+  household goods, a documented instrument of the coercion this estate rested on. He had
+  earlier given the boy **Eugenio** as a wedding dowry (*doação*, 11 June 1866) to his
+  daughter Maria Balandina and her husband Manoel Marques Jorge; in the 1867 proceeding
+  Eugenio was brought to collation at half value (700$000) and Manoel Marques Jorge petitioned
+  to renounce his heir's share (*desistência*), being already satisfied by the dowry. [PROVEN
+  — PRB-0008 fl.7v, fl.10r]
 
-  - **The estate's largest receivable** [PROVEN — PRB-0008 fl.8r, fl.46, partilha]. The
-  widow Claudina declared on oath the debt "que por hypotheca deve a Casa Francisco
-  Leocadio de Tolledo", already due, of **3:885$000** at **one per cent a month since 12
-  September 1859** — a debt owed *to* the estate by his brother, whose own note of 4
-  September 1859 is filed in the autos. In the 1869 partilha the principal and premiums
-  were shared out as assets: the meeira's folha alone takes 1:942$500 of principal and
-  1:811$049 of premiums. The estate's own debts were smaller; a retrieval reading reports
-  ~1:117$ owed to Cypriano Antonio de Araújo on créditos of 20 February 1860, to be settled
-  from the coffee harvest [LEAD — not in the catalogued folios].
+  - **The estate's largest receivable** [PROVEN — PRB-0008 fl.8r, fl.46, partilha]. The widow
+  Claudina declared on oath the debt "que por hypotheca deve a Casa Francisco Leocadio de
+  Tolledo", already due, of **3:885$000** at **one per cent a month since 12 September 1859**
+  — a debt owed *to* the estate by his brother, whose own note of 4 September 1859 is filed in
+  the autos. In the 1869 partilha the principal and premiums were shared out as assets: the
+  meeira's folha alone takes 1:942$500 of principal and 1:811$049 of premiums. The estate's
+  own debts were smaller; a retrieval reading reports ~1:117$ owed to Cypriano Antonio de
+  Araújo on créditos of 20 February 1860, to be settled from the coffee harvest [LEAD — not in
+  the catalogued folios]. In the Banco do Brasil's execution that claim on Francisco Leocádio
+  was itself seized among the estate's credits ("A divida hypothecaria da qual é devedor
+  Francisco Leocadio de Toledo", PRB-0019 p.245, per the producer).
 
-  - **The partition of his estate** [PROVEN — PRB-0008]. On 17 July 1869 the 1º substituto
-  of the Juiz Municipal e de Órfãos, Coronel Joaquim Antonio de Almeida e Gama, ordered
-  "Proceda-se nos termos da Partilha". The Auto de Partilha is dated **20 September 1869**,
-  at Leopoldina in the house of the Juiz Municipal e de Órfãos **Dr. Martiniano de Souza
-  Lintz**, with the court's partidores **Angelo Lopes dos Reis** and **Antonio Felicio de
-  Miranda Ribeiro**. The monte-mór was **27:824$120**; the widow's meação 13:912$060; from
-  the heirs' half, 700$000 was deducted for the half of the dowry given to Manoel Marques
-  Jorge, who had renounced his share, and the remaining 13:212$060 was divided among eight
-  heirs at **1:651$507** each. The partilha was judged by sentença on **28 May 1870** by
-  Tenente Francisco José de Freitas Lima, vereador serving as Juiz Municipal e de Órfãos,
-  and the sentença was intimated to the meeira, the adult heirs, the tutor and the curador
-  in 1870. The meeira's folha includes the enslaved Lucas, Pedro, Joana and Luiza (still
-  "de trinta e [uncertain: seis] annos") and a share of Virgiliana. (Superseded 2026-12-18:
-  this paragraph, citing a retrieval report as a lead, said the Auto de Partilha was "judged
-  at Leopoldina on 28 May 1870, after a Conclusão and Data of 10–17 July 1869" and gave
-  Luiza as 32; the 28 May 1870 act is the sentença, the July 1869 acts are the order to
-  proceed, and the folha gives Luiza as 36 [uncertain].)
+  - **The partition of his estate** [PROVEN — PRB-0008]. On 17 July 1869 the 1º substituto of
+  the Juiz Municipal e de Órfãos, Coronel Joaquim Antonio de Almeida e Gama, ordered
+  "Proceda-se nos termos da Partilha". The Auto de Partilha is dated **20 September 1869**, at
+  Leopoldina in the house of the Juiz Municipal e de Órfãos **Dr. Martiniano de Souza Lintz**,
+  with the court's partidores **Angelo Lopes dos Reis** and **Antonio Felicio de Miranda
+  Ribeiro**. The monte-mór was **27:824$120**; the widow's meação 13:912$060; from the heirs'
+  half, 700$000 was deducted for the half of the dowry given to Manoel Marques Jorge, who had
+  renounced his share, and the remaining 13:212$060 was divided among eight heirs at
+  **1:651$507** each. The partilha was judged by sentença on **28 May 1870** by Tenente
+  Francisco José de Freitas Lima, vereador serving as Juiz Municipal e de Órfãos, and the
+  sentença was intimated to the meeira, the adult heirs, the tutor and the curador in 1870.
+  The meeira's folha includes the enslaved Lucas, Pedro, Joana and Luiza (still "de trinta e
+  [uncertain: seis] annos") and a share of Virgiliana. (Superseded 2026-12-18: this paragraph,
+  citing a retrieval report as a lead, said the Auto de Partilha was "judged at Leopoldina on
+  28 May 1870, after a Conclusão and Data of 10–17 July 1869" and gave Luiza as 32; the 28 May
+  1870 act is the sentença, the July 1869 acts are the order to proceed, and the folha gives
+  Luiza as 36 [uncertain].)
 
-  - **The Concórdia's fate** [LEAD] — the retrieval research reports that the fazenda was
-  sold ~1879–80 during the settlement of Mathilde's estate, citing a fiscal receipt for
-  *transmissão de propriedade* (exercício 1879–1880) on folio 20 of her inventário; that
-  folio is not held in this repository, so the sale and its date are a lead, not a proven
-  fact, and the buyer's identity (on folios not yet pulled) is unknown. His brother
+  - **The Concórdia's title and fate** [record per the producer / LEAD]. The fazenda was not
+  first acquired in 1862: the title papers joined to the 1876 divisão of the neighbouring
+  Fazenda do Retiro show that his father Ladisláo bought it — half a sesmaria (125 alqueires)
+  plus 38 alqueires in the Retiro — from Felippe Barbosa Castro on 26 April 1848, and that a
+  deed of 2 August 1872 ratified that sale to Mathilde, as widow and inventariante, for all
+  her children (PRB-0017, images 00277–00285, per the producer's transcription). The deed
+  catalogued as PRB-0007 and dated there 2 August 1862 is the same page: its text reads "mil
+  oito centos se-/tenta e dois", i.e. 1872 [flagged for correction, 2026-12-19]. In December
+  1870 his estate's enslaved people, movables, livestock and real property were seized in the
+  Banco do Brasil's execution and left in Claudina's custody at the Concórdia, appraised in
+  September 1871 and put to auction in November 1871 (PRB-0019, per the producer); what was
+  sold is not stated in what is held here. The retrieval research further reports that the
+  fazenda was sold ~1879–80 during the settlement of Mathilde's estate, citing a *transmissão
+  de propriedade* receipt on folio 20 of her inventário, which is not held [LEAD]. His brother
   **António Ladislão de Toledo** (P-0063) was living on the property when he died there in
-  February 1909 (CIV-0024). [LEAD for the sale and the buyer; Corrected 2026-10-08: this
-  was earlier labelled "PROVEN sale receipt", but the receipt folio is not held]
+  February 1909 (CIV-0024).
 
   ## Family and social network
 
-  - Parents: Ladisláo Egídio Ferreira de Toledo (P-0056) × Mathilde Maria de Jesus
-  (P-0027). Wife: Claudina Brandina de Jesus (P-0055).
+  - Parents: Ladisláo Egídio Ferreira de Toledo (P-0056) × Mathilde Maria de Jesus (P-0027),
+  family F-0027. Wife: Claudina Brandina de Jesus (P-0055). His brothers include Francisco
+  Leocádio (P-0061), Eliza's father; Aureliano de Salles Toledo, who wrote of him as "meu mano
+  José" (PRB-0018 p.107, per the producer); Cezário José; and António Ladislão (P-0063).
 
-  - **Children:** nine, by Claudina's own sworn declaration of 1867 (PRB-0008, fl.2v). The
-  structured direct-line child is **Eliza Balbina de Toledo (P-0017)** — a link held as a
-  **hypothesis since 2026-12-18** (until then "confirmed"; STATUS conflict 16). It rested on
-  reading PRB-0006 folio 9 as naming Eliza as representante #5 under heir #4. Re-read on the
-  images, representante #5 is "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina
-  de Tolledo. 5º", with a pencilled "N" (neto) above his name: Simplício is the heir, and
-  Eliza is named only as his wife, while married granddaughters in the same list are entered
-  under their own names. The July 1881 certidão dos herdeiros embedded in the Ladisláo
-  estate (PRB-0009, fl.181r) has the same form, "Simplício José Ferreira Armond casado com
-  Dona Elisa Balbina de Toledo", under his sub-heir group. The 1885 cálculo of Mathilde's
-  inventário (not held here; read by the lead researcher on the producer's copy) counts
-  "Simplicio José Ferreira Armond e sua mulher Dona Elisa Balbina de Toledo" among his eight
-  children, and lists Eliza as the fourth child of Francisco Leocádio de Toledo × Maria
-  Joaquina de Jesus ("Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José
-  Ferreira Armond") — the attribution this paragraph used to dismiss as a collaborative-tree
-  misattribution. ⚠️ **The full inventário, catalogued 2026-12-18, is in tension with that
-  model** [PROVEN facts / OPEN conflict]. The título of 7 March 1867 names nine children —
-  José Augusto (24), Maria Adulcina (22), Mathildes Olimpia (20), Josefina Christina
-  (married to Aureliano Christino da Silva Lima), Maria Claudina (married to Manoel Marques
-  Jorge), "Simplicio José Ferreira de Tolledo" (14), Ladislao Egydio (12), Geraldo (2) and
-  Josepha (6 months) — and the 1869 partilha has a folha for each of the eight who took a
-  share (Maria Claudina's renounced for her dowry), heir 6 being paid "Simplicio José de
-  Tolledo de sua legitima paterna" (PRB-0008). His share is his own paternal legítima:
-  nothing passes through Eliza, and Eliza is named nowhere in the inventário (the producer's
-  bounded negative over every page, 1866–1870; the título and every folha read here). Her
-  first appearance in his line is through her husband in 1879 (PRB-0006). The 2026-09-13
-  caution ("only ~30 of 188 folhas sampled") is removed: every folha is now read. On the
-  current model Eliza, born about 1857, is absent from a título her mother swore; the 1885
-  cálculo, which makes her Francisco Leocádio's daughter, would account for the absence
-  [INFERRED]. With Aurora's 1892 birth (CIV-0060) and the 1871 first-cousin dispensation
-  (PAR-0143) this is STATUS conflict 16, which awaits the owner's adjudication. Nothing is
-  restructured here. His other children are documented on family F-0026: José Augusto, Maria
-  Dulcelina, Mathildes Olympia, Josephina Christina, Maria Bulandina/Claudina, a younger
-  Ladisláo Egydio, Geraldo Augusto and the infant Josefa — plus a son "Simplício José
-  Ferreira de Toledo" (solteiro, 14 in 1867; paid his folha in 1869), modelled as a person
-  distinct from P-0016 who died before 1879, because no Toledo-surnamed Simplício appears in
-  the 1879 heir list; but his slot in that list — after Maria Bulandina × Manoel Marques
-  Jorge, before Ladisláo — is held by "Simplicio José Ferreira Armond", and the 1885 cálculo
-  counts Simplício Armond among the eight, so identifying the two is a strong inference, not
-  proven [INFERRED; owner's decision pending]. Two further names in the 1881 certidão,
-  Cesário José de Toledo (⚭ Margi de Jesus) and Antonio Ladislau de Toledo, are recorded on
-  F-0026 too, but they are absent from the 1867 lists and may be collateral Toledos
-  (PRB-0009).
+  - **Children:** nine, by Claudina's sworn declaration of 7 March 1867 ("deixando nove
+  filhos", PRB-0008, fl.2v): José Augusto (24), Maria Dulcelina/Adulcina (22), Mathildes
+  Olimpia da Paixão (20), Josephina Christina (married to Aureliano Christino da Silva Lima),
+  Maria Claudina (married to Manoel Marques Jorge), **"Simplicio José Ferreira de Tolledo"
+  (14)**, Ladisláo Egydio (12), Geraldo Augusto (2) and Josepha Olimpia (6 months). **The
+  structured child is Simplício José Ferreira Armond (P-0016), the same man as heir no. 6**
+  (strong-evidence, 2026-12-19). One process states it: the 1876 divisão of the Fazenda do
+  Retiro lists "D. Claudina Blandina de Jezus e seus filhos quaes: … Simplicio José Ferreira
+  de Tolledo e sua m.er" (3 April 1876), its oficial cites "Simplicio Joze Ferreira
+  [uncertain: Almondes / Armondes] [e] sua mulher Elizia Balbina de Toledo" (11 May 1876), and
+  he signs "Por mim e minha Mulher Elizia Balbina de Tolledo Simplicio Joze Ferr.a Armond[e]"
+  (22 October 1877) (PRB-0017). The 1867–1871 commercial cases name "Simplicio José Ferreira
+  de Tolledo" among the widow's minor children under their tutor (PRB-0018 p.28; PRB-0019
+  pp.2, 162), and the oficial summoned him at the Concórdia on 6 December 1870 (PRB-0019
+  p.164); the 1881 certidão lists "Simplicio José Ferreira Armond casado com Dona Elisa
+  Balbina de Toledo" fifth in this line, in his own right (PRB-0009 fl.181r); the 1885
+  partilha places "Simplicio José Ferreira Armond e sua mulher Dona Eliza Balbina de Toledo"
+  fifth of the eight children who then represented the couple (PRB-0006); and Aurora's 1892
+  birth names this couple as her paternal grandparents (CIV-0060). No baptism or marriage act
+  naming his parents is yet held, hence strong-evidence, not confirmed. **José Augusto** was
+  alive on 3 April 1876 (named first in the divisão) and is absent from the 1879 título, so he
+  died between 1876 and 1879 [INFERENCE]. The other children are documented on F-0026. Two
+  names once listed there from the 1881 certidão, Cesário José de Toledo and Antonio Ladislau
+  de Toledo, belong to another line and were removed on 2026-12-19; that certidão's run for
+  José Cezário names exactly eight. Eliza, his niece, is named nowhere in his own inventário —
+  the absence that first exposed the old model (PRB-0008).
 
-  - **The two-Simplícios model** [repository model — owner adjudication pending, conflict
-  16]: his own son "Simplício José Ferreira de TOLEDO" (item 6 in both 1867 inventários) is
-  modelled as a DIFFERENT person from Simplício José Ferreira ARMOND (P-0016), who married
-  Eliza; a 7 August 2026 reading that merged them was withdrawn the same day (see F-0026 and
-  P-0016). The full inventário adds a fact that bears on it without settling it: in the
-  heirs' "Ficamos Scientes" of 8 May 1869, where the minor heir's name would be expected, a
-  signature reads "Simplicio [uncertain: a] José Ferr.a e [uncertain: Armonde]" (PRB-0008,
-  fl.62v); who signed is not stated. Nothing is adopted. (Labelled [PROVEN] until
-  2026-12-18.) PRB-0006 now weighs against the model: the 1879 título enters Simplício
-  Armond himself, marked "N" (neto), as representante #5 in this line, and the 1885 cálculo
-  lists him among José Cezário's eight children. The lead researcher's assessment
-  (2026-12-18) is that the combined evidence — PRB-0006, PRB-0008, CIV-0060, PAR-0143 —
-  favours a single Simplício, P-0016 being José Cezário's son; that identification is an
-  inference from name, slot, age and the 1885 list, strong but not proven. The model stays
-  in place until the owner decides (conflict 16).
+  - **The two-Simplícios model — withdrawn 2026-12-19** [history]. From 7 August 2026 the
+  repository modelled his son "Simplício José Ferreira de TOLEDO" (item 6 of both 1867
+  inventários) as a different person from Simplício José Ferreira ARMOND (P-0016), Eliza's
+  husband, and made Eliza this couple's daughter. Re-read on the images, PRB-0006 enters
+  Simplício himself, marked "N" (neto), in this line (2026-12-18), and the 1876 divisão
+  (PRB-0017) puts the married "Simplicio José Ferreira de Tolledo" among Claudina's children
+  and has him sign "Ferr.a Armond[e]" for himself and Elizia Balbina. No burial of a young
+  Simplício de Toledo was found; the only other "Simplicio de Tolledo" the producer identified
+  was an older man of Rio Pomba, dead by February 1869, who cannot be heir no. 6 [per the
+  producer]. His surname changed in his own hand: "Simplicio Joze Ferr.a de Tolledo" (20 May
+  1868, PRB-0008), "Simplicio [uncertain: a] José Ferr.a e [uncertain: Armonde]" (8 May 1869,
+  PRB-0008 fl.62v), "Ferr.a de Tolledo" again (20 May 1870, per the producer) and "Ferr.a
+  Armond(e)" from 14 February 1872 on. No record explains "Armond" (see P-0016).
 
-  - **Sons-in-law, curador, tutor and debtor**: two of his daughters' husbands are
-  documented in the estate — Manoel Marques Jorge (⚭ Maria Balandina) and Aureliano
-  Christino da Silva Lima (⚭ Josephina Christina) [PROVEN — PRB-0008]. His brother
-  **Aureliano de Sales Toledo** was sworn curador of his minor children in both concurrent
-  1867 inventários; by 1869 his son-in-law Aureliano Christino da Silva Lima was the minors'
-  tutor (PRB-0008, fl.62v). His brother **Francisco Leocádio de Toledo** (P-0061) was the
-  estate's largest debtor: his own 1859 note to José Cezário begins "Devo que pagarei a meu
-  Irmão" (PRB-0008, fl.46). Whether Francisco Leocádio was Ladisláo's son or son-in-law is
-  a recorded conflict (#15): PRB-0009 lists him as Ladisláo's child no. 4, an unverified
-  1882 judgment transcript reads him as the husband of Ladisláo's daughter Maria Joaquina;
-  the "meu Irmão" of his own note agrees with PRB-0009 (see P-0061).
+  - **Sons-in-law, curador, tutor and debtor**: two of his daughters' husbands are documented
+  in the estate — Manoel Marques Jorge (⚭ Maria Claudina) and Aureliano Christino da Silva
+  Lima (⚭ Josephina Christina) [PROVEN — PRB-0008] — and in 1868 Aureliano Christino called
+  himself "Primo e genro do fallecido José Cezario de Toledo Lima" (PRB-0018 p.178, per the
+  producer). His brother **Aureliano de Salles Toledo** was sworn curador of his minor
+  children in both concurrent 1867 inventários; by 1869 Aureliano Christino was the minors'
+  tutor (PRB-0008, fl.62v), so Simplício's tutor was his own brother-in-law. His brother
+  **Francisco Leocádio de Toledo** (P-0061), Eliza's father, was the estate's largest debtor
+  (PRB-0008, fl.46). Whether Francisco Leocádio was Ladisláo's son or son-in-law is recorded
+  as conflict #15; his "meu Irmão" (1859), his "seu fallecido irmaõ" (1868, PRB-0018 p.205)
+  and the title papers' "Francisco Leocadio de Toledo (filho de Dona Mathilde Maria de Jesus)"
+  (PRB-0017, per the producer) now weigh toward "son", but the conflict is not closed here
+  (see P-0061).
 
   ## What we can extrapolate
 
   He is the generation at which the Toledo line reaches its documented peak — and the
   generation whose death starts the descent. Everything in his life sits inside the landed
-  Concórdia world: a numbered heir of both his parents' estates, the Lei de Terras
-  declarant for the whole family, dead in his early fifties leaving nine children, most of
-  them minors under a court-appointed curador. [INFERRED]
+  Concórdia world: a numbered heir of both his parents' estates, the Lei de Terras declarant
+  for the whole family, dead in his early fifties leaving nine children, most of them minors
+  under a court-appointed curador. [INFERRED]
 
-  - **How his standing was acquired — inherited, not earned or married-in** [INFERRED]. He
-  is the first man in four documented Toledo generations with **no office at all**: his
+  - **How his standing was acquired — inherited, not earned or married-in** [INFERRED]. He is
+  the first man in four documented Toledo generations with **no office at all**: his
   great-grandfather's generation is undocumented, his grandfather was a *Capitão* of
   ordenanças, his father served the Rio Pomba courts as *louvado*; he holds nothing but
-  property. That is not a fall — it is what inherited standing looks like once the land
-  base is secure enough that office is no longer needed to signal it. The exposure is that
-  a purely propertied standing has no second leg: when the property goes, nothing remains.
+  property. That is not a fall — it is what inherited standing looks like once the land base
+  is secure enough that office is no longer needed to signal it. The exposure is that a purely
+  propertied standing has no second leg: when the property goes, nothing remains.
 
   - **Wealth mechanics — the "land" was mostly people, and the people were legislated to
   zero** [PROVEN figures / CONTEXTUAL consequence]. Add up the held avaliação and the
   appraised goods come to roughly **19½ contos**, of which the ten enslaved people are
-  **11:300$000 — about three-fifths**. The bare soil was appraised at **75$000**; what
-  carried value above it was the standing coffee (5:760$000), the buildings (1:355$000)
-  and, overwhelmingly, the human beings. The monte-mór of the 1869 partilha is larger,
+  **11:300$000 — about three-fifths**. The bare soil was appraised at **75$000**; what carried
+  value above it was the standing coffee (5:760$000), the buildings (1:355$000) and,
+  overwhelmingly, the human beings. The monte-mór of the 1869 partilha is larger,
   **27:824$120**, because it also counts the debts owed to the estate, his brother's above
   all; on that basis the enslaved people are about two-fifths (PRB-0008) [INFERRED
-  arithmetic]. This reframes the whole "landed Toledo" picture: the family's heritable
-  capital was not primarily real estate but an asset class the Brazilian state extinguished
-  without compensation between the 1871 Free Womb law and the Lei Áurea of 1888 —
-  twenty-two years after his death.
+  arithmetic]. This reframes the whole "landed Toledo" picture: the family's heritable capital
+  was not primarily real estate but an asset class the Brazilian state extinguished without
+  compensation between the 1871 Free Womb law and the Lei Áurea of 1888 — twenty-two years
+  after his death. And the estate was not only divided but pursued: the Leal & Santos claim of
+  93:818$461 and premiums, brought in 1867 against his widow and heirs and his mother's casal
+  together (PRB-0018 p.28, per the producer), was more than three times the 1869 monte-mór,
+  and its 1870 sentence was executed against his widow and heirs (PRB-0019) [record per the
+  producer; INFERRED comparison].
 
-  - **The heritable-versus-contingent contrast with the Armonds is real but narrower than
-  it looks** [INFERRED]. His capital was heritable where Simplício Armond's police
-  appointments and court fees were not — but two-fifths of it was abolished, a quarter of
-  it was an unpaid note owed by his own brother, and the remainder was split between a
-  widow and eight heirs. Land transmits; enslaved property does not survive emancipation;
-  and neither survives partition.
+  - **The heritable-versus-contingent contrast is real, but it runs inside one line**
+  [INFERRED]. His capital was heritable where his son Simplício's later police appointments
+  and court fees were not — but two-fifths of it was abolished, a quarter of it was an unpaid
+  note owed by his own brother, the remainder was split between a widow and eight heirs, and
+  Rio creditors pursued what was left. Land transmits; enslaved property does not survive
+  emancipation; and neither survives partition and execution together. Until 2026-12-19 this
+  paragraph set the Toledos against the Armonds as two families; the contrast is in fact
+  between a father and his son.
 
-  - **Inside his own family, he was the lender** [PROVEN facts / INFERRED reading]. In the
-  1856 land registry his brother Francisco Leocádio declared only a small co-possession
-  within the Concórdia (entry Nº 144; the alqueire figure is an uncertain read) while José
-  Cezário declared the whole 200 alqueires for the household. In 1859 José Cezário paid
-  3:885$000 of Francisco Leocádio's debts and took his note at one per cent a month; at
-  his death it was unpaid, and by the partilha of September 1869 principal and premiums
-  together came to about 7½ contos — over a quarter of the monte — shared out to the widow
-  and the heirs as a claim on their uncle (PRB-0008 fl.8r, fl.46, the meeira's folha). The
-  branch that held land had financed the branch that did not. (Until 2026-12-18 this
-  paragraph, reading fl.8r alone, had the debt running the other way — "credit beat land",
-  with Francisco Leocádio's house holding a mortgage over the estate; superseded.)
+  - **Inside his own family he was lender and borrower at once** [PROVEN facts / record per
+  the producer / INFERRED reading]. In the 1856 land registry his brother Francisco Leocádio
+  declared only a small co-possession within the Concórdia (entry Nº 144; the alqueire figure
+  is an uncertain read) while José Cezário declared the whole 200 alqueires for the household.
+  In 1859 José Cezário paid 3:885$000 of Francisco Leocádio's debts and took his note at one
+  per cent a month; at his death it was unpaid, and by the partilha of September 1869
+  principal and premiums together came to about 7½ contos — over a quarter of the monte —
+  shared out to the widow and the heirs as a claim on their uncle (PRB-0008 fl.8r, fl.46, the
+  meeira's folha). At the same time he borrowed in his own name from the Rio commission house
+  Leal & Santos to pay his mother's household's debts — 61:770$596 in bills by February 1865,
+  by the family's own letter (PRB-0018 pp.98–101, per the producer). The branch that held land
+  financed the branch that did not, and financed the whole house on commercial credit that his
+  heirs could not repay. (Until 2026-12-18 this paragraph, reading fl.8r alone, had the debt
+  to Francisco Leocádio running the other way; superseded.)
 
-  - **What each child actually received** [PROVEN — PRB-0008]. The partilha gave each of
-  the eight heirs **1:651$507** "de sua legitima paterna" — about the price of one adult
-  enslaved person, or roughly four years of a free rural labourer's wage [CONTEXTUAL
-  comparison] — and little of it in cash: each folha is made up of fractions of the goods,
-  of the enslaved people and of the debts owed to the estate, their uncle's included. The
-  widow's meação was 13:912$060. The earlier estimate here (1½ to 1¾ contos per child)
-  falls on the documented figure, and the 8-conto gap it flagged between the reported
-  monte and the held avaliação is explained by the debts owed to the estate [INFERRED].
+  - **What each child actually received** [PROVEN — PRB-0008]. The partilha gave each of the
+  eight heirs **1:651$507** "de sua legitima paterna" — about the price of one adult enslaved
+  person, or roughly four years of a free rural labourer's wage [CONTEXTUAL comparison] — and
+  little of it in cash: each folha is made up of fractions of the goods, of the enslaved
+  people and of the debts owed to the estate, their uncle's included. The widow's meação was
+  13:912$060. The earlier estimate here (1½ to 1¾ contos per child) falls on the documented
+  figure, and the 8-conto gap it flagged between the reported monte and the held avaliação is
+  explained by the debts owed to the estate [INFERRED]. Heir no. 6, "Simplicio José de
+  Tolledo" — the owner's 2×-great-grandfather — took his own folha of 1:651$507 in this
+  partilha (PRB-0008).
 
-  - **The estate consumed itself in court — his father's more than his own** [PROVEN dates
-  / INFERRED cost]. His father's 1867 inventário was still being fought in 1880 and 1881
-  (the embargos brought for Umbelina Ignez de Toledo against Marianna Claudina), and a
-  judgment in 1882 annulled the 1876 partition and ordered it redone — fifteen years of
+  - **The estate consumed itself in court — his father's and his own** [PROVEN dates / record
+  per the producer / INFERRED cost]. His father's 1867 inventário was still being fought in
+  1880 and 1881 (the embargos brought for Umbelina Ignez de Toledo against Marianna Claudina),
+  and a judgment in 1882 annulled the 1876 partition and ordered it redone — fifteen years of
   escrivães, curadores, appraisers, stamp duty and lawyers paid out of the monte the heirs
-  were dividing. His own estate moved faster: opened in March 1867, partitioned in
-  September 1869, judged on 28 May 1870 (PRB-0008); the tutor's accounts for his orphans
-  were still before the court in 1882 [LEAD — that auto is not catalogued]. (Until
-  2026-12-18 this paragraph cited a partilha audiência for his sub-heirs "still being held
-  in 1889"; that page is the audiência of 29 May 1869 in his own inventário.)
+  were dividing. His own inventário moved faster — opened in March 1867, partitioned in
+  September 1869, judged on 28 May 1870 (PRB-0008) — but it ran alongside the Leal & Santos
+  suit in the commercial court (1867–1870) and was followed by the Banco do Brasil's execution
+  (1870–1877), with seizure at the Concórdia, appraisal and auction (PRB-0018, PRB-0019); the
+  tutor's accounts for his orphans were still before the court in 1882 [LEAD — that auto is
+  not catalogued]. (Until 2026-12-18 this paragraph cited a partilha audiência for his
+  sub-heirs "still being held in 1889"; that page is the audiência of 29 May 1869 in his own
+  inventário.)
 
-  - **Education was a purchase his children mostly could not repeat** [INFERRED /
-  CONTEXTUAL]. He registered 200 alqueires under the Lei de Terras on behalf of the
-  household, which implies functional literacy [INFERRED — office], and his widow signed
-  her own name (PRB-0008 fl.8r) [PROVEN]. But schooling in imperial Brazil was a
-  purchased, class-linked privilege, re-bought in each generation and not transmissible in
-  itself. His son **Geraldo Augusto** was living in Rio at fifteen, "empregado em uma casa
-  de negócio" — placed in commercial employment, not in school. A boy of a propertied
-  family put behind a shop counter at fifteen is the first visible moment at which the
-  Toledo children stop being educated as proprietors and start being trained as employees.
+  - **Education was a purchase his children mostly could not repeat** [INFERRED / CONTEXTUAL].
+  He registered 200 alqueires under the Lei de Terras on behalf of the household, which
+  implies functional literacy [INFERRED — office], and his widow signed her own name from 1867
+  (PRB-0008 fl.8r) [PROVEN] — though in 1865 others had signed for her because she could not
+  write, and his mother could neither read nor write (PRB-0018, per the producer; see P-0055,
+  P-0027). But schooling in imperial Brazil was a purchased, class-linked privilege, re-bought
+  in each generation and not transmissible in itself. His son **Geraldo Augusto** was living
+  in Rio at fifteen, "empregado em uma casa de negócio" — placed in commercial employment, not
+  in school. A boy of a propertied family put behind a shop counter at fifteen is the first
+  visible moment at which the Toledo children stop being educated as proprietors and start
+  being trained as employees.
 
   - **Migration: the third step changes class** [INFERRED]. Two earlier moves in this line
-  were upward — Villa Rica to the Barbacena farming highlands, Barbacena to the Zona da
-  Mata coffee frontier — each converting a declining base into a better one. The move that
-  begins in his own household is different: Geraldo Augusto went to the capital as a
-  wage-earning shop employee. That is the Toledo line's first exit into the urban wage
-  economy, a full generation before the Armond side's Aristão moved to Rio, and it is a
-  move *down* in kind even where it may have been up in income.
+  were upward — Villa Rica to the Barbacena farming highlands, Barbacena to the Zona da Mata
+  coffee frontier — each converting a declining base into a better one. The move that begins
+  in his own household is different: Geraldo Augusto went to the capital as a wage-earning
+  shop employee. That is the Toledo line's first exit into the urban wage economy, a full
+  generation before his own grandson Aristão moved to Rio, and it is a move *down* in kind
+  even where it may have been up in income.
 
-  - **The turning point is datable** [INFERRED]. 1866: his death, with nine heirs and a
-  mortgaged estate. 1879–80: the Concórdia reportedly sold out of the family during his
-  mother's probate [LEAD — receipt folio not held]. 1888: abolition erases what had been
-  three-fifths of his appraised wealth. Three blows in twenty-two years, of which only the
-  first is a family event — the other two are structural. Eliza married Simplício Armond
-  somewhere inside that window, bringing a cash quota and no land into a marriage with a man
-  whose own standing was unpaid office (so on the current model; on the evidence of the 1885
-  cálculo the quota from this estate would be Simplício's own 1869 legítima [INFERRED] —
-  STATUS conflict 16). The Armond decline documented in her descendants does not begin with
-  the Armonds; it begins here, with an estate that could not outlive its owner.
+  - **The turning point is datable** [INFERRED]. 1866: his death, with nine heirs, a note owed
+  to him by his brother and a far larger debt owed to a Rio commission house. 1870–71: the
+  creditors' seizure and auction (PRB-0019, per the producer). 1879–80: the Concórdia
+  reportedly sold out of the family during his mother's probate [LEAD — receipt folio not
+  held]. 1888: abolition erases what had been three-fifths of his appraised wealth. Four blows
+  in twenty-two years, the first two family events, the last two structural. His son Simplício
+  married his niece Eliza after their first-cousin dispensation of 27 November 1871
+  (PAR-0143), bringing his own 1869 legítima of 1:651$507 (PRB-0008); Eliza's share came
+  later, through her father's line in her grandmother's partilha of 1885 (PRB-0006). Neither
+  brought land. The Armond decline documented in their descendants does not begin with the
+  Armonds; it begins here, with an estate that could not outlive its owner. (Until 2026-12-19
+  this paragraph had Eliza bring a quota from this estate into a marriage with an outsider;
+  superseded.)
 
   ## Open questions
 
-  - His marriage to Claudina, and Claudina's own parentage. [OPEN]
+  - His marriage act, and Claudina's parentage. The 14 May 1840 claim fails (see Identity);
+  with Claudina "natural do Rio Pardo", the likeliest books are the Rio Pardo curato's own,
+  unfilmed and kept at the Argirita parish [INFERENCE, per the producer]. [OPEN]
 
-  - Eliza's place in his family (STATUS conflict 16): she is named nowhere in his 1866–1870
-  inventário — not in the título of nine children Claudina swore, not in the partilha's
-  eight folhas — and first appears in his line through her husband in 1879 (PRB-0006). The
-  1885 cálculo of Mathilde's inventário names her a daughter of Francisco Leocádio de Toledo
-  and counts her husband among this couple's eight children. Owner adjudication pending.
-  [OPEN]
+  - His son Simplício's baptism (born 1852×1853 by his 1867 age): not in the Barbacena Matriz,
+  read page by page from September 1851 to June 1853, and the Rio Pardo books are unfilmed
+  (per the producer). And why Simplício came to sign "Armond" — no record explains it (see
+  P-0016). [OPEN]
 
-  - The tutor's accounts of 1882 for his orphans (a separate auto filmed after the
-  inventário, DGS 108695991 images 00146–00208), which name Claudina alive in June 1872 and
-  dead by July 1876 — not catalogued. [OPEN]
+  - The tutor's accounts of 1882 for his orphans (a separate auto filmed after the inventário,
+  DGS 108695991 images 00146–00208), which name Claudina alive in June 1872 and dead by July
+  1876 — not catalogued. [OPEN]
 
-  - Whether, when and to whom the Fazenda da Concórdia was sold (reported 1879–80): folio
-  20 of Mathilde's inventário (the reported transmissão receipt) and the folios preceding
-  it, none held here. [OPEN]
+  - Whether, when and to whom the Fazenda da Concórdia was sold (reported 1879–80): folio 20
+  of Mathilde's inventário (the reported transmissão receipt) and the folios preceding it,
+  none held here. [OPEN]
 
   ## Sources held (this repository)
 
   - PAR-0050 (1813 São João del Rei baptism — his earliest vital record; legitimate son of
-  Ladislau Egídio Ferreira × Mathildes Maria de Jesus) · GOV-0003 (1856 Lei de Terras, Nº
-  145 — Concórdia landholder; mother alive in April 1856) · PRB-0008 (his inventário,
-  1866–1870 — death 2 September 1866 intestate; nine children; the avaliação of ten enslaved
-  people and the coffee fazenda; his brother's 1859 note for 3:885$000; the 1869 partilha
-  and the 1870 sentença) · PRB-0009 (1867 Ladisláo inventário — him as deceased item 8; his
-  representantes listed; the 1881 certidão) · PRB-0006 (1879 Mathilde inventário — heir #4
-  him × Claudina; representante #5 "Simplicio José Ferreira Armond, cazado com D. Eliza
-  Balbina de Tolledo", marked "N", neto) · PRB-0004 (undated Concórdia / São Bento deed —
-  Toledo succession context).
+  Ladislau Egídio Ferreira × Mathildes Maria de Jesus) · GOV-0003 (1856 Lei de Terras, Nº 145
+  — Concórdia landholder; mother alive in April 1856) · PRB-0008 (his inventário, 1866–1870 —
+  death 2 September 1866 intestate; nine children, heir no. 6 "Simplicio José Ferreira de
+  Tolledo"; the avaliação of ten enslaved people and the coffee fazenda; his brother's 1859
+  note for 3:885$000; the 1869 partilha and the 1870 sentença) · PRB-0009 (1867 Ladisláo
+  inventário — him as deceased item 8; his representantes; the 1880 declaration and the 1881
+  certidão placing Simplício José Ferreira Armond in his line) · PRB-0006 (1879 Mathilde
+  inventário — heir #4 him × Claudina; representante #5 "Simplicio José Ferreira Armond,
+  cazado com D. Eliza Balbina de Tolledo", marked "N", neto; the 1885 partilha of his eight
+  surviving children) · PRB-0017 (1876–1877 divisão of the Fazenda do Retiro — his widow and
+  children as co-owners, Simplício signing "Armond[e]"; the Concórdia title papers) · PRB-0018
+  (1867–1870 Leal & Santos suit — his parents, his debts, the family's 1865 letter, the 1868
+  depositions) · PRB-0019 (1870–1877 Banco do Brasil execution against his widow and heirs) ·
+  CIV-0060 (1892 birth of his granddaughter Aurora — he and Claudina as her paternal
+  grandparents) · PAR-0143 (1871 dispensation of his son Simplício and his niece Eliza) ·
+  PRB-0004 (undated Concórdia / São Bento deed — Toledo succession context). PRB-0017,
+  PRB-0018 and PRB-0019 were catalogued on 2026-12-19 from the producer's transcriptions.
 
   ## Regional and migration context
 
-  His whole documented life is in the Rio Pardo / Leopoldina zona da mata, at the Fazenda
-  da Concórdia, where his parents' Barbacena and São João del Rei Toledo line had settled
-  on the 19th-century coffee frontier that opened the eastern forest near the Rio market.
-  That forest had been Crown-forbidden through the 18th century (the "Sertões do Leste", a
-  fiscal barrier against gold smuggling); the Carta Régia de 13 de maio de 1808 declared
-  offensive "just war" on the Botocudos and opened the Pomba, Muriaé and Carangola valleys
-  where the Concórdia lay. The coffee economy that followed ran on enslaved labour until
-  abolition (1888) — Leopoldina held the second-largest enslaved population in Minas
-  Gerais by 1883, a measure of how deep that economy ran in his own district. A tension
-  worth noting in the family's title: he declared possession of the Concórdia under the
-  1850 Lei de Terras in April 1856, yet in August 1862 his widowed mother bought the
-  Fazenda da Concórdia from Felippe Barbosa Castro of Espírito Santo for six contos
-  (PRB-0007). Under the Lei de Terras a declared *posse* still had to be legitimated, and
-  purchasing from a titled third party was a standard way to perfect it — but the held
-  records do not say so, and the relation between the 1856 declaration and the 1862
-  purchase is unresolved. [CONTEXTUAL; the 1856/1862 relation OPEN]
+  His whole documented life is in the Rio Pardo / Leopoldina zona da mata, at the Fazenda da
+  Concórdia, where his parents' Barbacena and São João del Rei Toledo line had settled on the
+  19th-century coffee frontier that opened the eastern forest near the Rio market. That forest
+  had been Crown-forbidden through the 18th century (the "Sertões do Leste", a fiscal barrier
+  against gold smuggling); the Carta Régia de 13 de maio de 1808 declared offensive "just war"
+  on the Botocudos and opened the Pomba, Muriaé and Carangola valleys where the Concórdia lay.
+  The coffee economy that followed ran on enslaved labour until abolition (1888) — Leopoldina
+  held the second-largest enslaved population in Minas Gerais by 1883, a measure of how deep
+  that economy ran in his own district. In January 1852 his parents lived in the district of
+  Rio Pardo, in the termo of the Villa do Mar d'Hespanha (PRB-0018 p.228, per the producer);
+  where he and Claudina lived in the 1840s is not established. The family's title is now
+  clearer: his father bought the Concórdia from Felippe Barbosa Castro on 26 April 1848,
+  without a deed; he declared it under the 1850 Lei de Terras in April 1856 "por minha Mãe,
+  irmãos e cunhados"; and the sellers, then living at Cachoeiro de Itapemirim (Espírito
+  Santo), gave his widowed mother and her children a deed ratifying the 1848 sale only on 2
+  August 1872 (PRB-0017, per the producer; the same deed as PRB-0007, there misdated 1862).
+  The tension recorded here until 2026-12-19 between a declared posse in 1856 and a "purchase"
+  in 1862 dissolves: there was one purchase, in 1848, perfected by deed in 1872. [CONTEXTUAL;
+  the 1872 date flagged for PRB-0007's correction]
 
   ## Where to go today
 
-  - **Baptism (10 March 1813):** Catedral Basílica de N.S. do Pilar, São João del-Rei, MG
-  (Rua Monsenhor Gustavo 61) [RESOLVED] ·
+  - **Baptism (10 March 1813):** Catedral Basílica de N.S. do Pilar, São João del-Rei, MG (Rua
+  Monsenhor Gustavo 61) [RESOLVED] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Rua%20Monsenhor%20Gustavo%2061%2C%20Sao%20Joao%20del%20Rei%2C%20MG)
 
   - **Lived and died (1866):** Fazenda da Concórdia, distrito de Tebas (Leopoldina), MG
-  [APPROX] — the fazenda is "ainda lembrada no distrito de Tebas", remembered by name with
-  no known surviving structure [LEAD — Nilza Cantoni's published article] ·
+  [APPROX] — the fazenda is "ainda lembrada no distrito de Tebas", remembered by name with no
+  known surviving structure [LEAD — Nilza Cantoni's published article] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)
 
   - **1867 inventário:** Fórum da Comarca de Leopoldina, MG (Rua Geraldo Campana 200)
@@ -566,358 +679,399 @@ profile: >-
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** A avaliação de 1867 de seu espólio abre com "Ouro" e "Prata" — um relógio
-  de ouro com corrente (250$000) e uma dúzia de talheres de prata (180$000). A geração de
-  sua avó não: as páginas disponíveis da avaliação de 1833 de Ritta Angélica, em Barbacena
-  (PRB-0010), abrem com três tachos de cobre velhos e um caldeirão de ferro. Os
-  inventários brasileiros seguiam ordem fixa, metais preciosos primeiro, de modo que a
-  diferença na entrada inicial é uma diferença no que a casa de fato possuía.
+  - **[PROVEN]** A avaliação de 1867 de seu espólio abre com "Ouro" e "Prata" — um relógio de
+  ouro com corrente (250$000) e uma dúzia de talheres de prata (180$000). A geração de sua avó
+  não: as páginas disponíveis da avaliação de 1833 de Ritta Angélica, em Barbacena (PRB-0010),
+  abrem com três tachos de cobre velhos e um caldeirão de ferro. Os inventários brasileiros
+  seguiam ordem fixa, metais preciosos primeiro, de modo que a diferença na entrada inicial é
+  uma diferença no que a casa de fato possuía.
 
-  - **[PROVEN]** Declarou os 200 alqueires da Fazenda da Concórdia "por minha Mãe, irmãos
-  e cunhados" no registro da Lei de Terras de 1856 — atuando como a única voz legal de
-  toda a casa Toledo, e não apenas em nome próprio (GOV-0003, Nº 145).
+  - **[PROVEN]** Declarou os 200 alqueires da Fazenda da Concórdia "por minha Mãe, irmãos e
+  cunhados" no registro da Lei de Terras de 1856 — atuando como a única voz legal de toda a
+  casa Toledo, e não apenas em nome próprio (GOV-0003, Nº 145).
 
   - **[PROVEN]** Na avaliação disponível de seu espólio, a terra nua foi avaliada em
-  **75$000**; as dez pessoas escravizadas, em **11:300$000**. A fortuna "fundiária" dos Toledo era, em valor,
-  esmagadoramente propriedade humana.
+  **75$000**; as dez pessoas escravizadas, em **11:300$000**. A fortuna "fundiária" dos Toledo
+  era, em valor, esmagadoramente propriedade humana.
 
-  - **[CONTEXTUAL]** A Estrada de Ferro Leopoldina chegou à Zona da Mata em 1875, nove
-  anos após sua morte — ele lavrou a fronteira cafeeira inteiramente com tropas de muares
-  e transporte fluvial. Seu filho Geraldo Augusto já trabalhava numa casa de negócio no
-  Rio de Janeiro ("na Corte", Rua do Visconde de Itaúna 74) em 1879, exatamente quando a
-  ferrovia abriu a região ao trânsito rápido.
+  - **[CONTEXTUAL]** A Estrada de Ferro Leopoldina chegou à Zona da Mata em 1875, nove anos
+  após sua morte — ele lavrou a fronteira cafeeira inteiramente com tropas de muares e
+  transporte fluvial. Seu filho Geraldo Augusto já trabalhava numa casa de negócio no Rio de
+  Janeiro ("na Corte", Rua do Visconde de Itaúna 74) em 1879, exatamente quando a ferrovia
+  abriu a região ao trânsito rápido.
 
-  - **[INFERRED]** O padrão de nomes de suas filhas — Eliza Balbina, Maria Bulandina,
-  Claudina Brandina — espelha o nome da esposa "Claudina Brandina", uma assinatura
-  onomástica materna que é o instrumento mais confiável para identificar seus filhos em
-  listas de herdeiros mistas, onde os sobrenomes são instáveis. (O lugar de Eliza entre elas
-  é hipótese desde 2026-12-18: o cálculo de 1885 do inventário de Mathilde a nomeia "Elisa
-  Baldoina de Toledo", filha de Francisco Leocádio — conflito 16 do STATUS.)
+  - **[INFERRED]** Sua filha Maria Claudina — escrita Maria Bulandina, Blandina, Balandina e
+  Baldoina nos registros — leva o nome da mãe, "Claudina Brandina/Blandina", uma assinatura
+  onomástica materna que ajuda a distinguir seus filhos em listas de herdeiros mistas, onde os
+  sobrenomes são instáveis. (Até 2026-12-19 Eliza Balbina era contada aqui como segundo
+  exemplo; ela era sua sobrinha e nora, filha de seu irmão Francisco Leocádio — ver "Família e
+  rede social".)
 
-  - **[PROVEN]** Seu irmão Francisco Leocádio de Toledo devia-lhe 3:885$000 a um por cento
-  ao mês, por um crédito de 4 de setembro de 1859, por quantias que José Cezário pagara por
-  ele — "Devo que pagarei a meu Irmão o S.r José Cesario de Tolledo Lima" (PRB-0008,
-  fl.46). O crédito continuava por pagar quando ele morreu, e a partilha de 1869 o dividiu,
-  com os prêmios, entre a viúva e os filhos, como ativo. (Até 2026-12-18 este fato era lido
-  ao contrário, como uma hipoteca que seu espólio devia a Francisco Leocádio; superado.)
+  - **[PROVEN]** Seu irmão Francisco Leocádio de Toledo devia-lhe 3:885$000 a um por cento ao
+  mês, por um crédito de 4 de setembro de 1859, por quantias que José Cezário pagara por ele —
+  "Devo que pagarei a meu Irmão o S.r José Cesario de Tolledo Lima" (PRB-0008, fl.46). O
+  crédito continuava por pagar quando ele morreu, e a partilha de 1869 o dividiu, com os
+  prêmios, entre a viúva e os filhos, como ativo. (Até 2026-12-18 este fato era lido ao
+  contrário, como uma hipoteca que seu espólio devia a Francisco Leocádio; superado.) Em seu
+  próprio depoimento de 15 de setembro de 1868, Francisco Leocádio chamou-o "seu fallecido
+  irmaõ José Cezario" (PRB-0018 p.205, segundo a transcrição do produtor).
 
-  - **[CONTEXTUAL]** A sucessão partível brasileira exigia divisão igual entre todos os
-  filhos; sua morte aos cinquenta e poucos anos, com a maior parte dos nove filhos ainda
-  menores, submeteu o espólio à curatela judicial — o mecanismo que converteu uma fazenda
-  de café em funcionamento em modestas quotas únicas em dinheiro para a geração de Eliza.
+  - **[CONTEXTUAL]** A sucessão partilhável brasileira exigia divisão igual entre todos os
+  filhos; sua morte, no início dos cinquenta anos, com a maioria dos nove filhos ainda
+  menores, fez o espólio passar por curatela e tutela judiciais — o mecanismo que converteu
+  uma fazenda de café em funcionamento em modestos quinhões únicos para seus filhos, entre
+  eles o filho Simplício, trisavô do proprietário.
 
   ## Identidade
 
-  **José Cezário de Toledo Lima** (grafias de fonte *José Cezario de Tolledo Lima*,
-  PRB-0006; *José Cesario de Tolledo Lima*, PRB-0008 / PRB-0009; *José Cesario de Toledo
-  Lima*, GOV-0003) [PROVEN]. Filho de Ladisláo Egídio Ferreira de Toledo (P-0056) e Mathilde
-  Maria de Jesus (P-0027), família F-0027 — item 8 entre os filhos de Ladisláo no inventário
-  de 1867 (PRB-0009). É ancestral da linha direta. No modelo atual é pai de Eliza Balbina de
-  Toledo (P-0017) — vínculo mantido como hipótese desde 2026-12-18 — e, portanto, avô
-  materno de Aristão Ferreira Armond (P-0008) e bisavô de Geraldo Paz Armond (P-0004). O
-  cálculo de 1885 do inventário de Mathilde nomeia Eliza, em vez disso, quarta filha de
-  Francisco Leocádio de Toledo × Maria Joaquina de Jesus, e conta Simplício José Ferreira
-  Armond (P-0016) entre os oito filhos de José Cezário, o que faria dele avô paterno de
-  Aristão [INFERRED a identificação de P-0016 com seu filho Simplício José Ferreira de
-  Tolledo]; a decisão do proprietário está pendente (conflito 16 do STATUS).
+  **José Cezário de Toledo Lima** (grafias das fontes *José Cezario de Tolledo Lima*, PRB-0006
+  / PRB-0019; *José Cesario de Tolledo Lima*, PRB-0008 / PRB-0009 / PRB-0018; *José Cesario de
+  Toledo Lima*, GOV-0003; *José Cezario de Toledo*, CIV-0060) [PROVEN]. Filho de Ladisláo
+  Egídio Ferreira de Toledo (P-0056) e Mathilde Maria de Jesus (P-0027), família F-0027 —
+  batizado como filho deles em 1813 (PAR-0050), item 8 entre os filhos de Ladisláo no
+  inventário de 1867 (PRB-0009) e de novo nomeado filho deles na ação comercial de 1867–1870:
+  "nosso filho e irmão José Cesario" na carta da mãe de 1865, os pais "Ladisláo Egidio
+  Ferreira de Toledo e sua mulher Dona Matthildes Maria de Jesus" (PRB-0018 pp.98, 224, 228,
+  segundo a transcrição do produtor). **É ancestral da linha direta por meio de seu filho
+  Simplício José Ferreira Armond (P-0016)** — vínculo de filiação mantido em strong-evidence
+  desde que o conflito 16 do STATUS foi resolvido, em 2026-12-19 — e, portanto, avô paterno de
+  Aristão Ferreira Armond (P-0008), bisavô de Geraldo Paz Armond (P-0004) e tetravô do
+  proprietário do repositório (Ahnentafel 32). **Não** é o pai de Eliza Balbina de Toledo
+  (P-0017), como o repositório modelava até 2026-12-19 (esse vínculo está agora rejeitado):
+  Eliza era filha de seu irmão Francisco Leocádio de Toledo (P-0061). Seu filho casou-se,
+  portanto, com a sobrinha dele — primos-irmãos pelos pais, a consanguinidade em segundo grau
+  da dispensa de 1871 (PAR-0143).
 
-  - NÃO confundir com seu irmão **Cezário José de Toledo** (o outro filho de Mathilde, ⚭
-  Maria José de Jesus), inventariante do espólio de Mathilde em 1879 — nomes quase
-  idênticos, pessoas distintas (PRB-0006).
+  - NÃO confundir com seu irmão **Cezário José de Toledo** (o outro filho de Mathilde, ⚭ Maria
+  José de Jesus), inventariante do espólio de Mathilde em 1879 — nomes quase idênticos,
+  pessoas distintas (PRB-0006).
 
-  - **Nascimento / batismo:** batizado em 10 de março de 1813 na Matriz de N.S. do Pilar,
-  São João del Rei [PROVEN — PAR-0050, eventos E-0077 (batismo) / E-0078 (nascimento)],
-  registrado como filho legítimo de Ladislau Egídio Ferreira (P-0056) e Dona Mathildes
-  Maria de Jesus (P-0027); nascido na data ou pouco antes dela (o assento não declara data
-  de nascimento). Os padrinhos foram o Tenente Coronel Caetano José de Almeida e Dona Anna
-  Francisca de Lima (uma parenta materna "de Lima", ecoando o "Lima" de seu próprio nome),
-  e o celebrante o Pe. Manoel Antônio de Castro [PROVEN — PAR-0050; os nomes dos padrinhos
-  são parcialmente legíveis e marcados como incertos na fonte]. Está lançado apenas com o
-  prenome "José", de modo que a identificação repousa na correspondência exata dos dois
-  pais, na freguesia (onde os pais se casaram em 1810, PAR-0023) e na data — coerente com
-  estar vivo em abril de 1856 (GOV-0003) e ter filhos adultos e adolescentes em 1867.
+  - **Nascimento / batismo:** batizado em 10 de março de 1813 na Matriz de N.S. do Pilar, São
+  João del Rei [PROVEN — PAR-0050, eventos E-0077 (batismo) / E-0078 (nascimento)], registrado
+  como filho legítimo de Ladislau Egídio Ferreira (P-0056) e Dona Mathildes Maria de Jesus
+  (P-0027); nascido na data ou pouco antes dela (o assento não declara data de nascimento). Os
+  padrinhos foram o Tenente Coronel Caetano José de Almeida e Dona Anna Francisca de Lima (uma
+  parenta materna "de Lima", ecoando o "Lima" de seu próprio nome), e o celebrante o Pe.
+  Manoel Antônio de Castro [PROVEN — PAR-0050; os nomes dos padrinhos são parcialmente
+  legíveis e marcados como incertos na fonte]. Está lançado apenas com o prenome "José", de
+  modo que a identificação repousa na correspondência exata dos dois pais, na freguesia (onde
+  os pais se casaram em 1810, PAR-0023) e na data — coerente com estar vivo em abril de 1856
+  (GOV-0003) e ter filhos adultos e adolescentes em 1867.
 
   - **Casamento:** ⚭ Claudina Brandina de Jesus (P-0055), família F-0026; o assento de
-  casamento não está disponível. O filho mais velho documentado tinha cerca de 24 anos em
-  1867, de modo que o casal se casou por volta de 1842 [INFERRED].
+  casamento não está guardado. O filho mais velho, José Augusto, tinha 24 anos em março de
+  1867 (PRB-0008) e 26 em setembro de 1868, "natural de Taballeiro" (PRB-0018 p.199, segundo a
+  transcrição do produtor), de modo que o casal se casou por volta de 1842 [INFERRED]; a idade
+  declarada pela própria Claudina, 40 anos em setembro de 1868, mal se concilia com isso (ver
+  P-0055). Um comentário na web segundo o qual se casaram em 14 de maio de 1840 numa "Igreja
+  Matriz de Nossa Senhora da Conceição, Leopoldina" não se sustenta: Leopoldina não tinha
+  matriz em 1840, o comentário não cita arquivo algum, e o produtor leu página por página os
+  casamentos de Barbacena de 1838–1842 e os de Conceição da Barra sem o encontrar, depois de
+  uma leitura negativa em Prados (negativos delimitados, segundo o relatório do produtor de
+  2026-12-19).
 
   - **Óbito:** 2 de setembro de 1866, sem testamento [PROVEN — PRB-0008]. Em 7 de março de
-  1867 a viúva jurou que o marido "fallecera no dia dous de Setembro do anno proximo
-  passado sem testamento, deixando nove filhos" (fl.2–2v), e a autuação o chama "fallecido
-  sem testamento" (fl.1). A leitura anterior de um testamento "de outubro do anno proximo
-  passado" era leitura equivocada de "de Setembro do anno proximo passado", e o ano não
-  está cortado: ambas ficam superadas (2026-12-18). Tinha cerca de 53 anos (batizado em
-  março de 1813). PRB-0009 registra que morreu depois do pai, Ladisláo (f. antes de 2 de
-  agosto de 1862).
+  1867 a viúva jurou que o marido "fallecera no dia dous de Setembro do anno proximo passado
+  sem testamento, deixando nove filhos" (fl.2–2v), e a autuação o chama "fallecido sem
+  testamento" (fl.1). A leitura anterior de um testamento "de outubro do anno proximo passado"
+  era leitura equivocada de "de Setembro do anno proximo passado", e o ano não está cortado:
+  ambas ficam superadas (2026-12-18). Tinha cerca de 53 anos (batizado em março de 1813).
+  PRB-0009 registra que morreu depois do pai, Ladisláo, que já era falecido em 28 de setembro
+  de 1863 (PRB-0019, segundo o produtor); o limite anterior "antes de 2 de agosto de 1862"
+  assentava numa escritura agora lida como de 1872 (ver P-0056).
 
   ## Posição social e profissão
 
-  - **Proprietário de terras na Fazenda da Concórdia** [PROVEN] — no registro da Lei de
-  Terras de 1856 (GOV-0003, entrada Nº 145, evento E-0073) declarou os 200 alqueires da
-  Concórdia "por minha Mãe, irmãos e cunhados", isto é, em nome de sua mãe então viva, de
-  seus irmãos e cunhados. Nenhum cargo, posto ou título lhe é registrado em qualquer
-  documento disponível: ao contrário de seu avô, o Capitão, sua posição é puramente
-  patrimonial.
+  - **Proprietário de terras na Fazenda da Concórdia** [PROVEN] — no registro da Lei de Terras
+  de 1856 (GOV-0003, entrada Nº 145, evento E-0073) declarou os 200 alqueires da Concórdia
+  "por minha Mãe, irmãos e cunhados", isto é, em nome de sua mãe então viva, de seus irmãos e
+  cunhados. Nenhum cargo, posto ou título lhe é registrado em qualquer documento disponível:
+  ao contrário de seu avô, o Capitão, sua posição é puramente patrimonial.
 
-  - **Uma fazenda de café em funcionamento, item a item** [PROVEN — PRB-0008,
-  fl.5r–fl.7r]. Os fólios da avaliação de seu inventário registram cerca de 32.000 pés de
-  café em três talhões (1:800$000 + 3:000$000 + 960$000), um lavador de café, um paiol,
-  uma casa de negócio na estrada (300$000), um engenho e casas de morada (juntos 1:355$000
-  nos fólios disponíveis), canoas, um carro ferrado (85$000), gado e animais de carga
-  (338$000), além do ouro e da prata. Uma parte de terras comprada a uma "[Mestra?] Joana"
-  é avaliada em 75$000.
+  - **Administrador — e devedor — pela casa da mãe** [registro segundo a transcrição do
+  produtor de PRB-0018]. Seu irmão Francisco Leocádio depôs em setembro de 1868 que José
+  Cezário administrou a fazenda da mãe de 1855 a 1857 e, morando mais perto, escrevia por ela
+  as cartas para o Rio; o genro Manoel Marques Jorge disse que ele lidara com os negócios da
+  casa dela durante doze anos (PRB-0018 pp.193, 204). Em 23 de fevereiro de 1865, Mathilde e
+  os filhos assinaram uma procuração para garantir com os bens da família uma dívida de
+  61:770$596 em letras que "nosso filho e irmão José Cesario" devia à casa comissária Leal &
+  Santos, do Rio, "visto q. a maior parte d'essa divida foi contrahida pelo dito nosso f.o e
+  irmão José Cesario, para pagamento das dividas do Cazal" (pp.98–101). Depois da morte dele,
+  Leal & Santos processaram a viúva e os herdeiros e o casal da mãe por 93:818$461 e prêmios
+  (petição selada em 5 de junho de 1867, p.28); a sentença de 19 de agosto de 1870 foi
+  executada pelo Banco do Brasil, como liquidante da firma, contra a viúva e os herdeiros
+  (PRB-0019). A viúva reconheceu a dívida em maio de 1867 como aquela "que era responsavel o
+  seu marido" (PRB-0019 p.14).
+
+  - **Uma fazenda de café em funcionamento, item a item** [PROVEN — PRB-0008, fl.5r–fl.7r]. Os
+  fólios da avaliação de seu inventário registram cerca de 32.000 pés de café em três talhões
+  (1:800$000 + 3:000$000 + 960$000), um lavador de café, um paiol, uma casa de negócio na
+  estrada (300$000), um engenho e casas de morada (juntos 1:355$000 nos fólios disponíveis),
+  canoas, um carro ferrado (85$000), gado e animais de carga (338$000), além do ouro e da
+  prata. Uma parte de terras comprada a uma "[Mestra?] Joana" é avaliada em 75$000.
 
   - **Ele escravizou dez pessoas, avaliadas como sua propriedade na avaliação** [PROVEN —
   PRB-0008, fl.6r–fl.6v]. O espólio registra cada uma por nome, origem, idade e preço:
   **Lucas** (de nação — nascido na África — 32, 1:700$000), **Pedro** (de nação, 33,
-  1:100$000), **Miguel** (crioulo — nascido no Brasil — 14, 800$000), **Thobias**
-  (crioulo, 12, 1:400$000), **Benedicto** (crioulo, 9, 800$000), **Faustina** (crioula, 9,
-  1:100$000), **Virgiliana** (crioula, 17, 1:400$000), **Luiza** (de nação, 36 [incerto],
-  800$000), **Joana** (crioula, 40, 800$000) e **Eugenio** (crioulo, 14, 1:400$000) — três
-  nascidos na África, sete no Brasil, cinco deles crianças de catorze anos ou menos. O
-  mesmo inventário avalia **"um tronco para prisão, de ferro e algemas"** — um instrumento
-  de contenção (4$000) — arrolado sem rodeios entre os bens da casa, instrumento
-  documentado da coerção sobre a qual este espólio se assentava. Ele havia antes dado o
-  menino **Eugenio** como dote de casamento (*doação*, 11 de junho de 1866) à filha Maria
-  Balandina e ao marido dela, Manoel Marques Jorge; no processo de 1867 Eugenio foi
-  trazido à colação por metade do valor (700$000) e Manoel Marques Jorge peticionou a
-  desistência de sua parte de herdeiro, por já estar satisfeito com o dote. [PROVEN —
-  PRB-0008 fl.7v, fl.10r]
+  1:100$000), **Miguel** (crioulo — nascido no Brasil — 14, 800$000), **Thobias** (crioulo,
+  12, 1:400$000), **Benedicto** (crioulo, 9, 800$000), **Faustina** (crioula, 9, 1:100$000),
+  **Virgiliana** (crioula, 17, 1:400$000), **Luiza** (de nação, 36 [incerto], 800$000),
+  **Joana** (crioula, 40, 800$000) e **Eugenio** (crioulo, 14, 1:400$000) — três nascidos na
+  África, sete no Brasil, cinco deles crianças de catorze anos ou menos. O mesmo inventário
+  avalia **"um tronco para prisão, de ferro e algemas"** — um instrumento de contenção (4$000)
+  — arrolado sem rodeios entre os bens da casa, instrumento documentado da coerção sobre a
+  qual este espólio se assentava. Ele havia antes dado o menino **Eugenio** como dote de
+  casamento (*doação*, 11 de junho de 1866) à filha Maria Balandina e ao marido dela, Manoel
+  Marques Jorge; no processo de 1867 Eugenio foi trazido à colação por metade do valor
+  (700$000) e Manoel Marques Jorge peticionou a desistência de sua parte de herdeiro, por já
+  estar satisfeito com o dote. [PROVEN — PRB-0008 fl.7v, fl.10r]
 
   - **O maior crédito a receber do espólio** [PROVEN — PRB-0008 fl.8r, fl.46, partilha]. A
   viúva Claudina declarou sob juramento a dívida "que por hypotheca deve a Casa Francisco
   Leocadio de Tolledo", já vencida, de **3:885$000** a **um por cento ao mês desde 12 de
   setembro de 1859** — dívida devida *ao* espólio pelo irmão dele, cujo crédito de 4 de
-  setembro de 1859 está juntado aos autos. Na partilha de 1869 o principal e os prêmios
-  foram repartidos como ativo: só a folha da meeira leva 1:942$500 de principal e
-  1:811$049 de prêmios. As dívidas do próprio espólio eram menores; uma leitura da
-  recuperação relata ~1:117$ devidos a Cypriano Antonio de Araújo por créditos de 20 de
-  fevereiro de 1860, a saldar com a colheita do café [LEAD — não consta dos fólios
-  catalogados].
+  setembro de 1859 está juntado aos autos. Na partilha de 1869 o principal e os prêmios foram
+  repartidos como ativo: só a folha da meeira leva 1:942$500 de principal e 1:811$049 de
+  prêmios. As dívidas do próprio espólio eram menores; uma leitura da recuperação relata
+  ~1:117$ devidos a Cypriano Antonio de Araújo por créditos de 20 de fevereiro de 1860, a
+  saldar com a colheita do café [LEAD — não consta dos fólios catalogados]. Na execução do
+  Banco do Brasil esse crédito contra Francisco Leocádio foi, ele próprio, penhorado entre os
+  direitos do espólio ("A divida hypothecaria da qual é devedor Francisco Leocadio de Toledo",
+  PRB-0019 p.245, segundo o produtor).
 
-  - **A partilha de seu espólio** [PROVEN — PRB-0008]. Em 17 de julho de 1869 o 1º
-  substituto do Juiz Municipal e de Órfãos, Coronel Joaquim Antonio de Almeida e Gama,
-  mandou "Proceda-se nos termos da Partilha". O Auto de Partilha é de **20 de setembro de
-  1869**, em Leopoldina, na casa do Juiz Municipal e de Órfãos **Dr. Martiniano de Souza
-  Lintz**, com os partidores do juízo **Angelo Lopes dos Reis** e **Antonio Felicio de
-  Miranda Ribeiro**. O monte-mor foi de **27:824$120**; a meação da viúva, 13:912$060; da
-  metade dos herdeiros deduziram-se 700$000 pela metade do dote dado a Manoel Marques Jorge,
-  que renunciara à sua parte, e os 13:212$060 restantes foram divididos entre oito
-  herdeiros, a **1:651$507** cada. A partilha foi julgada por sentença em **28 de maio de
-  1870** pelo Tenente Francisco José de Freitas Lima, vereador servindo de Juiz Municipal e
-  de Órfãos, e a sentença foi intimada à meeira, aos herdeiros maiores, ao tutor e ao
-  curador em 1870. A folha da meeira inclui os escravizados Lucas, Pedro, Joana e Luiza
-  (ainda "de trinta e [uncertain: seis] annos") e uma parte de Virgiliana. (Superado em
-  2026-12-18: este parágrafo, citando como pista um relato da recuperação, dizia que o Auto
-  de Partilha fora "julgado em Leopoldina em 28 de maio de 1870, após Conclusão e Data de
-  10–17 de julho de 1869" e dava a Luiza 32 anos; o ato de 28 de maio de 1870 é a sentença,
-  os atos de julho de 1869 são a ordem de proceder, e a folha dá a Luiza 36 anos
-  [incerto].)
+  - **A partilha de seu espólio** [PROVEN — PRB-0008]. Em 17 de julho de 1869 o 1º substituto
+  do Juiz Municipal e de Órfãos, Coronel Joaquim Antonio de Almeida e Gama, mandou "Proceda-se
+  nos termos da Partilha". O Auto de Partilha é de **20 de setembro de 1869**, em Leopoldina,
+  na casa do Juiz Municipal e de Órfãos **Dr. Martiniano de Souza Lintz**, com os partidores
+  do juízo **Angelo Lopes dos Reis** e **Antonio Felicio de Miranda Ribeiro**. O monte-mor foi
+  de **27:824$120**; a meação da viúva, 13:912$060; da metade dos herdeiros deduziram-se
+  700$000 pela metade do dote dado a Manoel Marques Jorge, que renunciara à sua parte, e os
+  13:212$060 restantes foram divididos entre oito herdeiros, a **1:651$507** cada. A partilha
+  foi julgada por sentença em **28 de maio de 1870** pelo Tenente Francisco José de Freitas
+  Lima, vereador servindo de Juiz Municipal e de Órfãos, e a sentença foi intimada à meeira,
+  aos herdeiros maiores, ao tutor e ao curador em 1870. A folha da meeira inclui os
+  escravizados Lucas, Pedro, Joana e Luiza (ainda "de trinta e [uncertain: seis] annos") e uma
+  parte de Virgiliana. (Superado em 2026-12-18: este parágrafo, citando como pista um relato
+  da recuperação, dizia que o Auto de Partilha fora "julgado em Leopoldina em 28 de maio de
+  1870, após Conclusão e Data de 10–17 de julho de 1869" e dava a Luiza 32 anos; o ato de 28
+  de maio de 1870 é a sentença, os atos de julho de 1869 são a ordem de proceder, e a folha dá
+  a Luiza 36 anos [incerto].)
 
-  - **O destino da Concórdia** [LEAD] — a pesquisa de recuperação informa que a fazenda foi
-  vendida por volta de 1879–80 durante a liquidação do espólio de Mathilde, citando um
-  recibo fiscal de *transmissão de propriedade* (exercício 1879–1880) no fólio 20 do
-  inventário dela; esse fólio não está guardado neste repositório, de modo que a venda e
-  sua data são uma pista, não um fato provado, e a identidade do comprador (em fólios ainda
-  não obtidos) é desconhecida. Seu irmão **António Ladislão de Toledo** (P-0063) vivia na
-  propriedade quando ali morreu, em fevereiro de 1909 (CIV-0024). [LEAD quanto à venda e ao
-  comprador; Corrigido em 2026-10-08: antes rotulado "PROVEN o recibo da venda", mas o fólio
-  do recibo não está guardado]
+  - **O título e o destino da Concórdia** [registro segundo o produtor / LEAD]. A fazenda não
+  foi adquirida pela primeira vez em 1862: os títulos juntados à divisão de 1876 da vizinha
+  Fazenda do Retiro mostram que seu pai, Ladisláo, a comprou — meia sesmaria (125 alqueires)
+  mais 38 alqueires no Retiro — de Felippe Barbosa Castro em 26 de abril de 1848, e que uma
+  escritura de 2 de agosto de 1872 ratificou essa venda a Mathilde, como viúva e
+  inventariante, por todos os filhos (PRB-0017, imagens 00277–00285, segundo a transcrição do
+  produtor). A escritura catalogada como PRB-0007, ali datada de 2 de agosto de 1862, é a
+  mesma página: seu texto diz "mil oito centos se-/tenta e dois", isto é, 1872 [assinalado
+  para correção, 2026-12-19]. Em dezembro de 1870 os escravizados, móveis, semoventes e bens
+  de raiz do espólio foram penhorados na execução do Banco do Brasil e deixados em depósito
+  com Claudina na Concórdia, avaliados em setembro de 1871 e levados a praça em novembro de
+  1871 (PRB-0019, segundo o produtor); o que se arrematou não consta do que se guarda aqui. A
+  pesquisa de recuperação informa ainda que a fazenda foi vendida por volta de 1879–80, na
+  liquidação do espólio de Mathilde, citando um recibo de *transmissão de propriedade* no
+  fólio 20 do inventário dela, que não está guardado [LEAD]. Seu irmão **António Ladislão de
+  Toledo** (P-0063) vivia na propriedade quando ali morreu, em fevereiro de 1909 (CIV-0024).
 
   ## Família e rede social
 
-  - Pais: Ladisláo Egídio Ferreira de Toledo (P-0056) × Mathilde Maria de Jesus (P-0027).
-  Esposa: Claudina Brandina de Jesus (P-0055).
+  - Pais: Ladisláo Egídio Ferreira de Toledo (P-0056) × Mathilde Maria de Jesus (P-0027),
+  família F-0027. Esposa: Claudina Brandina de Jesus (P-0055). Entre seus irmãos estão
+  Francisco Leocádio (P-0061), pai de Eliza; Aureliano de Salles Toledo, que se referia a ele
+  como "meu mano José" (PRB-0018 p.107, segundo o produtor); Cezário José; e António Ladislão
+  (P-0063).
 
-  - **Filhos:** nove, pela própria declaração juramentada de Claudina em 1867 (PRB-0008,
-  fl.2v). A filha estruturada da linha direta é **Eliza Balbina de Toledo (P-0017)** —
-  vínculo mantido como **hipótese desde 2026-12-18** (até então "confirmado"; conflito 16 do
-  STATUS). Apoiava-se na leitura de que o fólio 9 de PRB-0006 nomeava Eliza como
-  representante nº 5 sob o herdeiro nº 4. Relido nas imagens, o representante nº 5 é
-  "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo. 5º", com um "N"
-  (neto) a lápis sobre o nome dele: o herdeiro é Simplício, e Eliza é nomeada apenas como
-  sua mulher, ao passo que as netas casadas da mesma lista são lançadas em nome próprio. A
-  certidão dos herdeiros de julho de 1881 embutida no espólio de Ladisláo (PRB-0009,
-  fl.181r) tem a mesma forma, "Simplício José Ferreira Armond casado com Dona Elisa Balbina
-  de Toledo", em seu grupo de sub-herdeiros. O cálculo de 1885 do inventário de Mathilde
-  (não guardado aqui; lido pelo pesquisador responsável na cópia do produtor) conta
-  "Simplicio José Ferreira Armond e sua mulher Dona Elisa Balbina de Toledo" entre os oito
-  filhos dele e arrola Eliza como quarta filha de Francisco Leocádio de Toledo × Maria
-  Joaquina de Jesus ("Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José
-  Ferreira Armond") — justamente a atribuição que este parágrafo descartava como erro de
-  árvore colaborativa. ⚠️ **O inventário completo, catalogado em 2026-12-18, está em tensão
-  com esse modelo** [PROVEN os fatos / conflito OPEN]. O título de 7 de março de 1867 nomeia
-  nove filhos — José Augusto (24), Maria Adulcina (22), Mathildes Olimpia (20), Josefina
-  Christina (casada com Aureliano Christino da Silva Lima), Maria Claudina (casada com
-  Manoel Marques Jorge), "Simplicio José Ferreira de Tolledo" (14), Ladislao Egydio (12),
-  Geraldo (2) e Josepha (6 meses) — e a partilha de 1869 tem uma folha para cada um dos oito
-  que tomaram parte (a de Maria Claudina renunciada pelo dote), sendo o herdeiro 6 pago como
-  "Simplicio José de Tolledo de sua legitima paterna" (PRB-0008). Sua parte é sua própria
-  legítima paterna: nada passa por Eliza, e Eliza não é nomeada em parte alguma do
-  inventário (a negativa delimitada do produtor sobre todas as páginas, 1866–1870; o título
-  e cada folha lidos aqui). Sua primeira aparição na linha dele é pelo marido, em 1879
-  (PRB-0006). A cautela de 2026-09-13 ("só ~30 das 188 folhas amostradas") fica removida:
-  todas as folhas estão lidas. No modelo atual Eliza, nascida por volta de 1857, falta num
-  título que sua mãe jurou; o cálculo de 1885, que a faz filha de Francisco Leocádio,
-  explicaria a ausência [INFERRED]. Com o nascimento de Aurora de 1892 (CIV-0060) e a
-  dispensa de primos-irmãos de 1871 (PAR-0143), isto é o conflito 16 do STATUS, que aguarda
-  decisão do proprietário. Nada é reestruturado aqui. Seus demais filhos estão documentados
-  na família F-0026: José Augusto, Maria Dulcelina, Mathildes Olympia, Josephina Christina,
-  Maria Bulandina/Claudina, um Ladisláo Egydio mais novo, Geraldo Augusto e a menina Josefa
-  — além de um filho "Simplício José Ferreira de Toledo" (solteiro, 14 anos em 1867; recebeu
-  sua folha em 1869), modelado como pessoa distinta de P-0016, falecida antes de 1879,
-  porque nenhum Simplício de sobrenome Toledo aparece na lista de herdeiros de 1879; mas o
-  lugar dele nessa lista — depois de Maria Bulandina × Manoel Marques Jorge, antes de
-  Ladisláo — é ocupado por "Simplicio José Ferreira Armond", e o cálculo de 1885 conta
-  Simplício Armond entre os oito, de modo que identificar os dois é inferência forte, não
-  prova [INFERRED; decisão do proprietário pendente]. Dois outros nomes da certidão de 1881,
-  Cesário José de Toledo (⚭ Margi de Jesus) e Antonio Ladislau de Toledo, também estão
-  registrados em F-0026, mas faltam nas listas de 1867 e podem ser Toledos colaterais
-  (PRB-0009).
+  - **Filhos:** nove, segundo a declaração juramentada de Claudina de 7 de março de 1867
+  ("deixando nove filhos", PRB-0008, fl.2v): José Augusto (24), Maria Dulcelina/Adulcina (22),
+  Mathildes Olimpia da Paixão (20), Josephina Christina (casada com Aureliano Christino da
+  Silva Lima), Maria Claudina (casada com Manoel Marques Jorge), **"Simplicio José Ferreira de
+  Tolledo" (14)**, Ladisláo Egydio (12), Geraldo Augusto (2) e Josepha Olimpia (6 meses). **O
+  filho estruturado é Simplício José Ferreira Armond (P-0016), o mesmo homem que o herdeiro nº
+  6** (strong-evidence, 2026-12-19). Um só processo o diz: a divisão de 1876 da Fazenda do
+  Retiro arrola "D. Claudina Blandina de Jezus e seus filhos quaes: … Simplicio José Ferreira
+  de Tolledo e sua m.er" (3 de abril de 1876), o oficial cita "Simplicio Joze Ferreira
+  [uncertain: Almondes / Armondes] [e] sua mulher Elizia Balbina de Toledo" (11 de maio de
+  1876), e ele assina "Por mim e minha Mulher Elizia Balbina de Tolledo Simplicio Joze Ferr.a
+  Armond[e]" (22 de outubro de 1877) (PRB-0017). Os processos comerciais de 1867–1871 nomeiam
+  "Simplicio José Ferreira de Tolledo" entre os filhos menores da viúva, sob o tutor (PRB-0018
+  p.28; PRB-0019 pp.2, 162), e o oficial citou-o na Concórdia em 6 de dezembro de 1870
+  (PRB-0019 p.164); a certidão de 1881 arrola "Simplicio José Ferreira Armond casado com Dona
+  Elisa Balbina de Toledo" em quinto lugar nesta linha, por direito próprio (PRB-0009
+  fl.181r); a partilha de 1885 põe "Simplicio José Ferreira Armond e sua mulher Dona Eliza
+  Balbina de Toledo" em quinto entre os oito filhos que então representavam o casal
+  (PRB-0006); e o nascimento de Aurora, em 1892, nomeia este casal como seus avós paternos
+  (CIV-0060). Ainda não se guarda batismo nem casamento que nomeie os pais dele; daí
+  strong-evidence, e não confirmado. **José Augusto** estava vivo em 3 de abril de 1876
+  (nomeado em primeiro lugar na divisão) e falta no título de 1879, de modo que morreu entre
+  1876 e 1879 [INFERENCE]. Os outros filhos estão documentados em F-0026. Dois nomes antes ali
+  arrolados a partir da certidão de 1881, Cesário José de Toledo e Antonio Ladislau de Toledo,
+  pertencem a outra linha e foram retirados em 2026-12-19; a sequência de José Cezário nessa
+  certidão nomeia exatamente oito. Eliza, sua sobrinha, não é nomeada em parte alguma do
+  inventário dele — a ausência que primeiro expôs o modelo antigo (PRB-0008).
 
-  - **O modelo dos dois Simplícios** [modelo do repositório — decisão do proprietário
-  pendente, conflito 16]: seu próprio filho "Simplício José Ferreira de TOLEDO" (item 6 nos
-  dois inventários de 1867) é modelado como pessoa DIFERENTE de Simplício José Ferreira
-  ARMOND (P-0016), que se casou com Eliza; uma leitura de 7 de agosto de 2026 que os fundia
-  foi retirada no mesmo dia (ver F-0026 e P-0016). O inventário completo acrescenta um fato
-  que pesa sem resolver: no "Ficamos Scientes" dos herdeiros de 8 de maio de 1869, onde se
-  esperaria o nome do herdeiro menor, uma assinatura lê-se "Simplicio [uncertain: a] José
-  Ferr.a e [uncertain: Armonde]" (PRB-0008, fl.62v); quem assinou não é declarado. Nada é
-  adotado. (Rotulado [PROVEN] até 2026-12-18.) PRB-0006 pesa agora contra o modelo: o título
-  de 1879 lança o próprio Simplício Armond, marcado "N" (neto), como representante nº 5
-  nesta linha, e o cálculo de 1885 o arrola entre os oito filhos de José Cezário. A
-  avaliação do pesquisador responsável (2026-12-18) é que o conjunto da evidência —
-  PRB-0006, PRB-0008, CIV-0060, PAR-0143 — favorece um único Simplício, sendo P-0016 filho
-  de José Cezário; essa identificação é inferência a partir do nome, do lugar na lista, da
-  idade e da lista de 1885, forte mas não provada. O modelo permanece até que o proprietário
-  decida (conflito 16).
+  - **O modelo dos dois Simplícios — retirado em 2026-12-19** [histórico]. Desde 7 de agosto
+  de 2026 o repositório modelava seu filho "Simplício José Ferreira de TOLEDO" (item 6 dos
+  dois inventários de 1867) como pessoa diferente de Simplício José Ferreira ARMOND (P-0016),
+  marido de Eliza, e fazia de Eliza filha deste casal. Relido nas imagens, PRB-0006 lança o
+  próprio Simplício, marcado "N" (neto), nesta linha (2026-12-18), e a divisão de 1876
+  (PRB-0017) põe o casado "Simplicio José Ferreira de Tolledo" entre os filhos de Claudina e o
+  faz assinar "Ferr.a Armond[e]" por si e por Elizia Balbina. Não se achou sepultamento de um
+  Simplício de Toledo jovem; o único outro "Simplicio de Tolledo" identificado pelo produtor
+  era um homem mais velho do Rio Pomba, já falecido em fevereiro de 1869, que não pode ser o
+  herdeiro nº 6 [segundo o produtor]. O sobrenome mudou pela própria mão: "Simplicio Joze
+  Ferr.a de Tolledo" (20 de maio de 1868, PRB-0008), "Simplicio [uncertain: a] José Ferr.a e
+  [uncertain: Armonde]" (8 de maio de 1869, PRB-0008 fl.62v), "Ferr.a de Tolledo" de novo (20
+  de maio de 1870, segundo o produtor) e "Ferr.a Armond(e)" de 14 de fevereiro de 1872 em
+  diante. Nenhum registro explica "Armond" (ver P-0016).
 
-  - **Genros, curador, tutor e devedor**: dois maridos de filhas estão documentados no
-  espólio — Manoel Marques Jorge (⚭ Maria Balandina) e Aureliano Christino da Silva Lima (⚭
-  Josephina Christina) [PROVEN — PRB-0008]. Seu irmão **Aureliano de Sales Toledo** foi
-  juramentado curador de seus filhos menores nos dois inventários simultâneos de 1867; em
-  1869 seu genro Aureliano Christino da Silva Lima era o tutor dos menores (PRB-0008,
-  fl.62v). Seu irmão **Francisco Leocádio de Toledo** (P-0061) era o maior devedor do
-  espólio: seu próprio crédito de 1859 a José Cezário começa "Devo que pagarei a meu Irmão"
-  (PRB-0008, fl.46). Se Francisco Leocádio era filho ou genro de Ladisláo é um conflito
-  registrado (nº 15): PRB-0009 o arrola como filho nº 4 de Ladisláo, a transcrição não
-  verificada de uma sentença de 1882 o lê como marido de Maria Joaquina, filha de Ladisláo;
-  o "meu Irmão" de seu próprio crédito concorda com PRB-0009 (ver P-0061).
+  - **Genros, curador, tutor e devedor**: dois maridos de filhas estão documentados no espólio
+  — Manoel Marques Jorge (⚭ Maria Claudina) e Aureliano Christino da Silva Lima (⚭ Josephina
+  Christina) [PROVEN — PRB-0008] —, e em 1868 Aureliano Christino declarou-se "Primo e genro
+  do fallecido José Cezario de Toledo Lima" (PRB-0018 p.178, segundo o produtor). Seu irmão
+  **Aureliano de Salles Toledo** foi juramentado curador de seus filhos menores nos dois
+  inventários simultâneos de 1867; em 1869 Aureliano Christino era o tutor dos menores
+  (PRB-0008, fl.62v), de modo que o tutor de Simplício era o próprio cunhado. Seu irmão
+  **Francisco Leocádio de Toledo** (P-0061), pai de Eliza, era o maior devedor do espólio
+  (PRB-0008, fl.46). Se Francisco Leocádio era filho ou genro de Ladisláo está registrado como
+  conflito nº 15; o "meu Irmão" dele (1859), o "seu fallecido irmaõ" (1868, PRB-0018 p.205) e
+  o "Francisco Leocadio de Toledo (filho de Dona Mathilde Maria de Jesus)" dos títulos
+  (PRB-0017, segundo o produtor) pesam agora a favor de "filho", mas o conflito não se fecha
+  aqui (ver P-0061).
 
   ## O que podemos extrapolar
 
-  Ele é a geração em que a linha Toledo atinge seu ápice documentado — e a geração cuja
-  morte inicia a descida. Tudo em sua vida se passa dentro do mundo fundiário da
-  Concórdia: herdeiro numerado dos espólios dos dois pais, declarante da Lei de Terras por
-  toda a família, morto aos cinquenta e poucos anos deixando nove filhos, a maioria
-  menores sob curador nomeado pelo juízo. [INFERRED]
+  Ele é a geração em que a linha Toledo atinge seu ápice documentado — e a geração cuja morte
+  inicia a descida. Tudo em sua vida se passa dentro do mundo fundiário da Concórdia: herdeiro
+  numerado dos espólios dos dois pais, declarante da Lei de Terras por toda a família, morto
+  aos cinquenta e poucos anos deixando nove filhos, a maioria menores sob curador nomeado pelo
+  juízo. [INFERRED]
 
   - **Como sua posição foi adquirida — herdada, não conquistada nem obtida por casamento**
-  [INFERRED]. É o primeiro homem em quatro gerações Toledo documentadas **sem cargo
-  algum**: a geração de seu bisavô é indocumentada, seu avô foi *Capitão* de ordenanças,
-  seu pai serviu aos juízos do Rio Pomba como *louvado*; ele detém apenas propriedade.
-  Isso não é uma queda — é o aspecto que a posição herdada assume quando a base fundiária
-  é segura o bastante para dispensar o cargo como sinal. A exposição é que uma posição
-  puramente patrimonial não tem segunda perna: quando a propriedade se vai, nada resta.
+  [INFERRED]. É o primeiro homem em quatro gerações Toledo documentadas **sem cargo algum**: a
+  geração de seu bisavô é indocumentada, seu avô foi *Capitão* de ordenanças, seu pai serviu
+  aos juízos do Rio Pomba como *louvado*; ele detém apenas propriedade. Isso não é uma queda —
+  é o aspecto que a posição herdada assume quando a base fundiária é segura o bastante para
+  dispensar o cargo como sinal. A exposição é que uma posição puramente patrimonial não tem
+  segunda perna: quando a propriedade se vai, nada resta.
 
-  - **Mecânica da riqueza — a "terra" era sobretudo gente, e a gente foi legislada a
-  zero** [PROVEN os valores / CONTEXTUAL a consequência]. Somando a avaliação disponível,
-  os bens avaliados chegam a cerca de **19 contos e meio**, dos quais as dez pessoas
-  escravizadas somam **11:300$000 — cerca de três quintos**. O solo nu foi avaliado em
-  **75$000**; o que carregava valor acima dele era o cafezal em pé (5:760$000), as
-  benfeitorias (1:355$000) e, esmagadoramente, os seres humanos. O monte-mor da partilha de
-  1869 é maior, **27:824$120**, porque conta também as dívidas devidas ao espólio, a do
-  irmão acima de todas; sobre essa base as pessoas escravizadas são cerca de dois quintos
-  (PRB-0008) [INFERRED aritmética]. Isso reenquadra todo o retrato do "Toledo fundiário": o
-  capital hereditário da família não era sobretudo imobiliário, mas uma classe de ativos que
-  o Estado brasileiro extinguiu sem indenização entre a Lei do Ventre Livre de 1871 e a Lei
-  Áurea de 1888 — vinte e dois anos após sua morte.
+  - **Mecânica da riqueza — a "terra" era sobretudo gente, e a gente foi legislada a zero**
+  [PROVEN os valores / CONTEXTUAL a consequência]. Somando a avaliação disponível, os bens
+  avaliados chegam a cerca de **19 contos e meio**, dos quais as dez pessoas escravizadas
+  somam **11:300$000 — cerca de três quintos**. O solo nu foi avaliado em **75$000**; o que
+  carregava valor acima dele era o cafezal em pé (5:760$000), as benfeitorias (1:355$000) e,
+  esmagadoramente, os seres humanos. O monte-mor da partilha de 1869 é maior, **27:824$120**,
+  porque conta também as dívidas devidas ao espólio, a do irmão acima de todas; sobre essa
+  base as pessoas escravizadas são cerca de dois quintos (PRB-0008) [INFERRED aritmética].
+  Isso reenquadra todo o retrato do "Toledo fundiário": o capital hereditário da família não
+  era sobretudo imobiliário, mas uma classe de ativos que o Estado brasileiro extinguiu sem
+  indenização entre a Lei do Ventre Livre de 1871 e a Lei Áurea de 1888 — vinte e dois anos
+  após sua morte. E o espólio não foi apenas dividido, mas perseguido: a cobrança de Leal &
+  Santos, de 93:818$461 e prêmios, movida em 1867 contra a viúva e os herdeiros e o casal da
+  mãe juntos (PRB-0018 p.28, segundo o produtor), era mais de três vezes o monte-mor de 1869,
+  e a sentença de 1870 foi executada contra a viúva e os herdeiros (PRB-0019) [registro
+  segundo o produtor; INFERRED a comparação].
 
-  - **O contraste entre capital hereditário e contingente com os Armond é real, mas mais
-  estreito do que parece** [INFERRED]. Seu capital era hereditário, ao contrário das
-  nomeações policiais e dos emolumentos judiciais de Simplício Armond — mas dois quintos
-  dele foram abolidos, um quarto era um crédito não pago devido por seu próprio irmão, e o
-  restante foi dividido entre uma viúva e oito herdeiros. A terra transmite; a propriedade
-  escravista não sobrevive à emancipação; e nenhuma das duas sobrevive à partilha.
+  - **O contraste entre capital hereditário e contingente é real, mas corre dentro de uma só
+  linha** [INFERRED]. Seu capital era hereditário, ao contrário das posteriores nomeações
+  policiais e emolumentos judiciais de seu filho Simplício — mas dois quintos dele foram
+  abolidos, um quarto era um crédito não pago devido por seu próprio irmão, o restante foi
+  dividido entre uma viúva e oito herdeiros, e credores do Rio perseguiram o que sobrou. A
+  terra transmite; a propriedade escravista não sobrevive à emancipação; e nenhuma das duas
+  sobrevive à partilha e à execução juntas. Até 2026-12-19 este parágrafo opunha os Toledo aos
+  Armond como duas famílias; o contraste é, na verdade, entre um pai e seu filho.
 
-  - **Dentro da própria família, ele era quem emprestava** [PROVEN os fatos / INFERRED a
-  leitura]. No registro fundiário de 1856, seu irmão Francisco Leocádio declarou apenas uma
-  pequena copossessão dentro da Concórdia (entrada Nº 144; a cifra de alqueires é leitura
-  incerta), enquanto José Cezário declarou os 200 alqueires inteiros pela casa. Em 1859 José
-  Cezário pagou 3:885$000 de dívidas de Francisco Leocádio e tomou-lhe um crédito a um por
-  cento ao mês; à sua morte o crédito estava por pagar, e na partilha de setembro de 1869
-  principal e prêmios somavam cerca de 7 contos e meio — mais de um quarto do monte —,
-  repartidos entre a viúva e os herdeiros como crédito contra o tio deles (PRB-0008 fl.8r,
-  fl.46, a folha da meeira). O ramo que detinha a terra financiara o ramo que não a
-  detinha. (Até 2026-12-18 este parágrafo, lendo isoladamente o fl.8r, punha a dívida no
-  sentido inverso — "o crédito venceu a terra", com a casa de Francisco Leocádio detendo
-  uma hipoteca sobre o espólio; superado.)
+  - **Dentro da própria família, ele emprestava e tomava emprestado ao mesmo tempo** [PROVEN
+  os fatos / registro segundo o produtor / INFERRED a leitura]. No registro fundiário de 1856,
+  seu irmão Francisco Leocádio declarou apenas uma pequena copossessão dentro da Concórdia
+  (entrada Nº 144; a cifra de alqueires é leitura incerta), enquanto José Cezário declarou os
+  200 alqueires inteiros pela casa. Em 1859 José Cezário pagou 3:885$000 de dívidas de
+  Francisco Leocádio e tomou-lhe um crédito a um por cento ao mês; à sua morte o crédito
+  estava por pagar, e na partilha de setembro de 1869 principal e prêmios somavam cerca de 7
+  contos e meio — mais de um quarto do monte —, repartidos entre a viúva e os herdeiros como
+  crédito contra o tio deles (PRB-0008 fl.8r, fl.46, a folha da meeira). Ao mesmo tempo,
+  tomava emprestado em seu próprio nome à casa comissária Leal & Santos, do Rio, para pagar as
+  dívidas da casa da mãe — 61:770$596 em letras em fevereiro de 1865, segundo a carta da
+  própria família (PRB-0018 pp.98–101, segundo o produtor). O ramo que detinha a terra
+  financiara o ramo que não a detinha, e financiara toda a casa com crédito comercial que seus
+  herdeiros não puderam pagar. (Até 2026-12-18 este parágrafo, lendo isoladamente o fl.8r,
+  punha a dívida com Francisco Leocádio no sentido inverso; superado.)
 
   - **O que cada filho de fato recebeu** [PROVEN — PRB-0008]. A partilha deu a cada um dos
-  oito herdeiros **1:651$507** "de sua legitima paterna" — mais ou menos o preço de uma
-  pessoa adulta escravizada, ou cerca de quatro anos do salário de um trabalhador rural
-  livre [CONTEXTUAL a comparação] — e pouco disso em dinheiro: cada folha é feita de frações
-  dos bens, das pessoas escravizadas e das dívidas devidas ao espólio, inclusive a do tio. A
+  oito herdeiros **1:651$507** "de sua legitima paterna" — mais ou menos o preço de uma pessoa
+  adulta escravizada, ou cerca de quatro anos do salário de um trabalhador rural livre
+  [CONTEXTUAL a comparação] — e pouco disso em dinheiro: cada folha é feita de frações dos
+  bens, das pessoas escravizadas e das dívidas devidas ao espólio, inclusive a do tio. A
   meação da viúva foi de 13:912$060. A estimativa anterior aqui (1,5 a 1,75 conto por filho)
   cai sobre o valor documentado, e a diferença de 8 contos que ela apontava entre o monte
-  relatado e a avaliação disponível explica-se pelas dívidas devidas ao espólio [INFERRED].
+  relatado e a avaliação disponível explica-se pelas dívidas devidas ao espólio [INFERRED]. O
+  herdeiro nº 6, "Simplicio José de Tolledo" — trisavô do proprietário —, recebeu sua própria
+  folha de 1:651$507 nesta partilha (PRB-0008).
 
-  - **O espólio consumiu-se em juízo — o do pai mais do que o dele** [PROVEN as datas /
-  INFERRED o custo]. O inventário de 1867 de seu pai ainda era disputado em 1880 e 1881 (os
-  embargos promovidos por Umbelina Ignez de Toledo contra Marianna Claudina), e uma
-  sentença de 1882 anulou a partilha de 1876 e mandou refazê-la — quinze anos de escrivães,
-  curadores, avaliadores, selos e advogados pagos do monte que os herdeiros dividiam. O seu
-  próprio espólio andou mais depressa: aberto em março de 1867, partilhado em setembro de
-  1869, julgado em 28 de maio de 1870 (PRB-0008); as contas do tutor de seus órfãos ainda
-  estavam em juízo em 1882 [LEAD — esses autos não estão catalogados]. (Até 2026-12-18 este
-  parágrafo citava uma audiência de partilha para seus sub-herdeiros "ainda em 1889"; essa
-  página é a audiência de 29 de maio de 1869 em seu próprio inventário.)
+  - **O espólio consumiu-se nos tribunais — o do pai e o dele próprio** [PROVEN as datas /
+  registro segundo o produtor / INFERRED o custo]. O inventário de 1867 de seu pai ainda era
+  disputado em 1880 e 1881 (os embargos movidos por Umbelina Ignez de Toledo contra Marianna
+  Claudina), e uma sentença de 1882 anulou a partilha de 1876 e mandou refazê-la — quinze anos
+  de escrivães, curadores, avaliadores, selos e advogados pagos com o monte que os herdeiros
+  dividiam. O próprio inventário dele andou mais depressa — aberto em março de 1867,
+  partilhado em setembro de 1869, julgado em 28 de maio de 1870 (PRB-0008) —, mas correu ao
+  lado da ação de Leal & Santos no juízo comercial (1867–1870) e foi seguido pela execução do
+  Banco do Brasil (1870–1877), com penhora na Concórdia, avaliação e praça (PRB-0018,
+  PRB-0019); as contas do tutor de seus órfãos ainda estavam em juízo em 1882 [LEAD — esses
+  autos não estão catalogados]. (Até 2026-12-18 este parágrafo citava uma audiência de
+  partilha de seus sub-herdeiros "ainda realizada em 1889"; essa página é a audiência de 29 de
+  maio de 1869 no próprio inventário dele.)
 
   - **A educação era uma compra que seus filhos em geral não puderam repetir** [INFERRED /
-  CONTEXTUAL]. Ele registrou 200 alqueires sob a Lei de Terras em nome da casa, o que
-  implica letramento funcional [INFERRED — função], e sua viúva assinou o próprio nome
-  (PRB-0008 fl.8r) [PROVEN]. Mas a escolarização no Brasil imperial era um privilégio
-  comprado e ligado à classe, recomprado a cada geração e não transmissível por si. Seu
-  filho **Geraldo Augusto** vivia no Rio aos quinze anos, "empregado em uma casa de
-  negócio" — colocado no comércio, não na escola. Um menino de família proprietária posto
-  atrás de um balcão aos quinze é o primeiro momento visível em que os filhos Toledo
-  deixam de ser educados como proprietários e passam a ser treinados como empregados.
+  CONTEXTUAL]. Ele registrou 200 alqueires sob a Lei de Terras em nome da casa, o que implica
+  letramento funcional [INFERRED — função], e sua viúva assinou o próprio nome a partir de
+  1867 (PRB-0008 fl.8r) [PROVEN] — embora em 1865 outros tivessem assinado por ela por não
+  saber escrever, e sua mãe não soubesse ler nem escrever (PRB-0018, segundo o produtor; ver
+  P-0055, P-0027). Mas a escolarização no Brasil imperial era um privilégio comprado e ligado
+  à classe, recomprado a cada geração e não transmissível por si. Seu filho **Geraldo
+  Augusto** vivia no Rio aos quinze anos, "empregado em uma casa de negócio" — colocado no
+  comércio, não na escola. Um menino de família proprietária posto atrás de um balcão aos
+  quinze é o primeiro momento visível em que os filhos Toledo deixam de ser educados como
+  proprietários e passam a ser treinados como empregados.
 
-  - **Migração: o terceiro passo muda de classe** [INFERRED]. Dois deslocamentos
-  anteriores nesta linha foram ascendentes — de Villa Rica para os planaltos agrícolas de
-  Barbacena, de Barbacena para a fronteira cafeeira da Zona da Mata — cada um convertendo
-  uma base em declínio em outra melhor. O deslocamento que começa em sua própria casa é
-  diferente: Geraldo Augusto foi para a Corte como empregado assalariado do comércio. É a
-  primeira saída da linha Toledo para a economia urbana do salário, uma geração inteira
-  antes de Aristão, do lado Armond, mudar-se para o Rio — e é um movimento *para baixo* em
-  espécie, mesmo onde possa ter sido para cima em renda.
+  - **Migração: o terceiro passo muda de classe** [INFERRED]. Dois deslocamentos anteriores
+  nesta linha foram ascendentes — de Villa Rica para os planaltos agrícolas de Barbacena, de
+  Barbacena para a fronteira cafeeira da Zona da Mata — cada um convertendo uma base em
+  declínio em outra melhor. O deslocamento que começa em sua própria casa é diferente: Geraldo
+  Augusto foi para a Corte como empregado assalariado do comércio. É a primeira saída da linha
+  Toledo para a economia urbana do salário, uma geração inteira antes de seu próprio neto
+  Aristão mudar-se para o Rio — e é um movimento *para baixo* em espécie, mesmo onde possa ter
+  sido para cima em renda.
 
-  - **O ponto de virada é datável** [INFERRED]. 1866: sua morte, com nove herdeiros e um
-  espólio hipotecado. 1879–80: a Concórdia, segundo a pesquisa, vendida para fora da família
-  durante o inventário de sua mãe [LEAD — fólio do recibo não guardado]. 1888: a abolição
-  apaga o que fora três quintos de sua riqueza avaliada. Três golpes em vinte e dois anos,
-  dos quais apenas o primeiro é um evento familiar — os outros dois são estruturais. Eliza
-  casou-se com Simplício Armond em algum ponto dessa janela, levando uma quota em dinheiro e
-  nenhuma terra para um casamento com um homem cuja própria posição eram cargos não
-  remunerados (assim no modelo atual; pela evidência do cálculo de 1885, a quota deste
-  espólio seria a própria legítima de Simplício, de 1869 [INFERRED] — conflito 16 do
-  STATUS). O declínio Armond documentado em seus descendentes não começa com os Armond;
-  começa aqui, com um espólio que não conseguiu sobreviver ao seu dono.
+  - **O ponto de virada é datável** [INFERRED]. 1866: sua morte, com nove herdeiros, um
+  crédito devido a ele pelo irmão e uma dívida muito maior devida a uma casa comissária do
+  Rio. 1870–71: a penhora e a praça dos credores (PRB-0019, segundo o produtor). 1879–80: a
+  Concórdia, segundo a pesquisa, vendida para fora da família durante o inventário de sua mãe
+  [LEAD — fólio do recibo não guardado]. 1888: a abolição apaga o que fora três quintos de sua
+  riqueza avaliada. Quatro golpes em vinte e dois anos, os dois primeiros eventos familiares,
+  os dois últimos estruturais. Seu filho Simplício casou-se com a sobrinha dele, Eliza, depois
+  da dispensa de primos-irmãos de 27 de novembro de 1871 (PAR-0143), levando sua própria
+  legítima de 1869, de 1:651$507 (PRB-0008); a parte de Eliza veio depois, pela linha do pai
+  dela, na partilha de 1885 da avó (PRB-0006). Nenhum dos dois levou terra. O declínio Armond
+  documentado em seus descendentes não começa com os Armond; começa aqui, com um espólio que
+  não conseguiu sobreviver ao seu dono. (Até 2026-12-19 este parágrafo fazia Eliza levar uma
+  quota deste espólio para um casamento com um estranho à família; superado.)
 
   ## Questões em aberto
 
-  - Seu casamento com Claudina e a filiação da própria Claudina. [OPEN]
+  - Seu assento de casamento e a filiação de Claudina. A alegação de 14 de maio de 1840 não se
+  sustenta (ver Identidade); sendo Claudina "natural do Rio Pardo", os livros mais prováveis
+  são os do próprio curato do Rio Pardo, não microfilmados e guardados na paróquia de Argirita
+  [INFERENCE, segundo o produtor]. [OPEN]
 
-  - O lugar de Eliza em sua família (conflito 16 do STATUS): ela não é nomeada em parte
-  alguma de seu inventário de 1866–1870 — nem no título dos nove filhos que Claudina jurou,
-  nem nas oito folhas da partilha — e só aparece em sua linha pelo marido, em 1879
-  (PRB-0006). O cálculo de 1885 do inventário de Mathilde a nomeia filha de Francisco
-  Leocádio de Toledo e conta o marido dela entre os oito filhos deste casal. Decisão do
-  proprietário pendente. [OPEN]
+  - O batismo de seu filho Simplício (nascido em 1852×1853 pela idade de 1867): não está na
+  Matriz de Barbacena, lida página por página de setembro de 1851 a junho de 1853, e os livros
+  do Rio Pardo não estão microfilmados (segundo o produtor). E por que Simplício passou a
+  assinar "Armond" — nenhum registro o explica (ver P-0016). [OPEN]
 
   - A prestação de contas do tutor de seus órfãos, de 1882 (autos à parte, microfilmados
-  depois do inventário, DGS 108695991 imagens 00146–00208), que nomeia Claudina viva em
-  junho de 1872 e falecida em julho de 1876 — não catalogada. [OPEN]
+  depois do inventário, DGS 108695991 imagens 00146–00208), que nomeia Claudina viva em junho
+  de 1872 e falecida em julho de 1876 — não catalogada. [OPEN]
 
   - Se, quando e a quem a Fazenda da Concórdia foi vendida (venda informada em 1879–80): o
   fólio 20 do inventário de Mathilde (o recibo de transmissão informado) e os fólios que o
@@ -928,39 +1082,51 @@ profile_pt: >-
   - PAR-0050 (batismo de 1813 em São João del Rei — seu registro vital mais antigo; filho
   legítimo de Ladislau Egídio Ferreira × Mathildes Maria de Jesus) · GOV-0003 (Lei de Terras
   de 1856, Nº 145 — proprietário na Concórdia; mãe viva em abril de 1856) · PRB-0008 (seu
-  inventário, 1866–1870 — óbito em 2 de setembro de 1866, sem testamento; nove filhos; a
-  avaliação de dez pessoas escravizadas e da fazenda de café; o crédito de 3:885$000 de seu
-  irmão, de 1859; a partilha de 1869 e a sentença de 1870) · PRB-0009 (inventário de
-  Ladisláo de 1867 — ele como item 8 falecido; seus representantes arrolados; a certidão de
-  1881) · PRB-0006 (inventário de Mathilde de 1879 — herdeiro nº 4, ele × Claudina;
-  representante nº 5 "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de
-  Tolledo", marcado "N", neto) · PRB-0004 (escritura sem data da Concórdia / São Bento —
-  contexto da sucessão Toledo).
+  inventário, 1866–1870 — óbito em 2 de setembro de 1866, sem testamento; nove filhos, o
+  herdeiro nº 6 "Simplicio José Ferreira de Tolledo"; a avaliação de dez pessoas escravizadas
+  e da fazenda de café; o crédito de 3:885$000 de seu irmão, de 1859; a partilha de 1869 e a
+  sentença de 1870) · PRB-0009 (inventário de Ladisláo de 1867 — ele como item 8 falecido;
+  seus representantes; a declaração de 1880 e a certidão de 1881, que põe Simplício José
+  Ferreira Armond na linha dele) · PRB-0006 (inventário de Mathilde de 1879 — herdeiro nº 4,
+  ele × Claudina; representante nº 5 "Simplicio José Ferreira Armond, cazado com D. Eliza
+  Balbina de Tolledo", marcado "N", neto; a partilha de 1885 de seus oito filhos
+  sobreviventes) · PRB-0017 (divisão da Fazenda do Retiro, 1876–1877 — a viúva e os filhos
+  como condôminos, Simplício assinando "Armond[e]"; os títulos da Concórdia) · PRB-0018 (ação
+  de Leal & Santos, 1867–1870 — seus pais, suas dívidas, a carta da família de 1865, os
+  depoimentos de 1868) · PRB-0019 (execução do Banco do Brasil contra a viúva e os herdeiros,
+  1870–1877) · CIV-0060 (nascimento de sua neta Aurora, 1892 — ele e Claudina como avós
+  paternos) · PAR-0143 (dispensa de 1871 de seu filho Simplício e de sua sobrinha Eliza) ·
+  PRB-0004 (escritura sem data da Concórdia / São Bento — contexto da sucessão Toledo).
+  PRB-0017, PRB-0018 e PRB-0019 foram catalogados em 2026-12-19 a partir das transcrições do
+  produtor.
 
   ## Contexto regional e migratório
 
-  Toda a sua vida documentada transcorre na zona da mata do Rio Pardo / Leopoldina, na
-  Fazenda da Concórdia, onde a linha Toledo de seus pais, vinda de Barbacena e São João
-  del Rei, se estabelecera na fronteira cafeeira do século XIX que abriu a mata oriental
-  próxima ao mercado do Rio. Essa mata estivera vedada pela Coroa ao longo do século XVIII
-  (os "Sertões do Leste", barreira fiscal contra o descaminho do ouro); a Carta Régia de
-  13 de maio de 1808 declarou "guerra justa" ofensiva aos Botocudos e abriu os vales do
-  Pomba, Muriaé e Carangola, onde ficava a Concórdia. A economia cafeeira que se seguiu
-  funcionou com trabalho escravizado até a abolição (1888) — Leopoldina tinha, em 1883, a
-  segunda maior população escravizada de Minas Gerais, medida da profundidade dessa
-  economia em seu próprio distrito. Vale notar uma tensão no título da família: ele
-  declarou posse da Concórdia sob a Lei de Terras de 1850 em abril de 1856, mas em agosto
-  de 1862 sua mãe viúva comprou a Fazenda da Concórdia de Felippe Barbosa Castro, do
-  Espírito Santo, por seis contos (PRB-0007). Sob a Lei de Terras, uma posse declarada
-  ainda precisava ser legitimada, e comprar de um terceiro titulado era caminho corrente
-  para aperfeiçoá-la — mas os registros disponíveis não o dizem, e a relação entre a
-  declaração de 1856 e a compra de 1862 permanece sem solução. [CONTEXTUAL; a relação
-  1856/1862 OPEN]
+  Toda a sua vida documentada transcorre na zona da mata do Rio Pardo / Leopoldina, na Fazenda
+  da Concórdia, onde a linha Toledo de seus pais, vinda de Barbacena e São João del Rei, se
+  estabelecera na fronteira cafeeira do século XIX que abriu a mata oriental próxima ao
+  mercado do Rio. Essa mata estivera vedada pela Coroa ao longo do século XVIII (os "Sertões
+  do Leste", barreira fiscal contra o descaminho do ouro); a Carta Régia de 13 de maio de 1808
+  declarou "guerra justa" ofensiva aos Botocudos e abriu os vales do Pomba, Muriaé e
+  Carangola, onde ficava a Concórdia. A economia cafeeira que se seguiu funcionou com trabalho
+  escravizado até a abolição (1888) — Leopoldina tinha, em 1883, a segunda maior população
+  escravizada de Minas Gerais, medida da profundidade dessa economia em seu próprio distrito.
+  Em janeiro de 1852 seus pais moravam no distrito do Rio Pardo, no termo da Villa do Mar
+  d'Hespanha (PRB-0018 p.228, segundo o produtor); onde ele e Claudina viviam na década de
+  1840 não está estabelecido. O título da família está agora mais claro: seu pai comprou a
+  Concórdia de Felippe Barbosa Castro em 26 de abril de 1848, sem escritura; ele a declarou
+  sob a Lei de Terras de 1850 em abril de 1856 "por minha Mãe, irmãos e cunhados"; e os
+  vendedores, então moradores em Cachoeiro de Itapemirim (Espírito Santo), só deram à mãe
+  viúva e aos filhos dela uma escritura ratificando a venda de 1848 em 2 de agosto de 1872
+  (PRB-0017, segundo o produtor; a mesma escritura que PRB-0007, ali datada por engano de
+  1862). A tensão aqui registrada até 2026-12-19 entre uma posse declarada em 1856 e uma
+  "compra" em 1862 desfaz-se: houve uma só compra, em 1848, aperfeiçoada por escritura em
+  1872. [CONTEXTUAL; a data de 1872 assinalada para correção de PRB-0007]
 
   ## Onde ir hoje
 
-  - **Batismo (10 de março de 1813):** Catedral Basílica de N.S. do Pilar, São João
-  del-Rei, MG (Rua Monsenhor Gustavo 61) [RESOLVED] ·
+  - **Batismo (10 de março de 1813):** Catedral Basílica de N.S. do Pilar, São João del-Rei,
+  MG (Rua Monsenhor Gustavo 61) [RESOLVED] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Rua%20Monsenhor%20Gustavo%2061%2C%20Sao%20Joao%20del%20Rei%2C%20MG)
 
   - **Viveu e morreu (1866):** Fazenda da Concórdia, distrito de Tebas (Leopoldina), MG

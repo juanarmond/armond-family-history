@@ -14,9 +14,95 @@ partner_relationship:
       The couple is named in the Ladisláo 1867 inventário (PRB-0009): Francisco Leocádio
       de Toledo was "casado que foi com Maria [Joa?]quina de Jesus." No marriage record
       is located. Both are presumed deceased (Francisco predeceased Ladisláo, who died
-      before 2 August 1862; Maria Joaquina may have predeceased Francisco).
-children: []
-documented_children: []
+      before 2 August 1862; Maria Joaquina may have predeceased Francisco). [Superseded
+      2026-12-19: Francisco was alive in 1879–1880; Maria Joaquina died in 1866 (PRB-0009
+      fl.129); and the "2 August 1862" bound came from PRB-0007, which is dated 1872.]
+children:
+- person_id: P-0017
+  parent_relationships:
+  - parent_id: P-0061
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PRB-0006
+    - PRB-0009
+    - CIV-0060
+    notes:
+    - text: >-
+        Added 2026-12-19 (STATUS conflict 16 resolved). Two estates name Eliza as this couple's
+        daughter: the 1885 partilha of Mathilde's inventário lists "Quarto. Dona Elisa Baldoina de
+        Toledo e seu marido Simplicio José Ferreira Armond" among Francisco Leocádio × Maria Joaquina's
+        six children (PRB-0006, f.375–375v, now held), and Mathilde's inventariante Cezario José de
+        Toledo declared at a hearing of 14 August 1880 that Maria Joaquina died in 1866 leaving
+        "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de Toledo - Elisa hoje casada
+        com Simplicio José Ferreira Armond - Adolfo" (PRB-0009, fl.129). Her daughter Aurora's 1892 civil
+        birth gives this couple as Aurora's maternal grandparents (CIV-0060). Strong-evidence, not
+        confirmed: no baptism or marriage act naming her parents is yet held.
+      text_pt: >-
+        Acrescentado em 2026-12-19 (conflito 16 do STATUS resolvido). Dois espólios nomeiam Eliza como
+        filha deste casal: a partilha de 1885 do inventário de Mathilde arrola "Quarto. Dona Elisa
+        Baldoina de Toledo e seu marido Simplicio José Ferreira Armond" entre os seis filhos de Francisco
+        Leocádio × Maria Joaquina (PRB-0006, f.375–375v, agora guardada), e o inventariante de Mathilde,
+        Cezario José de Toledo, declarou numa audiência de 14 de agosto de 1880 que Maria Joaquina morreu
+        em 1866 deixando "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de Toledo -
+        Elisa hoje casada com Simplicio José Ferreira Armond - Adolfo" (PRB-0009, fl.129). O nascimento
+        civil da filha Aurora, em 1892, dá este casal como avós maternos de Aurora (CIV-0060).
+        Strong-evidence, não confirmado: ainda não se guarda batismo nem casamento que nomeie os pais.
+  - parent_id: P-0062
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PRB-0006
+    - PRB-0009
+    - CIV-0060
+    notes:
+    - text: >-
+        Added 2026-12-19 with the P-0061 link; see that note.
+      text_pt: >-
+        Acrescentado em 2026-12-19 junto com o vínculo a P-0061; ver essa nota.
+  notes: []
+documented_children:
+- name: Mathildes Olimpia de Toledo
+  source_ids:
+  - PRB-0006
+  - PRB-0009
+  note: >-
+    Sister of Eliza (P-0017); first of the six children in the 1885 partilha ("Dona Mathilde Olimpia de
+    Toledo e seu marido Francisco André de Vasconcellos, finados", PRB-0006) and first in the 1880
+    declaration ("Mathilde", married to Francisco Antunes [sic] de Vasconcellos, PRB-0009 fl.129). Dead
+    by 1885; represented by her children. Not to be confused with her cousin Mathildes Olimpia da Paixão
+    (F-0026).
+- name: Francisca Leocadia de Toledo
+  source_ids:
+  - PRB-0006
+  - PRB-0009
+  note: >-
+    Sister of Eliza (P-0017); second of the six in 1880 and 1885; widow of Hermenegildo Pereira de
+    Vasconcellos by 1885 (PRB-0006). An infant daughter Elisa (eleven months in 1885) had her own folha
+    in the same partilha.
+- name: Lindolpho José de Toledo
+  source_ids:
+  - PRB-0006
+  - PRB-0009
+  note: >-
+    Brother of Eliza (P-0017); third of the six; "Lindolpho José de Toledo" in the 1880 declaration
+    (PRB-0009 fl.129), read "Sindolpho" in the 1885 partilha (PRB-0006), married to Carlota Baldoina de
+    Toledo.
+- name: Antonia Augusta de Toledo
+  source_ids:
+  - PRB-0006
+  - PRB-0009
+  note: >-
+    Sister of Eliza (P-0017); fifth of the six in the 1885 partilha (PRB-0006; the recapitulação writes
+    "Antonio Augusto"), fourth in the 1880 list (PRB-0009 fl.129).
+- name: Adolpho Benevides de Toledo
+  source_ids:
+  - PRB-0006
+  - PRB-0009
+  note: >-
+    Brother of Eliza (P-0017); the youngest, "Adolpho Benevides de dezesete annos" in the 1885 partilha
+    (PRB-0006; born c.1868 [ESTIMATE]) and "Adolfo" in 1880 (PRB-0009 fl.129). The surname "de Toledo"
+    is not written with his name in these entries; it is the family's.
 event_ids: []
 notes:
 - text: >-
@@ -76,3 +162,23 @@ notes:
     na cópia do produtor, não guardado) arrola os filhos legítimos de Maria Joaquina de Jesus com
     Francisco Leocádio como "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de
     Toledo - Elisa hoje casada com Simplicio José Ferreira Armond - Adolpho".
+- text: >-
+    2026-12-19 — STATUS conflict 16 resolved: Eliza Balbina de Toledo (P-0017) is added as this
+    couple's child (strong-evidence; PRB-0006, PRB-0009, CIV-0060) and her five siblings as documented
+    children. This supersedes the first note above (that no children were known and that Eliza was not
+    linked here) and the "NOT applied" sentence of the 2026-12-18 (f) note. Maria Joaquina died in 1866
+    (PRB-0009 fl.129, with a joined certidão of a funeral mass said for her at the Fazenda do Socorro on
+    16 April 1866); Francisco Leocádio was alive in 1879–1880 and is reported dead on 6 September 1883
+    [LEAD — the producer's reading of PRB-0006, not re-read here]. Francisco Leocádio and José Cezário
+    de Toledo Lima (F-0026) were brothers, so Eliza and Simplício (P-0016) were first cousins through
+    their fathers, as the 1871 dispensation states (PAR-0143).
+  text_pt: >-
+    2026-12-19 — Conflito 16 do STATUS resolvido: Eliza Balbina de Toledo (P-0017) entra como filha deste
+    casal (strong-evidence; PRB-0006, PRB-0009, CIV-0060) e os seus cinco irmãos como filhos documentados.
+    Isto supera a primeira nota acima (que não se conheciam filhos e que Eliza não estava ligada aqui) e
+    a frase "NÃO aplicado" da nota de 2026-12-18 (f). Maria Joaquina morreu em 1866 (PRB-0009 fl.129, com
+    uma certidão junta de missa de corpo presente rezada por ela na Fazenda do Socorro em 16 de abril de
+    1866); Francisco Leocádio estava vivo em 1879–1880 e é dado como falecido em 6 de setembro de 1883
+    [PISTA — leitura do produtor no PRB-0006, não relida aqui]. Francisco Leocádio e José Cezário de
+    Toledo Lima (F-0026) eram irmãos, pelo que Eliza e Simplício (P-0016) eram primos-irmãos pelos pais,
+    como diz a dispensa de 1871 (PAR-0143).

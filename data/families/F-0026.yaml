@@ -23,11 +23,77 @@ partner_relationship:
       inventário) declares "a mae destes Dona Claudina Brandina de Jesus é viúva."
       No marriage record located.
 children:
+- person_id: P-0016
+  parent_relationships:
+  - parent_id: P-0054
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PRB-0006
+    - PRB-0008
+    - PRB-0009
+    - PRB-0017
+    - PRB-0018
+    - PRB-0019
+    - CIV-0060
+    notes:
+    - text: >-
+        Added 2026-12-19 (STATUS conflict 16 resolved). Simplício José Ferreira Armond is José Cezário
+        × Claudina's son, the heir no. 6 "Simplicio José Ferreira de Tolledo, solteiro de quatorze
+        annos" of the título of 7 March 1867 (PRB-0008). One process states it: the 1876 divisão of
+        the Fazenda do Retiro (PRB-0017) lists "D. Claudina Blandina de Jezus e seus filhos quaes: …
+        Simplicio José Ferreira de Tolledo e sua m.er" (3 April 1876, fl.2), its oficial cites
+        "Simplicio Joze Ferreira [uncertain: Almondes / Armondes] [e] sua mulher Elizia Balbina de
+        Toledo" (11 May 1876, fl.6), and he signs "Por mim e minha Mulher Elizia Balbina de Tolledo
+        Simplicio Joze Ferr.a Armond[e]" (22 October 1877, fl.114) — one man [STRONG: one Simplício
+        among the parties, the same wife]. The 1885 partilha (PRB-0006) places "Simplicio José Ferreira
+        Armond e sua mulher Dona Eliza Balbina de Toledo" fifth of the couple's eight children; the 1881
+        certidão (PRB-0009 fl.181r) puts him in José Cezário's run in his own right; the 1867–1871
+        commercial cases (PRB-0018, PRB-0019) name "Simplicio José Ferreira de Tolledo" among the widow's
+        minor children; CIV-0060 (1892) gives this couple as his daughter's paternal grandparents. Held at
+        strong-evidence, not confirmed: no baptism or marriage act naming his parents is yet held. His
+        surname Armond is not explained by any record (see P-0016).
+      text_pt: >-
+        Acrescentado em 2026-12-19 (conflito 16 do STATUS resolvido). Simplício José Ferreira Armond é
+        filho de José Cezário × Claudina, o herdeiro n.º 6 "Simplicio José Ferreira de Tolledo, solteiro
+        de quatorze annos" do título de 7 de março de 1867 (PRB-0008). Um só processo o diz: a divisão
+        da Fazenda do Retiro de 1876 (PRB-0017) arrola "D. Claudina Blandina de Jezus e seus filhos
+        quaes: … Simplicio José Ferreira de Tolledo e sua m.er" (3 de abril de 1876, fl.2), o seu oficial
+        cita "Simplicio Joze Ferreira [incerto: Almondes / Armondes] [e] sua mulher Elizia Balbina de
+        Toledo" (11 de maio de 1876, fl.6), e ele assina "Por mim e minha Mulher Elizia Balbina de
+        Tolledo Simplicio Joze Ferr.a Armond[e]" (22 de outubro de 1877, fl.114) — um só homem [STRONG:
+        um só Simplício entre as partes, a mesma mulher]. A partilha de 1885 (PRB-0006) põe "Simplicio
+        José Ferreira Armond e sua mulher Dona Eliza Balbina de Toledo" em quinto lugar entre os oito
+        filhos do casal; a certidão de 1881 (PRB-0009 fl.181r) põe-no na linha de José Cezário por
+        direito próprio; os processos comerciais de 1867–1871 (PRB-0018, PRB-0019) nomeiam "Simplicio
+        José Ferreira de Tolledo" entre os filhos menores da viúva; o CIV-0060 (1892) dá este casal como
+        avós paternos da filha dele. Fica em strong-evidence, não confirmado: ainda não se guarda
+        batismo nem casamento que nomeie os pais. O apelido Armond não é explicado por nenhum registo
+        (ver P-0016).
+  - parent_id: P-0055
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PRB-0006
+    - PRB-0008
+    - PRB-0009
+    - PRB-0017
+    - PRB-0018
+    - PRB-0019
+    - CIV-0060
+    notes:
+    - text: >-
+        Added 2026-12-19 with the P-0054 link; the 1876 divisão (PRB-0017) names him among "D. Claudina
+        Blandina de Jezus e seus filhos". See the P-0054 relationship note.
+      text_pt: >-
+        Acrescentado em 2026-12-19 junto com o vínculo a P-0054; a divisão de 1876 (PRB-0017) nomeia-o
+        entre "D. Claudina Blandina de Jezus e seus filhos". Ver a nota do vínculo a P-0054.
+  notes: []
 - person_id: P-0017
   parent_relationships:
   - parent_id: P-0054
     relationship_type: biological
-    status: hypothesis
+    status: rejected
     source_ids:
     - PRB-0006
     notes:
@@ -77,10 +143,14 @@ children:
         José Ferreira ARMOND married into the Toledo family; he is NOT JC's son.
   - parent_id: P-0055
     relationship_type: biological
-    status: hypothesis
+    status: rejected
     source_ids:
     - PRB-0006
     notes:
+    - text: >-
+        REJECTED 2026-12-19 with the P-0054 link: see that note and STATUS conflict 16.
+      text_pt: >-
+        REJEITADO em 2026-12-19 junto com o vínculo a P-0054: ver essa nota e o conflito 16 do STATUS.
     - text: >-
         2026-12-18 (f) — Lowered from confirmed to hypothesis with the P-0054 link (owner approval of
         2026-12-18): the 1885 cálculo of PRB-0006 names Claudina's eight children with José Cezário,
@@ -97,18 +167,24 @@ documented_children:
   source_ids:
   - PRB-0008
   - PRB-0009
+  - PRB-0017
   note: >-
-    Sibling of Eliza (representante #1 in the 1867 Ladisláo inventário, PRB-0009);
+    Sibling of Simplício (P-0016) (representante #1 in the 1867 Ladisláo inventário, PRB-0009);
     solteiro, aged 24 in 1867 (born ~1843); item 1 of the PRB-0008 título and an heir
     of the 1869 partilha (1:651$507). Not listed in the 1879 Matilde inventário
-    (PRB-0006), so presumably died without surviving issue between 1867 and 1879.
+    (PRB-0006), so presumably died without surviving issue between 1867 and 1879. Named first among
+    Claudina's children by the petitioners in the divisão of the Fazenda do Retiro, 3 April 1876
+    (PRB-0017), which suggests he died between April 1876 and April 1879 [INFERENCE, weak: the same
+    petition also lists a "José Augusto de Tolledo Lima e sua m.er D. Maria Dolcelina" among
+    Mathilde's descendants, so the list may repeat older title data].
 - name: Maria Dulcelina de Toledo
   source_ids:
   - PRB-0006
   - PRB-0008
   - PRB-0009
+  - PRB-0017
   note: >-
-    Sibling of Eliza (representante #1 in PRB-0006, 1879; representante #2 in
+    Sibling of Simplício (P-0016) (representante #1 in PRB-0006, 1879; representante #2 in
     PRB-0009 Ladisláo inventário 1867 as "Maria Adulcelina de Toledo", solteira, 22
     anos). Item 2 of the PRB-0008 título ("D. Maria Adulcina de Tolledo, solteira de
     vinte dous annos") and an heir of the 1869 partilha ("Maria Dulcelina de Tolledo").
@@ -119,8 +195,9 @@ documented_children:
   - PRB-0006
   - PRB-0008
   - PRB-0009
+  - PRB-0017
   note: >-
-    Sibling of Eliza (representante #2 in PRB-0006, 1879; representante #3 in
+    Sibling of Simplício (P-0016) (representante #2 in PRB-0006, 1879; representante #3 in
     PRB-0009 Ladisláo inventário 1867, "Mathildes Olympia da Paixão, Solteira de
     vinte annos"; the same, item 3, in the PRB-0008 título, and an heir of the 1869
     partilha). Widow of the late Manoel Antonio Caza[nna?] by 1879.
@@ -129,8 +206,9 @@ documented_children:
   - PRB-0006
   - PRB-0008
   - PRB-0009
+  - PRB-0017
   note: >-
-    Sibling of Eliza (representante #3 in PRB-0006, 1879; representante #4 in
+    Sibling of Simplício (P-0016) (representante #3 in PRB-0006, 1879; representante #4 in
     PRB-0009 Ladisláo inventário 1867 as "Josefina Cristina de [Acevedo?]"; item 4 of the
     PRB-0008 título, "D. Josefina Christina de Azevedo casada Com Aureliano Christino da
     Silva Lima", and an heir of the 1869 partilha). Already
@@ -141,8 +219,9 @@ documented_children:
   - PRB-0006
   - PRB-0008
   - PRB-0009
+  - PRB-0017
   note: >-
-    Sibling of Eliza (representante #4 in PRB-0006 1879 as "Maria Bulandina";
+    Sibling of Simplício (P-0016) (representante #4 in PRB-0006 1879 as "Maria Bulandina";
     item 5 among JC's representantes in PRB-0009 1867 as "Maria Claudina de Toledo";
     item 5 of the PRB-0008 título, "Dona Maria Claudina de Tolledo casada Com Manoel
     Marques Jorge"). Married Manoel Marques Jorge, who renounced her share in 1867 as
@@ -156,8 +235,9 @@ documented_children:
   - PRB-0006
   - PRB-0008
   - PRB-0009
+  - PRB-0017
   note: >-
-    Sibling of Eliza (representante #6 in PRB-0006 1879, solteiro, 23 anos;
+    Sibling of Simplício (P-0016) (representante #6 in PRB-0006 1879, solteiro, 23 anos;
     item 7 in PRB-0008 1867, "Ladislao Egydio de Tolledo solteiro de doze annos", and
     an heir of its 1869 partilha as "Ladisláo Emigdio de Tolledo"; item 7 in PRB-0009-p2
     1867). The YOUNGER Ladisláo — distinct from his grandfather
@@ -167,8 +247,9 @@ documented_children:
   - PRB-0006
   - PRB-0008
   - PRB-0009
+  - PRB-0017
   note: >-
-    Sibling of Eliza (representante #7 in PRB-0006 1879, solteiro, 15 anos, at
+    Sibling of Simplício (P-0016) (representante #7 in PRB-0006 1879, solteiro, 15 anos, at
     the Corte; item 8 in PRB-0008 1867, "Geraldo de dous annos de idade", and an heir of
     its 1869 partilha; item 8 in PRB-0009-p2 1867).
 - name: Josefa (Josepha Olympia da Paixão)
@@ -176,52 +257,13 @@ documented_children:
   - PRB-0006
   - PRB-0008
   - PRB-0009
+  - PRB-0017
   note: >-
-    Sibling of Eliza (representante #8 in PRB-0006 1879 as "Josepha Olympia da
+    Sibling of Simplício (P-0016) (representante #8 in PRB-0006 1879 as "Josepha Olympia da
     Paixão", solteira, 12 anos; item 9 in PRB-0008 1867 as "Josepha de seis mezes de
     idade", and an heir of its 1869 partilha as "Josephina, de seis mezes"; item 9 in
     PRB-0009-p2 1867 as "Josefa, idade de seis meses"). The infant
     Josefa of 1867 is the same person as "Josepha Olympia da Paixão" of 1879.
-- name: Simplício José Ferreira de Toledo
-  source_ids:
-  - PRB-0008
-  - PRB-0009
-  note: >-
-    JC's own son (item 6 in PRB-0008 1867 as "Simplicio José Ferreira de Tolledo
-    solteiro de quatorze annos"; item 6 in PRB-0009-p2 1867 as "Simplicio José Perrura
-    [Ferreira] de Tolledo, Solteiro de quatorze annos"). Born ~1853; paid his folha in the
-    1869 partilha as "Simplicio José de Tolledo de sua legitima paterna" (1:651$507,
-    PRB-0008). No Toledo-surnamed Simplício appears in the 1879 Matilde inventário
-    (PRB-0006), so he is modelled as having died without issue between 1869 and 1879.
-    He is modelled as DISTINCT from Simplício José Ferreira ARMOND (P-0016), who married
-    Eliza (P-0017); a 7 August 2026 reading that merged them was withdrawn. That model
-    awaits the owner's adjudication (STATUS conflict 16): the heirs' "Ficamos Scientes" of
-    8 May 1869 carries a signature read "Simplicio [uncertain: a] José Ferr.a e
-    [uncertain: Armonde]" where the minor heir would sign (PRB-0008, fl.62v).
-    2026-12-18 (f): the sentence above that no Toledo-surnamed Simplício appears in PRB-0006,
-    and that he therefore died without issue between 1869 and 1879, is SUPERSEDED. In the 1879
-    título "Simplicio José Ferreira Armond" stands in exactly his place among José Cezário's
-    children (between Maria Bulandina and Ladisláo), marked "N" (neto) in pencil, and the 1885
-    cálculo counts him among José Cezário × Claudina's eight children. The lead researcher's
-    assessment is that this documented child is P-0016 [INFERRED from name, place in the birth
-    order, age (14 in 1867; 40 in 1892, CIV-0060) and the 1885 list]. Not merged: that is the
-    owner's decision (STATUS conflict 16).
-- name: Cesário José de Toledo
-  source_ids:
-  - PRB-0009
-  note: >-
-    Sibling of Eliza (the 1881 certidão dos herdeiros, folio 181r: "Cesário José de Toledo ⚭ Margi
-    de Jesus"). Absent from the 1867 inventário title-page child list (PRB-0009 gen1) — either born
-    after 1867 or the certidão lists collateral Toledo relatives alongside Eliza's siblings. Married
-    Margi de Jesus. Do not confuse with the father José Cesário de Toledo Lima (P-0054).
-- name: Antonio Ladislau de Toledo
-  source_ids:
-  - PRB-0009
-  note: >-
-    Sibling of Eliza (the 1881 certidão dos herdeiros, folio 181r: "Antonio Ladislau de Toledo").
-    Absent from the 1867 inventário title-page child list (gen1) — may have been born after 1867.
-    Do not confuse with António Ladislão de Toledo (item 7 in the gen1 title list), who was the
-    deaf-mute son of the elder Ladisláo P-0056, not of JC × Claudina. Source: PRB-0009 certidão 1881.
 event_ids: []
 notes:
 - text: >-
@@ -316,3 +358,29 @@ notes:
     na cópia do produtor, não guardado) arrola os filhos legítimos de Maria Joaquina de Jesus com
     Francisco Leocádio como "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de
     Toledo - Elisa hoje casada com Simplicio José Ferreira Armond - Adolpho".
+- text: >-
+    2026-12-19 — STATUS conflict 16 resolved on new records (retrieval drop 0abec5f7…). Simplício José
+    Ferreira Armond (P-0016) is added as this couple's child (strong-evidence) and Eliza Balbina de
+    Toledo's (P-0017) child link is rejected; she is now a child of Francisco Leocádio de Toledo × Maria
+    Joaquina de Jesus (F-0030). The decisive record is the 1876–1877 divisão of the Fazenda do Retiro
+    (PRB-0017), with the 1885 partilha (PRB-0006), the 1880 declaration and 1881 certidão (PRB-0009) and
+    the 1867–1871 commercial cases (PRB-0018, PRB-0019). The documented child "Simplício José Ferreira
+    de Toledo" (heir no. 6 of 1867) is folded into P-0016 and removed from documented_children. The
+    documented children "Cesário José de Toledo" and "Antonio Ladislau de Toledo" are removed too: the
+    1881 certidão (PRB-0009 fl.182) lists them in another line, and José Cezário's run there names
+    exactly eight children — Maria Dulcelina, Mathildes Olimpia, Josephina Christina, Maria Bulandina,
+    Simplício, Ladisláo, Geraldo and Josepha (with José Augusto, who died 1876×1879, nine in all). The
+    earlier notes above are kept as history.
+  text_pt: >-
+    2026-12-19 — Conflito 16 do STATUS resolvido com registos novos (entrega da pesquisa 0abec5f7…).
+    Simplício José Ferreira Armond (P-0016) entra como filho deste casal (strong-evidence) e o vínculo de
+    filha de Eliza Balbina de Toledo (P-0017) é rejeitado; ela é agora filha de Francisco Leocádio de
+    Toledo × Maria Joaquina de Jesus (F-0030). O registo decisivo é a divisão da Fazenda do Retiro de
+    1876–1877 (PRB-0017), com a partilha de 1885 (PRB-0006), a declaração de 1880 e a certidão de 1881
+    (PRB-0009) e os processos comerciais de 1867–1871 (PRB-0018, PRB-0019). O filho documentado
+    "Simplício José Ferreira de Toledo" (herdeiro n.º 6 de 1867) é absorvido em P-0016 e retirado de
+    documented_children. Saem também os filhos documentados "Cesário José de Toledo" e "Antonio Ladislau
+    de Toledo": a certidão de 1881 (PRB-0009 fl.182) arrola-os noutra linha, e a linha de José Cezário
+    nomeia ali exatamente oito filhos — Maria Dulcelina, Mathildes Olimpia, Josephina Christina, Maria
+    Bulandina, Simplício, Ladisláo, Geraldo e Josepha (com José Augusto, falecido em 1876×1879, nove ao
+    todo). As notas anteriores ficam como histórico.

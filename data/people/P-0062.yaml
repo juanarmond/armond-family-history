@@ -5,267 +5,386 @@ privacy: deceased
 sex: female
 nationality: Brazilian
 name_variants:
-- value: "Maria [Joa?]quina de Jesus"
+- value: Maria [Joa?]quina de Jesus
   type: other
   source_ids:
   - PRB-0009
-event_ids: []
+  note: >-
+    Superseded reading (2026-12-19): the 1867 título reads "Maria Joaquina de Jesus" when
+    re-read on the image, as the later records write her; kept as the history of an uncertain
+    cursive read.
+- value: Maria Joaquina de Jesus
+  type: source
+  source_ids:
+  - PRB-0009
+  - CIV-0060
+- value: Maria Joaquina de Jezus
+  type: source
+  source_ids:
+  - PRB-0006
+event_ids:
+- E-0162
 family_ids:
 - F-0030
 notes:
 - text: >-
-    Wife of Francisco Leocádio de Toledo (P-0061), family F-0030. Named (with
-    uncertainty) in PRB-0009 (1867 Ladisláo inventário, gen1): "casado que foi com
-    Maria [Joa?]quina de Jesus." The first part of the given name reads "[Joa?]quina"
-    in the cursive — most likely "Joaquina" but the reading is uncertain. Nationality
-    Brazilian; no birthplace or death date is stated in any located record.
+    Wife of Francisco Leocádio de Toledo (P-0061), family F-0030. [SUPERSEDED 2026-12-19 — see
+    the note of that date] Named (with uncertainty) in PRB-0009 (1867 Ladisláo inventário,
+    gen1): "casado que foi com Maria [Joa?]quina de Jesus." The first part of the given name
+    reads "[Joa?]quina" in the cursive — most likely "Joaquina" but the reading is uncertain.
+    [SUPERSEDED 2026-12-19 — see the note of that date] Nationality Brazilian; no birthplace
+    or death date is stated in any located record.
   text_pt: >-
-    Esposa de Francisco Leocádio de Toledo (P-0061), família F-0030. Nomeada (com
-    incerteza) em PRB-0009 (inventário de Ladisláo de 1867, gen1): "casado que foi
-    com Maria [Joa?]quina de Jesus." A primeira parte do prenome lê-se
-    "[Joa?]quina" na letra cursiva — muito provavelmente "Joaquina", mas a leitura
-    é incerta. Nacionalidade brasileira; nenhum local de nascimento ou data de
-    óbito é declarado em qualquer registro localizado.
+    Esposa de Francisco Leocádio de Toledo (P-0061), família F-0030. [SUPERADO em 2026-12-19 —
+    ver a nota dessa data] Nomeada (com incerteza) em PRB-0009 (inventário de Ladisláo de
+    1867, gen1): "casado que foi com Maria [Joa?]quina de Jesus." A primeira parte do prenome
+    lê-se "[Joa?]quina" na letra cursiva — muito provavelmente "Joaquina", mas a leitura é
+    incerta. [SUPERADO em 2026-12-19 — ver a nota dessa data] Nacionalidade brasileira; nenhum
+    local de nascimento ou data de óbito é declarado em qualquer registro localizado.
 - text: >-
-    Whether she predeceased Francisco Leocádio is unclear. The PRB-0009 phrase "vivo
-    casado que foi" may indicate he was already a widower ("viúvo") at Ladisláo's
-    death, which would mean Maria Joaquina predeceased him. This reading is uncertain.
+    [SUPERSEDED 2026-12-19 — see the note of that date] Whether she predeceased Francisco
+    Leocádio is unclear. The PRB-0009 phrase "vivo casado que foi" may indicate he was already
+    a widower ("viúvo") at Ladisláo's death, which would mean Maria Joaquina predeceased him.
+    This reading is uncertain.
   text_pt: >-
-    Se ela faleceu antes de Francisco Leocádio não está claro. A expressão de
-    PRB-0009 "vivo casado que foi" pode indicar que ele já era viúvo ("viúvo") por
-    ocasião do óbito de Ladisláo, o que significaria que Maria Joaquina faleceu
-    antes dele. Essa leitura é incerta.
+    [SUPERADO em 2026-12-19 — ver a nota dessa data] Se ela faleceu antes de Francisco
+    Leocádio não está claro. A expressão de PRB-0009 "vivo casado que foi" pode indicar que
+    ele já era viúvo ("viúvo") por ocasião do óbito de Ladisláo, o que significaria que Maria
+    Joaquina faleceu antes dele. Essa leitura é incerta.
 - text: >-
-    LEAD (2026-08-08, from matilde-1879 inventário transcript, p.260): the 5-agent
-    deep-read of the full inventário transcript reports a certidão at p.260 giving
-    Maria Joaquina de Jesus's death date as 16 April 1866, Fazenda do Socorro. This
-    would make her death consistent with FL being a widower at Ladisláo's inventory
-    (1867). Image verification required before creating a death event — this date
-    comes from the transcript, not from a directly read image.
+    [SUPERSEDED 2026-12-19 — see the note of that date] LEAD (2026-08-08, from matilde-1879
+    inventário transcript, p.260): the 5-agent deep-read of the full inventário transcript
+    reports a certidão at p.260 giving Maria Joaquina de Jesus's death date as 16 April 1866,
+    Fazenda do Socorro. This would make her death consistent with FL being a widower at
+    Ladisláo's inventory (1867). Image verification required before creating a death event —
+    this date comes from the transcript, not from a directly read image.
   text_pt: >-
-    PISTA (2026-08-08, da transcrição do inventário de matilde-1879, p.260): a
-    leitura aprofundada por 5 agentes da transcrição completa do inventário relata
-    uma certidão na p.260 que dá a data de óbito de Maria Joaquina de Jesus como
-    16 de abril de 1866, Fazenda do Socorro. Isso tornaria seu óbito consistente
-    com FL ser viúvo no inventário de Ladisláo (1867). Verificação de imagem
-    necessária antes de criar um evento de óbito — essa data vem da transcrição,
-    não de uma imagem lida diretamente.
+    [SUPERADO em 2026-12-19 — ver a nota dessa data] PISTA (2026-08-08, da transcrição do
+    inventário de matilde-1879, p.260): a leitura aprofundada por 5 agentes da transcrição
+    completa do inventário relata uma certidão na p.260 que dá a data de óbito de Maria
+    Joaquina de Jesus como 16 de abril de 1866, Fazenda do Socorro. Isso tornaria seu óbito
+    consistente com FL ser viúvo no inventário de Ladisláo (1867). Verificação de imagem
+    necessária antes de criar um evento de óbito — essa data vem da transcrição, não de uma
+    imagem lida diretamente.
+- text: >-
+    2026-12-19 — STATUS conflict 16 resolved on new records (retrieval drop 0abec5f7…). Maria
+    Joaquina is the mother of Eliza Balbina de Toledo (P-0017), now the structured child of
+    F-0030 (strong-evidence; PRB-0006, PRB-0009, CIV-0060), and so a direct-line ancestor:
+    Aristão Ferreira Armond's (P-0008) maternal grandmother, Geraldo Paz Armond's (P-0004)
+    great-grandmother, the owner's 3×-great-grandmother (Ahnentafel 35). Her name is settled
+    as "Maria Joaquina de Jesus/Jezus": PRB-0009 (the 1867 título, re-read on the image, and
+    the declaration of 14 August 1880, fl.129), PRB-0006 (1879 and 1885) and CIV-0060; the
+    uncertain "[Joa?]quina" is superseded. She died in 1866 (PRB-0009 fl.129, the
+    inventariante's sworn declaration); a "Missa de Corpo presente" was said for "a finada, e
+    legitima mulher do Senr. Francisco Leocadio de Tolledo" at the Fazenda do Socorro on 16
+    April 1866 (certidão joined to the same autos, per the producer), so she died on or just
+    before that day [INFERENCE]. The 1867 título's "fallecida antes da morte do Inventariado"
+    is contradicted by her children's 1880 petition, the 1882 judgment as transcribed and the
+    1885 partilha, which pass her meação of her husband's share in Ladisláo's estate to her
+    six children (PRB-0006); the later reading is preferred [INFERENCE]. Her six children are
+    named in 1880 and 1885; Eliza is modelled, the other five documented on F-0030.
+    Deliberately unset: a death event (dates and the certidão are for the lead to add with the
+    event files) and any birth, birthplace or parents, which no record states. This supersedes
+    the first three notes (the uncertain given name, the "predeceased?" doubt and the
+    transcript-only lead for 16 April 1866); they are kept as history.
+  text_pt: >-
+    2026-12-19 — Conflito 16 do STATUS resolvido com registros novos (entrega da pesquisa
+    0abec5f7…). Maria Joaquina é a mãe de Eliza Balbina de Toledo (P-0017), agora filha
+    estruturada de F-0030 (strong-evidence; PRB-0006, PRB-0009, CIV-0060), e, portanto,
+    ancestral da linha direta: avó materna de Aristão Ferreira Armond (P-0008), bisavó de
+    Geraldo Paz Armond (P-0004), tetravó do proprietário (Ahnentafel 35). Seu nome fica
+    estabelecido como "Maria Joaquina de Jesus/Jezus": PRB-0009 (o título de 1867, relido na
+    imagem, e a declaração de 14 de agosto de 1880, fl.129), PRB-0006 (1879 e 1885) e
+    CIV-0060; o incerto "[Joa?]quina" fica superado. Morreu em 1866 (PRB-0009 fl.129,
+    declaração juramentada do inventariante); rezou-se uma "Missa de Corpo presente" pela
+    "finada, e legitima mulher do Senr. Francisco Leocadio de Tolledo" na Fazenda do Socorro
+    em 16 de abril de 1866 (certidão juntada aos mesmos autos, segundo o produtor), de modo
+    que morreu nesse dia ou pouco antes [INFERENCE]. O "fallecida antes da morte do
+    Inventariado" do título de 1867 é contradito pela petição dos filhos de 1880, pela
+    sentença de 1882, tal como transcrita, e pela partilha de 1885, que passa aos seis filhos
+    a meação dela na parte do marido no espólio de Ladisláo (PRB-0006); prefere-se a leitura
+    posterior [INFERENCE]. Os seis filhos são nomeados em 1880 e 1885; Eliza está modelada, os
+    outros cinco documentados em F-0030. Deixados de propósito sem preencher: um evento de
+    óbito (as datas e a certidão cabem ao responsável, com os arquivos de eventos) e qualquer
+    nascimento, naturalidade ou pais, que nenhum registro declara. Isto supera as três
+    primeiras notas (o prenome incerto, a dúvida "faleceu antes?" e a pista apenas de
+    transcrição de 16 de abril de 1866); elas ficam como histórico.
+- text: >-
+    2026-12-19 (later) — Death event E-0162 created (1866; PRB-0009 fl.129, the 1880 declaration, with
+    the joined certidão of a funeral mass at the Fazenda do Socorro on 16 April 1866, fl.130, both held
+    and read). This supersedes the "death event" part of the "Deliberately unset" clause of the
+    2026-12-19 note above.
+  text_pt: >-
+    2026-12-19 (mais tarde) — Criado o evento de óbito E-0162 (1866; PRB-0009 fl.129, a declaração de
+    1880, com a certidão junta de uma missa de corpo presente na Fazenda do Socorro em 16 de abril de
+    1866, fl.130, ambas guardadas e lidas). Isto supera a parte "evento de óbito" da cláusula
+    "deliberadamente não preenchido" da nota de 2026-12-19 acima.
 profile: >-
   ## Interesting facts
 
-  - **[CONTEXTUAL]** The devotional surname "de Jesus" that she shared with Mathilde Maria
-  de Jesus and Claudina Brandina de Jesus was common practice among Brazilian women of the
-  period: a fixed paternal surname was replaced by a devotional particle, which makes
-  lineage tracing structurally difficult for all three women at once.
+  - **[PROVEN]** Her death date mattered to her children's inheritance: on 14 August 1880
+  their lawyer asked the orphans' court to establish it, because she had died "a onze annos
+  depois de seu avô" — after their grandfather Ladisláo — and so held a meação of her
+  husband's share in his estate. Mathilde's inventariante swore that she "falleceo no anno de
+  mil oito centos e sessenta [e] seis", and a priest's certificate of a funeral mass said for
+  her was joined to the autos (PRB-0009 fl.128–129; the certidão per the producer). In the
+  1885 partilha "a meação de Dona Maria Joaquina de Jezus" duly passes to her six children,
+  167$098 each (PRB-0006) [record; INFERRED legal reading].
 
-  - **[INFERRED]** The phrase "casado que foi com" applied to her husband in PRB-0009
-  indicates she predeceased Francisco Leocádio; if the reported death date of ~16 April
-  1866 at the Fazenda do Socorro is correct, she died just five months before José Cezário
-  (September 1866) — two deaths in the same family estate cluster within a single year.
+  - **[PROVEN]** The mass was a "Missa de Corpo presente de Obito por alma da finada, e
+  legitima mulher do Senr. Francisco Leocadio de Tolledo", said at the Fazenda do Socorro on
+  16 April 1866 at the intention of the compadre Narciso Marques Brás, her husband's
+  brother-in-law (certidão joined on 15 August 1880, per the producer's transcription). A mass
+  with the body present puts her death on or just before that day, probably at or near the
+  Fazenda do Socorro [INFERENCE] — some five months before her brother-in-law José Cezário (2
+  September 1866).
 
-  - **[PROVEN]** Her entire documentary footprint is one clause naming her as someone's
-  late wife, in a probate opened for someone else, in which even her given name is an
-  uncertain cursive read.
+  - **[CONTEXTUAL]** The devotional surname "de Jesus" that she shared with her mother-in-law
+  Mathilde Maria de Jesus and her sister-in-law Claudina Brandina de Jesus was common practice
+  among Brazilian women of the period: a fixed paternal surname was replaced by a devotional
+  particle, which makes lineage tracing structurally difficult for all three women at once.
 
-  - **[INFERRED]** She may nonetheless be the pivot of the family's largest unresolved
-  structural question: if the 1882 embargos judgment is read correctly, she — not her
-  husband — was Ladisláo's blood heir, and the Toledo share that passed into the Francisco
-  Leocádio branch passed through her.
+  - **[INFERRED]** She probably could not write: on 23 February 1865 her husband signed the
+  family's power of attorney "Por mim e minha m.er por não saber ler nem escrever" (PRB-0018
+  p.101, per the producer) — the wife is not named there, but she is the only wife he is known
+  to have had.
 
   ## Identity
 
-  **Maria Joaquina de Jesus** — named with uncertainty in the 1867 Ladisláo inventário
-  (PRB-0009): "casado que foi com Maria [Joa?]quina de Jesus"; the first element of the
-  given name reads "[Joa?]quina" in the cursive, most likely "Joaquina" but an uncertain
-  read [PROVEN existence, uncertain name]. Wife of Francisco Leocádio de Toledo (P-0061),
-  family F-0030. Nationality Brazilian; no birthplace or death date is stated in any held
-  record.
+  **Maria Joaquina de Jesus** — "Maria Joaquina de Jesus" in Ladisláo's 1867 título (PRB-0009;
+  re-read on the image 2026-12-19, superseding the uncertain "[Joa?]quina") and in the
+  inventariante's declaration of 14 August 1880 ("Dona Maria Joaquina de Jesus mulher de
+  Francisco Leocadio de Toledo", PRB-0009 fl.129); "D. Maria Joaquina de Jezus" in Mathilde's
+  1879 título and 1885 partilha (PRB-0006); "Maria Joaquina de Jesus" in her granddaughter
+  Aurora's 1892 birth (CIV-0060) [PROVEN]. Wife of Francisco Leocádio de Toledo (P-0061),
+  family F-0030. **She is a direct-line ancestor through her daughter Eliza Balbina de Toledo
+  (P-0017)** — a parent link held at strong-evidence since STATUS conflict 16 was resolved on
+  2026-12-19 — and so Aristão Ferreira Armond's (P-0008) maternal grandmother, Geraldo Paz
+  Armond's (P-0004) great-grandmother and the repository owner's 3×-great-grandmother
+  (Ahnentafel 35). Nationality Brazilian; no record states her birthplace, age or parents.
 
-  - Whether she predeceased Francisco Leocádio is not stated outright; the "vivo/viúvo
-  casado que foi" phrasing suggests he was already a widower at Ladisláo's death. A
-  retrieval read of the 1879 inventário transcript (p.260) reports a certidão giving her
-  death as 16 April 1866 at the Fazenda do Socorro — [LEAD], not image-verified; no death
-  event has been created.
+  - **Children:** six, named by Mathilde's inventariante on 14 August 1880 — "Mathilde -
+  Francisca - Lindolpho José de Toledo - Antonia Augusta de Toledo - Elisa hoje casada com
+  Simplicio José Ferreira Armond - Adolfo" (PRB-0009 fl.129) — and again in the 1885 partilha,
+  where Eliza is "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira
+  Armond" (PRB-0006). The declarant called all six of age, though Adolpho was seventeen in
+  1885 (PRB-0006). Eliza is modelled; the other five are documented on F-0030.
 
-  - PRB-0009 also carries an 1881 embargos supplement (folio 185, a held image): a 6
-  August 1881 Leopoldina audiência that reopened Ladisláo's 1867 estate on behalf of
-  Umbelina Ignez de Toledo and others. The 1882 judgment reported in the inventário
-  transcript (p.383, image not verified [LEAD]) is said to have found that Maria Joaquina
-  de Jesus SURVIVED Ladisláo and to have ordered the 1876 partition redone — which, if
-  verified, would place her death after Ladisláo's (before 1862), broadly consistent with
-  the 16 April 1866 lead above.
+  - **Death:** 1866, on or shortly before 16 April [PROVEN year — PRB-0009 fl.129; day
+  INFERRED from the corpo-presente mass]. Ladisláo's 1867 título calls her "fallecida antes da
+  morte do Inventariado" (PRB-0009, re-read on the image), but her children's petition of 1880
+  puts her death eleven years after their grandfather's, the 1882 judgment on the embargos is
+  transcribed as finding that she survived him [LEAD — image not verified], and the 1885
+  partilha enters Francisco Leocádio and her as "finados, depois do inventariado esta e
+  aquelle depois dos inventariados" (PRB-0006). The later, contested and adjudicated reading
+  is preferred: she died after Ladisláo and before her husband [INFERENCE]. No death event has
+  been created (see the 2026-12-19 note).
 
-  - See the material conflict on P-0061: the same 1882 embargos may make her Ladisláo's
-  own daughter rather than only his daughter-in-law. [OPEN]
+  - The same 1882 embargos transcript reads her as Ladisláo's own daughter ("sobreviveu ao seu
+  pai"), the basis of conflict #15 on P-0061. Every other record now reads her husband as
+  Ladisláo and Mathilde's son, and her children's own 1880 petition calls Ladisláo "seu avô" —
+  their grandfather — which suggests the transcript's "seu pai" is a misreading or a loose
+  reference [INFERENCE]. [OPEN until the p.383 image is read]
 
   ## What we can extrapolate
 
-  - **She marks the floor of female documentary visibility in this family** [INFERRED].
-  Three women of the Toledo world are documented in three different ways, and the
-  difference is entirely structural rather than personal. Ritta Angélica Rodrigues is
-  fully recorded because she *was* an estate: her death produced an inventory. Claudina
-  Brandina de Jesus is fully recorded because she *ran* an estate: widowhood made her a
-  legal actor who swore, declared and signed. Maria Joaquina did neither — she died before
-  her husband and never headed a household in court — and so she survives in a single
-  subordinate clause, with her own given name unresolved. Nothing about her life explains
-  the difference; only her position relative to a probate does.
+  - **Her place in the record is set by probate, not by her life** [INFERRED]. Three women of
+  the Toledo world are documented in three different ways, and the difference is structural
+  rather than personal. Ritta Angélica Rodrigues is fully recorded because she *was* an
+  estate: her death produced an inventory. Claudina Brandina de Jesus is fully recorded
+  because she *ran* an estate: widowhood made her a legal actor who swore, declared and
+  signed. Maria Joaquina did neither — she died before her husband and never headed a
+  household in court — and so she survives in a handful of clauses about who died when,
+  written fourteen years after her death by people arguing over shares.
 
-  - **A litigated absence is still a presence** [PROVEN dates / INFERRED reading].
-  Precisely because she died before her father-in-law's estate was settled, her share had
-  to be represented rather than taken, and that representation is what the 1876 partition,
-  its 1882 annulment and the intervening embargos were fought over. A woman with one
-  uncertain mention is at the centre of fourteen years of family litigation.
+  - **A litigated date is still a presence** [PROVEN dates / INFERRED reading]. Because she
+  outlived her father-in-law, part of his estate passed through her to her children rather
+  than through her husband alone, and proving that — against the 1867 título's statement that
+  she died first — is what the 1880 petition and the 1882 judgment were for. Her
+  granddaughter's line to the Armond family runs, in money as in blood, partly through a mass
+  said over her body in April 1866.
 
-  - **If the embargos reading holds, the family's wealth story changes shape** [OPEN —
-  explicitly unresolved]. On the held PRB-0009 reading she married into the Toledos and
-  her husband was the blood heir. On the unverified 1882 reading she was Ladisláo's
-  daughter and her husband the in-law — meaning the branch that ended up holding a
-  mortgage over the main Toledo estate got its claim on Toledo property *through her*. The
-  two readings produce materially different accounts of how capital moved inside this
-  family, and the held evidence does not choose between them.
+  - **Pedigree collapse runs through her husband, not through her** [INFERRED]. Her daughter
+  Eliza married her husband's nephew Simplício, so Ladisláo and Mathilde stand twice in the
+  owner's tree; Maria Joaquina herself, of unknown family, stands once — one of the two
+  ancestors of her generation in the owner's Toledo branch whose own lines are entirely
+  unknown; the other is Claudina, on Simplício's side.
 
   ## Open questions
 
-  - Whether she was Ladisláo's daughter or his daughter-in-law (conflict #15 on P-0061),
-  pending verification of the 1882 embargos image. [OPEN]
+  - Her parents, birthplace and age — no record states them. [OPEN]
 
-  - Her given name — the "[Joa?]quina" read in the only record that names her. [OPEN]
+  - Her baptism and her marriage to Francisco Leocádio: the couple lived at the "Taballeiro"
+  about 1855–1857 (PRB-0018 p.204, per the producer), probably Tabuleiro do Pomba, whose books
+  are not filmed [LEAD]. [OPEN]
 
-  - Her parents, birth and death. The reported 16 April 1866 death at the Fazenda do
-  Socorro needs image verification before any death event is created. [LEAD]
+  - Her burial at or near the Fazenda do Socorro in April 1866, and where that fazenda lay.
+  [OPEN]
 
-  - Any children of her marriage to Francisco Leocádio de Toledo. [OPEN]
+  - Whether the 1882 embargos transcript's "sobreviveu ao seu pai" reads so on the image
+  (conflict #15 on P-0061). [OPEN]
 
   ## Sources held (this repository)
 
-  - PRB-0009 (1867 Ladisláo inventário título de herdeiros — names her, uncertainly, as
-  Francisco Leocádio's late wife — plus the 1881 embargos supplement folio filed in the
-  same autos).
+  - PRB-0009 (1867 Ladisláo inventário — the título naming her as Francisco Leocádio's late
+  wife; the declaration of 14 August 1880 giving her death in 1866 and her six children; the
+  1881 embargos supplement in the same autos) · PRB-0006 (1879 Mathilde inventário — her
+  husband "viuvo que é da finada D. Maria Joaquina de Jezus"; the 1885 partilha passing her
+  meação to her six children) · CIV-0060 (1892 birth of her granddaughter Aurora — maternal
+  grandmother) · PRB-0018 (1867–1870 Leal & Santos suit — her husband a widower in 1868; the
+  1865 signature for "minha m.er"), catalogued on 2026-12-19 from the producer's
+  transcription.
 
   ## Regional and migration context
 
-  No place of her own is recorded. She belongs to the Fazenda da Concórdia / Fazenda do
-  Socorro cluster in the Rio Pardo (Leopoldina) zona da mata, the Toledo family's
-  coffee-frontier seat, and the only estate proceedings that name her were held at
-  Leopoldina. [CONTEXTUAL]
+  No place of her own is recorded beyond the Fazenda do Socorro, where the mass for her was
+  said in 1866. She belongs to the Rio Pardo (Leopoldina) zona da mata cluster of the Toledo
+  family's coffee-frontier seat; the couple had lived at the "Taballeiro" in the mid-1850s
+  before her husband settled in the Rio Pardo district. [CONTEXTUAL]
 
   ## Where to go today
 
-  - **The estate that names her (1867–1882):** Fórum da Comarca de Leopoldina, MG (Rua
-  Geraldo Campana 200) [RESOLVED] ·
+  - **The estates that name her (1867–1885):** Fórum da Comarca de Leopoldina, MG (Rua Geraldo
+  Campana 200) [RESOLVED] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Rua%20Geraldo%20Campana%20200%2C%20Leopoldina%2C%20MG)
 
-  - **Reported place of death (16 April 1866) [LEAD]:** Fazenda do Socorro, Rio Pardo /
-  Leopoldina district, MG [UNLOCATED] ·
+  - **Funeral mass and probable place of death (16 April 1866):** Fazenda do Socorro, Rio
+  Pardo / Leopoldina district, MG [UNLOCATED] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[CONTEXTUAL]** O sobrenome devocional "de Jesus" que compartilhava com Mathilde
-  Maria de Jesus e Claudina Brandina de Jesus era prática comum entre mulheres brasileiras
-  do período: um sobrenome paterno fixo era substituído por uma partícula devocional, o
-  que torna o rastreamento de linhagem estruturalmente difícil para as três ao mesmo
-  tempo.
+  - **[PROVEN]** A data de sua morte importou para a herança dos filhos: em 14 de agosto de
+  1880 o advogado deles pediu ao juízo de órfãos que a estabelecesse, porque ela morrera "a
+  onze annos depois de seu avô" — depois do avô deles, Ladisláo — e, portanto, tinha meação na
+  parte do marido no espólio dele. O inventariante de Mathilde jurou que ela "falleceo no anno
+  de mil oito centos e sessenta [e] seis", e juntou-se aos autos a certidão de um padre de uma
+  missa rezada por ela (PRB-0009 fl.128–129; a certidão segundo o produtor). Na partilha de
+  1885, "a meação de Dona Maria Joaquina de Jezus" passa, como devido, a seus seis filhos,
+  167$098 a cada um (PRB-0006) [registro; INFERRED a leitura jurídica].
 
-  - **[INFERRED]** A expressão "casado que foi com", aplicada a seu marido em PRB-0009,
-  indica que ela faleceu antes de Francisco Leocádio; se a data de óbito relatada de ~16
-  de abril de 1866, na Fazenda do Socorro, estiver correta, ela morreu apenas cinco meses
-  antes de José Cezário (setembro de 1866) — duas mortes no mesmo núcleo de fazendas da
-  família dentro de um só ano.
+  - **[PROVEN]** A missa foi uma "Missa de Corpo presente de Obito por alma da finada, e
+  legitima mulher do Senr. Francisco Leocadio de Tolledo", rezada na Fazenda do Socorro em 16
+  de abril de 1866 por intenção do compadre Narciso Marques Brás, cunhado de seu marido
+  (certidão juntada em 15 de agosto de 1880, segundo a transcrição do produtor). Uma missa de
+  corpo presente situa sua morte nesse dia ou pouco antes, provavelmente na Fazenda do Socorro
+  ou perto dela [INFERENCE] — uns cinco meses antes do cunhado José Cezário (2 de setembro de
+  1866).
 
-  - **[PROVEN]** Toda a sua pegada documental é uma cláusula que a nomeia como esposa
-  falecida de alguém, num inventário aberto para outra pessoa, e na qual até seu prenome é
-  leitura cursiva incerta.
+  - **[CONTEXTUAL]** O sobrenome devocional "de Jesus" que compartilhava com a sogra, Mathilde
+  Maria de Jesus, e com a cunhada, Claudina Brandina de Jesus, era prática comum entre
+  mulheres brasileiras do período: um sobrenome paterno fixo era substituído por uma partícula
+  devocional, o que torna o rastreamento de linhagem estruturalmente difícil para as três ao
+  mesmo tempo.
 
-  - **[INFERRED]** Ainda assim, pode ser o eixo da maior questão estrutural não resolvida
-  da família: se a sentença dos embargos de 1882 estiver corretamente lida, foi ela — e
-  não o marido — a herdeira de sangue de Ladisláo, e a quota Toledo que passou ao ramo de
-  Francisco Leocádio passou por ela.
+  - **[INFERRED]** Provavelmente não sabia escrever: em 23 de fevereiro de 1865 o marido
+  assinou a procuração da família "Por mim e minha m.er por não saber ler nem escrever"
+  (PRB-0018 p.101, segundo o produtor) — a mulher não é nomeada ali, mas é a única esposa que
+  se lhe conhece.
 
   ## Identidade
 
-  **Maria Joaquina de Jesus** — nomeada com incerteza no inventário de Ladisláo de 1867
-  (PRB-0009): "casado que foi com Maria [Joa?]quina de Jesus"; o primeiro elemento do
-  prenome lê-se "[Joa?]quina" na cursiva, muito provavelmente "Joaquina", mas leitura
-  incerta [PROVEN a existência, nome incerto]. Esposa de Francisco Leocádio de Toledo
-  (P-0061), família F-0030. Nacionalidade brasileira; nenhum local de nascimento ou data
-  de óbito é declarado em qualquer registro disponível.
+  **Maria Joaquina de Jesus** — "Maria Joaquina de Jesus" no título de 1867 de Ladisláo
+  (PRB-0009; relido na imagem em 2026-12-19, superando o incerto "[Joa?]quina") e na
+  declaração do inventariante de 14 de agosto de 1880 ("Dona Maria Joaquina de Jesus mulher de
+  Francisco Leocadio de Toledo", PRB-0009 fl.129); "D. Maria Joaquina de Jezus" no título de
+  1879 e na partilha de 1885 de Mathilde (PRB-0006); "Maria Joaquina de Jesus" no nascimento
+  da neta Aurora, em 1892 (CIV-0060) [PROVEN]. Esposa de Francisco Leocádio de Toledo
+  (P-0061), família F-0030. **É ancestral da linha direta por meio de sua filha Eliza Balbina
+  de Toledo (P-0017)** — vínculo de filiação mantido em strong-evidence desde que o conflito
+  16 do STATUS foi resolvido, em 2026-12-19 — e, portanto, avó materna de Aristão Ferreira
+  Armond (P-0008), bisavó de Geraldo Paz Armond (P-0004) e tetravó do proprietário do
+  repositório (Ahnentafel 35). Nacionalidade brasileira; nenhum registro declara sua
+  naturalidade, idade ou pais.
 
-  - Se faleceu antes de Francisco Leocádio não está dito de modo expresso; a formulação
-  "vivo/viúvo casado que foi" sugere que ele já era viúvo à morte de Ladisláo. Uma leitura
-  da recuperação da transcrição do inventário de 1879 (p.260) relata uma certidão que dá
-  seu óbito em 16 de abril de 1866, na Fazenda do Socorro — [LEAD], sem verificação de
-  imagem; nenhum evento de óbito foi criado.
+  - **Filhos:** seis, nomeados pelo inventariante de Mathilde em 14 de agosto de 1880 —
+  "Mathilde - Francisca - Lindolpho José de Toledo - Antonia Augusta de Toledo - Elisa hoje
+  casada com Simplicio José Ferreira Armond - Adolfo" (PRB-0009 fl.129) — e de novo na
+  partilha de 1885, onde Eliza é "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio
+  José Ferreira Armond" (PRB-0006). O declarante disse que todos os seis eram maiores, embora
+  Adolpho tivesse dezessete anos em 1885 (PRB-0006). Eliza está modelada; os outros cinco
+  estão documentados em F-0030.
 
-  - PRB-0009 traz também um suplemento dos embargos de 1881 (fólio 185, imagem
-  disponível): uma audiência em Leopoldina, de 6 de agosto de 1881, que reabriu o espólio
-  de 1867 de Ladisláo em nome de Umbelina Ignez de Toledo e outros. A sentença de 1882
-  relatada na transcrição do inventário (p.383, imagem não verificada [LEAD]) teria
-  concluído que Maria Joaquina de Jesus SOBREVIVEU a Ladisláo e mandado refazer a partilha
-  de 1876 — o que, se verificado, situaria sua morte depois da dele (antes de 1862), em
-  linha geral com a pista de 16 de abril de 1866 acima.
+  - **Óbito:** 1866, em 16 de abril ou pouco antes [PROVEN o ano — PRB-0009 fl.129; o dia
+  INFERRED pela missa de corpo presente]. O título de 1867 de Ladisláo chama-a "fallecida
+  antes da morte do Inventariado" (PRB-0009, relido na imagem), mas a petição dos filhos de
+  1880 põe sua morte onze anos depois da do avô deles, a sentença de 1882 sobre os embargos é
+  transcrita como concluindo que ela lhe sobreviveu [LEAD — imagem não verificada], e a
+  partilha de 1885 lança Francisco Leocádio e ela como "finados, depois do inventariado esta e
+  aquelle depois dos inventariados" (PRB-0006). Prefere-se a leitura posterior, contestada e
+  julgada: morreu depois de Ladisláo e antes do marido [INFERENCE]. Nenhum evento de óbito foi
+  criado (ver a nota de 2026-12-19).
 
-  - Ver o conflito material em P-0061: os mesmos embargos de 1882 podem fazer dela filha
-  do próprio Ladisláo, e não apenas sua nora. [OPEN]
+  - A mesma transcrição dos embargos de 1882 lê-a como filha do próprio Ladisláo ("sobreviveu
+  ao seu pai"), base do conflito nº 15 em P-0061. Todos os outros registros leem agora o
+  marido dela como filho de Ladisláo e Mathilde, e a própria petição dos filhos dela, de 1880,
+  chama Ladisláo "seu avô" — o avô deles —, o que sugere que o "seu pai" da transcrição seja
+  leitura equivocada ou referência frouxa [INFERENCE]. [OPEN até que a imagem da p.383 seja
+  lida]
 
   ## O que podemos extrapolar
 
-  - **Ela marca o piso da visibilidade documental feminina nesta família** [INFERRED].
-  Três mulheres do mundo Toledo estão documentadas de três modos diferentes, e a diferença
-  é inteiramente estrutural, não pessoal. Ritta Angélica Rodrigues está plenamente
-  registrada porque *era* um espólio: sua morte produziu um inventário. Claudina Brandina
-  de Jesus está plenamente registrada porque *administrou* um espólio: a viuvez fez dela
-  sujeito de direito que jurou, declarou e assinou. Maria Joaquina não fez nem uma coisa
-  nem outra — morreu antes do marido e nunca chefiou uma casa em juízo — e por isso
-  sobrevive numa única oração subordinada, com o próprio prenome em aberto. Nada de sua
-  vida explica a diferença; apenas sua posição em relação a um inventário.
+  - **Seu lugar no registro é fixado pelo inventário, não pela vida** [INFERRED]. Três
+  mulheres do mundo Toledo estão documentadas de três modos diferentes, e a diferença é
+  estrutural, não pessoal. Ritta Angélica Rodrigues está plenamente registrada porque *era* um
+  espólio: sua morte produziu um inventário. Claudina Brandina de Jesus está plenamente
+  registrada porque *administrou* um espólio: a viuvez fez dela sujeito de direito que jurou,
+  declarou e assinou. Maria Joaquina não fez nem uma coisa nem outra — morreu antes do marido
+  e nunca chefiou uma casa em juízo — e por isso sobrevive num punhado de orações sobre quem
+  morreu quando, escritas catorze anos depois de sua morte por pessoas que disputavam
+  quinhões.
 
-  - **Uma ausência litigada ainda é uma presença** [PROVEN as datas / INFERRED a leitura].
-  Justamente por ter morrido antes de liquidado o espólio do sogro, sua quota teve de ser
-  representada em vez de recebida, e é essa representação que a partilha de 1876, sua
-  anulação em 1882 e os embargos intermediários disputaram. Uma mulher com uma única
-  menção incerta está no centro de catorze anos de litígio familiar.
+  - **Uma data litigada ainda é uma presença** [PROVEN as datas / INFERRED a leitura]. Por ter
+  sobrevivido ao sogro, parte do espólio dele passou por ela aos filhos, e não só pelo marido,
+  e provar isso — contra a afirmação do título de 1867 de que ela morrera antes — foi para o
+  que serviram a petição de 1880 e a sentença de 1882. A linha de sua neta até a família
+  Armond passa, em dinheiro como em sangue, em parte por uma missa rezada sobre seu corpo em
+  abril de 1866.
 
-  - **Se a leitura dos embargos se sustentar, a história da riqueza da família muda de
-  forma** [OPEN — explicitamente não resolvido]. Na leitura disponível de PRB-0009, ela
-  casou-se com os Toledo e o marido era o herdeiro de sangue. Na leitura não verificada de
-  1882, era filha de Ladisláo e o marido, o afim — o que significa que o ramo que acabou
-  detendo hipoteca sobre o principal espólio Toledo obteve seu direito sobre a propriedade
-  Toledo *por meio dela*. As duas leituras produzem relatos materialmente diferentes de
-  como o capital se moveu dentro desta família, e a evidência disponível não escolhe entre
-  elas.
+  - **O colapso de pedigree passa pelo marido, não por ela** [INFERRED]. Sua filha Eliza
+  casou-se com o sobrinho do marido, Simplício, de modo que Ladisláo e Mathilde figuram duas
+  vezes na árvore do proprietário; Maria Joaquina, de família desconhecida, figura uma só vez
+  — uma das duas ancestrais de sua geração no ramo Toledo do proprietário cujas linhas
+  próprias são inteiramente desconhecidas; a outra é Claudina, do lado de Simplício.
 
   ## Questões em aberto
 
-  - Se era filha ou nora de Ladisláo (conflito nº 15 em P-0061), pendente de verificação
-  da imagem dos embargos de 1882. [OPEN]
+  - Seus pais, naturalidade e idade — nenhum registro os declara. [OPEN]
 
-  - Seu prenome — a leitura "[Joa?]quina" no único registro que a nomeia. [OPEN]
+  - Seu batismo e seu casamento com Francisco Leocádio: o casal morava no "Taballeiro" por
+  volta de 1855–1857 (PRB-0018 p.204, segundo o produtor), provavelmente Tabuleiro do Pomba,
+  cujos livros não estão microfilmados [LEAD]. [OPEN]
 
-  - Seus pais, nascimento e óbito. O óbito relatado de 16 de abril de 1866, na Fazenda do
-  Socorro, precisa de verificação de imagem antes que qualquer evento de óbito seja
-  criado. [LEAD]
+  - Seu sepultamento na Fazenda do Socorro ou perto dela, em abril de 1866, e onde ficava essa
+  fazenda. [OPEN]
 
-  - Eventuais filhos de seu casamento com Francisco Leocádio de Toledo. [OPEN]
+  - Se o "sobreviveu ao seu pai" da transcrição dos embargos de 1882 se lê assim na imagem
+  (conflito nº 15 em P-0061). [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
-  - PRB-0009 (título de herdeiros do inventário de Ladisláo de 1867 — nomeia-a, com
-  incerteza, como esposa falecida de Francisco Leocádio — além do fólio suplementar dos
-  embargos de 1881 juntado aos mesmos autos).
+  - PRB-0009 (inventário de Ladisláo de 1867 — o título que a nomeia como falecida esposa de
+  Francisco Leocádio; a declaração de 14 de agosto de 1880 com sua morte em 1866 e os seis
+  filhos; o suplemento dos embargos de 1881 nos mesmos autos) · PRB-0006 (inventário de
+  Mathilde de 1879 — o marido "viuvo que é da finada D. Maria Joaquina de Jezus"; a partilha
+  de 1885, que passa sua meação aos seis filhos) · CIV-0060 (nascimento da neta Aurora, 1892 —
+  avó materna) · PRB-0018 (ação de Leal & Santos, 1867–1870 — o marido viúvo em 1868; a
+  assinatura de 1865 por "minha m.er"), catalogado em 2026-12-19 a partir da transcrição do
+  produtor.
 
   ## Contexto regional e migratório
 
-  Nenhum lugar próprio lhe é registrado. Pertence ao núcleo Fazenda da Concórdia / Fazenda
-  do Socorro, na zona da mata do Rio Pardo (Leopoldina), sede da família Toledo na
-  fronteira cafeeira, e os únicos autos que a nomeiam correram em Leopoldina. [CONTEXTUAL]
+  Nenhum lugar próprio lhe é registrado além da Fazenda do Socorro, onde se rezou a missa por
+  ela em 1866. Pertence ao núcleo da zona da mata do Rio Pardo (Leopoldina), sede da família
+  Toledo na fronteira cafeeira; o casal morara no "Taballeiro" em meados da década de 1850,
+  antes de o marido se fixar no distrito do Rio Pardo. [CONTEXTUAL]
 
   ## Onde ir hoje
 
-  - **O espólio que a nomeia (1867–1882):** Fórum da Comarca de Leopoldina, MG (Rua
-  Geraldo Campana 200) [RESOLVED] ·
+  - **Os espólios que a nomeiam (1867–1885):** Fórum da Comarca de Leopoldina, MG (Rua Geraldo
+  Campana 200) [RESOLVED] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Rua%20Geraldo%20Campana%20200%2C%20Leopoldina%2C%20MG)
 
-  - **Local de óbito relatado (16 de abril de 1866) [LEAD]:** Fazenda do Socorro, distrito
-  do Rio Pardo / Leopoldina, MG [UNLOCATED] ·
+  - **Missa de corpo presente e provável local de óbito (16 de abril de 1866):** Fazenda do
+  Socorro, distrito do Rio Pardo / Leopoldina, MG [UNLOCATED] ·
   [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)

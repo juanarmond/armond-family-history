@@ -9,6 +9,9 @@ name_variants:
   type: source
   source_ids:
   - PRB-0004
+  - PRB-0017
+  - PRB-0018
+  - PRB-0019
 - value: Mathilde Maria de Jezus
   type: source
   source_ids:
@@ -24,6 +27,19 @@ name_variants:
   type: source
   source_ids:
   - CIV-0024
+- value: Matthildes Maria de Jesus
+  type: source
+  source_ids:
+  - PRB-0018
+- value: Matildes Maria de Jezus
+  type: source
+  source_ids:
+  - PRB-0017
+  - PRB-0018
+- value: Mathildes Maria de Jezus
+  type: source
+  source_ids:
+  - PRB-0018
 event_ids:
 - E-0101
 - E-0052
@@ -70,41 +86,41 @@ notes:
     imagem do batismo ainda não foi obtida. Os registros vitais de seus próprios pais
     não foram localizados.
 - text: >-
-    Death date: 12 March 1879. Confirmed from the opening juramento of her own 1879
-    Leopoldina estate inventory (PRB-0006, folio 6 — already catalogued as PRB-0006):
-    the inventariante Cezário José de Toledo swore on 28 April 1879 that she "faleceu
-    em o dia doze de Março proximo passado." Death event E-0059 created. Her estate
-    was opened six weeks after her death. Grandmother (avó) of the Toledo grandchildren
-    who inherited the Fazenda da Concórdia estate, per the 1877 deed (PRB-0003), the
-    1881 partilha (PRB-0001), and the 1884 petition (PRB-0002). Eliza Balbina de Toledo
-    (P-0017) is one of those grandchildren. Confirmed alive March 1867: PRB-0009-p5
-    records her signing the Termo de Louvaçao in person at the Concórdia proceedings.
-    ALSO: the retrieval agent's transcript of the Matilde 1879 inventário (pp.154–155,
-    2026-08-08) contains a certidão: Capitão Manoel Rodrigues de Lima (São José d'El Rei)
-    donated the enslaved woman Martinha to "minha sobrinha Mathilde Maria de Jesus" —
-    Mathilde is therefore the Capitão's niece. The Capitão bought Martinha from "minha
-    [irmã?] Dona Francisca de Lima" — if "irmã" (sister) is the correct read, Francisca
-    de Lima is the Capitão's sister AND Mathilde's mother, corroborating that Mathilde's
-    mother was Ignez Francisca de Lima (P-0060). The "[maã?/irmã?]" word is uncertain
-    in the transcript and requires image verification.
+    Death date: 12 March 1879. Confirmed from the opening juramento of her own 1879 Leopoldina
+    estate inventory (PRB-0006, folio 6 — already catalogued as PRB-0006): the inventariante
+    Cezário José de Toledo swore on 28 April 1879 that she "faleceu em o dia doze de Março
+    proximo passado." Death event E-0059 created. Her estate was opened six weeks after her
+    death. Grandmother (avó) of the Toledo grandchildren who inherited the Fazenda da
+    Concórdia estate, per the 1877 deed (PRB-0003), the 1881 partilha (PRB-0001), and the 1884
+    petition (PRB-0002). Eliza Balbina de Toledo (P-0017) is one of those grandchildren.
+    [SUPERSEDED 2026-12-19 — see the note of that date] Confirmed alive March 1867:
+    PRB-0009-p5 records her signing the Termo de Louvaçao in person at the Concórdia
+    proceedings. ALSO: the retrieval agent's transcript of the Matilde 1879 inventário
+    (pp.154–155, 2026-08-08) contains a certidão: Capitão Manoel Rodrigues de Lima (São José
+    d'El Rei) donated the enslaved woman Martinha to "minha sobrinha Mathilde Maria de Jesus"
+    — Mathilde is therefore the Capitão's niece. The Capitão bought Martinha from "minha
+    [irmã?] Dona Francisca de Lima" — if "irmã" (sister) is the correct read, Francisca de
+    Lima is the Capitão's sister AND Mathilde's mother, corroborating that Mathilde's mother
+    was Ignez Francisca de Lima (P-0060). The "[maã?/irmã?]" word is uncertain in the
+    transcript and requires image verification.
   text_pt: >-
-    Data de óbito: 12 de março de 1879. Confirmada pelo juramento de abertura de seu
-    próprio inventário de 1879 em Leopoldina (PRB-0006, fólio 6 — já catalogado como
-    PRB-0006): o inventariante Cezário José de Toledo jurou em 28 de abril de 1879 que
-    ela "faleceu em o dia doze de Março proximo passado." Evento de óbito E-0059 criado.
-    Seu inventário foi aberto seis semanas após sua morte. Avó dos netos Toledo que
-    herdaram a Fazenda da Concórdia, conforme a escritura de 1877 (PRB-0003), a partilha
-    de 1881 (PRB-0001) e a petição de 1884 (PRB-0002). Eliza Balbina de Toledo (P-0017)
-    é uma desses netos. Confirmada viva em março de 1867: PRB-0009-p5 registra que ela
-    assinou o Termo de Louvaçao pessoalmente nos autos da Concórdia. ALÉM DISSO: a
-    transcrição do agente de recuperação do inventário de Matilde de 1879 (pp.154–155,
-    2026-08-08) contém uma certidão: o Capitão Manoel Rodrigues de Lima (São José
-    d'El Rei) doou a mulher escravizada Martinha à "minha sobrinha Mathilde Maria de
-    Jesus" — Mathilde é, portanto, sobrinha do Capitão. O Capitão comprou Martinha de
-    "minha [irmã?] Dona Francisca de Lima" — se "irmã" for a leitura correta, Francisca
-    de Lima é irmã do Capitão E mãe de Mathilde, corroborando que a mãe de Mathilde era
-    Ignez Francisca de Lima (P-0060). A palavra "[maã?/irmã?]" é incerta na transcrição
-    e requer verificação na imagem.
+    Data de óbito: 12 de março de 1879. Confirmada pelo juramento de abertura de seu próprio
+    inventário de 1879 em Leopoldina (PRB-0006, fólio 6 — já catalogado como PRB-0006): o
+    inventariante Cezário José de Toledo jurou em 28 de abril de 1879 que ela "faleceu em o
+    dia doze de Março proximo passado." Evento de óbito E-0059 criado. Seu inventário foi
+    aberto seis semanas após sua morte. Avó dos netos Toledo que herdaram a Fazenda da
+    Concórdia, conforme a escritura de 1877 (PRB-0003), a partilha de 1881 (PRB-0001) e a
+    petição de 1884 (PRB-0002). Eliza Balbina de Toledo (P-0017) é uma desses netos. [SUPERADO
+    em 2026-12-19 — ver a nota dessa data] Confirmada viva em março de 1867: PRB-0009-p5
+    registra que ela assinou o Termo de Louvaçao pessoalmente nos autos da Concórdia. ALÉM
+    DISSO: a transcrição do agente de recuperação do inventário de Matilde de 1879
+    (pp.154–155, 2026-08-08) contém uma certidão: o Capitão Manoel Rodrigues de Lima (São José
+    d'El Rei) doou a mulher escravizada Martinha à "minha sobrinha Mathilde Maria de Jesus" —
+    Mathilde é, portanto, sobrinha do Capitão. O Capitão comprou Martinha de "minha [irmã?]
+    Dona Francisca de Lima" — se "irmã" for a leitura correta, Francisca de Lima é irmã do
+    Capitão E mãe de Mathilde, corroborando que a mãe de Mathilde era Ignez Francisca de Lima
+    (P-0060). A palavra "[maã?/irmã?]" é incerta na transcrição e requer verificação na
+    imagem.
 - text: >-
     [SUPERSEDED 2026-12-18 (f) — see the note of that date] Intervening generation NAMED (1
     August 2026) by her own 1879 Leopoldina estate inventory (PRB-0006): Eliza's parent is
@@ -176,21 +192,21 @@ notes:
     married granddaughters in the same list are entered under their own names ("Maria
     Bulandina de Tolledo, cazada com Manoel Marques Jorge"). The 7 August 2026 reading that
     Eliza is the heir and her husband is named first as her legal representative has no
-    support in the document and is withdrawn. The cálculo of the auto de partilha of 1
-    August 1885 in her inventário (not held in this repository; read by the lead researcher
-    on the producer's copy) counts "Simplicio José Ferreira Armond e sua mulher Dona Elisa
-    Balbina de Toledo" among the eight children of her son José Cezário (f.371–372) and
-    lists Eliza as "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José
-    Ferreira Armond" among the six children of her son Francisco Leocádio de Toledo (P-0061)
-    × Maria Joaquina de Jesus (f.374–375v); the couple's single entry in the recapitulação,
-    1:539$738, equals a share in José Cezário's line (659$888) plus a share in Francisco
-    Leocádio's (879$850) [INFERRED arithmetic]. Assessment (the lead researcher's): with
-    PRB-0008, CIV-0060 and PAR-0143 this is a coherent body of primary evidence with no
-    surviving contrary record, and it favours Eliza as Francisco Leocádio's daughter and
-    Simplício as José Cezário's son. Eliza is Mathilde's granddaughter on either reading; on
-    this one Simplício is her grandson too, and she is the owner's ancestor through both
-    spouses (pedigree collapse). The identification of P-0016 with José Cezário's son
-    "Simplicio José Ferreira de Tolledo" is a strong inference, not proven. Nothing is
+    support in the document and is withdrawn. The cálculo of the auto de partilha of 1 August
+    1885 in her inventário (not held in this repository; read by the lead researcher on the
+    producer's copy) counts "Simplicio José Ferreira Armond e sua mulher Dona Elisa Balbina de
+    Toledo" among the eight children of her son José Cezário (f.371–372) and lists Eliza as
+    "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira Armond" among
+    the six children of her son Francisco Leocádio de Toledo (P-0061) × Maria Joaquina de
+    Jesus (f.374–375v); the couple's single entry in the recapitulação, 1:539$738, equals a
+    share in José Cezário's line (659$888) plus a share in Francisco Leocádio's (879$850)
+    [INFERRED arithmetic]. Assessment (the lead researcher's): with PRB-0008, CIV-0060 and
+    PAR-0143 this is a coherent body of primary evidence with no surviving contrary record,
+    and it favours Eliza as Francisco Leocádio's daughter and Simplício as José Cezário's son.
+    Eliza is Mathilde's granddaughter on either reading; on this one Simplício is her grandson
+    too, and she is the owner's ancestor through both spouses (pedigree collapse). [SUPERSEDED
+    2026-12-19 — see the note of that date] The identification of P-0016 with José Cezário's
+    son "Simplicio José Ferreira de Tolledo" is a strong inference, not proven. Nothing is
     restructured: F-0026's child links to Eliza were lowered from confirmed to hypothesis
     (owner approval of 2026-12-18), and any restructure awaits the owner's adjudication
     (STATUS conflict 16).
@@ -199,205 +215,285 @@ notes:
     PRB-0006, fólio 9) o herdeiro nº 4, José Cezário, é representado em 5º lugar por
     "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo", com um "N"
     (neto) a lápis sobre o nome de Simplício: o neto lançado é Simplício, e Eliza é nomeada
-    apenas como sua mulher, ao passo que as netas casadas da mesma lista são lançadas em
-    nome próprio ("Maria Bulandina de Tolledo, cazada com Manoel Marques Jorge"). A leitura
-    de 7 de agosto de 2026 — Eliza seria a herdeira e o marido viria nomeado primeiro como
-    seu representante legal — não tem apoio no documento e fica retirada. O cálculo do auto
-    de partilha de 1º de agosto de 1885 em seu inventário (não guardado neste repositório;
-    lido pelo pesquisador responsável na cópia do produtor) conta "Simplicio José Ferreira
-    Armond e sua mulher Dona Elisa Balbina de Toledo" entre os oito filhos de seu filho José
-    Cezário (f.371–372) e arrola Eliza como "Quarto. Dona Elisa Baldoina de Toledo e seu
-    marido Simplicio José Ferreira Armond" entre os seis filhos de seu filho Francisco
-    Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (f.374–375v); a verba única do
-    casal na recapitulação, 1:539$738, é igual a um quinhão na linha de José Cezário
-    (659$888) mais um quinhão na de Francisco Leocádio (879$850) [INFERRED aritmética].
-    Avaliação (do pesquisador responsável): com PRB-0008, CIV-0060 e PAR-0143, isto é um
-    conjunto coerente de evidência primária, sem registro contrário remanescente, e favorece
-    Eliza como filha de Francisco Leocádio e Simplício como filho de José Cezário. Eliza é
-    neta de Mathilde em qualquer das leituras; nesta, Simplício também é seu neto, e ela é
-    ancestral do proprietário pelos dois cônjuges (colapso de pedigree). A identificação de
-    P-0016 com o filho de José Cezário "Simplicio José Ferreira de Tolledo" é inferência
-    forte, não prova. Nada é reestruturado: os vínculos de filiação de Eliza em F-0026
-    baixaram de confirmed para hypothesis (aprovação do proprietário de 2026-12-18), e
-    qualquer reestruturação aguarda a decisão do proprietário (conflito 16 do STATUS).
+    apenas como sua mulher, ao passo que as netas casadas da mesma lista são lançadas em nome
+    próprio ("Maria Bulandina de Tolledo, cazada com Manoel Marques Jorge"). A leitura de 7 de
+    agosto de 2026 — Eliza seria a herdeira e o marido viria nomeado primeiro como seu
+    representante legal — não tem apoio no documento e fica retirada. O cálculo do auto de
+    partilha de 1º de agosto de 1885 em seu inventário (não guardado neste repositório; lido
+    pelo pesquisador responsável na cópia do produtor) conta "Simplicio José Ferreira Armond e
+    sua mulher Dona Elisa Balbina de Toledo" entre os oito filhos de seu filho José Cezário
+    (f.371–372) e arrola Eliza como "Quarto. Dona Elisa Baldoina de Toledo e seu marido
+    Simplicio José Ferreira Armond" entre os seis filhos de seu filho Francisco Leocádio de
+    Toledo (P-0061) × Maria Joaquina de Jesus (f.374–375v); a verba única do casal na
+    recapitulação, 1:539$738, é igual a um quinhão na linha de José Cezário (659$888) mais um
+    quinhão na de Francisco Leocádio (879$850) [INFERRED aritmética]. Avaliação (do
+    pesquisador responsável): com PRB-0008, CIV-0060 e PAR-0143, isto é um conjunto coerente
+    de evidência primária, sem registro contrário remanescente, e favorece Eliza como filha de
+    Francisco Leocádio e Simplício como filho de José Cezário. Eliza é neta de Mathilde em
+    qualquer das leituras; nesta, Simplício também é seu neto, e ela é ancestral do
+    proprietário pelos dois cônjuges (colapso de pedigree). [SUPERADO em 2026-12-19 — ver a
+    nota dessa data] A identificação de P-0016 com o filho de José Cezário "Simplicio José
+    Ferreira de Tolledo" é inferência forte, não prova. Nada é reestruturado: os vínculos de
+    filiação de Eliza em F-0026 baixaram de confirmed para hypothesis (aprovação do
+    proprietário de 2026-12-18), e qualquer reestruturação aguarda a decisão do proprietário
+    (conflito 16 do STATUS).
+- text: >-
+    2026-12-19 — STATUS conflict 16 resolved on new records (retrieval drop 0abec5f7…):
+    Simplício José Ferreira Armond (P-0016) is her son José Cezário's son (F-0026) and Eliza
+    Balbina de Toledo (P-0017) is her son Francisco Leocádio's daughter (F-0030), so both
+    spouses are her grandchildren and she is the owner's 4×-great-grandmother twice
+    (Ahnentafel 65 and 69; pedigree collapse). Two corrections, image-checked 2026-12-19 and
+    reported to the lead: (1) the deed catalogued as PRB-0007 is dated 2 August 1872
+    ("se-/tenta e dois"), not 1862, and is the same page as PRB-0017 image 00277; per the
+    producer's transcription it ratifies her husband's purchase of the Concórdia on 26 April
+    1848, and her son Aureliano signs it for her "por não saber escrever". She did not buy the
+    fazenda as a widow in 1862. (2) PRB-0009 p5 reads "Por m.a Mãi D. Mathildes Maria de Jezus
+    / Aureliano de Sales Toledo": she was signed for at the 1867 louvação. With PRB-0018
+    (signed for in 1852 and 1865, "por naõ saber ler nem escrever"; "muito velha, quaze cega"
+    in September 1868) and PRB-0017 (1872, 1877), she could neither read nor write; the
+    profile's literacy paragraph is rewritten. New, per the producer: she was alive in 1872
+    (PRB-0018 p.311) and a living party on 22 October 1877, signed for by Francisco Leocádio
+    (PRB-0017), which weighs against the "1877" date of PRB-0003's "finada avó" deed. This
+    supersedes the third note's "PRB-0009-p5 records her signing the Termo de Louvaçao in
+    person" (she was alive, but signed for) and the pending-adjudication sentences of the
+    2026-12-18 (f) note; the notes above are kept as history.
+  text_pt: >-
+    2026-12-19 — Conflito 16 do STATUS resolvido com registros novos (entrega da pesquisa
+    0abec5f7…): Simplício José Ferreira Armond (P-0016) é filho de seu filho José Cezário
+    (F-0026) e Eliza Balbina de Toledo (P-0017) é filha de seu filho Francisco Leocádio
+    (F-0030), de modo que os dois cônjuges são seus netos e ela é pentavó do proprietário duas
+    vezes (Ahnentafel 65 e 69; colapso de pedigree). Duas correções, conferidas nas imagens em
+    2026-12-19 e comunicadas ao responsável: (1) a escritura catalogada como PRB-0007 é de 2
+    de agosto de 1872 ("se-/tenta e dois"), não de 1862, e é a mesma página que a imagem 00277
+    de PRB-0017; segundo a transcrição do produtor, ratifica a compra da Concórdia pelo marido
+    em 26 de abril de 1848, e o filho Aureliano assina por ela "por não saber escrever". Ela
+    não comprou a fazenda como viúva em 1862. (2) PRB-0009 p5 lê-se "Por m.a Mãi D. Mathildes
+    Maria de Jezus / Aureliano de Sales Toledo": na louvação de 1867 assinaram por ela. Com
+    PRB-0018 (assinaram por ela em 1852 e 1865, "por naõ saber ler nem escrever"; "muito
+    velha, quaze cega" em setembro de 1868) e PRB-0017 (1872, 1877), ela não sabia ler nem
+    escrever; o parágrafo do perfil sobre letramento foi reescrito. Novo, segundo o produtor:
+    estava viva em 1872 (PRB-0018 p.311) e era parte viva em 22 de outubro de 1877, com
+    Francisco Leocádio assinando por ela (PRB-0017), o que pesa contra a data "1877" da
+    escritura da "finada avó" de PRB-0003. Isto supera o "PRB-0009-p5 registra que ela assinou
+    o Termo de Louvaçao pessoalmente" da terceira nota (estava viva, mas assinaram por ela) e
+    as frases de decisão pendente da nota de 2026-12-18 (f); as notas acima ficam como
+    histórico.
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** In 1862, as a widow, she bought the Fazenda da Concórdia outright, acting "por si como meeira, e também como inventariante e cabeça do casal, em nome de todos seus filhos" — a woman contracting for a large estate in her own right, which was exceptional legal visibility for a woman of her generation (PRB-0007).
+  - **[record per the producer]** On 2 August 1872, as widow, meeira and inventariante "em
+  nome de todos seos filhos", she took the deed that ratified her late husband's 1848 purchase
+  of the Fazenda da Concórdia — a woman contracting for a large estate in her own right,
+  though she could not sign it: "assignando pela outorgada compradora por não saber escrever
+  seo filho Aurelianno de Salles Toledo" (PRB-0017, images 00277–00281). The same deed is
+  catalogued as PRB-0007, where it was dated 1862 — "se-/tenta e dois" is 1872 — and read as a
+  purchase of her own (superseded 2026-12-19).
 
-  - **[PROVEN]** Her 1879 estate inventory names her as the owner of an enslaved woman, Martinha, donated to her by her uncle Capitão Manoel Rodrigues de Lima of São José d'El Rei — direct evidence that enslaved labour formed part of her estate's wealth (PRB-0006).
+  - **[PROVEN]** Her 1879 estate inventory names her as the owner of an enslaved woman,
+  Martinha, donated to her by her uncle Capitão Manoel Rodrigues de Lima of São José d'El Rei
+  — direct evidence that enslaved labour formed part of her estate's wealth (PRB-0006).
 
-  - **[CONTEXTUAL]** She lived through the entire arc of the Brazilian slave-owning economy: born in 1795 under the colonial system, she bought her fazenda in 1862 using enslaved labour, and died in March 1879 — nine years before abolition would have ended that system for her successors.
+  - **[CONTEXTUAL]** She lived through the entire arc of the Brazilian slave-owning economy:
+  born in 1795 under the colonial system, she headed from about 1855 a coffee fazenda worked
+  by enslaved people — 21 of them pledged with it in 1865 (PRB-0018, per the producer) — and
+  died in March 1879, nine years before abolition would have ended that system for her
+  successors.
 
-  - **[INFERRED]** Her 1879 estate, divided among grandchild-heirs under Brazilian partible inheritance, is the mechanism by which Toledo land wealth became a one-time cash windfall rather than an ongoing asset for the Armond line — the fazenda sold, the proceeds split, and no land base survived into the next generation.
+  - **[INFERRED]** Her 1879 estate, divided among grandchild-heirs under Brazilian partible
+  inheritance, is the mechanism by which Toledo land wealth became a one-time cash windfall
+  rather than an ongoing asset for the Armond line — the fazenda sold, the proceeds split, and
+  no land base survived into the next generation.
 
-  - **[CONTEXTUAL]** She married at São João del Rei in 1810, not in either spouse's home parish of Barbacena, which explains why a sweep of Barbacena marriage registers found nothing. Marrying in a neutral third city was consistent with 19th-century ecclesiastical practice when both parties came from elsewhere.
+  - **[CONTEXTUAL]** She married at São João del Rei in 1810, not in either spouse's home
+  parish of Barbacena, which explains why a sweep of Barbacena marriage registers found
+  nothing. Marrying in a neutral third city was consistent with 19th-century ecclesiastical
+  practice when both parties came from elsewhere.
 
-  - **[INFERRED]** Her documented lifespan of roughly 84 years (~1795–1879) spans Brazilian independence, two emperors, the coming of the railways to the Zona da Mata and the coffee boom — an unusually long and historically dense life traceable through multiple primary records.
+  - **[INFERRED]** Her documented lifespan of roughly 84 years (~1795–1879) spans Brazilian
+  independence, two emperors, the coming of the railways to the Zona da Mata and the coffee
+  boom — an unusually long and historically dense life traceable through multiple primary
+  records.
 
   ## Identity
 
-  **Mathilde Maria de Jesus** (register *Mathilde / Mathildes*; also **Mathilde Luiza de
-  Toledo** in her son's 1909 death, a married-surname form, CIV-0024). The landowning
-  widow-matriarch of the Fazenda da Concórdia and grandmother of Eliza Balbina
-  de Toledo (P-0017). [PROVEN]
+  **Mathilde Maria de Jesus** (register *Mathilde / Mathildes*; "Matthildes Maria de Jesus"
+  and "Mathildes Maria de Jezus" in the 1867–1872 commercial suit, PRB-0018; "Matildes Maria
+  de Jezus" where her son signed for her in 1872 and 1877, PRB-0017; also **Mathilde Luiza de
+  Toledo** in her son's 1909 death, a married-surname form, CIV-0024). The widow-matriarch of
+  the Fazenda da Concórdia and the grandmother of **both** Simplício José Ferreira Armond
+  (P-0016) and Eliza Balbina de Toledo (P-0017), who married each other. [PROVEN]
 
-  - **Born:** Barbacena, baptized 22 March 1795 [LEAD] — from a secondary (Themudo)
-  citation; the baptism image is not yet held. Both her 1810 marriage (PAR-0023) and her
-  daughter Carolina's 1821 Barbacena baptism (PAR-0017) confirm her Barbacena origin.
+  - **Born:** Barbacena, baptized 22 March 1795 [LEAD] — from a secondary (Themudo) citation;
+  the baptism image is not yet held. Both her 1810 marriage (PAR-0023) and her daughter
+  Carolina's 1821 Barbacena baptism (PAR-0017) confirm her Barbacena origin.
 
-  - **Parents:** Alferes Amaro da Silva Xavier (P-0059) and Ignez Francisca de Lima
-  (P-0060), both born and baptized in Barbacena [PROVEN] — named in her 1810 marriage act
-  (PAR-0023).
+  - **Parents:** Alferes Amaro da Silva Xavier (P-0059) and Ignez Francisca de Lima (P-0060),
+  both born and baptized in Barbacena [PROVEN] — named in her 1810 marriage act (PAR-0023).
 
-  - **Marriage:** to Ladisláo Egídio Ferreira de Toledo (P-0056), 8 May 1810, at the matriz
-  de São João del Rei [PROVEN] (PAR-0023) — they married there, not in either home parish,
-  which explains the earlier negative result in the Barbacena marriage books.
+  - **Marriage:** to Ladisláo Egídio Ferreira de Toledo (P-0056), 8 May 1810, at the matriz de
+  São João del Rei [PROVEN] (PAR-0023) — they married there, not in either home parish, which
+  explains the earlier negative result in the Barbacena marriage books.
 
-  - **Children:** eight, per her husband's 1867 inventário (PRB-0009): Maria Perpétua,
-  Ignez Umbelina, Carolina Leopoldina, Francisco Leocádio (P-0061), Aureliano de Sales,
-  Cezário José, António Ladislão (P-0063, "surdo e mudo"), and José Cezário de Toledo Lima
-  (P-0054) — the ancestor of our line. A further daughter, Carolina (bapt. 1821, PAR-0017),
-  is also documented.
+  - **Children:** eight, per her husband's 1867 inventário (PRB-0009): Maria Perpétua, Ignez
+  Umbelina, Carolina Leopoldina, Francisco Leocádio (P-0061), Aureliano de Sales, Cezário
+  José, António Ladislão (P-0063, "surdo e mudo"), and José Cezário de Toledo Lima (P-0054).
+  Two of them are the owner's ancestors: José Cezário, father of Simplício, and Francisco
+  Leocádio, father of Eliza (his parentage strong-evidence, conflict #15 leaning "son"). A
+  further daughter, Carolina (bapt. 1821, PAR-0017), is also documented.
 
   - **Death:** 12 March 1879, at the Fazenda da Concórdia (Leopoldina, MG) [PROVEN] — the
   opening juramento of her own 1879 estate inventory swears she "faleceu em o dia doze de
-  Março proximo passado" (PRB-0006). Her estate ran a six-year partition.
+  Março proximo passado" (PRB-0006). Her estate ran a six-year partition. In September 1868
+  her counsel asked that she be sworn at home "por ser mulher muito velha, quaze cega"
+  (PRB-0018 p.188, per the producer), and she was still a living party, signed for by her son
+  Francisco Leocádio, on 22 October 1877 (PRB-0017).
 
   ## Standing and profession
 
-  - **Widowed matriarch and purchaser of the Fazenda da Concórdia** [PROVEN] — by a deed of
-  2 August 1862 she bought the fazenda from Felippe Barbosa Castro, acting "por si como
-  meeira, e também como inventariante e cabeça do casal, em nome de todos seus filhos"
-  (PRB-0007). She headed the conjugal estate as a widow, her husband Ladisláo having died
-  before that date.
+  - **Widowed matriarch and head of the Concórdia household** [record per the producer]. Her
+  husband bought the fazenda on 26 April 1848; after his death (about 1855) she headed the
+  casal as meeira and inventariante, with her son José Cezário administering her fazenda from
+  1855 and handling her business by letter to Rio (PRB-0018 pp.193, 204). On 2 August 1872 she
+  took the deed ratifying the 1848 purchase, acting "por si como meeira, e tambem como
+  inventariante e cabeça de casal em nome de todos seos filhos" (PRB-0017; the same deed as
+  PRB-0007, misdated 1862). In 1867 her casal was sued with José Cezário's heirs by the Rio
+  house Leal & Santos for debts he had contracted largely to pay her household's (PRB-0018).
 
   - **Slaveholder** [PROVEN] — a certidão in her 1879 inventário records that her uncle
-  Capitão Manoel Rodrigues de Lima had donated the enslaved woman Martinha to "minha
-  sobrinha Mathilde Maria de Jesus" (PRB-0006); Martinha is among the estate's assets.
+  Capitão Manoel Rodrigues de Lima had donated the enslaved woman Martinha to "minha sobrinha
+  Mathilde Maria de Jesus" (PRB-0006); Martinha is among the estate's assets.
 
-  - **Niece of Capitão Manoel Rodrigues de Lima** of São José d'El Rei [PROVEN of the
-  kinship] — the same certidão calls her his niece; he had bought Martinha from a "Dona
-  Francisca de Lima" who, if the "irmã" reading holds, is his sister and Mathilde's own
-  mother Ignez Francisca de Lima (an uncertain read requiring image verification). [LEAD]
+  - **Niece of Capitão Manoel Rodrigues de Lima** of São José d'El Rei [PROVEN of the kinship]
+  — the same certidão calls her his niece; he had bought Martinha from a "Dona Francisca de
+  Lima" who, if the "irmã" reading holds, is his sister and Mathilde's own mother Ignez
+  Francisca de Lima (an uncertain read requiring image verification). [LEAD]
 
-  - She and her husband were at Barbacena in 1821 (PAR-0017), before the family's move east
-  to the Rio Pardo / Leopoldina region; her son José Cezário registered the Concórdia land
-  in 1856 "por minha Mãe" (i.e. on her behalf, she then living, GOV-0003).
+  - She and her husband were at Barbacena in 1821 (PAR-0017), before the family's move east to
+  the Rio Pardo / Leopoldina region; her son José Cezário registered the Concórdia land in
+  1856 "por minha Mãe" (i.e. on her behalf, she then living, GOV-0003). In January 1852 she
+  and Ladisláo were living in the district of Rio Pardo, in the termo of the Villa do Mar
+  d'Hespanha (PRB-0018 p.228, per the producer).
 
   ## Family and social network
 
   She married into the Ferreira de Toledo family — her husband was a son of Capitão Joaquim
   José Ferreira de Toledo (P-0057) and D. Ritta Angélica Rodrigues (P-0058). Her 1879 estate
   is the linchpin document of the Toledo line: it enumerates her grandchildren by heir-group
-  and names item 5, "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo"
-  — with a pencilled "N" (neto) above Simplício's name: the grandchild entered under heir
-  #4, José Cezário, is Simplício himself, and Eliza is named as his wife (PRB-0006). Eliza
-  is her granddaughter on either reading, but the 1885 cálculo of the same inventário places
-  her in Francisco Leocádio's line ("Quarto. Dona Elisa Baldoina de Toledo e seu marido
-  Simplicio José Ferreira Armond") and counts Simplício among José Cezário's eight children.
-  The repository still models Eliza as José Cezário's daughter (a hypothesis since
-  2026-12-18); identifying the line through Simplício is a model change pending the owner
-  (STATUS conflict 16). Her grandchildren later sold their inherited Concórdia land, citing
-  "sua finada avó Dona Mathilde Maria de Jesus" (PRB-0003, PRB-0004).
+  and enters under heir #4, José Cezário, "Simplicio José Ferreira Armond, cazado com D. Eliza
+  Balbina de Tolledo", with a pencilled "N" (neto) above Simplício's name (PRB-0006); its 1885
+  partilha places Simplício among José Cezário's children and Eliza among Francisco Leocádio's
+  ("Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira Armond"). Since
+  2026-12-19 the repository models exactly that (STATUS conflict 16, resolved): **Simplício
+  (P-0016) and Eliza (P-0017) are both her grandchildren**, first cousins who married after
+  the dispensation of 27 November 1871 (PAR-0143), so she stands twice in the owner's pedigree
+  (Ahnentafel 65 and 69). Until then the repository counted only Eliza, as José Cezário's
+  daughter (link now rejected). Her grandchildren later sold their inherited Concórdia land,
+  citing "sua finada avó Dona Mathilde Maria de Jesus" (PRB-0003, PRB-0004).
 
   ## What we can extrapolate
 
-  *Mathilde is the high-water mark of the owner's whole tree — the only ancestor documented
-  acquiring substantial heritable capital in her own name — and simultaneously the point at
-  which that capital begins to dissolve. Her line runs to the repository owner as his
-  4×-great-grandmother, through José Cezário de Toledo Lima (P-0054) → Eliza Balbina de
-  Toledo (P-0017) → Aristão Ferreira Armond (P-0008) → Geraldo Paz Armond (P-0004) — on the
-  current model; on the evidence of the 1885 cálculo the descent runs through both Simplício
-  and Eliza (owner's decision pending).*
+  *Mathilde is the high-water mark of the owner's whole tree — the head of the household that
+  held the largest estate documented in it — and simultaneously the point at which that
+  capital begins to dissolve. Her line runs to the repository owner, her 4×-great-grandson,
+  twice: through José Cezário de Toledo Lima (P-0054) → Simplício José Ferreira Armond
+  (P-0016), and through Francisco Leocádio de Toledo (P-0061) → Eliza Balbina de Toledo
+  (P-0017); Simplício and Eliza married, and their son Aristão Ferreira Armond (P-0008) was
+  the father of Geraldo Paz Armond (P-0004).*
 
   **1. Her standing came by three different routes, and only one of them produced capital
   [PROVEN base / INFERRED reading].** She was born to an **Alferes** (Amaro da Silva Xavier,
   P-0059) and married the son of a **Capitão** (Joaquim José Ferreira de Toledo, P-0057) in
-  1810 (PAR-0023) — a lateral match inside the militia-officer stratum of Minas, not a
-  climb. **[CONTEXTUAL]** Colonial and imperial militia rank conferred precedence, local
-  authority and the right to be addressed by title; it did not generally carry a salary. Her
-  natal and marital capital was therefore **status with no wage underneath it** —
-  structurally the same weakness that later undid the Armond side of the family. The land
-  came from neither inheritance: it came from a purchase she made herself, as a widow, in
-  1862 (PRB-0007).
+  1810 (PAR-0023) — a lateral match inside the militia-officer stratum of Minas, not a climb.
+  **[CONTEXTUAL]** Colonial and imperial militia rank conferred precedence, local authority
+  and the right to be addressed by title; it did not generally carry a salary. Her natal and
+  marital capital was therefore **status with no wage underneath it** — structurally the same
+  weakness that later undid the Armond side of the family. The land came from neither
+  inheritance: her husband bought it in 1848, and she took the deed as widow and inventariante
+  in 1872 (PRB-0017, per the producer).
 
   **2. The registers price her rank as precisely as they price the other end of the tree
   [PROVEN / INFERRED].** She is **Dona Mathilde** in every instrument that names her — the
-  1810 marriage, the 1862 deed, the 1867 and 1879 inventories, the grandchildren's 1877
-  sale. Her father is *Alferes*, her father-in-law *Capitão*, her uncle *Capitão*.
-  **[INFERRED]** Compare the Povoação registers on the owner's maternal side, where over
-  roughly ten held acts no Muniz Bytancourt ever receives an honorific and no wife is
-  written *Dona*, in books that style a witness *Capitão* freely (P-0042, PAR-0048). The two
-  lines that meet in this tree sit at opposite ends of the same notation.
+  1810 marriage, the 1872 deed, the 1867 and 1879 inventories, the grandchildren's 1877 sale.
+  Her father is *Alferes*, her father-in-law *Capitão*, her uncle *Capitão*. **[INFERRED]**
+  Compare the Povoação registers on the owner's maternal side, where over roughly ten held
+  acts no Muniz Bytancourt ever receives an honorific and no wife is written *Dona*, in books
+  that style a witness *Capitão* freely (P-0042, PAR-0048). The two lines that meet in this
+  tree sit at opposite ends of the same notation.
 
-  **3. She was literate, and literacy in this family tracks money exactly [PROVEN /
-  INFERRED].** She signed her own name at the Termo de Louvação of her husband's estate in
-  March 1867 (PRB-0009). **[CONTEXTUAL]** Female literacy in mid-century interior Minas was
-  rare and purchased — the daughters of officers and proprietors got it, nobody else did.
-  **[INFERRED]** Set that against Luiza Fernandes de Azevedo, who married into the owner's
-  maternal line in 1916 and had to be signed for by proxy "por não saber ler nem escrever"
-  (CIV-0006): a propertied woman signing in 1867 and a landless woman unable to sign fifty
-  years later is the sharpest single class measurement this repository holds.
+  **3. She could neither read nor write, and the record says so again and again [record per
+  the producer / PROVEN on PRB-0009 p5].** Her husband signed the 1852 mortgage himself;
+  someone else signed for her "por naõ saber ler nem escrever" (PRB-0018 p.224). Her sons
+  signed for her in 1865 ("A rogo de m.a Mãi D. Matildes Maria de Jezus e de meu Irmão Antonio
+  Ladislao de Tolledo p.r não saberem ler nem escrever", PRB-0018 p.101), at her husband's
+  louvação in 1867 ("Por m.a Mãi D. Mathildes Maria de Jezus / Aureliano de Sales Toledo",
+  PRB-0009 p5, re-read on the image 2026-12-19), at the 1872 deed ("por não saber escrever",
+  PRB-0017) and in 1877 (PRB-0017); by 1868 she was "muito velha, quaze cega" (PRB-0018
+  p.188). **[CONTEXTUAL]** Female literacy in mid-century interior Minas was rare and
+  purchased; in this household it was bought only for her granddaughters, three of whom signed
+  in 1867 (PRB-0008 fl.4v) [INFERRED]. Until 2026-12-19 this paragraph read the 1867 louvação
+  as her own signature and set her against Luiza Fernandes de Azevedo, signed for "por não
+  saber ler nem escrever" in 1916 (CIV-0006), as the sharpest class measurement in the
+  repository; that comparison is withdrawn — both women were signed for, fifty years apart,
+  and the class line in this family ran through its granddaughters.
 
   **4. Her wealth was land plus enslaved people — heritable, divisible, and one of the two
   destructible by law [PROVEN / CONTEXTUAL].** A certidão in her 1879 inventário records her
   uncle **Capitão Manoel Rodrigues de Lima** donating the enslaved woman **Martinha** to
   "minha sobrinha Mathilde Maria de Jesus"; Martinha and her daughter **Conquesta** are
-  tracked as estate assets (PRB-0006). **[INFERRED]** Labour arriving as a gift inside the
-  kin network is how this stratum capitalised itself — the exact opposite of the Muniz
-  compadrio, which circulated only godparenthood because it had nothing else to circulate.
-  **[CONTEXTUAL]** It is also the most fragile asset class she held: the 1888 abolition
-  wrote enslaved property to zero, and her husband's estate was still generating court hearings
-  in 1881.
+  tracked as estate assets (PRB-0006). **[INFERRED]** Labour arriving as a gift inside the kin
+  network is how this stratum capitalised itself — the exact opposite of the Muniz compadrio,
+  which circulated only godparenthood because it had nothing else to circulate.
+  **[CONTEXTUAL]** It is also the most fragile asset class she held: the 1888 abolition wrote
+  enslaved property to zero, and her husband's estate was still generating court hearings in
+  1881.
 
-  **5. Sized in period money, the purchase was real but middling [PROVEN sum / CONTEXTUAL
-  benchmark].** She bought the Fazenda da Concórdia for **six contos de réis** in August
-  1862 (PRB-0007). Against the period benchmarks used elsewhere in this repository — roughly
-  one conto for a prime enslaved adult, roughly 420$000 a year for a free rural labourer —
-  that is about six enslaved persons, or some fourteen years of a free labourer's wage.
-  **[INFERRED]** A working coffee-forest fazenda bought by a widow for her children, then;
-  not a magnate's estate. The Toledo ceiling is a long way above the Muniz floor, and still
-  a long way below a true provincial fortune.
+  **5. Sized in period money, the purchase was real but middling [record per the producer /
+  CONTEXTUAL benchmark].** Her husband bought the Fazenda da Concórdia for **six contos de
+  réis** in April 1848, the price the 1872 deed recites (PRB-0017; PRB-0007). Against the
+  period benchmarks (which are those of the 1860s, so they understate the 1848 price) used
+  elsewhere in this repository — roughly one conto for a prime enslaved adult, roughly 420$000
+  a year for a free rural labourer — that is about six enslaved persons, or some fourteen
+  years of a free labourer's wage. **[INFERRED]** A working coffee-forest fazenda bought by a
+  fazendeiro moving east, then; not a magnate's estate. The Toledo ceiling is a long way above
+  the Muniz floor, and still a long way below a true provincial fortune.
 
-  **6. She was already buying into a fragmented title [PROVEN / INFERRED].** The 1856 Lei de
-  Terras entries for the Curato do Rio Pardo show Concórdia held **"em commum"**: her son
+  **6. Her title was fragmented before it was ever deeded [PROVEN / INFERRED].** The 1856 Lei
+  de Terras entries for the Curato do Rio Pardo show Concórdia held **"em commum"**: her son
   José Cesário declares a 200-alqueire fazenda "por minha Mãe, irmãos, e cunhados", while
   Francisco Leocádio separately declares a couple of alqueires of his own **within the same
   fazenda** (GOV-0003). **[INFERRED]** Undivided co-ownership among mothers, siblings and
-  brothers-in-law is what partible inheritance looks like on the ground before anyone goes
-  to court: nobody owns a farm, everybody owns a fraction of one. Her 1862 purchase
-  consolidated a share into a structure that was already splitting.
+  brothers-in-law is what partible inheritance looks like on the ground before anyone goes to
+  court: nobody owns a farm, everybody owns a fraction of one. The 1872 deed of ratification,
+  taken by her "em nome de todos seos filhos", put a single title over a structure that was
+  already splitting.
 
   **7. The fragmentation arithmetic is documented, not hypothesised, and it is brutal
   [PROVEN].** Her husband's 1867 título de herdeiros lists **eight children** (PRB-0009). By
-  her own 1879 título, several of those eight were dead and represented by their own
-  children: heir #3 by six *representantes*, heir #4 by eight, heir #5 by six (PRB-0006).
-  **[INFERRED]** One estate therefore resolves into roughly thirty claimants in a single
-  step, turning a one-eighth share into something nearer a fiftieth. No fazenda survives
-  that, and none did.
+  her own 1879 título, several of those eight were dead and represented by their own children:
+  heir #3 by six *representantes*, heir #4 by eight, heir #5 by six (PRB-0006). **[INFERRED]**
+  One estate therefore resolves into roughly thirty claimants in a single step, turning a
+  one-eighth share into something nearer a fiftieth. No fazenda survives that, and none did.
 
   **8. The process of dividing consumed value as fast as the division did [PROVEN /
-  INFERRED].** Her husband's 1867 inventory was reopened by *embargos á partilha* in 1881,
-  the 1876 partition was declared null in 1882 and ordered redone — some **fifteen years**
-  of litigation (PRB-0009). (Until 2026-12-18 this paragraph cited an 1889 audiência in the
-  same autos; those two pages are an audiência of 29 May 1869 in her son José Cezário's own
-  inventário, now catalogued in PRB-0008.)
-  Her own 1879 estate was still unpartitioned in February 1884 and ran to a final
-  adjudication around 1886 (PRB-0002, PRB-0006). **[CONTEXTUAL]** Curators, appraisers,
-  escrivães, seals and court fees are all charged to the estate. **[INFERRED]** Partible
-  succession in this family did not merely divide the wealth; the machinery of dividing it
-  ate a share of its own.
+  INFERRED].** Her husband's 1867 inventory was reopened by *embargos á partilha* in 1881, the
+  1876 partition was declared null in 1882 and ordered redone — some **fifteen years** of
+  litigation (PRB-0009). (Until 2026-12-18 this paragraph cited an 1889 audiência in the same
+  autos; those two pages are an audiência of 29 May 1869 in her son José Cezário's own
+  inventário, now catalogued in PRB-0008.) Her own 1879 estate was still unpartitioned in
+  February 1884 and ran to a final adjudication around 1886 (PRB-0002, PRB-0006).
+  **[CONTEXTUAL]** Curators, appraisers, escrivães, seals and court fees are all charged to
+  the estate. **[INFERRED]** Partible succession in this family did not merely divide the
+  wealth; the machinery of dividing it ate a share of its own.
 
   **9. And the destitution is stated in the family's own words, in court [PROVEN].** On 12
   February 1884, in his own hand, **Simplício José Ferreira Armond** petitioned the orphans'
-  judge to force the long-delayed partition — explicitly not for his own benefit, but
-  because he had **"parentes colateraes em estado de indigencia"** whose suffering receiving
-  their shares would greatly relieve (PRB-0002). **[INFERRED]** Five years after the death
-  of a fazenda-owning matriarch, some of her collateral descendants were destitute, and a
-  family member said so on a stamped sheet before a judge. It is the plainest evidence in
-  this repository that partible inheritance did not merely thin an estate — it dropped
-  people out of the class it had supported.
+  judge to force the long-delayed partition — explicitly not for his own benefit, but because
+  he had **"parentes colateraes em estado de indigencia"** whose suffering receiving their
+  shares would greatly relieve (PRB-0002). **[INFERRED]** Five years after the death of a
+  fazenda-owning matriarch, some of her collateral descendants were destitute, and a family
+  member said so on a stamped sheet before a judge. It is the plainest evidence in this
+  repository that partible inheritance did not merely thin an estate — it dropped people out
+  of the class it had supported.
 
   **10. The family was already converting off the land while the estate was still in court
   [PROVEN / INFERRED].** Her 1879 título records a fifteen-year-old grandson, **Geraldo
@@ -409,40 +505,44 @@ profile: >-
   was moving up into a trade and this boy was moving sideways out of a disintegrating
   inheritance.
 
-  **11. Her land was coffee-frontier land, and that dated it [CONTEXTUAL].** Born at
-  Barbacena about 1795 and married at São João del Rei in 1810, she began in the depleted
-  gold-economy highlands of the Campo das Vertentes; by 1856 the family was at Rio Pardo, in
-  the Leopoldina coffee zone (GOV-0003). That eastward move onto the Zona da Mata frontier
-  is the standard Minas trajectory of the first half of the century, and it worked — but it
-  tied the estate's value to coffee. **[CONTEXTUAL]** The labour disruption of 1888, soil
-  exhaustion and the long price decline gutted that regional base in the decades immediately
-  after her grandchildren sold out.
+  **11. Her land was coffee-frontier land, and that dated it [CONTEXTUAL].** Born at Barbacena
+  about 1795 and married at São João del Rei in 1810, she began in the depleted gold-economy
+  highlands of the Campo das Vertentes; by 1856 the family was at Rio Pardo, in the Leopoldina
+  coffee zone (GOV-0003). That eastward move onto the Zona da Mata frontier is the standard
+  Minas trajectory of the first half of the century, and it worked — but it tied the estate's
+  value to coffee. **[CONTEXTUAL]** The labour disruption of 1888, soil exhaustion and the
+  long price decline gutted that regional base in the decades immediately after her
+  grandchildren sold out.
 
   **12. One material conflict must not be smoothed over [OPEN].** The 25 May 1877 Concórdia
-  sale deed describes the grandchildren as selling land inherited from **"sua finada avó
-  Dona Mathildes Maria de Jezus"** (PRB-0003) — that is, it calls her already deceased —
-  while her own inventory places her death on 12 March 1879 (PRB-0006) and Simplício's 1884
-  petition recalls her dying "a cerca de 4 annos" (PRB-0002). The two cannot both be right
-  as read. Candidate explanations are a misread year on the 1877 traslado (the cataloguer's
-  marginal note itself reads "18[7]7" with the third digit uncertain) or a misidentified
-  grandmother, but the heir-set in the 1877 deed matches her own 1879 representantes
-  exactly. **[OPEN]** The conflict is recorded here rather than resolved; it needs the deed
-  image re-read against the inventory.
+  sale deed describes the grandchildren as selling land inherited from **"sua finada avó Dona
+  Mathildes Maria de Jezus"** (PRB-0003) — that is, it calls her already deceased — while her
+  own inventory places her death on 12 March 1879 (PRB-0006) and Simplício's 1884 petition
+  recalls her dying "a cerca de 4 annos" (PRB-0002). The two cannot both be right as read.
+  Candidate explanations are a misread year on the 1877 traslado (the cataloguer's marginal
+  note itself reads "18[7]7" with the third digit uncertain) or a misidentified grandmother,
+  but the heir-set in the 1877 deed matches her own 1879 representantes exactly. **[OPEN]**
+  The conflict is recorded here rather than resolved; it needs the deed image re-read against
+  the inventory. A new record now weighs on it: she was a living party in the Retiro divisão,
+  signed for by her son Francisco Leocádio, on 22 October 1877 (PRB-0017, per the producer),
+  and alive at the 2 August 1872 deed — so the "finada avó" deed cannot be of May 1877 as
+  read, and the misread-year explanation is strongly favoured [INFERENCE].
 
-  **Synthesis — the peak and the mechanism.** Mathilde acquired what nobody else in this
-  tree acquired: a working fazenda, in her own name, as a widow, against the grain of what
-  women of her generation were normally able to do. Everything after that is the machinery
+  **Synthesis — the peak and the mechanism.** Mathilde headed what nobody else in this tree
+  held: a working fazenda, carried for her husband's heirs and finally deeded to her as widow
+  and inventariante in 1872, against the grain of what women of her generation — unable, like
+  her, to sign their names — were normally able to do. Everything after that is the machinery
   of dispersal — an already-common title, eight children, thirty-odd grandchild-claimants,
-  fifteen years of litigation on one estate and seven on the other, enslaved assets that
-  abolition would void, a coffee economy about to turn, and the land itself sold off to a
-  neighbouring Capitão. **[INFERRED]** What reached her granddaughter Eliza, and through
-  Eliza the Armond conjugal line (and, on the evidence of the 1885 recapitulação, through
-  Simplício as well — the couple's single 1:539$738 entry joins his share in José Cezário's
-  line and hers in Francisco Leocádio's [INFERRED arithmetic]), was therefore a **one-time
-  cash quota rather than a base**: real money once, no ground underneath it afterwards. That
-  is precisely why Eliza's grandson Geraldo Paz Armond was a *padeiro* in Volta Redonda. And
-  it is why the owner's two grandfathers — Geraldo the baker, descending from this fazenda,
-  and Antenor Muniz the plumber, ascending from an Azorean smallholding (P-0006) — ended as
+  fifteen years of litigation on one estate and seven on the other, a Rio commission house's
+  claim on her son's estate, enslaved assets that abolition would void, a coffee economy about
+  to turn, and the land itself sold off to a neighbouring Capitão. **[INFERRED]** What reached
+  the Armond couple — her grandson Simplício and her granddaughter Eliza, each through a
+  different son — was a **one-time cash quota rather than a base**: their single 1:539$738
+  entry in the 1885 recapitulação joins his share in José Cezário's line and hers in Francisco
+  Leocádio's [INFERRED arithmetic], real money once, no ground underneath it afterwards. That
+  is precisely why their grandson Geraldo Paz Armond was a *padeiro* in Volta Redonda. And it
+  is why the owner's two grandfathers — Geraldo the baker, descending from this fazenda, and
+  Antenor Muniz the plumber, ascending from an Azorean smallholding (P-0006) — ended as
   tradesmen in the same steel city, having travelled there from opposite ends of the social
   scale.
 
@@ -454,18 +554,29 @@ profile: >-
   - The "irmã" reading of the Martinha certidão (Francisca de Lima as her mother and the
   Capitão's sister) — needs image verification. [OPEN]
 
-  - The "Luiza" element in the 1909 death-record variant (CIV-0024) — clerical, or a
-  genuine middle name. [OPEN]
+  - The "Luiza" element in the 1909 death-record variant (CIV-0024) — clerical, or a genuine
+  middle name. [OPEN]
+
+  - The year of the "25 May 1877" Concórdia sale deed (PRB-0003), now contradicted by her
+  appearance as a living party in October 1877 (PRB-0017). [OPEN]
 
   ## Sources held (this repository)
 
   - PAR-0023 (1810 São João del Rei marriage — her parents) · PAR-0017 (daughter Carolina's
-  1821 Barbacena baptism) · PRB-0007 (1862 Concórdia purchase deed — she as widow / cabeça
-  do casal).
+  1821 Barbacena baptism) · PRB-0007 (the Concórdia deed of 2 August 1872, catalogued as of
+  1862 — the ratification of her husband's 1848 purchase, taken by her as widow and
+  inventariante; the date flagged for correction 2026-12-19).
 
-  - PRB-0009 (her husband's 1867 inventário — her eight children) · PRB-0006 (her own 1879
-  inventário — death date, the Eliza heir line, the Martinha certidão) · PRB-0003 /
-  PRB-0004 (1870s–80s deeds citing her as the grandchildren's avó).
+  - PRB-0009 (her husband's 1867 inventário — her eight children; the 1867 louvação where her
+  son signs for her) · PRB-0006 (her own 1879 inventário — death date, the heir lines of
+  Simplício and Eliza, the Martinha certidão; the 1885 partilha) · PRB-0003 / PRB-0004
+  (1870s–80s deeds citing her as the grandchildren's avó) · PRB-0017 (1876–1877 Retiro divisão
+  — the 1872 deed and its extract; her heirs and herself as one condomínio; alive in October
+  1877) · PRB-0018 (1867–1872 Leal & Santos suit — "muito velha, quaze cega", 1868; the 1852
+  mortgage and the 1865 letter signed for her) · PRB-0019 (1870–1877 execution — her casal's
+  titles of debt) · PAR-0143 (1871 dispensation of her grandchildren Simplício and Eliza).
+  PRB-0017, PRB-0018 and PRB-0019 were catalogued on 2026-12-19 from the producer's
+  transcriptions.
 
   - CIV-0024 (son António Ladislão's 1909 death — the "Mathilde Luiza de Toledo" variant) ·
   GOV-0003 (1856 Rio Pardo land registry — Concórdia held "por minha Mãe").
@@ -475,229 +586,274 @@ profile: >-
 
   ## Regional and migration context
 
-  Her life traces the standard eastward march of a Minas Gerais propertied family in the
-  first half of the nineteenth century. She was born and baptised in the **Freguesia de
-  Barbacena** about 1795 [LEAD on the date; PROVEN on the parish, PAR-0023], married at the
-  **Matriz de Nossa Senhora do Pilar, São João del Rei**, on 8 May 1810 (PAR-0023), baptised
-  a son there in 1813 (PAR-0050) and a daughter back at the Capela dos Remédios in Barbacena
-  in 1821 (PAR-0017). [CONTEXTUAL] That is the old **Campo das Vertentes** — the highland
-  gold-economy core, by then long past its peak, with its capital seeking new employment.
+  Her life traces the standard eastward march of a Minas Gerais propertied family in the first
+  half of the nineteenth century. She was born and baptised in the **Freguesia de Barbacena**
+  about 1795 [LEAD on the date; PROVEN on the parish, PAR-0023], married at the **Matriz de
+  Nossa Senhora do Pilar, São João del Rei**, on 8 May 1810 (PAR-0023), baptised a son there
+  in 1813 (PAR-0050) and a daughter back at the Capela dos Remédios in Barbacena in 1821
+  (PAR-0017). [CONTEXTUAL] That is the old **Campo das Vertentes** — the highland gold-economy
+  core, by then long past its peak, with its capital seeking new employment.
 
-  By 1856 the family is on the coffee frontier: her son declares the Fazenda da Concórdia in
-  the **Curato do Rio Pardo, Município de Villa Leopoldina** "por minha Mãe, irmãos, e
-  cunhados" (GOV-0003), and in 1862 she buys the fazenda outright (PRB-0007). [CONTEXTUAL]
-  The move from the depleted mining highlands east into the **Zona da Mata Mineira** was the
-  dominant Minas family migration of the period, driven by fertile virgin forest, the
-  expanding coffee economy and, from mid-century, the railway. She died at the Concórdia on
-  12 March 1879 (PRB-0006) — the family's move east was hers, and it was the last one it
-  made with land under it.
+  By 1848 the family is on the coffee frontier: her husband buys the Fazenda da Concórdia in
+  April of that year (PRB-0017, per the producer); in January 1852 the couple live in the
+  district of Rio Pardo (PRB-0018); in 1856 her son declares the fazenda in the **Curato do
+  Rio Pardo, Município de Villa Leopoldina** "por minha Mãe, irmãos, e cunhados" (GOV-0003);
+  and in 1872 she takes its deed (PRB-0017; PRB-0007). [CONTEXTUAL] The move from the depleted
+  mining highlands east into the **Zona da Mata Mineira** was the dominant Minas family
+  migration of the period, driven by fertile virgin forest, the expanding coffee economy and,
+  from mid-century, the railway. She died at the Concórdia on 12 March 1879 (PRB-0006) — the
+  family's move east was hers, and it was the last one it made with land under it.
 
   ## Where to go today
 
-  - **Baptism (1795):** Catedral Basílica Nossa Senhora da Piedade, Barbacena, MG [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)
+  - **Baptism (1795):** Catedral Basílica Nossa Senhora da Piedade, Barbacena, MG [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)
 
-  - **Marriage (1810):** Catedral Basílica Nossa Senhora do Pilar, São João del-Rei, MG (colonial
-  matriz; coords -21.135278, -44.261944) [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=-21.135278,-44.261944)
+  - **Marriage (1810):** Catedral Basílica Nossa Senhora do Pilar, São João del-Rei, MG
+  (colonial matriz; coords -21.135278, -44.261944) [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=-21.135278,-44.261944)
 
-  - **Where she lived and died (1879):** Fazenda da Concórdia (Rio Pardo/Thebes), Leopoldina/Argirita,
-  MG (rural; municipality anchor) [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Leopoldina%2C%20Minas%20Gerais)
+  - **Where she lived and died (1879):** Fazenda da Concórdia (Rio Pardo/Thebes),
+  Leopoldina/Argirita, MG (rural; municipality anchor) [APPROX] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Leopoldina%2C%20Minas%20Gerais)
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** Em 1862, como viúva, ela comprou a Fazenda da Concórdia integralmente, agindo "por si como meeira, e também como inventariante e cabeça do casal, em nome de todos seus filhos" — uma mulher contratando por um grande espólio em nome próprio, visibilidade jurídica excepcional para uma mulher de sua geração (PRB-0007).
+  - **[registro segundo o produtor]** Em 2 de agosto de 1872, como viúva, meeira e
+  inventariante "em nome de todos seos filhos", recebeu a escritura que ratificava a compra da
+  Fazenda da Concórdia feita em 1848 pelo falecido marido — uma mulher contratando por uma
+  grande propriedade em nome próprio, embora não pudesse assiná-la: "assignando pela outorgada
+  compradora por não saber escrever seo filho Aurelianno de Salles Toledo" (PRB-0017, imagens
+  00277–00281). A mesma escritura está catalogada como PRB-0007, onde foi datada de 1862 —
+  "se-/tenta e dois" é 1872 — e lida como compra dela própria (superado em 2026-12-19).
 
-  - **[PROVEN]** Seu inventário de 1879 a nomeia como proprietária da mulher escravizada Martinha, doada a ela por seu tio Capitão Manoel Rodrigues de Lima, de São José d'El Rei — evidência direta de que o trabalho escravizado integrava a riqueza do seu espólio (PRB-0006).
+  - **[PROVEN]** Seu inventário de 1879 a nomeia como proprietária da mulher escravizada
+  Martinha, doada a ela por seu tio Capitão Manoel Rodrigues de Lima, de São José d'El Rei —
+  evidência direta de que o trabalho escravizado integrava a riqueza do seu espólio
+  (PRB-0006).
 
-  - **[CONTEXTUAL]** Ela viveu todo o arco da economia escravista brasileira: nascida em 1795 sob o sistema colonial, comprou sua fazenda em 1862 valendo-se do trabalho escravizado, e faleceu em março de 1879 — nove anos antes de a abolição encerrar esse sistema para seus sucessores.
+  - **[CONTEXTUAL]** Viveu todo o arco da economia escravista brasileira: nascida em 1795 sob
+  o sistema colonial, chefiou a partir de cerca de 1855 uma fazenda de café trabalhada por
+  pessoas escravizadas — 21 delas dadas em garantia com a fazenda em 1865 (PRB-0018, segundo o
+  produtor) — e faleceu em março de 1879, nove anos antes de a abolição encerrar esse sistema
+  para seus sucessores.
 
-  - **[INFERRED]** Seu espólio de 1879, dividido entre os netos-herdeiros pela herança partível brasileira, é o mecanismo pelo qual a riqueza fundiária dos Toledo se converteu em ganho único em dinheiro — a fazenda vendida, os recursos divididos, e nenhuma base fundiária sobreviveu para a geração seguinte.
+  - **[INFERRED]** Seu espólio de 1879, dividido entre os netos-herdeiros pela herança
+  partível brasileira, é o mecanismo pelo qual a riqueza fundiária dos Toledo se converteu em
+  ganho único em dinheiro — a fazenda vendida, os recursos divididos, e nenhuma base fundiária
+  sobreviveu para a geração seguinte.
 
-  - **[CONTEXTUAL]** Ela se casou em São João del Rei em 1810, e não na freguesia de origem de nenhum dos cônjuges, Barbacena — o que explica por que uma varredura dos registros de casamento de Barbacena não encontrou nada. Casar numa terceira cidade neutra era coerente com a prática eclesiástica oitocentista quando ambos os cônjuges vinham de fora.
+  - **[CONTEXTUAL]** Ela se casou em São João del Rei em 1810, e não na freguesia de origem de
+  nenhum dos cônjuges, Barbacena — o que explica por que uma varredura dos registros de
+  casamento de Barbacena não encontrou nada. Casar numa terceira cidade neutra era coerente
+  com a prática eclesiástica oitocentista quando ambos os cônjuges vinham de fora.
 
-  - **[INFERRED]** Sua expectativa de vida documentada de aproximadamente 84 anos (~1795–1879) abrange a independência do Brasil, dois imperadores, a chegada das ferrovias à Zona da Mata e o boom do café — uma vida invulgarmente longa e historicamente densa, rastreável por múltiplos registros primários.
+  - **[INFERRED]** Sua expectativa de vida documentada de aproximadamente 84 anos (~1795–1879)
+  abrange a independência do Brasil, dois imperadores, a chegada das ferrovias à Zona da Mata
+  e o boom do café — uma vida invulgarmente longa e historicamente densa, rastreável por
+  múltiplos registros primários.
 
   ## Identidade
 
-  **Mathilde Maria de Jesus** (no registro *Mathilde / Mathildes*; também **Mathilde Luiza
-  de Toledo** no óbito de 1909 de seu filho, uma forma de sobrenome de casada, CIV-0024). A
-  matriarca viúva e proprietária da Fazenda da Concórdia e avó de Eliza Balbina de
-  Toledo (P-0017). [PROVEN]
+  **Mathilde Maria de Jesus** (no registro *Mathilde / Mathildes*; "Matthildes Maria de Jesus"
+  e "Mathildes Maria de Jezus" na ação comercial de 1867–1872, PRB-0018; "Matildes Maria de
+  Jezus" onde o filho assinou por ela em 1872 e 1877, PRB-0017; também **Mathilde Luiza de
+  Toledo** no óbito de 1909 de seu filho, uma forma de sobrenome de casada, CIV-0024). A
+  matriarca viúva da Fazenda da Concórdia e avó **tanto** de Simplício José Ferreira Armond
+  (P-0016) **quanto** de Eliza Balbina de Toledo (P-0017), que se casaram um com o outro.
+  [PROVEN]
 
   - **Nascimento:** Barbacena, batizada em 22 de março de 1795 [LEAD] — de uma citação
-  secundária (Themudo); a imagem do batismo ainda não foi obtida. Tanto seu casamento de
-  1810 (PAR-0023) quanto o batismo de 1821 de sua filha Carolina em Barbacena (PAR-0017)
-  confirmam sua origem barbacenense.
+  secundária (Themudo); a imagem do batismo ainda não foi obtida. Tanto seu casamento de 1810
+  (PAR-0023) quanto o batismo de 1821 de sua filha Carolina em Barbacena (PAR-0017) confirmam
+  sua origem barbacenense.
 
-  - **Pais:** Alferes Amaro da Silva Xavier (P-0059) e Ignez Francisca de Lima (P-0060),
-  ambos nascidos e batizados em Barbacena [PROVEN] — nomeados em seu assento de casamento
-  de 1810 (PAR-0023).
+  - **Pais:** Alferes Amaro da Silva Xavier (P-0059) e Ignez Francisca de Lima (P-0060), ambos
+  nascidos e batizados em Barbacena [PROVEN] — nomeados em seu assento de casamento de 1810
+  (PAR-0023).
 
   - **Casamento:** com Ladisláo Egídio Ferreira de Toledo (P-0056), 8 de maio de 1810, na
-  matriz de São João del Rei [PROVEN] (PAR-0023) — casaram-se ali, não na freguesia de
-  origem de nenhum dos dois, o que explica o resultado negativo anterior nos livros de
-  casamentos de Barbacena.
+  matriz de São João del Rei [PROVEN] (PAR-0023) — casaram-se ali, não na freguesia de origem
+  de nenhum dos dois, o que explica o resultado negativo anterior nos livros de casamentos de
+  Barbacena.
 
-  - **Filhos:** oito, conforme o inventário de 1867 de seu marido (PRB-0009): Maria
-  Perpétua, Ignez Umbelina, Carolina Leopoldina, Francisco Leocádio (P-0061), Aureliano de
-  Sales, Cezário José, António Ladislão (P-0063, "surdo e mudo") e José Cezário de Toledo
-  Lima (P-0054) — o ancestral de nossa linha. Uma outra filha, Carolina (bat. 1821,
-  PAR-0017), também está documentada.
+  - **Filhos:** oito, conforme o inventário de 1867 de seu marido (PRB-0009): Maria Perpétua,
+  Ignez Umbelina, Carolina Leopoldina, Francisco Leocádio (P-0061), Aureliano de Sales,
+  Cezário José, António Ladislão (P-0063, "surdo e mudo") e José Cezário de Toledo Lima
+  (P-0054). Dois deles são ancestrais do proprietário: José Cezário, pai de Simplício, e
+  Francisco Leocádio, pai de Eliza (filiação strong-evidence, conflito nº 15 pendendo para
+  "filho"). Uma outra filha, Carolina (bat. 1821, PAR-0017), também está documentada.
 
   - **Óbito:** 12 de março de 1879, na Fazenda da Concórdia (Leopoldina, MG) [PROVEN] — o
-  juramento de abertura de seu próprio inventário de 1879 jura que ela "faleceu em o dia
-  doze de Março proximo passado" (PRB-0006). Seu espólio correu uma partilha de seis anos.
+  juramento de abertura de seu próprio inventário de 1879 jura que ela "faleceu em o dia doze
+  de Março proximo passado" (PRB-0006). Seu espólio correu uma partilha de seis anos. Em
+  setembro de 1868 seu procurador pediu que ela fosse juramentada em casa "por ser mulher
+  muito velha, quaze cega" (PRB-0018 p.188, segundo o produtor), e ela ainda era parte viva,
+  com o filho Francisco Leocádio assinando por ela, em 22 de outubro de 1877 (PRB-0017).
 
   ## Posição social e profissão
 
-  - **Matriarca viúva e compradora da Fazenda da Concórdia** [PROVEN] — por escritura de 2
-  de agosto de 1862 comprou a fazenda de Felippe Barbosa Castro, agindo "por si como
-  meeira, e também como inventariante e cabeça do casal, em nome de todos seus filhos"
-  (PRB-0007). Chefiou o casal como viúva, tendo o marido Ladisláo falecido antes dessa
-  data.
+  - **Matriarca viúva e chefe da casa da Concórdia** [registro segundo o produtor]. O marido
+  comprou a fazenda em 26 de abril de 1848; depois da morte dele (por volta de 1855) ela
+  chefiou o casal como meeira e inventariante, com o filho José Cezário administrando sua
+  fazenda a partir de 1855 e tratando de seus negócios por carta com o Rio (PRB-0018 pp.193,
+  204). Em 2 de agosto de 1872 recebeu a escritura que ratificava a compra de 1848, agindo
+  "por si como meeira, e tambem como inventariante e cabeça de casal em nome de todos seos
+  filhos" (PRB-0017; a mesma escritura que PRB-0007, datada por engano de 1862). Em 1867 seu
+  casal foi processado com os herdeiros de José Cezário pela casa Leal & Santos, do Rio, por
+  dívidas que ele contraíra em grande parte para pagar as da casa dela (PRB-0018).
 
-  - **Senhora de escravos** [PROVEN] — uma certidão em seu inventário de 1879 registra que
-  seu tio Capitão Manoel Rodrigues de Lima havia doado a mulher escravizada Martinha à
-  "minha sobrinha Mathilde Maria de Jesus" (PRB-0006); Martinha figura entre os bens do
-  espólio.
+  - **Senhora de escravos** [PROVEN] — uma certidão em seu inventário de 1879 registra que seu
+  tio Capitão Manoel Rodrigues de Lima havia doado a mulher escravizada Martinha à "minha
+  sobrinha Mathilde Maria de Jesus" (PRB-0006); Martinha figura entre os bens do espólio.
 
   - **Sobrinha do Capitão Manoel Rodrigues de Lima** de São José d'El Rei [PROVEN quanto ao
-  parentesco] — a mesma certidão a chama de sua sobrinha; ele havia comprado Martinha de
-  uma "Dona Francisca de Lima" que, se a leitura "irmã" se confirmar, é sua irmã e a
-  própria mãe de Mathilde, Ignez Francisca de Lima (leitura incerta, que requer verificação
-  na imagem). [LEAD]
+  parentesco] — a mesma certidão a chama de sua sobrinha; ele havia comprado Martinha de uma
+  "Dona Francisca de Lima" que, se a leitura "irmã" se confirmar, é sua irmã e a própria mãe
+  de Mathilde, Ignez Francisca de Lima (leitura incerta, que requer verificação na imagem).
+  [LEAD]
 
-  - Ela e o marido estavam em Barbacena em 1821 (PAR-0017), antes da mudança da família
-  para leste, à região do Rio Pardo / Leopoldina; seu filho José Cezário registrou a terra
-  da Concórdia em 1856 "por minha Mãe" (isto é, em seu nome, ela então viva, GOV-0003).
+  - Ela e o marido estavam em Barbacena em 1821 (PAR-0017), antes da mudança da família para
+  leste, à região do Rio Pardo / Leopoldina; seu filho José Cezário registrou a terra da
+  Concórdia em 1856 "por minha Mãe" (isto é, em seu nome, ela então viva, GOV-0003). Em
+  janeiro de 1852 ela e Ladisláo moravam no distrito do Rio Pardo, no termo da Villa do Mar
+  d'Hespanha (PRB-0018 p.228, segundo o produtor).
 
   ## Família e rede social
 
-  Casou-se com a família Ferreira de Toledo — o marido era filho do Capitão Joaquim José
-  Ferreira de Toledo (P-0057) e de D. Ritta Angélica Rodrigues (P-0058). Seu inventário de
-  1879 é o documento-chave da linhagem Toledo: enumera seus netos por grupo de herdeiros e
-  nomeia o item 5, "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo"
-  — com um "N" (neto) a lápis sobre o nome de Simplício: o neto lançado sob o herdeiro nº 4,
-  José Cezário, é o próprio Simplício, e Eliza é nomeada como sua mulher (PRB-0006). Eliza é
-  sua neta em qualquer das leituras, mas o cálculo de 1885 do mesmo inventário a situa na
-  linha de Francisco Leocádio ("Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio
-  José Ferreira Armond") e conta Simplício entre os oito filhos de José Cezário. O
-  repositório ainda modela Eliza como filha de José Cezário (hipótese desde 2026-12-18);
-  identificar a linha por Simplício é mudança de modelo pendente do proprietário (conflito
-  16 do STATUS). Seus netos venderam depois as terras herdadas da Concórdia, citando "sua
-  finada avó Dona Mathilde Maria de Jesus" (PRB-0003, PRB-0004).
+  Entrou pelo casamento na família Ferreira de Toledo — o marido era filho do Capitão Joaquim
+  José Ferreira de Toledo (P-0057) e de D. Ritta Angélica Rodrigues (P-0058). Seu espólio de
+  1879 é o documento-chave da linha Toledo: enumera os netos por grupo de herdeiros e lança
+  sob o herdeiro nº 4, José Cezário, "Simplicio José Ferreira Armond, cazado com D. Eliza
+  Balbina de Tolledo", com um "N" (neto) a lápis sobre o nome de Simplício (PRB-0006); sua
+  partilha de 1885 põe Simplício entre os filhos de José Cezário e Eliza entre os de Francisco
+  Leocádio ("Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira
+  Armond"). Desde 2026-12-19 o repositório modela exatamente isso (conflito 16 do STATUS,
+  resolvido): **Simplício (P-0016) e Eliza (P-0017) são ambos seus netos**, primos-irmãos que
+  se casaram depois da dispensa de 27 de novembro de 1871 (PAR-0143), de modo que ela figura
+  duas vezes no pedigree do proprietário (Ahnentafel 65 e 69). Até então o repositório contava
+  só Eliza, como filha de José Cezário (vínculo agora rejeitado). Seus netos venderam depois
+  as terras herdadas da Concórdia, citando "sua finada avó Dona Mathilde Maria de Jesus"
+  (PRB-0003, PRB-0004).
 
   ## O que podemos extrapolar
 
-  *Mathilde é o ponto mais alto de toda a árvore do proprietário do repositório — a única
-  ancestral documentada adquirindo capital herdável substancial em seu próprio nome — e, ao
-  mesmo tempo, o ponto em que esse capital começa a dissolver-se. Sua linha chega ao
-  proprietário do repositório como sua tetravó, por José Cezário de Toledo Lima (P-0054) →
-  Eliza Balbina de Toledo (P-0017) → Aristão Ferreira Armond (P-0008) → Geraldo Paz Armond
-  (P-0004) — no modelo atual; pela evidência do cálculo de 1885, a descendência passa tanto
-  por Simplício quanto por Eliza (decisão do proprietário pendente).*
+  *Mathilde é o ponto mais alto de toda a árvore do proprietário do repositório — a chefe da
+  casa que deteve o maior espólio nela documentado — e, ao mesmo tempo, o ponto em que esse
+  capital começa a dissolver-se. Sua linha chega ao proprietário do repositório, de quem é
+  pentavó, duas vezes: por José Cezário de Toledo Lima (P-0054) → Simplício José Ferreira
+  Armond (P-0016), e por Francisco Leocádio de Toledo (P-0061) → Eliza Balbina de Toledo
+  (P-0017); Simplício e Eliza casaram-se, e o filho deles, Aristão Ferreira Armond (P-0008),
+  foi pai de Geraldo Paz Armond (P-0004).*
 
-  **1. Sua posição veio por três vias diferentes, e apenas uma delas produziu capital
-  [PROVEN na base / INFERRED na leitura].** Nasceu filha de um **Alferes** (Amaro da Silva
-  Xavier, P-0059) e casou-se em 1810 com o filho de um **Capitão** (Joaquim José Ferreira de
-  Toledo, P-0057) (PAR-0023) — um enlace lateral dentro do estrato de oficiais milicianos de
-  Minas, não uma escalada. **[CONTEXTUAL]** A patente miliciana colonial e imperial conferia
+  **1. Sua posição veio por três vias diferentes, e apenas uma delas produziu capital [PROVEN
+  na base / INFERRED na leitura].** Nasceu filha de um **Alferes** (Amaro da Silva Xavier,
+  P-0059) e casou-se em 1810 com o filho de um **Capitão** (Joaquim José Ferreira de Toledo,
+  P-0057) (PAR-0023) — um enlace lateral dentro do estrato de oficiais milicianos de Minas,
+  não uma escalada. **[CONTEXTUAL]** A patente miliciana colonial e imperial conferia
   precedência, autoridade local e o direito ao tratamento por título; em geral não trazia
   ordenado. Seu capital de origem e de casamento era, portanto, **posição sem salário por
   baixo** — estruturalmente a mesma fragilidade que mais tarde desfez o lado Armond da
-  família. A terra não veio de nenhuma das duas heranças: veio de uma compra que ela mesma
-  fez, como viúva, em 1862 (PRB-0007).
+  família. A terra não veio de nenhuma das duas heranças: o marido a comprou em 1848, e ela
+  recebeu a escritura como viúva e inventariante em 1872 (PRB-0017, segundo o produtor).
 
   **2. Os registros precificam sua posição com a mesma exatidão com que precificam a outra
   ponta da árvore [PROVEN / INFERRED].** Ela é **Dona Mathilde** em todo instrumento que a
-  nomeia — o casamento de 1810, a escritura de 1862, os inventários de 1867 e 1879, a venda
+  nomeia — o casamento de 1810, a escritura de 1872, os inventários de 1867 e 1879, a venda
   dos netos em 1877. Seu pai é *Alferes*, seu sogro *Capitão*, seu tio *Capitão*.
   **[INFERRED]** Compare-se os registros da Povoação, do lado materno do proprietário do
-  repositório, em que, ao longo de cerca de dez atos que temos, nenhum Muniz Bytancourt
-  recebe tratamento honorífico algum e nenhuma esposa é escrita *Dona*, em livros que chamam
-  uma testemunha de *Capitão* com toda a liberalidade (P-0042, PAR-0048). As duas linhagens
-  que se encontram nesta árvore ocupam extremos opostos da mesma notação.
+  repositório, em que, ao longo de cerca de dez atos que temos, nenhum Muniz Bytancourt recebe
+  tratamento honorífico algum e nenhuma esposa é escrita *Dona*, em livros que chamam uma
+  testemunha de *Capitão* com toda a liberalidade (P-0042, PAR-0048). As duas linhagens que se
+  encontram nesta árvore ocupam extremos opostos da mesma notação.
 
-  **3. Ela era alfabetizada, e nesta família a alfabetização acompanha o dinheiro com
-  exatidão [PROVEN / INFERRED].** Assinou o próprio nome no Termo de Louvação do inventário
-  do marido, em março de 1867 (PRB-0009). **[CONTEXTUAL]** A alfabetização feminina no
-  interior mineiro de meados do século era rara e comprada — as filhas de oficiais e de
-  proprietários a tinham, ninguém mais. **[INFERRED]** Ponha-se isso ao lado de Luiza
-  Fernandes de Azevedo, que entrou na linha materna do proprietário do repositório pelo
-  casamento em 1916 e teve de ser assinada a rogo "por não saber ler nem escrever"
-  (CIV-0006): uma mulher proprietária assinando em 1867 e uma mulher sem terra incapaz de
-  assinar cinquenta anos depois é a medição de classe mais nítida que este repositório
-  contém.
+  **3. Não sabia ler nem escrever, e o registro o diz repetidas vezes [registro segundo o
+  produtor / PROVEN em PRB-0009 p5].** O marido assinou ele próprio a hipoteca de 1852; outra
+  pessoa assinou por ela "por naõ saber ler nem escrever" (PRB-0018 p.224). Os filhos
+  assinaram por ela em 1865 ("A rogo de m.a Mãi D. Matildes Maria de Jezus e de meu Irmão
+  Antonio Ladislao de Tolledo p.r não saberem ler nem escrever", PRB-0018 p.101), na louvação
+  do marido em 1867 ("Por m.a Mãi D. Mathildes Maria de Jezus / Aureliano de Sales Toledo",
+  PRB-0009 p5, relido na imagem em 2026-12-19), na escritura de 1872 ("por não saber
+  escrever", PRB-0017) e em 1877 (PRB-0017); em 1868 era "muito velha, quaze cega" (PRB-0018
+  p.188). **[CONTEXTUAL]** O letramento feminino no interior mineiro de meados do século era
+  raro e comprado; nesta casa só foi comprado para as netas, três das quais assinaram em 1867
+  (PRB-0008 fl.4v) [INFERRED]. Até 2026-12-19 este parágrafo lia a louvação de 1867 como
+  assinatura dela e a opunha a Luiza Fernandes de Azevedo, por quem se assinou "por não saber
+  ler nem escrever" em 1916 (CIV-0006), como a medida de classe mais nítida do repositório;
+  essa comparação fica retirada — por ambas se assinou, com cinquenta anos de distância, e a
+  linha de classe nesta família passava pelas netas.
 
   **4. Sua riqueza era terra mais pessoas escravizadas — herdável, divisível, e uma das duas
-  destrutível por lei [PROVEN / CONTEXTUAL].** Uma certidão em seu inventário de 1879
-  registra seu tio **Capitão Manoel Rodrigues de Lima** doando a mulher escravizada
-  **Martinha** a "minha sobrinha Mathilde Maria de Jesus"; Martinha e sua filha
-  **Conquesta** são acompanhadas como bens do espólio (PRB-0006). **[INFERRED]** Trabalho
-  chegando como doação dentro da rede de parentesco é o modo como este estrato se
-  capitalizava — o oposto exato do compadrio Muniz, que circulava apenas apadrinhamento
-  porque não tinha outra coisa a circular. **[CONTEXTUAL]** É também a classe de ativo mais
-  frágil que ela detinha: a abolição de 1888 reduziu a zero a propriedade escrava, e o
-  espólio do marido ainda gerava audiências em 1881.
+  destrutível por lei [PROVEN / CONTEXTUAL].** Uma certidão em seu inventário de 1879 registra
+  seu tio **Capitão Manoel Rodrigues de Lima** doando a mulher escravizada **Martinha** a
+  "minha sobrinha Mathilde Maria de Jesus"; Martinha e sua filha **Conquesta** são
+  acompanhadas como bens do espólio (PRB-0006). **[INFERRED]** Trabalho chegando como doação
+  dentro da rede de parentesco é o modo como este estrato se capitalizava — o oposto exato do
+  compadrio Muniz, que circulava apenas apadrinhamento porque não tinha outra coisa a
+  circular. **[CONTEXTUAL]** É também a classe de ativo mais frágil que ela detinha: a
+  abolição de 1888 reduziu a zero a propriedade escrava, e o espólio do marido ainda gerava
+  audiências em 1881.
 
-  **5. Medida em moeda da época, a compra foi real, porém intermediária [PROVEN na quantia /
-  CONTEXTUAL na referência].** Comprou a Fazenda da Concórdia por **seis contos de réis** em
-  agosto de 1862 (PRB-0007). Contra as referências do período usadas em outros pontos deste
-  repositório — cerca de um conto por um adulto escravizado em plena força, cerca de 420$000
-  ao ano para um trabalhador rural livre — isso equivale a umas seis pessoas escravizadas,
-  ou a uns catorze anos de salário de um trabalhador livre. **[INFERRED]** Uma fazenda de
-  mata cafeeira em funcionamento, comprada por uma viúva para os filhos, portanto; não a
-  propriedade de um magnata. O teto Toledo está muito acima do piso Muniz, e ainda muito
-  abaixo de uma verdadeira fortuna provinciana.
+  **5. Medida em moeda da época, a compra foi real, porém intermediária [registro segundo o
+  produtor / CONTEXTUAL na referência].** O marido comprou a Fazenda da Concórdia por **seis
+  contos de réis** em abril de 1848, o preço que a escritura de 1872 recita (PRB-0017;
+  PRB-0007). Contra as referências do período (que são as da década de 1860 e, portanto,
+  subestimam o preço de 1848) usadas em outros pontos deste repositório — cerca de um conto
+  por um adulto escravizado em plena força, cerca de 420$000 ao ano para um trabalhador rural
+  livre — isso equivale a umas seis pessoas escravizadas, ou a uns catorze anos de salário de
+  um trabalhador livre. **[INFERRED]** Uma fazenda de mata cafeeira em funcionamento, comprada
+  por um fazendeiro em marcha para leste, portanto; não a propriedade de um magnata. O teto
+  Toledo está muito acima do piso Muniz, e ainda muito abaixo de uma verdadeira fortuna
+  provinciana.
 
-  **6. Ela já comprava para dentro de um título fragmentado [PROVEN / INFERRED].** Os
+  **6. Seu título estava fragmentado antes mesmo de ter escritura [PROVEN / INFERRED].** Os
   assentos de 1856 da Lei de Terras para o Curato do Rio Pardo mostram a Concórdia possuída
-  **"em commum"**: seu filho José Cesário declara uma fazenda de 200 alqueires "por minha
-  Mãe, irmãos, e cunhados", enquanto Francisco Leocádio declara à parte alguns alqueires
-  próprios **dentro da mesma fazenda** (GOV-0003). **[INFERRED]** Condomínio indiviso entre
-  mães, irmãos e cunhados é a cara da sucessão partilhável no terreno, antes que alguém vá a
-  juízo: ninguém possui uma fazenda, todos possuem uma fração de uma. Sua compra de 1862
-  consolidou um quinhão dentro de uma estrutura que já se partia.
+  **"em commum"**: seu filho José Cesário declara uma fazenda de 200 alqueires "por minha Mãe,
+  irmãos, e cunhados", enquanto Francisco Leocádio declara à parte alguns alqueires próprios
+  **dentro da mesma fazenda** (GOV-0003). **[INFERRED]** Condomínio indiviso entre mães,
+  irmãos e cunhados é a cara da sucessão partilhável no terreno, antes que alguém vá a juízo:
+  ninguém possui uma fazenda, todos possuem uma fração de uma. A escritura de ratificação de
+  1872, recebida por ela "em nome de todos seos filhos", pôs um só título sobre uma estrutura
+  que já se partia.
 
-  **7. A aritmética da fragmentação está documentada, não conjecturada, e é brutal
-  [PROVEN].** O título de herdeiros de 1867 do marido lista **oito filhos** (PRB-0009). Já
-  no título dela, de 1879, vários desses oito estavam mortos e representados pelos próprios
-  filhos: o herdeiro nº 3 por seis *representantes*, o nº 4 por oito, o nº 5 por seis
-  (PRB-0006). **[INFERRED]** Um único espólio, portanto, resolve-se em cerca de trinta
-  pretendentes num só passo, convertendo um oitavo em algo mais próximo de um cinquenta
-  avos. Nenhuma fazenda sobrevive a isso, e nenhuma sobreviveu.
+  **7. A aritmética da fragmentação está documentada, não conjecturada, e é brutal [PROVEN].**
+  O título de herdeiros de 1867 do marido lista **oito filhos** (PRB-0009). Já no título dela,
+  de 1879, vários desses oito estavam mortos e representados pelos próprios filhos: o herdeiro
+  nº 3 por seis *representantes*, o nº 4 por oito, o nº 5 por seis (PRB-0006). **[INFERRED]**
+  Um único espólio, portanto, resolve-se em cerca de trinta pretendentes num só passo,
+  convertendo um oitavo em algo mais próximo de um cinquenta avos. Nenhuma fazenda sobrevive a
+  isso, e nenhuma sobreviveu.
 
   **8. O processo de dividir consumiu valor tão depressa quanto a própria divisão [PROVEN /
-  INFERRED].** O inventário de 1867 do marido foi reaberto por *embargos á partilha* em
-  1881, a partilha de 1876 foi declarada nula em 1882 e mandada refazer — cerca de **quinze
-  anos** de litígio (PRB-0009). (Até 2026-12-18 este parágrafo citava uma audiência de 1889
-  nos mesmos autos; essas duas páginas são uma audiência de 29 de maio de 1869 no próprio
-  inventário de seu filho José Cezário, agora catalogada em PRB-0008.)
-  Seu próprio espólio, de 1879, ainda estava por partilhar em fevereiro de 1884 e correu até
-  uma adjudicação final por volta de 1886 (PRB-0002, PRB-0006). **[CONTEXTUAL]** Curadores,
-  avaliadores, escrivães, selos e custas judiciais são todos debitados ao espólio.
-  **[INFERRED]** Nesta família, a sucessão partilhável não apenas dividiu a riqueza; a
-  maquinaria de dividi-la comeu um quinhão próprio.
+  INFERRED].** O inventário de 1867 do marido foi reaberto por *embargos á partilha* em 1881,
+  a partilha de 1876 foi declarada nula em 1882 e mandada refazer — cerca de **quinze anos**
+  de litígio (PRB-0009). (Até 2026-12-18 este parágrafo citava uma audiência de 1889 nos
+  mesmos autos; essas duas páginas são uma audiência de 29 de maio de 1869 no próprio
+  inventário de seu filho José Cezário, agora catalogada em PRB-0008.) Seu próprio espólio, de
+  1879, ainda estava por partilhar em fevereiro de 1884 e correu até uma adjudicação final por
+  volta de 1886 (PRB-0002, PRB-0006). **[CONTEXTUAL]** Curadores, avaliadores, escrivães,
+  selos e custas judiciais são todos debitados ao espólio. **[INFERRED]** Nesta família, a
+  sucessão partilhável não apenas dividiu a riqueza; a maquinaria de dividi-la comeu um
+  quinhão próprio.
 
-  **9. E a indigência está declarada nas palavras da própria família, em juízo [PROVEN].**
-  Em 12 de fevereiro de 1884, de próprio punho, **Simplício José Ferreira Armond**
-  peticionou ao juiz de órfãos para forçar a partilha longamente adiada — explicitamente não
-  em benefício próprio, mas porque tinha **"parentes colateraes em estado de indigencia"**
-  cujo sofrimento o recebimento dos quinhões muito minoraria (PRB-0002). **[INFERRED]**
-  Cinco anos depois da morte de uma matriarca proprietária de fazenda, alguns de seus
-  descendentes colaterais estavam na indigência, e um membro da família o disse em folha
-  selada diante de um juiz. É a prova mais direta neste repositório de que a sucessão
-  partilhável não apenas afinou um patrimônio — derrubou pessoas para fora da classe que ele
-  sustentava.
+  **9. E a indigência está declarada nas palavras da própria família, em juízo [PROVEN].** Em
+  12 de fevereiro de 1884, de próprio punho, **Simplício José Ferreira Armond** peticionou ao
+  juiz de órfãos para forçar a partilha longamente adiada — explicitamente não em benefício
+  próprio, mas porque tinha **"parentes colateraes em estado de indigencia"** cujo sofrimento
+  o recebimento dos quinhões muito minoraria (PRB-0002). **[INFERRED]** Cinco anos depois da
+  morte de uma matriarca proprietária de fazenda, alguns de seus descendentes colaterais
+  estavam na indigência, e um membro da família o disse em folha selada diante de um juiz. É a
+  prova mais direta neste repositório de que a sucessão partilhável não apenas afinou um
+  patrimônio — derrubou pessoas para fora da classe que ele sustentava.
 
-  **10. A família já se convertia para fora da terra enquanto o espólio ainda estava em
-  juízo [PROVEN / INFERRED].** Seu título de 1879 registra um neto de quinze anos, **Geraldo
-  Augusto de Toledo Lima**, "residente na côrte, empregado em uma caza de negocio" no Rio de
-  Janeiro (PRB-0006). **[CONTEXTUAL]** Colocar um rapaz numa casa de negócio era a rota de
-  aprendizado padrão para uma família proprietária que já não conseguia estabelecer os
-  filhos na terra. **[INFERRED]** É estruturalmente o mesmo movimento que Antenor Muniz
-  faria quatro gerações depois, do outro lado da árvore, e pelo mesmo motivo — exceto que
-  ele subia para um ofício e este rapaz deslizava de lado, para fora de uma herança em
-  desintegração.
+  **10. A família já se convertia para fora da terra enquanto o espólio ainda estava em juízo
+  [PROVEN / INFERRED].** Seu título de 1879 registra um neto de quinze anos, **Geraldo Augusto
+  de Toledo Lima**, "residente na côrte, empregado em uma caza de negocio" no Rio de Janeiro
+  (PRB-0006). **[CONTEXTUAL]** Colocar um rapaz numa casa de negócio era a rota de aprendizado
+  padrão para uma família proprietária que já não conseguia estabelecer os filhos na terra.
+  **[INFERRED]** É estruturalmente o mesmo movimento que Antenor Muniz faria quatro gerações
+  depois, do outro lado da árvore, e pelo mesmo motivo — exceto que ele subia para um ofício e
+  este rapaz deslizava de lado, para fora de uma herança em desintegração.
 
   **11. Sua terra era terra de fronteira cafeeira, e isso lhe pôs prazo [CONTEXTUAL].**
   Nascida em Barbacena por volta de 1795 e casada em São João del Rei em 1810, começou nas
@@ -708,34 +864,39 @@ profile_pt: >-
   trabalho em 1888, o esgotamento do solo e a longa queda de preços destruíram essa base
   regional nas décadas imediatamente posteriores à venda feita por seus netos.
 
-  **12. Um conflito material não deve ser alisado [OPEN].** A escritura de venda da
-  Concórdia de 25 de maio de 1877 descreve os netos vendendo terras herdadas de **"sua
-  finada avó Dona Mathildes Maria de Jezus"** (PRB-0003) — isto é, já a dá por falecida —,
-  ao passo que seu próprio inventário situa a morte em 12 de março de 1879 (PRB-0006) e a
-  petição de Simplício, de 1884, recorda que ela faleceu "a cerca de 4 annos" (PRB-0002). Os
-  dois não podem estar certos tais como lidos. Explicações candidatas são um erro de leitura
-  do ano no traslado de 1877 (a própria nota marginal do catalogador lê "18[7]7", com o
-  terceiro dígito incerto) ou uma avó mal identificada, mas o conjunto de herdeiros da
-  escritura de 1877 coincide exatamente com seus representantes de 1879. **[OPEN]** O
-  conflito fica aqui registrado, e não resolvido; exige nova leitura da imagem da escritura
-  contra o inventário.
+  **12. Um conflito material não deve ser alisado [OPEN].** A escritura de venda da Concórdia
+  de 25 de maio de 1877 descreve os netos vendendo terras herdadas de **"sua finada avó Dona
+  Mathildes Maria de Jezus"** (PRB-0003) — isto é, já a dá por falecida —, ao passo que seu
+  próprio inventário situa a morte em 12 de março de 1879 (PRB-0006) e a petição de Simplício,
+  de 1884, recorda que ela faleceu "a cerca de 4 annos" (PRB-0002). Os dois não podem estar
+  certos tais como lidos. Explicações candidatas são um erro de leitura do ano no traslado de
+  1877 (a própria nota marginal do catalogador lê "18[7]7", com o terceiro dígito incerto) ou
+  uma avó mal identificada, mas o conjunto de herdeiros da escritura de 1877 coincide
+  exatamente com seus representantes de 1879. **[OPEN]** O conflito fica aqui registrado, e
+  não resolvido; exige nova leitura da imagem da escritura contra o inventário. Um registro
+  novo pesa agora sobre ele: ela era parte viva na divisão do Retiro, com o filho Francisco
+  Leocádio assinando por ela, em 22 de outubro de 1877 (PRB-0017, segundo o produtor), e
+  estava viva na escritura de 2 de agosto de 1872 — de modo que a escritura da "finada avó"
+  não pode ser de maio de 1877 tal como lida, e a explicação do ano mal lido fica fortemente
+  favorecida [INFERENCE].
 
-  **Síntese — o pico e o mecanismo.** Mathilde adquiriu o que ninguém mais nesta árvore
-  adquiriu: uma fazenda em funcionamento, em nome próprio, como viúva, contra a corrente do
-  que as mulheres de sua geração normalmente conseguiam fazer. Tudo o que vem depois é a
-  maquinaria da dispersão — um título já comum, oito filhos, cerca de trinta netos
-  pretendentes, quinze anos de litígio num espólio e sete no outro, bens escravizados que a
-  abolição anularia, uma economia cafeeira prestes a virar, e a própria terra vendida a um
-  Capitão vizinho. **[INFERRED]** O que chegou à sua neta Eliza, e por Eliza à linha
-  conjugal Armond (e, pela evidência da recapitulação de 1885, também por Simplício — a
-  verba única do casal, de 1:539$738, junta o quinhão dele na linha de José Cezário e o dela
-  na de Francisco Leocádio [INFERRED aritmética]), foi, portanto, **um quinhão em dinheiro
-  de uma só vez, e não uma base**: dinheiro real uma vez, nenhum chão por baixo depois. É
-  exatamente por isso que o neto de Eliza, Geraldo Paz Armond, era *padeiro* em Volta
-  Redonda. E é por isso que os dois avôs do proprietário do repositório — Geraldo, o
+  **Síntese — o auge e o mecanismo.** Mathilde chefiou o que ninguém mais nesta árvore deteve:
+  uma fazenda em funcionamento, mantida para os herdeiros do marido e por fim escriturada em
+  seu nome, como viúva e inventariante, em 1872, contra a corrente do que as mulheres de sua
+  geração — incapazes, como ela, de assinar o próprio nome — normalmente podiam fazer. Tudo o
+  que vem depois é a maquinaria da dispersão — um título já em comum, oito filhos, trinta e
+  tantos netos com direito, quinze anos de litígio num espólio e sete no outro, a cobrança de
+  uma casa comissária do Rio contra o espólio do filho, bens escravizados que a abolição
+  anularia, uma economia cafeeira prestes a virar, e a própria terra vendida a um Capitão
+  vizinho. **[INFERRED]** O que chegou ao casal Armond — seu neto Simplício e sua neta Eliza,
+  cada um por um filho diferente — foi uma **quota única em dinheiro, e não uma base**: o
+  lançamento único de 1:539$738 na recapitulação de 1885 junta a parte dele na linha de José
+  Cezário e a dela na de Francisco Leocádio [INFERRED aritmética], dinheiro de verdade uma
+  vez, sem chão por baixo depois. É exatamente por isso que o neto deles, Geraldo Paz Armond,
+  foi *padeiro* em Volta Redonda. E é por isso que os dois avôs do proprietário — Geraldo, o
   padeiro, descendente desta fazenda, e Antenor Muniz, o bombeiro hidráulico, ascendente de
-  uma pequena propriedade açoriana (P-0006) — terminaram como homens de ofício na mesma
-  cidade siderúrgica, tendo chegado ali de extremos opostos da escala social.
+  uma pequena propriedade açoriana (P-0006) — terminaram como artífices na mesma cidade do
+  aço, tendo chegado lá a partir de extremos opostos da escala social.
 
   ## Questões em aberto
 
@@ -745,53 +906,67 @@ profile_pt: >-
   - A leitura "irmã" da certidão de Martinha (Francisca de Lima como sua mãe e irmã do
   Capitão) — requer verificação na imagem. [OPEN]
 
-  - O elemento "Luiza" na variante do registro de óbito de 1909 (CIV-0024) — erro de
-  escrivão, ou um nome do meio genuíno. [OPEN]
+  - O elemento "Luiza" na variante do registro de óbito de 1909 (CIV-0024) — erro de escrivão,
+  ou um nome do meio genuíno. [OPEN]
+
+  - O ano da escritura de venda da Concórdia de "25 de maio de 1877" (PRB-0003), agora
+  contradito por sua presença como parte viva em outubro de 1877 (PRB-0017). [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
-  - PAR-0023 (casamento de 1810 em São João del Rei — seus pais) · PAR-0017 (batismo de
-  1821 da filha Carolina em Barbacena) · PRB-0007 (escritura de compra da Concórdia de 1862
-  — ela como viúva / cabeça do casal).
+  - PAR-0023 (casamento de 1810 em São João del Rei — seus pais) · PAR-0017 (batismo de 1821
+  da filha Carolina em Barbacena) · PRB-0007 (a escritura da Concórdia de 2 de agosto de 1872,
+  catalogada como de 1862 — a ratificação da compra de 1848 do marido, recebida por ela como
+  viúva e inventariante; a data assinalada para correção em 2026-12-19).
 
-  - PRB-0009 (inventário de 1867 do marido — seus oito filhos) · PRB-0006 (seu próprio
-  inventário de 1879 — data de óbito, a linha de herdeira de Eliza, a certidão de Martinha)
-  · PRB-0003 / PRB-0004 (escrituras das décadas de 1870–80 que a citam como avó dos netos).
+  - PRB-0009 (inventário de 1867 do marido — seus oito filhos; a louvação de 1867, em que o
+  filho assina por ela) · PRB-0006 (seu próprio inventário de 1879 — data de óbito, as linhas
+  de herdeiros de Simplício e de Eliza, a certidão de Martinha; a partilha de 1885) · PRB-0003
+  / PRB-0004 (escrituras das décadas de 1870–80 que a citam como avó dos netos) · PRB-0017
+  (divisão do Retiro, 1876–1877 — a escritura de 1872 e seu extrato; seus herdeiros e ela como
+  um condomínio; viva em outubro de 1877) · PRB-0018 (ação de Leal & Santos, 1867–1872 —
+  "muito velha, quaze cega", 1868; a hipoteca de 1852 e a carta de 1865 assinadas por ela a
+  rogo) · PRB-0019 (execução de 1870–1877 — os títulos de dívida de seu casal) · PAR-0143
+  (dispensa de 1871 de seus netos Simplício e Eliza). PRB-0017, PRB-0018 e PRB-0019 foram
+  catalogados em 2026-12-19 a partir das transcrições do produtor.
 
-  - CIV-0024 (óbito de 1909 do filho António Ladislão — a variante "Mathilde Luiza de
-  Toledo") · GOV-0003 (registro de terras de 1856 em Rio Pardo — Concórdia detida "por
-  minha Mãe").
+  - CIV-0024 (óbito de 1909 do filho António Ladislão — a variante "Mathilde Luiza de Toledo")
+  · GOV-0003 (registro de terras de 1856 em Rio Pardo — Concórdia detida "por minha Mãe").
 
-  - Cuidado com homônima: uma "Mathilde Maria de Jesus" diferente, viúva de Generoso
-  Fernandes de Moura, aparece em um inventário Moura, não relacionado, da era republicana —
-  não é esta pessoa.
+  - Cuidado com homônima: uma "Mathilde Maria de Jesus" diferente, viúva de Generoso Fernandes
+  de Moura, aparece em um inventário Moura, não relacionado, da era republicana — não é esta
+  pessoa.
 
   ## Contexto regional e migratório
 
   Sua vida traça a marcha padrão para leste de uma família proprietária mineira na primeira
-  metade do século XIX. Nasceu e foi batizada na **Freguesia de Barbacena** por volta de
-  1795 [LEAD quanto à data; PROVEN quanto à freguesia, PAR-0023], casou-se na **Matriz de
-  Nossa Senhora do Pilar, São João del Rei**, em 8 de maio de 1810 (PAR-0023), batizou ali
-  um filho em 1813 (PAR-0050) e uma filha de volta na Capela dos Remédios, em Barbacena, em
-  1821 (PAR-0017). [CONTEXTUAL] É o velho **Campo das Vertentes** — o núcleo serrano da
-  economia do ouro, então havia muito passado o auge, com seu capital em busca de novo
-  emprego.
+  metade do século XIX. Nasceu e foi batizada na **Freguesia de Barbacena** por volta de 1795
+  [LEAD quanto à data; PROVEN quanto à freguesia, PAR-0023], casou-se na **Matriz de Nossa
+  Senhora do Pilar, São João del Rei**, em 8 de maio de 1810 (PAR-0023), batizou ali um filho
+  em 1813 (PAR-0050) e uma filha de volta na Capela dos Remédios, em Barbacena, em 1821
+  (PAR-0017). [CONTEXTUAL] É o velho **Campo das Vertentes** — o núcleo serrano da economia do
+  ouro, então havia muito passado o auge, com seu capital em busca de novo emprego.
 
-  Em 1856 a família já está na fronteira cafeeira: seu filho declara a Fazenda da Concórdia
-  no **Curato do Rio Pardo, Município de Villa Leopoldina**, "por minha Mãe, irmãos, e
-  cunhados" (GOV-0003), e em 1862 ela compra a fazenda por inteiro (PRB-0007). [CONTEXTUAL]
-  A mudança das serras mineradoras exauridas para leste, rumo à **Zona da Mata Mineira**,
-  foi a migração familiar dominante em Minas no período, movida pela mata virgem fértil,
-  pela economia cafeeira em expansão e, a partir de meados do século, pela ferrovia. Morreu
-  na Concórdia em 12 de março de 1879 (PRB-0006) — a marcha da família para leste foi a
-  dela, e foi a última que a família fez tendo terra por baixo.
+  Em 1848 a família já está na fronteira cafeeira: o marido compra a Fazenda da Concórdia em
+  abril desse ano (PRB-0017, segundo o produtor); em janeiro de 1852 o casal mora no distrito
+  do Rio Pardo (PRB-0018); em 1856 o filho declara a fazenda no **Curato do Rio Pardo,
+  Município de Villa Leopoldina**, "por minha Mãe, irmãos, e cunhados" (GOV-0003); e em 1872
+  ela recebe a escritura (PRB-0017; PRB-0007). [CONTEXTUAL] A mudança das serras mineradoras
+  exauridas para leste, rumo à **Zona da Mata Mineira**, foi a migração familiar dominante em
+  Minas no período, movida pela mata virgem fértil, pela economia cafeeira em expansão e, a
+  partir de meados do século, pela ferrovia. Morreu na Concórdia em 12 de março de 1879
+  (PRB-0006) — a marcha da família para leste foi a dela, e foi a última que a família fez
+  tendo terra por baixo.
 
   ## Onde ir hoje
 
-  - **Batismo (1795):** Catedral Basílica Nossa Senhora da Piedade, Barbacena, MG [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)
+  - **Batismo (1795):** Catedral Basílica Nossa Senhora da Piedade, Barbacena, MG [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)
 
-  - **Casamento (1810):** Catedral Basílica Nossa Senhora do Pilar, São João del-Rei, MG (matriz
-  colonial; coordenadas -21.135278, -44.261944) [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=-21.135278,-44.261944)
+  - **Casamento (1810):** Catedral Basílica Nossa Senhora do Pilar, São João del-Rei, MG
+  (matriz colonial; coordenadas -21.135278, -44.261944) [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=-21.135278,-44.261944)
 
-  - **Onde viveu e faleceu (1879):** Fazenda da Concórdia (Rio Pardo/Thebes), Leopoldina/Argirita, MG
-  (rural; âncora no município) [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Leopoldina%2C%20Minas%20Gerais)
+  - **Onde viveu e faleceu (1879):** Fazenda da Concórdia (Rio Pardo/Thebes),
+  Leopoldina/Argirita, MG (rural; âncora no município) [APPROX] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Leopoldina%2C%20Minas%20Gerais)

@@ -19,7 +19,34 @@ name_variants:
   - PRB-0001
   - PRB-0002
   - PRB-0006
+  - PRB-0009
+  - PRB-0017
   - CIV-0023
+- value: Simplicio José Ferreira de Tolledo
+  type: source
+  source_ids:
+  - PRB-0008
+  - PRB-0009
+  - PRB-0017
+  - PRB-0018
+  - PRB-0019
+  note: >-
+    The name of José Cezário's heir no. 6 in the courts from 1867 to April 1876: "Simplicio José
+    Ferreira de Tolledo, solteiro de quatorze annos" (título of 7 March 1867, PRB-0008), and the same in
+    the 1867–1871 commercial cases (PRB-0018, PRB-0019), the 1873 circular of Ladisláo's inventário
+    (PRB-0009, addressed to him so; he acknowledges it "Simplicio José Ferr.a Armond") and the 1876
+    divisão (PRB-0017, fl.2). He signs "Simplicio Joze Ferr.a de Tolledo" on 20 May 1868 (PRB-0008,
+    ord00087) and "Simplicio [a] José Ferr.a e [uncertain: Armonde]" on 8 May 1869 (ord00101), and
+    "Ferr.a de Tolledo" again on 20 May 1870 (Ladisláo's inventário, as read by the producer; not
+    held); from 1872 his signatures read "Ferr.a Armond(e)".
+- value: Simplicio Joze Ferreira Almondes
+  type: source
+  source_ids:
+  - PRB-0017
+  note: >-
+    "Simplicio Joze Ferreira [uncertain: Almondes / Armondes] [e] sua mulher Elizia Balbina de Toledo" —
+    the oficial de justiça's certidão of 11 May 1876 in the divisão of the Fazenda do Retiro (PRB-0017,
+    fl.6); the first letters of the surname are uncertain.
 - value: Simplicio José Ferreira Almandes
   type: source
   source_ids:
@@ -32,6 +59,7 @@ event_ids:
 - E-0153
 - E-0155
 family_ids:
+- F-0026
 - F-0006
 occupations:
 - value: commerciante
@@ -68,6 +96,17 @@ fan_references:
     One of five instrumentary witnesses to the approval of Antonio Moreira de Carvalho's
     sealed will, S. Paulo do Muriaé, 15 April 1905 (in a 1919 copy); stated "natural de
     Barbacena, commerciante" (FAN context; identity strong, not proven).
+deliberate_omissions:
+- field: death
+  reason: >-
+    No death event: no death record, burial or inventário of his has been found. He is last shown
+    alive on 26 July 1913 (FAN-0008, FAN context) and was dead by 1 November 1957 (CIV-0005); a span
+    that wide is not an evidenced date. See the profile (Identity, Death) and Open questions.
+  reason_pt: >-
+    Sem evento de óbito: não se encontrou registro de óbito, sepultamento nem inventário dele.
+    Aparece vivo pela última vez em 26 de julho de 1913 (FAN-0008, contexto FAN) e já tinha falecido
+    em 1 de novembro de 1957 (CIV-0005); um intervalo tão largo não é uma data comprovada. Ver o
+    perfil (Identidade, Óbito) e as Questões em aberto.
 notes:
 - text: Ahnentafel position 16.
   text_pt: Posição 16 no Ahnentafel.
@@ -134,7 +173,7 @@ notes:
     grandfather, dead before 1862) but his namesake grandson, [SUPERSEDED 2026-12-18 (f) — see the note of that date] most likely
     Eliza's brother [INFERRED; corrected 2026-10-08 from "his father-in-law"] — alongside
     several Toledos. Corroborates his presence in the Leopoldina Toledo circle in
-    1881 — earlier than his 1899/1902 Muriaé police offices — and confirms this is
+    1881 — earlier than his 1899/1902 Muriaé police offices — [SUPERSEDED 2026-12-19 — see the note of that date] and confirms this is
     the Toledo son-in-law, not the elder Barbacena namesake.
   text_pt: >-
     Consórcio de loteria de Leopoldina, 1881 (NWS-0004): "Simplicio José Ferreira
@@ -143,10 +182,10 @@ notes:
     Eliza, falecido antes de 1862), mas o neto homônimo, [SUPERADO em 2026-12-18 (f) — ver a nota dessa data] muito provavelmente
     irmão de Eliza [INFERRED; corrigido em 2026-10-08 de "seu sogro"] —
     ao lado de vários Toledos. Corrobora sua presença no círculo Toledo de
-    Leopoldina em 1881 — anterior a seus cargos policiais de Muriaé (1899/1902) — e
+    Leopoldina em 1881 — anterior a seus cargos policiais de Muriaé (1899/1902) — [SUPERADO em 2026-12-19 — ver a nota dessa data] e
     confirma tratar-se do genro dos Toledo, não do homônimo mais velho de Barbacena.
 - text: >-
-    [SUPERSEDED 2026-12-18 (f) — see the note of that date] Parents UNKNOWN. Simplício's Armond surname distinguishes him from the Toledo
+    [SUPERSEDED 2026-12-19 — see the note of that date] [SUPERSEDED 2026-12-18 (f) — see the note of that date] Parents UNKNOWN. Simplício's Armond surname distinguishes him from the Toledo
     family he married into. PRB-0008 and PRB-0009 (1867 inventários) list a "Simplício
     José Ferreira de TOLEDO, solteiro, 14 anos" as JC's own son (item 6 in both) — a
     DIFFERENT person with a Toledo surname who died before 1879. A prior session
@@ -156,7 +195,7 @@ notes:
     a child of José Cezário de Toledo Lima (P-0054) or Claudina Brandina de Jesus
     (P-0055).
   text_pt: >-
-    [SUPERADO em 2026-12-18 (f) — ver a nota dessa data] Pais DESCONHECIDOS. O sobrenome Armond de Simplício o distingue da família Toledo
+    [SUPERADO em 2026-12-19 — ver a nota dessa data] [SUPERADO em 2026-12-18 (f) — ver a nota dessa data] Pais DESCONHECIDOS. O sobrenome Armond de Simplício o distingue da família Toledo
     com a qual se casou. PRB-0008 e PRB-0009 (inventários de 1867) listam um
     "Simplício José Ferreira de TOLEDO, solteiro, 14 anos" como filho do próprio JC
     (item 6 em ambos) — uma pessoa DIFERENTE, com o sobrenome Toledo, que faleceu
@@ -205,7 +244,7 @@ notes:
     atividade documentada de procurador/testemunha ali (os documentos FAN e o inventário
     de 1904). Distinto do Tenente-Coronel Simplício, o mais velho, de Barbacena.
 - text: >-
-    [SUPERSEDED 2026-12-18 (f) — see the note of that date] 1919 Toledo estate (Leopoldina): a partilha "folha de pagamento ao herdeiro"
+    [SUPERSEDED 2026-12-19 — see the note of that date] [SUPERSEDED 2026-12-18 (f) — see the note of that date] 1919 Toledo estate (Leopoldina): a partilha "folha de pagamento ao herdeiro"
     (PRB-0011) names Simplício José Ferreira Armond, "casado com Dona Eliza Balbina de
     Toledo", as heir and allots him a fazenda share (dwelling house, paiol, mill, halves
     of the engenho and ventilador, and mata-virgem and capoeira lands). [SUPERSEDED 2026-12-18 (f) — see the note of that date] He
@@ -215,7 +254,7 @@ notes:
     c.1919. The folio names neither his own Armond parents nor the decedent whose estate is
     divided; the date and place are the agent's identification, off this page.
   text_pt: >-
-    [SUPERADO em 2026-12-18 (f) — ver a nota dessa data] Espólio Toledo de 1919 (Leopoldina): uma "folha de pagamento ao herdeiro" de partilha
+    [SUPERADO em 2026-12-19 — ver a nota dessa data] [SUPERADO em 2026-12-18 (f) — ver a nota dessa data] Espólio Toledo de 1919 (Leopoldina): uma "folha de pagamento ao herdeiro" de partilha
     (PRB-0011) nomeia Simplício José Ferreira Armond, "casado com Dona Eliza Balbina de
     Toledo", como herdeiro e lhe destina uma quota de fazenda (casa de morada, paiol,
     moinho, metades do engenho e do ventilador, e terras em matta virgem e capoeiras).
@@ -243,7 +282,7 @@ notes:
     sits above Eliza's line, and this route through Simplício is the only way the Terceira
     trunk could reach the owner.]
     Neither condition is met: the grandparents rest on a typescript and a list post, not a
-    parish act, and nothing yet links Simplício to the Barbacena trunk. [SUPERSEDED 2026-12-18 (f) — see the note of that date] His
+    parish act, and nothing yet links Simplício to the Barbacena trunk. [SUPERSEDED 2026-12-19 — see the note of that date] [SUPERSEDED 2026-12-18 (f) — see the note of that date] His
     parents remain UNKNOWN; no status, link or name was changed.
   text_pt: >-
     2026-10-09 — [LEAD] A tese de Lacerda (PUB-0002, f. 55–56), seguindo um material
@@ -263,7 +302,7 @@ notes:
     homens diferentes —, de modo que F-0062 já não está acima da linha de Eliza, e este caminho
     por Simplício é a única via pela qual o tronco da Terceira poderia chegar ao dono.] Nenhuma das condições está satisfeita: os avós assentam num
     material digitado e numa mensagem de lista, não num assento paroquial, e nada ainda liga
-    Simplício ao tronco de Barbacena. [SUPERADO em 2026-12-18 (f) — ver a nota dessa data] Seus pais continuam DESCONHECIDOS; nenhum status, vínculo
+    Simplício ao tronco de Barbacena. [SUPERADO em 2026-12-19 — ver a nota dessa data] [SUPERADO em 2026-12-18 (f) — ver a nota dessa data] Seus pais continuam DESCONHECIDOS; nenhum status, vínculo
     ou nome foi alterado.
 - text: >-
     2026-12-17 — CIV-0060, the civil birth of his daughter Aurora (Boa Família, 10 September
@@ -275,7 +314,7 @@ notes:
     alternative of STATUS conflict 16 — and contradicts the note above ("He is NOT a child of José
     Cezário"), which rests on PRB-0006 and on the 1867 "Simplicio José Ferreira de Tolledo".
     [SUPERSEDED 2026-12-18 (f) — see the note of that date] If instead the sides were swapped by the clerk or the informant, Francisco Leocádio × Maria
-    Joaquina would be Simplício's parents. Nothing is restructured on one record; the conflict is
+    Joaquina would be Simplício's parents. [SUPERSEDED 2026-12-19 — see the note of that date] Nothing is restructured on one record; the conflict is
     open and the parents remain UNKNOWN. [SUPERSEDED 2026-12-18 (f) — see the note of that date] A swap test: whichever reading holds must also explain
     Eliza's "natural de Thebas" and her place as a representative under José Cezário's heir #4 in
     1879 (PRB-0006).
@@ -289,7 +328,7 @@ notes:
     contradiz a nota acima ("NÃO é filho de José Cezário"), que assenta no PRB-0006 e no
     "Simplicio José Ferreira de Tolledo" de 1867. [SUPERADO em 2026-12-18 (f) — ver a nota dessa data] Se, em vez disso, os lados foram trocados pelo
     escrivão ou pelo informante, Francisco Leocádio × Maria Joaquina seriam os pais de Simplício.
-    Nada se reestrutura com um só registo; o conflito fica aberto e os pais continuam
+    [SUPERADO em 2026-12-19 — ver a nota dessa data] Nada se reestrutura com um só registo; o conflito fica aberto e os pais continuam
     DESCONHECIDOS. [SUPERADO em 2026-12-18 (f) — ver a nota dessa data] Teste da troca: a leitura que prevalecer tem de explicar também o "natural de
     Thebas" de Eliza e o lugar dela como representante sob o herdeiro n.º 4 de José Cezário em
     1879 (PRB-0006).
@@ -306,7 +345,7 @@ notes:
     1871 (PAR-0143) on either reading. Read on the images of the separate, uncatalogued 1882
     tutela accounts: "Simplicio Jozé Ferr.a Armonde" signs "Por mim i Minha Mulher Elizza
     Balbina de Tolledo" among the "herdeiros da finada Claudina" (img 00163), and "Simplicio
-    Ferr.a Armonde" among Claudina's "filhos, filhas, e genro" in 1876 (img 00170) [LEAD]. The
+    Ferr.a Armonde" among Claudina's "filhos, filhas, e genro" in 1876 (img 00170) [LEAD]. [SUPERSEDED 2026-12-19 — see the note of that date] The
     model (two Simplícios; Eliza the daughter) is unchanged pending the owner's adjudication.
   text_pt: >-
     2026-12-18 — PRB-0008 relido por inteiro e estendido com a partilha (correções aprovadas
@@ -323,7 +362,7 @@ notes:
     parte, não catalogados: "Simplicio Jozé Ferr.a Armonde" assina "Por mim i Minha Mulher
     Elizza Balbina de Tolledo" entre os "herdeiros da finada Claudina" (img 00163), e
     "Simplicio Ferr.a Armonde" entre os "filhos, filhas, e genro" de Claudina em 1876 (img
-    00170) [LEAD]. O modelo (dois Simplícios; Eliza a filha) fica inalterado até a decisão do
+    00170) [LEAD]. [SUPERADO em 2026-12-19 — ver a nota dessa data] O modelo (dois Simplícios; Eliza a filha) fica inalterado até a decisão do
     proprietário.
 - text: >-
     2026-12-18 — First cousins. The Rio Câmara Eclesiástica dispensed Simplício and Eliza (P-0017),
@@ -331,7 +370,7 @@ notes:
     of the equal collateral line on 27 November 1871 (PAR-0143, event E-0155; identity strong, not
     proven). [SUPERSEDED 2026-12-18 (f) — see the note of that date] One of his parents was therefore a sibling or half-sibling of José Cezário de Toledo
     Lima (P-0054) or of Claudina Brandina de Jesus (P-0055) [INFERRED]. The provisão names no
-    parent; no parentage is modelled from it, and conflict 16 (CIV-0060) stays open. The marriage
+    parent; no parentage is modelled from it, [SUPERSEDED 2026-12-19 — see the note of that date] and conflict 16 (CIV-0060) stays open. The marriage
     act should follow at Rio Pardo from late November 1871: the Argirita book 1 search narrows to
     December 1871 – 1872.
   text_pt: >-
@@ -340,7 +379,7 @@ notes:
     segundo grau da linha transversal igual a 27 de novembro de 1871 (PAR-0143, evento E-0155;
     identidade forte, não provada). [SUPERADO em 2026-12-18 (f) — ver a nota dessa data] Um dos pais dele era portanto irmão ou meio-irmão de José
     Cezário de Toledo Lima (P-0054) ou de Claudina Brandina de Jesus (P-0055) [INFERRED]. A provisão
-    não nomeia pais; nenhuma filiação é modelada a partir dela, e o conflito 16 (CIV-0060) continua
+    não nomeia pais; nenhuma filiação é modelada a partir dela, [SUPERADO em 2026-12-19 — ver a nota dessa data] e o conflito 16 (CIV-0060) continua
     em aberto. O assento de casamento deve seguir-se no Rio Pardo a partir do fim de novembro de
     1871: a busca no livro 1 de Argirita estreita-se a dezembro de 1871 – 1872.
 - text: >-
@@ -384,7 +423,7 @@ notes:
     and not a payment made in Eliza's right. When the extract was written is unknown (the "1919" was
     the retrieval agent's identification), so his documented presence "toward c.1919" no longer
     stands on that folio; the latest held date at which he is shown alive is 26 July 1913 (FAN-0008,
-    FAN context). (5) Nothing is restructured: he stays in no birth family and is not merged with
+    FAN context). [SUPERSEDED 2026-12-19 — see the note of that date] (5) Nothing is restructured: he stays in no birth family and is not merged with
     the documented child of F-0026; only Eliza's child links to José Cezário × Claudina were lowered
     to hypothesis (owner approval, 2026-12-18). The proposed restructure — Eliza moved to F-0030,
     Simplício made a child of F-0026 — awaits the owner's adjudication of STATUS conflict 16.
@@ -430,1033 +469,1267 @@ notes:
     espólio Toledo à parte de c.1919, nem um pagamento feito em direito de Eliza. Não se sabe quando
     o extrato foi escrito (o "1919" era identificação do agente de recuperação), de modo que sua
     presença documentada "até c.1919" já não se apoia nessa folha; a data mais recente guardada em
-    que aparece vivo é 26 de julho de 1913 (FAN-0008, contexto FAN). (5) Nada é reestruturado: ele
+    que aparece vivo é 26 de julho de 1913 (FAN-0008, contexto FAN). [SUPERADO em 2026-12-19 — ver a nota dessa data] (5) Nada é reestruturado: ele
     continua sem família de nascimento e não é fundido com o filho documentado da F-0026; apenas os
     vínculos de filha de Eliza com José Cezário × Claudina foram rebaixados para hipótese (aprovação
     do proprietário, 2026-12-18). A reestruturação proposta — Eliza transferida para a F-0030,
     Simplício feito filho da F-0026 — aguarda a decisão do proprietário sobre o conflito 16 do
     STATUS.
+- text: >-
+    2026-12-19 — STATUS conflict 16 resolved; his parents are modelled. On new records in the
+    retrieval drop of 2026-12-19 (snapshot 0abec5f7…; the producer's answer
+    CONSUMER-REQUESTS-2026-12-19), Simplício is a child of José Cezário de Toledo Lima (P-0054) ×
+    Claudina Brandina de Jesus (P-0055) in F-0026, at strong-evidence — not confirmed, since no
+    baptism or marriage act naming his parents is held — and the documented child "Simplício José
+    Ferreira de Toledo" of F-0026, heir no. 6 "solteiro de quatorze annos" of the título of 7 March
+    1867 (PRB-0008), is folded into him. The decisive record is the 1876–1877 divisão of the Fazenda
+    do Retiro (PRB-0017): "D. Claudina Blandina de Jezus e seus filhos quaes: … Simplicio José
+    Ferreira de Tolledo e sua m.er" (3 April 1876, fl.2); the oficial's "Simplicio Joze Ferreira
+    [uncertain: Almondes / Armondes] [e] sua mulher Elizia Balbina de Toledo" (11 May 1876, fl.6);
+    and his own "Por mim e minha Mulher Elizia Balbina de Tolledo Simplicio Joze Ferr.a Armond[e]"
+    (22 October 1877, fl.114) — one man [STRONG]. It agrees with the commercial cases of 1867–1877
+    (PRB-0018, p.28; PRB-0019, pp.162–164, where in December 1870 he is still a minor under his
+    tutor Aureliano Christino da Silva Lima — his brother-in-law and his father's cousin — and is
+    summoned in person at his mother's Fazenda da Concordia, district of Rio Pardo), with the 1885
+    partilha (PRB-0006: fifth of José Cezário's eight children, fl.363v–364 and fl.372; the couple's
+    1:539$738 = 659$888 + 879$850 [INFERENCE, arithmetic]), with the 1881 certidão (PRB-0009,
+    fl.181r) and with CIV-0060. Born c.1852 (fourteen on 7 March 1867; forty on 13 September 1892).
+    His wife Eliza (P-0017) moves to Francisco Leocádio de Toledo × Maria Joaquina de Jesus
+    (F-0030); the two fathers were brothers, the first-cousin kinship of the 1871 dispensation
+    (PAR-0143). Kinship: he stays Ahnentafel 16; José Cezário × Claudina, formerly placed at 34/35
+    as Eliza's parents, become 32/33; Eliza's parents are 34/35; Ladisláo × Mathilde stand at 64/65
+    and 68/69. Names: "de Tolledo" in the courts from 1867 to April 1876 and in his own signatures
+    of 1868 and 1870; "Ferr.a e [uncertain: Armonde]" in 1869; "Armond(e)" from February 1872. The
+    surname Armond stays unexplained; the leads (Ana Quitéria Umbelina de Barbosa's "afilhado
+    Simplício" of 1854, PUB-0002 [LEAD — secondary]; his brother's "Ladislau Egidio Ferre Armond" of
+    1873 [LEAD]) are set out in the profile, and "Ferreira" most likely comes from his grandfather
+    Ladisláo Egídio Ferreira de Toledo [INFERENCE]. A different, older Simplício de Tolledo, dead by
+    April 1869 at Rio Pomba (COARPE 55800893, read by the producer [LEAD]), cannot be heir no. 6.
+    Superseded by this note — marked in the notes above and removed from the profile: that his
+    parents were unknown; that he was not a child of José Cezário; that the 1867 "Simplicio José
+    Ferreira de Tolledo" was another man who died before 1879; that he never used "de Toledo" and
+    married into the Toledo family as an outsider or son-in-law; that he inherited in Eliza's right;
+    and that the question awaited the owner. Still to get: his baptism (c.1852; the Rio Pardo curato
+    books, unfilmed, at the Argirita parish), the marriage act (Argirita book 1, December 1871 –
+    1872) and the Rio processo de dispensa (ACMRJ).
+  text_pt: >-
+    2026-12-19 — Conflito 16 do STATUS resolvido; seus pais estão modelados. Com registros novos da
+    entrega da pesquisa de 2026-12-19 (instantâneo 0abec5f7…; a resposta do produtor
+    CONSUMER-REQUESTS-2026-12-19), Simplício é filho de José Cezário de Toledo Lima (P-0054) ×
+    Claudina Brandina de Jesus (P-0055) na F-0026, em strong-evidence — não confirmado, porque não
+    se guarda batismo nem assento de casamento que nomeie seus pais — e o filho documentado
+    "Simplício José Ferreira de Toledo" da F-0026, herdeiro n.º 6 "solteiro de quatorze annos" do
+    título de 7 de março de 1867 (PRB-0008), é absorvido nele. O registro decisivo é a divisão da
+    Fazenda do Retiro de 1876–1877 (PRB-0017): "D. Claudina Blandina de Jezus e seus filhos quaes: …
+    Simplicio José Ferreira de Tolledo e sua m.er" (3 de abril de 1876, fl.2); o "Simplicio Joze
+    Ferreira [uncertain: Almondes / Armondes] [e] sua mulher Elizia Balbina de Toledo" do oficial
+    (11 de maio de 1876, fl.6); e o seu próprio "Por mim e minha Mulher Elizia Balbina de Tolledo
+    Simplicio Joze Ferr.a Armond[e]" (22 de outubro de 1877, fl.114) — um só homem [STRONG].
+    Concorda com os processos comerciais de 1867–1877 (PRB-0018, p.28; PRB-0019, pp.162–164, onde em
+    dezembro de 1870 ele ainda é menor sob o tutor Aureliano Christino da Silva Lima — seu cunhado e
+    primo de seu pai — e é citado pessoalmente na Fazenda da Concordia de sua mãe, distrito do Rio
+    Pardo), com a partilha de 1885 (PRB-0006: quinto dos oito filhos de José Cezário, fl.363v–364 e
+    fl.372; os 1:539$738 do casal = 659$888 + 879$850 [INFERENCE, aritmética]), com a certidão de
+    1881 (PRB-0009, fl.181r) e com o CIV-0060. Nascido c.1852 (quatorze anos em 7 de março de 1867;
+    quarenta em 13 de setembro de 1892). Sua mulher Eliza (P-0017) passa para Francisco Leocádio de
+    Toledo × Maria Joaquina de Jesus (F-0030); os dois pais eram irmãos, o parentesco de
+    primos-irmãos da dispensa de 1871 (PAR-0143). Parentesco: ele continua Ahnentafel 16; José
+    Cezário × Claudina, antes postos nos 34/35 como pais de Eliza, passam a 32/33; os pais de Eliza
+    são os 34/35; Ladisláo × Mathilde ficam nos 64/65 e nos 68/69. Nomes: "de Tolledo" na justiça de
+    1867 a abril de 1876 e nas suas próprias assinaturas de 1868 e 1870; "Ferr.a e [uncertain:
+    Armonde]" em 1869; "Armond(e)" a partir de fevereiro de 1872. O sobrenome Armond continua sem
+    explicação; as pistas (o "afilhado Simplício" de 1854 de Ana Quitéria Umbelina de Barbosa,
+    PUB-0002 [LEAD — secundária]; o "Ladislau Egidio Ferre Armond" de seu irmão, de 1873 [LEAD])
+    estão expostas no perfil, e o "Ferreira" vem muito provavelmente de seu avô Ladisláo Egídio
+    Ferreira de Toledo [INFERENCE]. Um Simplício de Tolledo diferente e mais velho, morto em abril
+    de 1869 em Rio Pomba (COARPE 55800893, lido pelo produtor [LEAD]), não pode ser o herdeiro n.º
+    6. Ficam superadas por esta nota — marcadas nas notas acima e retiradas do perfil: que seus pais
+    eram desconhecidos; que não era filho de José Cezário; que o "Simplicio José Ferreira de
+    Tolledo" de 1867 era outro homem, falecido antes de 1879; que ele nunca usou "de Toledo" e se
+    casou com a família Toledo como estranho ou genro; que herdou em direito de Eliza; e que a
+    questão aguardava o proprietário. Ainda por obter: seu batismo (c.1852; os livros do curato do
+    Rio Pardo, não microfilmados, na paróquia de Argirita), o assento de casamento (livro 1 de
+    Argirita, dezembro de 1871 – 1872) e o processo de dispensa do Rio (ACMRJ).
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** His own hand survives from 1884: a petition to the orphans' judge to complete a long-delayed Toledo estate partition, written and signed by him — "Simplicio Joze Ferr.ª Armond" (PRB-0002). The same signature closes Muriaé court papers he swore or witnessed decades later — a termo as substitute arbitrator, c.1906–07 (FAN-0005), and an inventário closing of 26 July 1913 (FAN-0008), both FAN context. (The words "Estou sciente" this profile once quoted with the signature are not in PRB-0002; the retrieval research reports them from p.42 of the 1879 Matilde inventário, a page not catalogued here [LEAD].)
+  - **[PROVEN records]** Born a Toledo, he signed "Armond". His father José Cezário de Toledo Lima's
+  inventário lists him as heir no. 6, "Simplicio José Ferreira de Tolledo, solteiro de quatorze
+  annos" (título of 7 March 1867, PRB-0008), and he signed "Simplicio Joze Ferr.a de Tolledo" on 20
+  May 1868 (PRB-0008). A signature of 8 May 1869 reads "Simplicio [uncertain: a] José Ferr.a e
+  [uncertain: Armonde]" (PRB-0008, fl.62v); from February 1872 he signs "Simplicio José Ferr.a
+  Armond", and he kept that name for the rest of his life. The courts went on writing "de Tolledo"
+  until April 1876. One process holds both names: the 1876 divisão of the Fazenda do Retiro lists
+  "Simplicio José Ferreira de Tolledo e sua m.er" among "D. Claudina Blandina de Jezus e seus
+  filhos", and in October 1877 he signs its intimação "Por mim e minha Mulher Elizia Balbina de
+  Tolledo Simplicio Joze Ferr.a Armond[e]" (PRB-0017). Why he took the name is not known (see "The
+  surname Armond").
 
-  - **[PROVEN]** He held two consecutive police appointments: 2nd substitute subdelegado of the Boa Família district (Muriaé, 1899, GOV-0005) and 3rd substitute police delegate of São Paulo do Muriaé (1902, GOV-0006). Both were unpaid honorary posts — the exact cargo gratuito category defined by Lei nº 261 of 1841 — but markers of civic trust in the republican local governance system established after 1889.
+  - **[PROVEN record; identity strong]** He married his first cousin. On 27 November 1871 the Rio de
+  Janeiro Câmara Eclesiástica dispensed him and Eliza Balbina de Toledo (P-0017), "moradores no
+  Curato do Senhor Bom Jesus do Rio Pardo", from consanguinity in the second degree of the equal
+  collateral line (PAR-0143). Their fathers, José Cezário and Francisco Leocádio de Toledo, were
+  brothers, so the same grandparents, Ladisláo Egídio Ferreira de Toledo and Mathilde Maria de
+  Jesus, stand twice in this family's pedigree, once through him and once through her [INFERENCE
+  from the modelled family chain].
 
-  - **[CONTEXTUAL]** The 1889 Republic abolished the Empire's local governance structure and replaced it with a delegado/subdelegado system; Simplício's 1899 and 1902 appointments are thus acts of the new republican government, not the imperial one. He adapted from one political regime to another without losing his standing.
+  - **[PROVEN]** His own hand survives from 1884: a petition to the orphans' judge to complete the
+  long-delayed partition of his grandmother Mathilde Maria de Jesus's estate, written and signed by
+  him — "Simplicio Joze Ferr.ª Armond" (PRB-0002). The same signature closes Muriaé court papers he
+  swore or witnessed decades later — a termo as substitute arbitrator, c.1906–07 (FAN-0005), and an
+  inventário closing of 26 July 1913 (FAN-0008), both FAN context. (The words "Estou sciente" this
+  profile once quoted with the signature are not in PRB-0002; the retrieval research reports them
+  from p.42 of the 1879 Matilde inventário, a page not catalogued here [LEAD].)
 
-  - **[PROVEN]** He appears in an 1881 lottery consortium notice (NWS-0004, O Leopoldinense, 23 July 1881) alongside a run of Toledos, his share entered as "Simplicio José Ferreira Armond & Jeronymo". The tickets were held by the depositário Ladisláo Egydio Ferreira de Toledo — not his father-in-law and not the elder Ladisláo (P-0056, dead before his 1867 inventário), but a younger namesake, most likely the Ladisláo "solteiro, de 23 annos" of the heir lists (PRB-0001, PRB-0006) [INFERRED]. That Ladisláo stands in José Cezário's line in 1879 (PRB-0006) and among José Cezário's children in the 1885 cálculo, next to Simplício himself, so he would be Simplício's brother if the 2026-12-18 assessment holds (see Identity); this profile used to call him Eliza's brother, on the model that makes her José Cezário's daughter, a hypothesis since 2026-12-18. This places Simplício inside the Toledo social world almost two decades before his police appointments — standing reached through the family, by marriage and probably by birth, not through individual rise [INFERRED].
+  - **[PROVEN]** He held two consecutive police appointments: 2nd substitute subdelegado of the Boa
+  Família district (Muriaé, 1899, GOV-0005) and 3rd substitute police delegate of São Paulo do
+  Muriaé (1902, GOV-0006). Both were unpaid honorary posts — the exact cargo gratuito category
+  defined by Lei nº 261 of 1841 — but markers of civic trust in the republican local governance
+  system established after 1889.
 
-  - **[FAN context — read here from the held scans]** Muriaé court clerks styled him "Capitão": "o Cap.m Simplicio José Ferreira Armond", intimated to swear as louvado on 26 July 1900 (FAN-0004), and "o Capitão Simplicio José Ferreira Armond, Supplente de arbitrador" in a land-survey termo of c.1906–07 (FAN-0005). This corrects this profile's earlier "NOT Capitão" line, which followed the retrieval research's finding of no primary instance. What the title rested on — a Guarda Nacional commission or local courtesy — is not stated, and no commission is held [OPEN].
+  - **[CONTEXTUAL]** The 1889 Republic abolished the Empire's local governance structure and
+  replaced it with a delegado/subdelegado system; Simplício's 1899 and 1902 appointments are thus
+  acts of the new republican government, not the imperial one. He adapted from one political regime
+  to another without losing his standing.
 
-  - **[INFERRED — owner's adjudication pending]** His parents are not modelled, but the evidence read on 2026-12-18 points to José Cezário de Toledo Lima × Claudina Brandina de Jesus: the 1879 título marks him with a pencilled "N" (neto) as a representative of their line in Mathilde Maria de Jesus's inventário (PRB-0006), the 1885 cálculo of the same inventário counts him among their eight children, and his daughter Aurora's 1892 birth record names José Cezario de Toledo × "Blandina" Maria de Jesus as her paternal grandparents (CIV-0060). That turns the old puzzle around: the question is no longer who his father was but why a son of that Toledo couple signed "Ferreira Armond" — unexplained, and not to be guessed from the surname [OPEN]. (This bullet used to call his parents entirely unknown and to read the surname as an acknowledged Armond paternity.)
+  - **[PROVEN]** He appears in an 1881 lottery consortium notice (NWS-0004, O Leopoldinense, 23 July
+  1881) alongside a run of Toledos, his share entered as "Simplicio José Ferreira Armond &
+  Jeronymo". The tickets were held by the depositário Ladisláo Egydio Ferreira de Toledo — not the
+  elder Ladisláo (P-0056, Simplício's grandfather, dead before his 1867 inventário) but a younger
+  namesake, most likely Simplício's own younger brother, the Ladisláo "solteiro, de 23 annos" of the
+  heir lists (PRB-0001, PRB-0006), named among José Cezário's children in 1867, 1879 and 1885
+  [INFERRED]. It shows him inside the Toledo circle at Leopoldina almost two decades before his
+  police appointments — the family he was born into.
 
-  - **[CONTEXTUAL]** His whole adult life in the Mata court records (c.1875–1913) sits in the Zona da Mata Mineira's peak coffee era: the Leopoldina Railway reached the region in 1875 (the year of his first appearance in the Muriaé records), enabling coffee export and accelerating the plantation economy he served as court official and, later, police authority. When the coffee economy began its long decline after 1888, his sons inherited a world already contracting.
+  - **[FAN context — read here from the held scans]** Muriaé court clerks styled him "Capitão": "o
+  Cap.m Simplicio José Ferreira Armond", intimated to swear as louvado on 26 July 1900 (FAN-0004),
+  and "o Capitão Simplicio José Ferreira Armond, Supplente de arbitrador" in a land-survey termo of
+  c.1906–07 (FAN-0005). What the title rested on — a Guarda Nacional commission or local courtesy —
+  is not stated, and no commission is held [OPEN].
+
+  - **[CONTEXTUAL]** His adult life in the Mata court records (c.1872–1913) sits in the Zona da Mata
+  Mineira's peak coffee era: the Leopoldina Railway reached the region in 1875 (the year of his
+  first appearance in the Muriaé records), enabling coffee export and accelerating the plantation
+  economy he served as court official and, later, police authority. When the coffee economy began
+  its long decline after 1888, his sons inherited a world already contracting.
 
   ## Identity
 
-  As an adult always **Simplício José Ferreira Armond** (also *Armand / Armonde*) [PROVEN]
-  — in the 1881 Toledo heir list (PRB-0001) every Toledo heir carries a Toledo surname;
-  Simplício alone signs "Ferreira Armond". Whether he is also the "Simplicio José Ferreira
-  de Tolledo solteiro de quatorze annos" of José Cezário's 1867 inventário (PRB-0008, item 6)
-  is STATUS conflict 16. The model still keeps them apart (that boy is a documented child of
-  F-0026, not this person), but the lead researcher's assessment of 2026-12-18 is that they
-  are one man [INFERRED, strong — not proven]: in the 1879 título of Mathilde Maria de
-  Jesus's inventário he stands, with a pencilled "N" (neto), exactly in that child's slot
-  among José Cezário's representatives (PRB-0006, folio 9); the 1885 cálculo of the same
-  inventário counts him among José Cezário × Claudina's eight children; he was "de quarenta
-  annos" in 1892 (CIV-0060), as the boy of fourteen in March 1867 would have been; and among
-  the heirs' signatures of 8 May 1869 one reads "Simplicio [uncertain: a] José Ferr.a e
-  [uncertain: Armonde]" (PRB-0008, fl. 62v). Why he wrote "Armond(e)" rather than "Toledo" is
-  unexplained and is not to be guessed from the surname [OPEN]. (This profile used to say
-  that he never used "de Toledo", that he came from an Armond family and married INTO the
-  Toledo family, and that the 1867 Simplício was a different man; those statements are
-  superseded as fact — see the notes of 2026-12-18 (f).)
+  As an adult **Simplício José Ferreira Armond** (also *Armand, Armonde, Armondes, Almandes*); born
+  a son of the Toledo family of the Fazenda da Concórdia and written **Simplicio José Ferreira de
+  Tolledo** in the courts until 1876 [strong-evidence]. The preferred name follows his own autograph
+  ("Simplicio Joze Ferr.a Armond", PRB-0002) and every record after 1876; the Toledo form is kept as
+  a name variant with its sources.
 
-  - **Parents:** not modelled. The evidence now points to José Cezário de Toledo Lima
-  (P-0054) × Claudina Brandina de Jesus (P-0055) [INFERRED — owner's adjudication pending,
-  STATUS conflict 16]: the 1885 cálculo of Mathilde's inventário (not held in this
-  repository; read in the producer's copy) names "Simplicio José Ferreira Armond e sua
-  mulher Dona Elisa Balbina de Toledo" among their children, and CIV-0060 gives his
-  daughter's paternal grandparents as José Cezario de Toledo × "Blandina" Maria de Jesus. He
-  stays in no birth family until the owner decides [OPEN].
+  - **Parents: José Cezário de Toledo Lima (P-0054) × Claudina Brandina (Blandina) de Jesus
+  (P-0055)**, family F-0026 — strong-evidence since 2026-12-19 (STATUS conflict 16, resolved). He is
+  their heir no. 6 of the título of 7 March 1867, "Simplicio José Ferreira de Tolledo, solteiro de
+  quatorze annos" (PRB-0008), and the records that follow him agree. In 1867 the creditors' petition
+  names "Simplicio José Ferreira de Tolledo" among the heirs of the "casal de D. Claudina Blandina
+  de Jesus, viuva do fallecido José Cesario de Tolledo Lima" (PRB-0018, p.28), and on 5 December
+  1870 the Banco do Brasil's mandado de penhora names him among the "viuva, filhos, e genros do
+  finado José Cezario de Tolledo Lima" (PRB-0019, p.162). The 1876–1877 divisão of the Fazenda do
+  Retiro (PRB-0017) is decisive: "D. Claudina Blandina de Jezus e seus filhos quaes: … Simplicio
+  José Ferreira de Tolledo e sua m.er" (petição, 3 April 1876, fl.2); "Simplicio Joze Ferreira
+  [uncertain: Almondes / Armondes] [e] sua mulher Elizia Balbina de Toledo" (oficial's certidão, 11
+  May 1876, fl.6); and his own signature for himself and his wife, "Simplicio Joze Ferr.a Armond[e]"
+  (22 October 1877, fl.114) — one Simplício among the parties, with the same wife: one man [STRONG].
 
-  - **Birth:** c.1845–1853 [INFERRED] — no baptism located; he was already an adult,
-  married, court-appointed official by the mid-1870s. Treat the upper bound as soft:
-  "c.1853" partly echoes the age of the 1867 "Simplicio José Ferreira de Tolledo" (14 in 1867,
-  PRB-0008 / PRB-0009), so it is not independent evidence about this man [INFERRED]; the
-  "quarenta annos" of 1892 (CIV-0060) now give c.1852 independently, and if he is that 1867
-  child (see above) the two ages agree [INFERRED]. **Birthplace [FAN context —
-  FAN-0017, read from the held images 2026-10-10]:** the auto de aprovação of Antonio Moreira de
-  Carvalho's sealed will, S. Paulo do Muriaé, 15 April 1905 (held in a copy made at or after the
-  will's opening in March 1919), lists among its five witnesses, "todos residentes nesta
-  cidade", "Simplicio José Ferreira Armond, natural de Barbacena, commerciante" — the first
-  record known to state where a man of his name was born. When the act was read aloud another
-  witness objected to his own stated naturalidade and the tabelião entered a ressalva;
-  Simplício's stood unchallenged. Being a FAN record — context, not evidence — it sets no
-  structured birthplace here, and identity is strong, not proven: his son Simplício Filho
-  (b. c.1887, a tree lead) would have been about 18, though the witness is not styled "Filho".
-  "Natural de" may mean the município or termo, which in the 1840s still reached deep into the
-  Mata [CONTEXTUAL]. (Until 2026-10-10 this line was a LEAD reported 2026-10-09 from the
-  retrieval side; the held images confirm the clause word for word.)
+  - **The later estates say the same.** In Mathilde Maria de Jesus's inventário (PRB-0006) he is
+  José Cezário's representante no. 5 in the 1879 título, marked with a pencilled "N" (neto), and in
+  the partilha of 1 August 1885 "Simplicio José Ferreira Armond e sua mulher Dona Eliza Balbina de
+  Toledo" stands fifth of José Cezário × Claudina's eight children, twice (fl.363v–364 and fl.372).
+  The certidão of heirs of July 1881 lists him in José Cezário's run, "de quem são representantes"
+  (PRB-0009, fl.181r); Eliza's father was then alive, so she had no place there of her own, and he
+  stands in his own right [STRONG INFERENCE from the structure of the list]. His daughter Aurora's
+  1892 civil birth names José Cezario de Toledo × "Blandina" Maria de Jesus as her paternal
+  grandparents (CIV-0060). The link is held at strong-evidence, not confirmed, because no baptism or
+  marriage act naming his parents is held. (The earlier model — two different Simplícios, with Eliza
+  as José Cezário's daughter — is withdrawn; its history is kept in the notes.)
 
-  - **Marriage:** married Eliza Balbina de Toledo (P-0017), c.1868–1872, at Bom Jesus do
-  Rio Pardo (Argirita) [LEAD] — implied by downstream records; the marriage act is not yet
-  held. It should be in Argirita marriage book 1 (1860–1882), kept at the Argirita parish
-  itself — not at the Juiz de Fora archdiocesan archive, which holds the Mar de Espanha and
-  Taruaçu registers but nothing for Argirita — and not digitised. The act may name his parents,
-  though the Juiz de Fora archive cautions that marriage acts of this region rarely give
-  filiation.
+  - **Not to be confused with another Simplício de Tolledo.** At Rio Pomba a Simplício de Tolledo
+  was already dead on 8 April 1869, when a tutor was proposed for his orphan children (COARPE
+  55800893, read by the producer) [LEAD — not held]. He cannot be heir no. 6, who goes on signing in
+  1869, 1870, 1872, 1873, 1876, 1877 and 1882, and the heir lists of 1879–1885 have no second
+  Simplício.
 
-  - **Children:** Marfisa Ferreira Armond (b. c.1873 — aged 89 at her 1962 death,
-  CIV-0013; a published genealogy reports her baptism at Piacatuba on 15 February 1873
-  [LEAD]); Aristão Ferreira Armond (P-0008, c.1879–1957, CIV-0005); and Aristides
-  Ferreira Armand (b. c.1875), at whose 1894 marriage he was named as father and witness
-  (CIV-0023) [PROVEN]. The FamilySearch tree adds five more — Julia (1882–1958), Aurora
-  (1883), Rosalina (1885), Simplício Filho (1887) and Tereza (1888) — from tree data only,
-  with no parent-naming record held here [LEAD].
+  - **Birth: c.1852** [INFERENCE]. He was "solteiro de quatorze annos" on 7 March 1867 (PRB-0008)
+  and "de quarenta annos" on 13 September 1892 (CIV-0060, E-0153); taken at face value the two ages
+  overlap between March and September 1852, but stated ages are often loose. **Birthplace, in
+  conflict:** "natural de Thebas" in 1892, as his son declared (CIV-0060; hypothesis), against
+  "natural de Barbacena" in 1905 (FAN-0017, FAN context: the witness clause of a will approval at S.
+  Paulo do Muriaé, read aloud without objection; identity strong, not proven, since his son
+  Simplício Filho, b. c.1887 per a tree lead, is not excluded). Neither is a birth record. "Thebas"
+  names the district formed around the Concórdia only in 1880–83; in 1851–1853 the fazenda lay in
+  the Curato of Senhor Bom Jesus do Rio Pardo (today Argirita), termo of Mar de Espanha, comarca of
+  Rio Pomba [the producer's reading of the boundary acts]. In January 1852 his grandparents were
+  "moradores do districto do Rio Pardo, termo da … Villa do Mar d'Hespanha" (PRB-0018), and family
+  deeds of 1851–52 were made at the Fazenda do Paraizo, district of Feijão Cru, termo of Mar de
+  Espanha (PRB-0019). "Natural de Barbacena" cannot be read as a jurisdiction for a birth in
+  1851–1853, because the Rio Pardo area had left the Barbacena termo by 1839 [the producer's
+  INFERENCE, strong]; whether it reflects a real birth or baptism there, a clerk's association of
+  the Armond name with Barbacena, or the son, is open.
 
-  - **Birth:** c.1852 at Thebas (Tebas), as his son declared at Aurora's birth registration in 1892 — "commerciante, de quarenta annos de idade, natural de Thebas" (CIV-0060, E-0153) [hypothesis — one informant; FAN-0017 of 1905 says "natural de Barbacena"].
+  - **Baptism: not found.** It is not in the Barbacena Matriz, read page by page for September 1851
+  – June 1853 (a bounded negative), and no baptism of a child of José Cezário × Claudina surfaced in
+  the Leopoldina and Mercês books searched through FamilySearch's text index (an OCR bound only).
+  The Rio Pardo curato's own books (from 1838), the most likely home of the entry, are unfilmed and
+  kept at the Argirita parish house [INFERENCE].
 
+  - **Minority and tutela, 1866–1871.** His father died intestate on 2 September 1866, when
+  Simplício was about fourteen (PRB-0008). The minor heirs were represented by the tutor Aureliano
+  Christino da Silva Lima, husband of his sister Josephina Christina and, in his own words, "Primo e
+  genro do fallecido José Cezario de Toledo Lima" (PRB-0018, September 1868) — his brother-in-law
+  and his father's cousin; in the inventário his curador was his paternal uncle Aureliano de Salles
+  Toledo (PRB-0008, PRB-0018). His share of his father's estate was paid in the partilha of 20
+  September 1869 "de sua legitima paterna", one of eight shares of 1:651$507 (PRB-0008). In December
+  1870 he was still a minor under that tutor (PRB-0019, p.162), and on 6 December the oficial
+  summoned "Sinpelisio Jose Fereira de Toledo" in person at the Fazenda da Concordia, district of
+  Rio Pardo (PRB-0019, p.164): he was then living at his widowed mother's fazenda [STRONG]. No
+  tutela accounts, licence to marry or emancipation in his own name has been found (a bounded
+  negative of the Leopoldina index and online catalogue).
 
-  - **Death:** after 1902 [PROVEN] (NWS-0003); alive on 26 July 1913, when he witnessed the
-  closing of a Muriaé inventário (FAN-0008, FAN context) — the latest held date. PRB-0011,
-  once read as naming him an heir in a c.1919 Leopoldina partilha, is an extract of the
-  couple's folha de pagamento in the 1885 partilha of Mathilde Maria de Jesus's estate
-  (identified 2026-12-18; when the extract was written is unknown), so it no longer carries
-  his documented presence toward c.1919; the retrieval research's dating of that partilha to
-  1919–21, with him a living heir as late as 14 October 1921, concerned the same folio and no
-  longer stands on it. Exact death date not found: a 2026-08-13 sweep of the automated indexes
-  (FamilySearch civil deaths and Full-Text, the COARPE inventário index) found no death
-  record and no inventário of his own — a reported negative that predates the 44-variant
-  surname standard, so read it as an R-form negative.
+  - **Marriage:** married his first cousin Eliza Balbina de Toledo (P-0017), daughter of his
+  father's brother Francisco Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (P-0062), after
+  the dispensation of 27 November 1871 (PAR-0143, E-0155), at Bom Jesus do Rio Pardo (Argirita)
+  [INFERENCE for the place and window]. The marriage act is not held: it should be in Argirita
+  marriage book 1 (1860–1882), between December 1871 and the end of 1872, kept at the parish itself
+  and not digitised. It may name both sets of parents, though the Juiz de Fora archive cautions that
+  marriage acts of this region rarely give filiation. The Rio register gives only the impediment;
+  the tree of kinship behind it would be in the processo de dispensa at the Arquivo da Cúria
+  Metropolitana do Rio de Janeiro (ACMRJ). Both requests are the owner's to make.
+
+  - **Children:** Marfisa Ferreira Armond (b. c.1873 — aged 89 at her 1962 death, CIV-0013; a
+  published genealogy reports her baptism at Piacatuba on 15 February 1873 [LEAD]); Aristides
+  Ferreira Armand (b. c.1875), at whose 1894 marriage he was named as father and witness (CIV-0023);
+  Venancio José Ferreira Armond, who registered his sister Aurora's birth in 1892; Aristão Ferreira
+  Armond (P-0008, c.1879–1957, CIV-0005); and Aurora, born at Boa Família on 10 September 1892
+  (CIV-0060) [PROVEN]. The FamilySearch tree adds Julia (1882–1958), Rosalina (1885), Simplício
+  Filho (1887) and Tereza (1888), from tree data only [LEAD]; its "Aurora (1883)" is superseded as
+  to the year by CIV-0060.
+
+  - **Death:** after 1902 [PROVEN] (NWS-0003); alive on 26 July 1913, when he witnessed the closing
+  of a Muriaé inventário (FAN-0008, FAN context) — the latest held date; dead by 1 November 1957,
+  when Aristão's death record calls him "falecido" (CIV-0005). PRB-0011, once read as naming him an
+  heir in a c.1919 partilha, is an extract of the couple's folha in the 1885 partilha, so nothing
+  held shows him alive after 1913. No death record and no inventário of his own was found in a
+  2026-08-13 sweep of the automated indexes (FamilySearch civil deaths and Full-Text, the COARPE
+  inventário index) — a reported negative that predates the 44-variant surname standard, so read it
+  as an R-form negative.
+
+  ## The surname Armond
+
+  **What is known** [PROVEN records]. The courts wrote him "de Tolledo" from 1867 to April 1876: the
+  título of 7 March 1867 (PRB-0008), the commercial cases of 1867–1871 (PRB-0018; PRB-0019, still so
+  in December 1870 – April 1871), the address lists of the inventário circulars of 1870 and 1873
+  (Ladisláo's inventário, PRB-0009 process, as read by the producer) and the petição of the 1876
+  divisão (PRB-0017, fl.2). His own signatures run "Simplicio Joze Ferr.a de Tolledo" (20 May 1868,
+  PRB-0008); "Simplicio [uncertain: a] José Ferr.a e [uncertain: Armonde]" (8 May 1869, PRB-0008,
+  fl.62v); "Simplicio José Ferr.a de Tolledo" again (20 May 1870, signing a rogo of his sister
+  Mathildes Olimpia, PRB-0009 process, fl.17v, as read by the producer); then "Simplicio José Ferr.a
+  Armond" from 14 February 1872 (a receipt at the Concórdia, PRB-0009 process, fl.37v, as read by
+  the producer) and in 1873, 1876, 1877 (PRB-0017, fl.114), 1882, 1884 (PRB-0002) and down to 1913
+  (FAN-0008). The 1871 dispensation writes "Fer.a Al[m]andes" (PAR-0143), the oficial of 1876
+  "[uncertain: Almondes / Armondes]" (PRB-0017, fl.6). The change was gradual, 1869–1872, not a
+  clean switch, and the courts lagged behind it.
+
+  **"Ferreira"** most likely comes from his own family, not from the Barbacena Ferreira Armonde: his
+  grandfather is "Ladislau Egídio Ferreira" at José Cezário's 1813 baptism (PAR-0050) and "Ladisláo
+  Egídio Ferreira de Toledo" afterwards, and his younger brother was Ladisláo Egydio Ferreira de
+  Toledo (PRB-0006, PRB-0009) [INFERENCE].
+
+  **What is not known** [OPEN]: why he took "Armond(e)", from whom, and exactly when. No held record
+  explains it. On the pages read, no Armonde appears as creditor, debtor, witness, valuer, attorney,
+  tutor or godparent in the three Toledo inventários (PRB-0006, PRB-0008, PRB-0009), nor on any of
+  the 823 pages of the 1867–1877 commercial cases and the divisão (PRB-0017, PRB-0018, PRB-0019) —
+  the producer's bounded negatives of 2026-12-19, which bind only the pages read. Do not guess the
+  answer from the surname.
+
+  - **An Armonde godmother** [LEAD — secondary]. Lacerda's thesis (PUB-0002, pp.200–201) summarises
+  the will of D. Ana Quitéria Umbelina de Barbosa, an unmarried sister of the Barbacena Armonde
+  brothers, made in August 1854, as leaving "100$000 para o afilhado Simplício". As it stands it is
+  weak: the summary gives the afilhado no surname, age or parents; Simplício was a common name, and
+  several boys of that name were baptised at Barbacena in 1842–1854; his own baptism is not in the
+  Barbacena Matriz for 1851–1853, and his family lived in the Rio Pardo district; and no tie between
+  the Toledos and Ana Quitéria is shown. Which Simplício she meant is not shown. The will is bound
+  in her inventário (AHMPAJS, Barbacena, 1865, caixa 04, nº de ordem 12); a request is drafted for
+  the owner.
+
+  - **A family use of the name?** [LEAD] On the circular of 26 April 1873 in Ladisláo's inventário,
+  his brother's acknowledgment reads "Ladislau Egidio Ferre Armond" (PRB-0009 process, fl.76, as
+  read by the producer; who wrote the line is uncertain); everywhere else that brother is "de
+  Toledo". If he used it too, the name was taken at the level of the family rather than by Simplício
+  alone [INFERENCE].
+
+  - **A Barbacena compadre** [LEAD]. José Antunes Vieira, "natural de Barbacena", called himself
+  "Compadre da Justificante" — Claudina — as a witness in José Cezário's inventário in 1867
+  (PRB-0008). It is a tie to Barbacena, not to an Armonde.
+
+  - **Closed as parentage leads.** The searches of 2026-10-08 and 2026-10-09 looked for an Armond
+  father: the 1831 household of "An.to Ferr.a A[…]ndes" at Santa Rita do Meia Pataca (GOV-0013;
+  "Antonio Ferreira Almondes" in a published transcription) and an "Antonio Ferreira Armondes" who
+  declared land there in 1856; the "Simplicio José Ferreira" of the 1854–57 Tombos land register;
+  the freed "Simplício, pardo claro" of the Conde de Prados's 1856 will; Simplício José Ferreira da
+  Fonseca; Barbacena baptisms of a Simplício of 1840–1856; the 1849 Cataguases inventário of Joaquim
+  Ferreira Drumond; and the bounded negatives of the 1819–1839 population maps (Meia Pataca,
+  Presídio, Ibertioga, Ibitipoca, the Juiz de Fora district — GOV-0012 — and Cágado). With his
+  parents modelled, none of them can be his parents' household; they bear, if at all, only on where
+  the name came from. Their detail is kept in data/record-coverage.yaml and logs/LOG.md.
+
+  - **The Barbacena trunk and its Terceira roots** [LEAD]. Lacerda's thesis (PUB-0002, ff.55–56),
+  following an unpublished 2008 typescript by Paulo Ribeiro Luz, makes the trunk's patriarch,
+  Francisco Ferreira Armonde (d. 1751), a grandson of Belchior da Ponte Cardoso × Mariana Fagundes
+  of Terceira, modelled in this archive as F-0062. That couple could be the owner's ancestors only
+  if Simplício descended from the Barbacena Ferreira Armonde — which, his father's line being
+  Toledo, would have to run through an unmodelled part of his ancestry, such as his mother
+  Claudina's unknown parents; nothing held suggests it [INFERENCE]. Taking a godparent's or patron's
+  name would make him no descendant at all.
 
   ## Standing and profession
 
-  - **Substitute police authority in the Muriaé comarca, 1899–1902** [PROVEN] — 2.º
-  suplente do subdelegado of the Boa Família district, Muriaé, by the act published in the
-  Minas Geraes state gazette of 28 July 1899 (GOV-0005), his earliest documented office;
-  then 3.º suplente do delegado de polícia of São Paulo do Muriaé by the act of 10
-  September 1902 (Minas Geraes gazette, 11 September 1902, GOV-0006, the official primary;
-  reproduced in O Pharol, NWS-0003). Both were unpaid honorary offices (cargos gratuitos).
+  - **Heir and co-owner by birth in his family's estates** [PROVEN records]. In his father's, his
+  own legítima paterna in the 1869 partilha (PRB-0008). In the 1876–1877 divisão of the Fazenda do
+  Retiro, among "D. Claudina Blandina de Jezus e seus filhos" (PRB-0017). In his grandmother
+  Mathilde Maria de Jesus's, as José Cezário's representante no. 5 in the 1879 título (PRB-0006), in
+  the 1881 heir list (PRB-0001) and certidão (PRB-0009), in his 1884 petition as "herdeiro da finada
+  D. Mathilde Maria de Jezus" (PRB-0002) and in the partilha of 1 August 1885 (PRB-0006). There the
+  couple's single entry of 1:539$738 (fl.378; folha fl.454v–457) joins two grandchildren's shares:
+  659$888, what each of José Cezário's children received, and 879$850, what each of Francisco
+  Leocádio's received — 659$888 + 879$850 = 1:539$738 [INFERENCE — arithmetic on figures each on the
+  page; no page states the split]. It was not paid in his wife's right: in José Cezário's line the
+  couple is "Simplicio José Ferreira Armond e sua mulher Dona Eliza", in Francisco Leocádio's "Dona
+  Elisa Baldoina de Toledo e seu marido Simplicio".
 
-  - **Named in his own right in the 1879 título de herdeiros** [PROVEN — PRB-0006] — in
-  Mathilde Maria de Jesus's inventário he is representante #5 of her son José Cezário,
-  heir #4: "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de Tolledo. 5º", with a
-  pencilled "N" (neto) above; Eliza is named only as his wife. This replaces the earlier
-  bullet "Acted as his wife's legal representative": the reading that his name stood before
-  hers as her legal representative under 19th-century law has no support in the document and
-  was withdrawn on 2026-12-18.
+  - **A creditor of his grandmother** — the inventariante's list of debts of December 1880 records
+  200$000 that Dr. Arthur Teixeira Leite "pagou por ordem da inventariada ao credor desta Simplicio
+  J.e Ferr.a Armond" (PRB-0006, fl.100, as read by the producer; not re-read here) [LEAD].
+
+  - **Substitute police authority in the Muriaé comarca, 1899–1902** [PROVEN] — 2.º suplente do
+  subdelegado of the Boa Família district, Muriaé, by the act published in the Minas Geraes state
+  gazette of 28 July 1899 (GOV-0005), his earliest documented office; then 3.º suplente do delegado
+  de polícia of São Paulo do Muriaé by the act of 10 September 1902 (Minas Geraes gazette, 11
+  September 1902, GOV-0006, the official primary; reproduced in O Pharol, NWS-0003). Both were
+  unpaid honorary offices (cargos gratuitos).
 
   - **Court-appointed louvado / arbitrador in other families' proceedings** [FAN context, not
-  sources] — summoned to swear as louvado in a Muriaé inventário, July 1900 (FAN-0004); sworn
-  as suplente de arbitrador for the survey and division of a fazenda at Dores da Vitória,
-  c.1906–07 (FAN-0005); proposed as louvado in an undated Muriaé partilha (FAN-0009); and
-  procurador for two parties in a 1907 Muriaé partilha (FAN-0006). These are functional roles
-  in third-party records, read from Full-Text previews; they show a recurring function of
-  trust, literacy and standing, not facts about his family. The retrieval research also
-  reports a 27 July 1905 Muriaé louvado appointment (the Ubaldo Martins de Paiva estate) not
-  held here [LEAD]. No held record shows him as a curador.
+  sources] — summoned to swear as louvado in a Muriaé inventário, July 1900 (FAN-0004); sworn as
+  suplente de arbitrador for the survey and division of a fazenda at Dores da Vitória, c.1906–07
+  (FAN-0005); proposed as louvado in an undated Muriaé partilha (FAN-0009); and procurador for two
+  parties in a 1907 Muriaé partilha (FAN-0006). These are functional roles in third-party records;
+  they show a recurring function of trust, literacy and standing, not facts about his family. The
+  retrieval research also reports a 27 July 1905 Muriaé louvado appointment (the Ubaldo Martins de
+  Paiva estate) not held here [LEAD]. No held record shows him as a curador.
 
-  - **Literate** [PROVEN] — he wrote and signed his own 1884 petition ("Simplicio Joze
-  Ferr.ª Armond", PRB-0002); his signature also closes FAN-0005 (c.1906–07) and FAN-0008
-  (1913).
+  - **Literate** [PROVEN] — he wrote and signed his own 1884 petition ("Simplicio Joze Ferr.ª
+  Armond", PRB-0002); his signature also closes FAN-0005 (c.1906–07) and FAN-0008 (1913), and he
+  signed for his sister in 1870 and for his wife in 1877 (PRB-0009 process, PRB-0017).
 
-  - **Heir in Mathilde Maria de Jesus's estate** [PROVEN] — the 1879 título (PRB-0006, see
-  above), the 1881 heir list (PRB-0001), the 1884 petition (PRB-0002) and the extract
-  (PRB-0011) of the couple's folha de pagamento in the 1885 partilha, which pays "Simplicio
-  José Ferreira Armond e sua mulher Dona Elisa Baldoina de Toledo" 1:539$738 — on the
-  recapitulação, a share as one of José Cezário's children plus Eliza's as one of Francisco
-  Leocádio's [INFERRED arithmetic]. So he was an heir by blood, as the 1879 título and the
-  1885 cálculo read, as well as by marriage [INFERRED, strong — owner's adjudication pending].
-  (The earlier heading "heir by marriage", with PRB-0011 read as a c.1919 estate paid in
-  Eliza's right, is superseded.)
+  - **Commerciante** — so his son declared in 1892 (CIV-0060, the source of his structured
+  occupation), and so the tabelião qualified him in 1905 (FAN-0017, FAN context). What trade it
+  covered is not stated [OPEN].
 
-  - **Rural co-owner in Muriaé** [FAN context — FAN-0007] — listed among the condôminos of
-  the fazenda "Vae e Volta ou Dezengano" in a 1910 survey. The retrieval research also
-  reports a 1919 Muriaé land partition held at his home, and COARPE Muriaé index rows of
-  three 1888 civil actions in which he was a party against a "Cesário José de Toledo" — a
-  name borne by Toledo in-laws (PRB-0006, PRB-0009) [LEAD — record and index rows not held
-  here].
+  - **Rural co-owner in Muriaé** [FAN context — FAN-0007] — listed among the condôminos of the
+  fazenda "Vae e Volta ou Dezengano" in a 1910 survey. The retrieval research also reports a 1919
+  Muriaé land partition held at his home, and COARPE Muriaé index rows of three 1888 civil actions
+  in which he was a party against a "Cesário José de Toledo" — a name borne in his own family (his
+  paternal uncle Cezario José de Toledo was Mathilde's inventariante, PRB-0006, PRB-0009), though
+  which man is meant is not shown [LEAD — record and index rows not held here].
 
-  - **Payments received, 1883 — a creditor?** [FAN context — FAN-0002] — the account
-  rendered by D. Rita Maria Ferreira (Leopoldina; coffee-sale receipts of 1882–83, in a
-  FamilySearch file indexed 1885) enters payments "a Simplicio J. Ferr.a Armond" of 34$000
-  and 57$600 (20 January 1883) and 269$000 (16 August 1883), 360$600 in all. The ledger does
-  not say what they were for; reading them as repayment of money he lent — a man of capital
-  — is the retrieval research's interpretation [INFERRED].
+  - **Payments received, 1883 — a creditor?** [FAN context — FAN-0002] — the account rendered by D.
+  Rita Maria Ferreira (Leopoldina; coffee-sale receipts of 1882–83, in a FamilySearch file indexed
+  1885) enters payments "a Simplicio J. Ferr.a Armond" of 34$000 and 57$600 (20 January 1883) and
+  269$000 (16 August 1883), 360$600 in all. The ledger does not say what they were for; reading them
+  as repayment of money he lent is the retrieval research's interpretation [INFERRED].
 
-  - **Styled "Capitão"** by Muriaé court clerks in 1900 and c.1906–07 (FAN-0004, FAN-0005 —
-  see Interesting facts). No commission is held, so do not present it as an office he is
-  shown to have held [OPEN].
+  - **Styled "Capitão"** by Muriaé court clerks in 1900 and c.1906–07 (FAN-0004, FAN-0005 — see
+  Interesting facts). No commission is held, so do not present it as an office he is shown to have
+  held [OPEN].
 
-  - **Entered "commerciante" in 1905** [FAN context — FAN-0017] — witnessing the approval of a
-  third party's sealed will at S. Paulo do Muriaé on 15 April 1905, he is qualified "natural de
-  Barbacena, commerciante": the first record held that gives an occupation for a man of his
-  name. It is the tabelião's qualification in a FAN record, not a source, so it is not entered
-  among his structured occupations; what trade it covered is not stated [OPEN].
-
-  Documented span of activity: c.1875–1913 (the c.1919–21 end rested on the withdrawn dating
-  of PRB-0011), across Leopoldina, Muriaé and Argirita
-  (Zona da Mata Mineira).
+  Documented span: from 1867, as a minor heir, to 1913; adult activity c.1872–1913, across Rio
+  Pardo, Leopoldina and Muriaé (Zona da Mata Mineira).
 
   ## Family and social network
 
-  **[PROVEN record; identity STRONG]** Simplício and Eliza were first cousins. The Rio de Janeiro
-  Câmara Eclesiástica dispensed "Simplicio José Fer.a Al[m]andes" and "Eli[z]a Bal-duina de Toledo",
+  **Born into the Toledo clan of the Fazenda da Concórdia** [strong-evidence]. His father, José
+  Cezário de Toledo Lima (P-0054), was baptised at São João del-Rei in 1813 (PAR-0050) and died on 2
+  September 1866 (PRB-0008); his mother, Claudina Brandina (Blandina) de Jesus (P-0055), "natural do
+  Rio Pardo deste Termo", gave her age as forty in September 1868 (PRB-0018), was alive in the
+  divisão of April 1876 and is called "já fallecida" in July 1876 [INFERENCE for the death window];
+  her own parents are unknown. His paternal grandparents were Ladisláo Egídio Ferreira de Toledo
+  (P-0056) and Mathilde Maria de Jesus (P-0027), married at São João del-Rei in 1810 (PAR-0023;
+  F-0027). He was the sixth of nine children, all recorded as documented children of F-0026: José
+  Augusto de Toledo Lima (the eldest; alive in April 1876, absent from the 1879 título), Maria
+  Dulcelina de Toledo, Mathildes Olympia da Paixão, Josephina Christina da Silva Lima (wife of
+  Aureliano Christino da Silva Lima; dead by 1879), Maria Bulandina (Claudina, Blandina) de Toledo
+  (wife of Manoel Marques Jorge), Simplício, Ladisláo Egydio Ferreira de Toledo, Geraldo Augusto de
+  Toledo Lima and Josepha Olympia da Paixão.
+
+  **He married his first cousin** [PROVEN record; identity strong]. The Rio de Janeiro Câmara
+  Eclesiástica dispensed "Simplicio José Fer.a Al[m]andes" and "Eli[z]a Bal-duina de Toledo",
   "moradores no Curato do Senhor Bom Jesus do Rio Pardo", from consanguinity "no 2º grão de linha
-  transversal igual" on 27 November 1871 (PAR-0143). [INFERRED] One of Simplício's parents was a
-  sibling of one of Eliza's; the provisão names no parent, so it does not say which, and no
-  parentage is modelled from it. The 1885 cálculo supplies the likely pair: it places Simplício
-  among José Cezário's children and Eliza among Francisco Leocádio de Toledo's (see Identity), and
-  the two men were brothers, both sons of Mathilde Maria de Jesus (PRB-0006; "meu Irmão",
-  PRB-0008) [INFERRED — owner's adjudication pending]. (This paragraph used to name José Cezário
-  and Claudina as Eliza's parents.) The provisão also dates the marriage: at Rio Pardo, from late
-  November 1871 [INFERRED].
+  transversal igual" on 27 November 1871 (PAR-0143). Eliza was the daughter of his father's brother
+  Francisco Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (P-0062, d. 1866), family F-0030:
+  Francisco Leocádio's 1859 note calls José Cezário "meu Irmão" (PRB-0008, fl.46), and in 1877 he
+  signs "por M.a Mãi Matildes Maria de Jezus" (PRB-0017, fl.114). Whether Francisco Leocádio was
+  Ladisláo × Mathilde's son, as modelled and as those records favour, or their son-in-law, as one
+  1882 transcript reads (STATUS conflict 15), is not closed; on either reading Simplício and Eliza
+  were first cousins and grandchildren of Ladisláo [INFERENCE].
 
-  Married into — and, on the 2026-12-18 assessment, born into — the landed Toledo clan of the
-  Fazenda da Concórdia; Eliza was a granddaughter of Ladisláo Egídio Ferreira de Toledo and
-  Matilde Maria de Jesus, and on that assessment so was he. The "SECOND Armond–Toledo
-  marriage" once read in Ladisláo's inventário ("[Philos?] José Ferreira Armond") is withdrawn:
-  read on the image on 2026-12-18 (fl.129, producer copy, not held), the declaration lists
-  Maria Joaquina de Jesus's legitimate children by Francisco Leocádio de Toledo as "Mathilde -
-  Francisca - Lindolpho José de Toledo - Antonia Augusta de Toledo - Elisa hoje casada com
-  Simplicio José Ferreira Armond - Adolpho" [PROVEN record] — Eliza herself, the same six as
-  PRB-0006's 1885 cálculo (PRB-0009 note).
+  **Kinship to the owner** (derived from the family_ids chain). Simplício is Juan's
+  great-great-grandfather (Ahnentafel 16), through Aristão (P-0008, 8) and Geraldo Paz Armond
+  (P-0004, 4), on the paternal side. His parents José Cezário × Claudina are Ahnentafel 32/33 —
+  Aristão's paternal grandparents, Geraldo's great-grandparents and Juan's 3×-great-grandparents;
+  Eliza's parents are 34/35. Because the couple were first cousins, Ladisláo × Mathilde stand twice,
+  at 64/65 through Simplício and at 68/69 through Eliza — a pedigree collapse — and the Toledo
+  ancestry above them is likewise reached twice.
 
-  A signature transcribed as "Ladislao Egidio [Ferre?] [Armonde?]" stands beside
-  Simplício's and Eliza's at the 1873 partition notification in the Ladisláo inventário
-  (transcript p.150) [LEAD — reading uncertain, image not verified]: a relative, a scribal
-  slip, or a mis-transcription of the younger Ladisláo de Toledo.
+  **Namesake caution.** A reading of the audiência of 13 November 1880 in Ladisláo's inventário
+  gives "Simplicio José Ferreira Armond e sua mulher Maria Dulcelina de Toledo" (PRB-0009, fl.136) —
+  a slip of the scribe or of the reader: Maria Dulcelina, unmarried in 1879 and 1881, was his
+  sister. It does not indicate a second wife.
 
-  Outside the Toledo circle, Muriaé court and notarial papers place him among the comarca's
-  trusted men from 1875 to 1913 — signing for an illiterate grantor (FAN-0001), an instrumentary
-  witness to an 1889 escritura (FAN-0003), louvado, arbitrador, procurador and witness (FAN-0004 to
-  FAN-0009), and one of five instrumentary witnesses to a sealed will's approval in 1905 beside
-  an advogado, a solicitador, a Portuguese-born merchant styled Capitão and a typographer
-  (FAN-0017) — all FAN context, not records about his family.
+  Outside the Toledo circle, Muriaé court and notarial papers place him among the comarca's trusted
+  men from 1875 to 1913 — signing for an illiterate grantor (FAN-0001), an instrumentary witness to
+  an 1889 escritura (FAN-0003), louvado, arbitrador, procurador and witness (FAN-0004 to FAN-0009),
+  and one of five instrumentary witnesses to a sealed will's approval in 1905 beside an advogado, a
+  solicitador, a Portuguese-born merchant styled Capitão and a typographer (FAN-0017) — all FAN
+  context, not records about his family.
 
   ## What we can extrapolate
 
-  Simplício stands at the head of a three-generation arc — Simplício → Aristão (P-0008) →
-  Geraldo (P-0004) — running from a literate, office-holding Zona-da-Mata notable to a
-  landless urban baker two generations later. The fall looks steep only until his standing is
-  decomposed: the held records show a starting point much shallower than "rich". [INFERRED]
+  Simplício stands at the head of a three-generation arc — Simplício → Aristão (P-0008) → Geraldo
+  (P-0004) — running from a literate, office-holding Zona-da-Mata notable to a landless urban baker
+  two generations later. The fall looks steep only until his standing is decomposed: the held
+  records show a starting point much shallower than "rich". [INFERRED]
 
-  - **How the standing was acquired — office, marriage and self-making, not inherited landed
-  capital** [INFERRED]. His documented titles were functions, not heritable property, and the
-  wage layer beneath them was thin: the substitute-delegado posts were unpaid honorary offices
-  (cargos gratuitos under the delegado system of Lei nº 261 of 1841), and note that he never
-  held a titular post — he was the *2.º* suplente of a subdelegado in 1899 (GOV-0005) and the
-  *3.º* suplente of a delegado in 1902 (GOV-0006, NWS-0003), ranked to serve only when called.
-  His louvado / arbitrador appointments (FAN-0004, FAN-0005, FAN-0009 — FAN context) would have
-  paid only per-diligence court fees charged to each estate under the Regimento de Custas —
-  episodic income earned when a judge named a man to a specific estate, ending with the
-  appointment and passing to no heir. [CONTEXTUAL — role-based] His titles thus bought standing
-  and trust, not a salary or a capital base. The land in the household was not Eliza's alone:
-  the couple's 1885 folha carries a share as one of José Cezário's children beside hers as one
-  of Francisco Leocádio's [INFERRED arithmetic], so on the 2026-12-18 assessment he inherited
-  into the Toledo world as well as marrying into it — though what reached either of them was a
-  fraction of value shares (below), not a capital base. (This bullet used to say that he married
-  in rather than inheriting, and, as a natural or collateral Armond, inherited nothing from the
-  Armond trunk either — a reading now in question.) One
-  qualification: in 1910 he is listed among the co-owners of the Muriaé fazenda "Vae e Volta ou
-  Dezengano" (FAN-0007, FAN context); how he came to hold that share is not stated.
+  - **Born into a landed family, but as one heir among many** [PROVEN records; INFERRED reading]. He
+  was the sixth of nine children of a coffee fazendeiro who died intestate when Simplício was about
+  fourteen. José Cezário's estate — coffee groves of roughly 32,000 pés, a casa de morada, paiol and
+  engenho, a roadside casa de negócio, livestock, and ten enslaved people appraised at roughly
+  800$000 to 1:700$000 each — was divided in September 1869 between the widow and eight heirs
+  (PRB-0008). It also carried debt: from 1867 the Rio merchants Leal & Santos sued the widow and
+  heirs over José Cezário's account, and the Banco do Brasil executed the sentence against them,
+  with a penhora served at the Concórdia in December 1870 (PRB-0018, PRB-0019). What reached him
+  from his father was a minor's share, held by a tutor, of an estate already pursued by creditors
+  [INFERRED].
 
-  - **The land he married into was a shared, mortgaged and already-dispersing holding** [PROVEN
-  records; INFERRED reading]. The Fazenda da Concórdia enters the record in 1856 not as one
-  man's estate but as a 200-alqueire holding declared by José Cesário de Toledo Lima "por minha
-  Mãe, irmãos e cunhados" — on behalf of his mother, siblings and brothers-in-law (GOV-0003):
-  an undivided family commons from its first legal registration under the 1850 Lei de Terras. Its
-  money moved inside the family too: in 1859 Francisco Leocádio de Toledo, himself a declared
-  co-possessor of the same fazenda, signed a note to "meu Irmão" José Cesário for 3:885$000 at one
-  per cent a month, still unpaid when the 1869 partilha shared it out among José Cesário's widow
-  and heirs as an asset (PRB-0008 with GOV-0003). And by 1877 part of it
-  was being liquidated: a set of Toledo grandchildren sold "duas sortes de terras de cultura em
-  commum na Fazenda da Concordia" to Capitão Antonio Belizandro dos Reis Meirelles, several of
-  them signing from São João del-Rei and Rio de Janeiro (PRB-0003). Eliza is not named among
-  those sellers, so her share appears to have stayed inside the undivided estate. What Simplício
-  married into — and, on the 2026-12-18 assessment, was born into — was a fraction of a mortgaged commons whose own co-heirs were already cashing out
-  and moving away — not a fazenda.
+  - **How the standing was acquired — office and family, not inherited capital** [INFERRED]. His
+  documented titles were functions, not heritable property, and the wage layer beneath them was
+  thin: the substitute-delegado posts were unpaid honorary offices (cargos gratuitos under the
+  delegado system of Lei nº 261 of 1841), and note that he never held a titular post — he was the
+  *2.º* suplente of a subdelegado in 1899 (GOV-0005) and the *3.º* suplente of a delegado in 1902
+  (GOV-0006, NWS-0003), ranked to serve only when called. His louvado / arbitrador appointments
+  (FAN-0004, FAN-0005, FAN-0009 — FAN context) would have paid only per-diligence court fees charged
+  to each estate under the Regimento de Custas — episodic income earned when a judge named a man to
+  a specific estate, ending with the appointment and passing to no heir. [CONTEXTUAL — role-based]
+  His titles bought standing and trust, not a salary or a capital base. One qualification: in 1910
+  he is listed among the co-owners of the Muriaé fazenda "Vae e Volta ou Dezengano" (FAN-0007, FAN
+  context); how he came to hold that share is not stated.
 
-  - **What that inheritance actually paid, in figures** [PROVEN figures; INFERRED arithmetic].
-  The sharpest measure of the family's real economic position is the couple's folha de pagamento
-  in the partilha of 1 August 1885 of Mathilde Maria de Jesus's estate (read in the producer's
-  copy, not held here) and its extract in a later hand, PRB-0011 ("vê-se o pagamento ao herdeiro
-  Simplicio José Ferreira Armond, casado com Dona Eliza Baldoina de Tollêdo …"). The folha pays
-  "Simplicio José Ferreira Armond e sua mulher Dona Elisa Baldoina de Toledo" 1:539$738 in all —
-  on the recapitulação, 659$888, the share of each of José Cezário's children, plus 879$850, the
-  share of each of Francisco Leocádio's [INFERRED arithmetic]: two grandchildren's shares in one
-  entry, not a payment in his wife's right. And it pays not property but *value shares* in each
-  asset: "na casa de morada por dous contos de reis, somente" 72$910; in the paiol 9$113; in the
-  moinho 3$645; in the halves of the engenho and ventilador 14$582; then, on the extract, 51$037
-  in 3,388 ares of matta virgem and 508$546 in 45,012 ares of capoeiras (a worn figure once read
-  as either 50$546 or 508$546 [uncertain]), with at least one further tract continuing off-page.
-  Measured against a benchmark from the family's own papers — the ten enslaved people appraised
-  in José Cezário's 1867 estate at roughly 800$000 to 1:700$000 each (PRB-0008) — the couple's
-  whole allotment, two inheritances joined, was worth no more than one of the dearer of those
-  people, and the comparison is nominal. [PROVEN figures; the benchmark comparison INFERRED and
-  nominal] (Until 2026-12-18 this bullet read PRB-0011 as a separate c.1919 estate paid in Eliza's
-  right and set only its legible items, about 151$000 to 700$000, against the cheapest of those
-  people; that reading is superseded.)
+  - **The family land was a shared, mortgaged and already-dispersing holding** [PROVEN records;
+  INFERRED reading]. The Fazenda da Concórdia enters the record in 1856 not as one man's estate but
+  as a 200-alqueire holding declared by José Cesário de Toledo Lima "por minha Mãe, irmãos e
+  cunhados" — on behalf of his mother, siblings and brothers-in-law (GOV-0003): an undivided family
+  commons from its first legal registration under the 1850 Lei de Terras. Its money moved inside the
+  family too: in 1859 Francisco Leocádio de Toledo, himself a declared co-possessor of the same
+  fazenda and later Simplício's father-in-law, signed a note to "meu Irmão" José Cesário for
+  3:885$000 at one per cent a month, still unpaid when the 1869 partilha shared it out among José
+  Cesário's widow and heirs as an asset (PRB-0008 with GOV-0003). And by 1877 part of it was being
+  liquidated: a set of Toledo grandchildren sold "duas sortes de terras de cultura em commum na
+  Fazenda da Concordia" to Capitão Antonio Belizandro dos Reis Meirelles, several of them signing
+  from São João del-Rei and Rio de Janeiro (PRB-0003). Neither Simplício nor Eliza is named among
+  those sellers. What he was born into, and what Eliza brought, were fractions of the same mortgaged
+  commons, whose co-heirs were already cashing out and moving away — not a fazenda.
 
-  - **Partible inheritance, made visible as arithmetic** [PROVEN record; CONTEXTUAL law]. That
-  folio is what Brazilian partible succession looks like on paper. An heir does not receive the
-  house, the mill and the engenho; he receives "sómente" a stated fraction of the value of each —
-  72$910 of a dwelling, half an engenho, half a ventilador. Estates were split equally among all
-  children and then again among theirs, so a working fazenda becomes a ledger of undivided slices
-  within two generations. The same law would then divide Simplício's own share again among
-  Marfisa, Aristão, Aristides and their siblings.
+  - **What his grandmother's estate actually paid, in figures** [PROVEN figures; INFERRED
+  arithmetic]. The sharpest measure of the family's real economic position is the couple's folha de
+  pagamento in the partilha of 1 August 1885 of Mathilde Maria de Jesus's estate (PRB-0006,
+  fl.454v–457) and its extract in a later hand, PRB-0011. The folha pays "Simplicio José Ferreira
+  Armond e sua mulher Dona Elisa Baldoina de Toledo" 1:539$738 in all — two grandchildren's shares
+  in one entry — and it pays not property but *value shares* in each asset: fractions of two debts
+  owed to the estate and of four enslaved people, then "na casa de morada por dous contos de reis,
+  somente" 72$910, in the paiol 9$113, in the moinho 3$645, in the halves of the engenho and
+  ventilador 14$582, and further fractions of coffee trees, a maize field and tracts of matta virgem
+  and capoeira (51$037 in 3,388 ares of matta virgem and 508$546 in 45,012 ares of capoeiras on the
+  extract). Measured against a benchmark from the family's own papers — the ten enslaved people
+  appraised in José Cezário's 1867 estate at roughly 800$000 to 1:700$000 each (PRB-0008) — the
+  couple's whole allotment, two inheritances joined, was worth no more than one of the dearer of
+  those people, and the comparison is nominal. [PROVEN figures; the benchmark comparison INFERRED
+  and nominal]
+
+  - **Partible inheritance, made visible as arithmetic** [PROVEN record; CONTEXTUAL law]. That folio
+  is what Brazilian partible succession looks like on paper. An heir does not receive the house, the
+  mill and the engenho; he receives "somente" a stated fraction of the value of each — 72$910 of a
+  dwelling, half an engenho, half a ventilador. Estates were split equally among all children and
+  then again among theirs, so a working fazenda becomes a ledger of undivided slices within two
+  generations. The same law would then divide Simplício's own share again among Marfisa, Aristão,
+  Aristides and their siblings.
 
   - **And the estate still took more than six years to divide** [PROVEN documents; INFERRED
   reading]. Mathilde Maria de Jezus's inventário was open by April 1879, when the título de
   herdeiros was drawn up (PRB-0006); her heirs were listed again in 1881 (PRB-0001); in February
-  1884 Simplício was still petitioning the orphans' judge to end the delay, writing in his own
-  hand that for his own interest he would ask nothing, but that he had "parentes colateraes em
-  estado de indigencia" whom receiving their shares would relieve (PRB-0002); and the auto de
-  partilha is dated 1 August 1885 (read in the producer's copy). Capital frozen in probate earns
-  nothing and funds nobody, and his own petition is direct evidence that co-heirs of this
-  "landed" family were destitute while they waited. (Until 2026-12-18 this bullet dated the
-  payment folio PRB-0011 to c.1919 and described a forty-year freeze straddling the abolition of
-  1888; PRB-0011 is an extract of the 1885 folha, so that reading is superseded — both estates
-  were partitioned before 1888, José Cezário's in 1869 (PRB-0008) and Mathilde's in 1885.)
+  1884 Simplício was still petitioning the orphans' judge to end the delay, writing in his own hand
+  that for his own interest he would ask nothing, but that he had "parentes colateraes em estado de
+  indigencia" whom receiving their shares would relieve (PRB-0002); and the auto de partilha is
+  dated 1 August 1885 (PRB-0006). Capital frozen in probate earns nothing and funds nobody, and his
+  own petition is direct evidence that co-heirs of this "landed" family were destitute while they
+  waited.
 
   - **Education was a purchased, class-linked privilege — and it was still being bought in his
   household** [CONTEXTUAL; the literacy PROVEN]. His own literacy (the 1884 petition written and
-  signed in his own hand, PRB-0002) was most likely practical and self-acquired, the competence needed to act as a
-  scribe-appraiser inside the propertied Toledo and court world. That it reached the next
-  generation is documented: his daughter Aristides signed her own name at her 1894 marriage
-  (CIV-0023). But nineteenth-century schooling in the rural Mata was bought, not public, and had
-  to be re-bought each generation; a competence acquired for a role does not reproduce on its own,
-  and it fell as the money fell.
+  signed in his own hand, PRB-0002) is documented; where he learned is not [OPEN]. That it reached
+  the next generation is documented too: his daughter Aristides signed her own name at her 1894
+  marriage (CIV-0023). But nineteenth-century schooling in the rural Mata was bought, not public,
+  and had to be re-bought each generation; a competence does not reproduce on its own, and it fell
+  as the money fell.
 
-  - **His standing was local, personal and non-transferable** [PROVEN; class reading INFERRED].
-  His daughter's 1894 marriage was celebrated at São Fernando do Divizório "em casa de residencia
-  do cidadão Simplicio José Ferreira Armand" — the justice of the peace, the registrar and the
+  - **His standing was local, personal and non-transferable** [PROVEN; class reading INFERRED]. His
+  daughter's 1894 marriage was celebrated at São Fernando do Divizório "em casa de residencia do
+  cidadão Simplicio José Ferreira Armand" — the justice of the peace, the registrar and the
   witnesses, among them a "Dr. Augusto Ferr. de Macedo", came to his house (CIV-0023). Five years
-  later he was appointed second substitute subdelegado of that same Boa Família district
-  (GOV-0005). That is the texture of a trusted neighbourhood notable: authority attached to the
-  man and his house in one district, not an office with a salary or a jurisdiction that could be
-  handed on. The same record marks the ceiling of that standing — his 19-year-old daughter is
-  entered "do serviço domestico" and marries a 24-year-old lavrador, a working farmer, not a
-  match into the fazendeiro class.
+  later he was appointed second substitute subdelegado of that same Boa Família district (GOV-0005).
+  That is the texture of a trusted neighbourhood notable: authority attached to the man and his
+  house in one district, not an office with a salary or a jurisdiction that could be handed on. The
+  same record marks the ceiling of that standing — his 19-year-old daughter is entered "do serviço
+  domestico" and marries a 24-year-old lavrador, a working farmer, not a match into the fazendeiro
+  class.
 
-  So Simplício is the peak that was not a peak [INFERRED] — the family's most impressive
-  generation on paper (offices, a court title of trust, probable credit) but built on contingent
-  income and a married-in, mortgaged, fragmenting land base rather than owned heritable capital.
-  That is why the later fall to a landless baker grandson is neither a lost fortune nor a mystery:
-  there was little transmissible fortune to lose. His one visible money was of the same
-  contingent kind — the 360$600 paid to him in 1883 out of D. Rita Maria Ferreira's coffee
-  account (FAN-0002), commercial credit if those were repayments of money lent (the ledger does
-  not say) — and credit is only ever as sound as the debtors' coffee estates.
+  So Simplício is the peak that was not a peak [INFERRED] — the family's most impressive generation
+  on paper (offices, a court title of trust, probable credit) but built on contingent income and on
+  fractions of a shared, mortgaged, fragmenting Toledo land base rather than on owned heritable
+  capital. That is why the later fall to a landless baker grandson is neither a lost fortune nor a
+  mystery: there was little transmissible fortune to lose. His one visible money was of the same
+  contingent kind — the 360$600 paid to him in 1883 out of D. Rita Maria Ferreira's coffee account
+  (FAN-0002), commercial credit if those were repayments of money lent (the ledger does not say) —
+  and credit is only ever as sound as the debtors' coffee estates.
 
-  On his origins, this same profile — literate householder, court-trusted appraiser, police
-  suplente, Toledo in-law — is that of an established man inside local respectable society, not a
-  marginalized outsider. As an adult he consistently carried the surname "Ferreira Armond". This
-  profile once read that as an acknowledged Armond paternity, and the socioeconomic arc as quiet
-  support for a natural-son reading; since 2026-12-18 the evidence instead points to José Cezário
-  × Claudina as his parents [INFERRED — owner's adjudication pending; see Identity], which leaves
-  the surname, not the paternity, unexplained — and not to be explained by guesswork. [INFERRED]
-  On that reading his parentage was known in his lifetime and written into his family's own
-  inventários (PRB-0006; the 1885 cálculo), so the old gap was a gap in the records read here,
-  not a concealment.
-  A measure of how completely even that status faded: when Aristão died in 1957, the declarant was
-  a non-relative acting "no impedimento ocasional de membros da família do falecido", and
-  Simplício's and Eliza's birthplaces were both entered "Ignorado" (CIV-0005). Within two
-  generations the family could no longer say where its Zona-da-Mata notable had come from.
+  His parentage was never a concealment: it was written into his family's own court records from
+  1867 to 1885 (PRB-0008, PRB-0017, PRB-0006), and what needs explaining is the name he chose, not
+  who his parents were. What faded was the memory. When Aristão died in 1957 the declarant was a
+  non-relative acting "no impedimento ocasional de membros da família do falecido", and Simplício's
+  and Eliza's birthplaces were both entered "Ignorado" (CIV-0005). Within two generations no one at
+  hand could say where the family's Zona-da-Mata notable had come from. [INFERRED]
 
   ## Open questions
 
-  - His parents — the evidence of 2026-12-18 points to José Cezário de Toledo Lima × Claudina
-  Brandina de Jesus (see Identity) [INFERRED]; the owner's adjudication of STATUS conflict 16 is
-  pending. A record that states his filiation directly — the Argirita marriage (see Identity),
-  his baptism or his death record — would settle it. [OPEN]
+  - **Why "Armond"** — see "The surname Armond". The records most likely to answer it are his
+  baptism (its godparents), Ana Quitéria Umbelina de Barbosa's 1854 will (AHMPAJS, Barbacena) and
+  the marriage act. [OPEN]
 
-  - Why he wrote "Ferreira Armond(e)" rather than "Toledo" — unexplained; not to be guessed from
-  the surname. [OPEN]
+  - **His baptism, c.1852** — most likely in the Rio Pardo curato's books, unfilmed, at the Argirita
+  parish; the Barbacena Matriz is negative for September 1851 – June 1853. A request is drafted for
+  the owner. [OPEN]
 
-  - **The retrieval round of 2026-10-09 (leads; the 1905 act of item (1) is now held as
-  FAN-0017, FAN context, since 2026-10-10; framed before the 2026-12-18 evidence on his parents,
-  see the next item):** (1) the 1905 "natural de Barbacena"
-  (FAN-0017; see Identity) moves the baptism search to the Barbacena
-  parish books; (2) the candidate Simplício José Ferreira da Fonseca (b. c.1813, of Tombos
-  and São José do Paraíba) is reported excluded as a legitimate father — neither his first
-  wife's 1865 inventário nor his own 1894 one lists a Simplício Armond; (3) the Barbacena
-  baptisms of a male Simplício 1840–56 found so far — a natural son of Bárbara Generosa de
-  Jesus baptised c.1842 and entered late in 1889, and legitimate sons of other couples in 1845,
-  1851 and 1854 — none names an Armond, and none can be preferred; the decider is a stated
-  age in any record of him (the Muriaé court records of 1906–1915 that index the surname as
-  "Almond" are the best bet); (4) the 1849 Cataguases inventário of Joaquim Ferreira Drumond
-  (a reading once taken as "Armondes") × Maria Joanna has been requested free from COARPE.
+  - **The marriage act** — Argirita marriage book 1, December 1871 – 1872; a request is drafted for
+  the owner. [OPEN]
 
-  - **The parentage search, as of 2026-10-08** — each item below is a lead or a negative;
-  none names his parents, and no person may be created from any of them. Since 2026-12-18, with
-  his parents now pointed to José Cezário × Claudina (see Identity; owner's adjudication
-  pending), these Armond searches bear on where his surname came from rather than on who his
-  parents were.
+  - **The processo de dispensa** behind the provisão of 27 November 1871 — at the ACMRJ (Rio de
+  Janeiro); it would state the kinship tree and the shared grandparents. The owner decides (the
+  archive lists a search fee). [OPEN]
 
-  - **Santa Rita do Meia Pataca, 1831** (GOV-0013) [LEAD] — household 68 is a white married
-  lavrador of 23, "An.to Ferr.a A[…]ndes", with his wife H[e]ngelica Maria, 24. Our image
-  cannot resolve the surname; the published Projeto Compartilhar transcription (Joana
-  Capella) reads "Antonio Ferreira Almondes" and closes the household with the couple alone.
-  Whether Almondes is an Armond form, through L↔R drift, is interpretation, not a reading,
-  and the entry states nothing about parentage.
+  - **Birthplace: Thebas (1892) or Barbacena (1905)** — see Identity. [OPEN]
 
-  - **Meia Pataca, 1838–39** [reported bounded negative] — the retrieval side read the 1838
-  map (APM MP-CX.03-DOC.18 — earlier given as "caixa 93"; 120 fogos, not 118, re-read on the
-  images 2026-10-09, at 44 surname variants): no Armond, and the 1831 couple absent. A "Simplicio … 17 … Ibitipoca" in fogo 57 is a da Silva born c.1821, not
-  this man.
+  - **His mother's family** — Claudina's parents are unknown (see P-0055). [OPEN]
 
-  - **Meia Pataca, 1856** [LEAD — reported by the retrieval research; record not held here]
-  — an "Antonio Ferreira Armondes" declared a fazenda of about 600 alqueires in Santa Rita do
-  Meia Pataca parish on 2 January 1856, bought from the late Antonio Teixeira de Siqueira
-  (APM Terras Públicas TP 120, reg. nº 53). It states no age, spouse, parents or children. If
-  he is the 1831 householder, the couple may never have left the wider area — the 1838–39 map
-  covered only the district, the parish created in 1851 was larger — but the correspondent
-  who supplied it warns that two men of the same name are possible. The same research reports
-  a 1904 Cataguases testimony recalling an Antonio Ferreira Armond, with a son José, at a
-  Fazenda Boa Vista in that orbit [LEAD].
+  - **Who wrote "Ladislau Egidio Ferre Armond"** on the 1873 circular (see The surname Armond).
+  [OPEN]
 
-  - **Tombos land register, 1854–57** [LEAD — index row only] — Nilza Cantoni's index lists
-  a "Simplicio José Ferreira", local "santo antonio", p. 26. This man was a child then, so the
-  declarant is at most a candidate for his father; the page itself, and whether it states
-  filiation, is awaited.
+  - **What the "Capitão" of FAN-0004 / FAN-0005 rested on.** [OPEN]
 
-  - **A freed "Simplício, pardo claro", 1856** [LEAD — reported from a thesis; the will is not
-  held] — Resende's 2008 UFMG thesis reports that the 1856 will of the Conde de Prados (Dr.
-  Camilo Maria Ferreira Armond; AHMPAS, 1SVC Cx. 61/17) had "suas crias" baptised as freed,
-  among them "Simplício, pardo claro", each with a 2:000$000 legacy. "Crias" is not "filhos",
-  and nothing yet connects that child to this man; the free test is a Barbacena baptism of
-  c.1840–56 of a Simplício baptised liberto by Dr. Camilo.
+  - **His death record** — not found; after July 1913 and before November 1957. [OPEN]
 
-  - **The Barbacena trunk** [LEAD] — Honório José Ferreira Armonde's 1845 inventário is known
-  only from its Mariana carta precatória (read by the retrieval side), which names six adult
-  "Ferreira Armonde" signatories without stating their filiation: it neither confirms nor rules
-  out the trunk, and the Barbacena principal autos are the decisive record. The wills of the
-  childless Antônio José (d. 1852) and Lino José (d. 1870) Ferreira Armonde remain the
-  untested natural-son route.
+  - [RESOLVED 2026-12-19] His parents — José Cezário de Toledo Lima × Claudina Brandina de Jesus
+  (F-0026, strong-evidence); see Identity and the note of 2026-12-19.
 
-  - **The Barbacena trunk's Terceira roots** [LEAD] — Lacerda's thesis (PUB-0002, ff. 55–56),
-  following a private 2008 typescript by Paulo Ribeiro Luz, makes the trunk's patriarch,
-  Francisco Ferreira Armonde (d. 1751), the son of Gaspar de Souto Maior and Margarida das
-  Candeyas Machado and a paternal grandson of Belchior da Ponte Cardoso and Mariana Fagundes
-  of Terceira; the Armonde name, it says, came from his maternal grandfather, a Capitão
-  Francisco Ferreira Ermonde or Armonde. Belchior and Mariana are modelled in this archive
-  (F-0062) as the Terceira trunk, with their son Gaspar de Souto Maior (P-0131); since
-  2026-10-10 they no longer hang above Eliza's Toledo line, because Gaspar Ferreira (P-0092) was
-  a different man. So this is the only route by which they could be the owner's ancestors: if
-  both the Lacerda/Luz genealogy and the Piacatuba–Barbacena bridge hold, Simplício's own line
-  would reach that Terceira couple. Two unproven links
-  stand in the way — an unpublished typescript genealogy not seen here, whose parish acts are
-  not cited in the thesis, and a bridge no record yet supports — so this changes no conclusion; it raises the stakes of the Barbacena-trunk
-  test above. Since 2026-12-18, with his parents pointed to the Toledo couple José Cezário ×
-  Claudina, this route would bear at most on the origin of his surname, not on his own descent
-  [INFERRED].
-
-  - **Bounded negatives** (reported unless cited): no Meia Pataca baptism books exist for
-  1832–1853 (per Nilza Cantoni); no other Armond in either Cataguases map; Presídio 1819,
-  Ibertioga 1831 and 1834, and Ibitipoca 1831, all clean at 44 variants — the last weakening,
-  not closing, the "Serra de Ibitipoca" pointer; the Juiz de Fora district in 1831 (GOV-0012,
-  swept here); and the Cágado 1831 map, an R-form negative only (the images are gone, so it
-  cannot be re-swept with L-forms such as Almond-/Almend-). A zero in one list proves nothing
-  about other years or unindexed registers.
-
-  - [RESOLVED 2026-12-18 (f)] "[Philos?] José Ferreira Armond" was a misreading of "Simplicio
-  José Ferreira Armond" — Simplício himself, as Eliza's husband (PRB-0009 note).
-
-  - Who signed as "Ladislao Egidio [Ferre?] [Armonde?]" at the 1873 partition notification
-  (see Family and social network)? [OPEN]
-
-  - What the "Capitão" of FAN-0004 / FAN-0005 rested on. [OPEN]
-
-  - His own birth/baptism and death records — neither yet found. [OPEN]
+  - [RESOLVED 2026-12-18 (f)] "[Philos?] José Ferreira Armond" was a misreading of "Simplicio José
+  Ferreira Armond" — Simplício himself, as Eliza's husband (PRB-0009, fl.129).
 
   ## Sources held (this repository)
+
+  - PRB-0008 (José Cezário's inventário, 1866–1870 — the título of 7 March 1867, heir no. 6
+  "Simplicio José Ferreira de Tolledo, solteiro de quatorze annos"; his signatures of 1868 and 1869;
+  the partilha of 20 September 1869, his legítima paterna) · PRB-0018 (Leal & Santos v. Mathilde
+  Maria de Jesus, Claudina and José Cezário's heirs, Leopoldina, 1867–1870 — named among the heirs)
+  · PRB-0019 (the Banco do Brasil's execution of that sentence, 1870–1877 — the mandado de penhora
+  of 5 December 1870 and the certidão at the Fazenda da Concordia of 6 December 1870) · PRB-0017
+  (divisão of the Fazenda do Retiro, Leopoldina, 1876–1877 — among Claudina's children, cited with
+  his wife, and his "Armond[e]" signature).
+
+  - PRB-0006 (Mathilde Maria de Jesus's inventário — the 1879 título, José Cezário's representante
+  no. 5 with a pencilled "N"; the partilha of 1 August 1885, fifth of José Cezário's eight children,
+  and the couple's folha of 1:539$738) · PRB-0009 (Ladisláo's inventário process — the 1880
+  declaration "Elisa hoje casada com Simplicio José Ferreira Armond"; the 1881 certidão of heirs, in
+  José Cezário's run) · PRB-0001 (1881 heir list — "casado com D. Eliza Balbina de Toledo") ·
+  PRB-0002 (1884 petition — his autograph) · PRB-0011 (a later extract of the couple's 1885 folha;
+  once taken for a c.1919 partilha).
 
   - PAR-0143 (Rio Câmara Eclesiástica provisão, 27 Nov 1871 — dispensation from consanguinity in the
   second degree: Simplício and Eliza were first cousins; residents of Rio Pardo).
 
-  - CIV-0005 (Aristão's 1957 death, names Simplício) · CIV-0013 (Marfiza's 1962 death,
-  names Simplício and Eliza) · CIV-0023 (1894 Aristides × João Braga marriage —
-  Simplício named as father and witness) · CIV-0060 (1892 civil birth of his daughter Aurora — "commerciante, de quarenta annos, natural de Thebas"; its grandparent clause conflicts with the current F-0026 model but agrees with the 1885 cálculo, see notes).
+  - CIV-0005 (Aristão's 1957 death, names Simplício) · CIV-0013 (Marfiza's 1962 death, names
+  Simplício and Eliza) · CIV-0023 (1894 Aristides × João Braga marriage — Simplício named as father
+  and witness) · CIV-0060 (1892 civil birth of his daughter Aurora — "commerciante, de quarenta
+  annos, natural de Thebas"; paternal grandparents José Cezario de Toledo × "Blandina" Maria de
+  Jesus, maternal Francisco Leocadio de Toledo × Maria Joaquina de Jesus).
 
-  - PRB-0001 (1881 Toledo heir list — "casado com D. Eliza Balbina de Toledo") ·
-  PRB-0002 (1884 petition — his autograph) · PRB-0006 / PRB-0008 / PRB-0009 (Toledo
-  inventários; the 2026-09-22 PRB-0009 extension, folio 181r certidão de herdeiros Oct
-  1881, names "Simplício José Ferreira Armond casado com Dona Elisa Balbina de Toledo" —
-  the most explicit surviving statement of the marriage; the "two-Simplícios distinction"
-  once drawn from these inventários is in question since 2026-12-18 — PRB-0006, folio 9,
-  enters him with a pencilled "N" (neto) in José Cezário's line, see the notes) · PRB-0011
-  (an extract, in a later hand, of the couple's folha de pagamento in the 1885 partilha of
-  Mathilde Maria de Jesus's estate — value shares in the fazenda; once taken for a c.1919
-  Toledo partilha paid in Eliza's right).
+  - GOV-0005 (Minas Geraes gazette, 1899 — 2.º suplente do subdelegado, Boa Família, Muriaé) ·
+  GOV-0006 (Minas Geraes gazette, 1902 — 3.º suplente do delegado, São Paulo do Muriaé; the official
+  primary of NWS-0003) · NWS-0003 (O Pharol, 1902 — reproduction of the 1902 act) · NWS-0004 (O
+  Leopoldinense, 1881 — the Toledo-circle lottery consortium).
 
-  - GOV-0005 (Minas Geraes gazette, 1899 — 2.º suplente do subdelegado, Boa Família,
-  Muriaé) · GOV-0006 (Minas Geraes gazette, 1902 — 3.º suplente do delegado, São Paulo do
-  Muriaé; the official primary of NWS-0003) · NWS-0003 (O Pharol, 1902 — reproduction of
-  the 1902 act) · NWS-0004 (O Leopoldinense, 1881 — the Toledo-circle lottery consortium).
+  - GOV-0012 (1831 Juiz de Fora district population map — a bounded negative, context) · GOV-0013
+  (1831 Santa Rita do Meia Pataca population map, fls. 16 — household 68, surname unresolved here;
+  context only, once a parentage lead).
 
-  - GOV-0012 (1831 Juiz de Fora district population map — a bounded negative, context) ·
-  GOV-0013 (1831 Santa Rita do Meia Pataca population map, fls. 16 — household 68, surname
-  unresolved here; context_only, a parentage LEAD).
+  - FAN context, not sources: FAN-0001 (1875 Muriaé procuração — signatário) · FAN-0002 (1882–83 D.
+  Rita Maria Ferreira account — payee) · FAN-0003 (1889 Muriaé escritura — instrumentary witness) ·
+  FAN-0004 (1900 — louvado, "Cap.m") · FAN-0005 (c.1906–07 — suplente de arbitrador, "Capitão") ·
+  FAN-0006 (1907 — procurador) · FAN-0007 (1910 — condômino of the fazenda Vae e Volta) · FAN-0008
+  (1913 — witness) · FAN-0009 (undated — proposed louvado) · FAN-0017 (1905, in a copy of 1919 or
+  later — witness to a will approval; "natural de Barbacena, commerciante").
 
-  - FAN context, not sources: FAN-0001 (1875 Muriaé procuração — signatário) · FAN-0002
-  (1882–83 D. Rita Maria Ferreira account — payee) · FAN-0003 (1889 Muriaé escritura —
-  instrumentary witness) · FAN-0004 (1900 — louvado, "Cap.m") · FAN-0005 (c.1906–07 — suplente de
-  arbitrador, "Capitão") · FAN-0006 (1907 — procurador) · FAN-0007 (1910 — condômino of the
-  fazenda Vae e Volta) · FAN-0008 (1913 — witness) · FAN-0009 (undated — proposed louvado) ·
-  FAN-0017 (1905, in a copy of 1919 or later — witness to a will-approval; "natural de
-  Barbacena, commerciante").
+  - GOV-0009 · GOV-0010 · GOV-0011 (APM Secretaria de Governo sesmaria grants and complaint,
+  1791–1805, Barbacena — context only; they document the Ferreira Armonde of Barbacena [José,
+  Francisco and Marianno as separate adjacent landowners] and name neither Simplício nor a Toledo).
 
-  - GOV-0009 · GOV-0010 · GOV-0011 (APM Secretaria de Governo sesmaria grants and
-  complaint, 1791–1805, Barbacena — context_only; document the wider Armond trunk active
-  in Barbacena [José, Francisco, Marianno as separate adjacent landowners]; do not name
-  Simplício directly but narrow the collateral-branch search space).
-
-  - GOV-0002 and PUB-0002 name a DIFFERENT, elder Simplício of Barbacena
+  - PUB-0002 (Lacerda 2010, the Barbacena Ferreira Armonde — Ana Quitéria's "afilhado Simplício",
+  pp.200–201 [LEAD]). GOV-0002 and PUB-0002 also name a DIFFERENT, elder Simplício of Barbacena
   (Tenente-Coronel, b.~1785) — a namesake, not this man.
 
   ## Regional and migration context
 
-  His whole recorded life (c.1875–1913) sits in the Zona da Mata Mineira — Leopoldina,
-  Muriaé, Argirita — the 19th-century coffee frontier that opened the once Crown-forbidden
-  "Sertões do Leste" (opened by the Carta Régia of 13 May 1808, which declared war on the
-  Botocudos) and drew the highland Toledo/Armond generation east into fertile land near the
-  Rio market. No move out of the Mata is documented for him; his court roles are
-  those of an established man of that booming frontier society. [CONTEXTUAL] The origin
-  parish of his own Armond branch — whether the family came east from Barbacena — remains
-  the open gap (since 2026-12-18 a question about where his surname came from, his parents
-  being now pointed, pending the owner, to José Cezário × Claudina), though a 1905 FAN record now states him "natural de Barbacena" (FAN-0017 —
-  context, not evidence; see Identity) and no baptism is yet located; the three APM sesmaria documents (GOV-0009/0010/0011) establish Francisco,
-  José and Marianno as separately named adjacent landowners in Barbacena c.1791–1805,
-  narrowing (but not yet resolving) that question. The live leads now sit in the Meia Pataca /
-  Cataguases orbit and in the Barbacena trunk (see Open questions).
+  He was born c.1852 into the Toledo family's coffee lands in the Rio Pardo curato (later the Tebas
+  district), and his whole recorded life (1867–1913) sits in the Zona da Mata Mineira — Rio Pardo
+  and Leopoldina, then Muriaé — the 19th-century coffee frontier that opened the once
+  Crown-forbidden "Sertões do Leste" (opened by the Carta Régia of 13 May 1808, which declared war
+  on the Botocudos). His grandparents had come down from the São João del-Rei / Barbacena highlands:
+  they married at São João del-Rei in 1810 (PAR-0023), baptised his father there in 1813 (PAR-0050)
+  and a daughter at Barbacena in 1821 (PAR-0017), and Ladisláo bought the Fazenda da Concórdia in
+  1848 (PRB-0017, title papers, as read by the producer). Active in Muriaé court papers from 1875
+  (FAN-0001), by the 1890s he lived on the Muriaé side — Boa Família and the town of São Paulo do
+  Muriaé (CIV-0023, CIV-0060, GOV-0005) — where his court roles are those of an established man of
+  that frontier society. No move out of the Mata is documented for him. [CONTEXTUAL] The old
+  question of where "his Armond branch" came from is now a question about the name alone (see The
+  surname Armond).
 
   ## Where to go today
 
-  - **Marriage (~1868–72):** Matriz do Senhor Bom Jesus, Argirita, MG (hist. Bom Jesus do Rio Pardo) — Rua Catulino Vasconcelos 204, Centro [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=-21.61000,-42.83583)
+  - **Baptism (c.1852) and marriage (December 1871 – 1872):** Matriz do Senhor Bom Jesus, Argirita,
+  MG (hist. Bom Jesus do Rio Pardo) — Rua Catulino Vasconcelos 204, Centro [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=-21.61000,-42.83583)
 
-  - **Documented life (1875–1913):** Catedral de São Sebastião, Leopoldina (Praça Dom Helvécio 25) [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Sao%20Sebastiao%2C%20Leopoldina%2C%20MG)
+  - **Born and raised (c.1852–1871):** the Toledo Fazenda da Concórdia, distrito de Tebas
+  (Leopoldina), MG [APPROX] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)
 
-  - **Documented life (1875–1913), Muriaé (his louvado/suplente/creditor town):** Matriz de São Paulo Apóstolo + Fórum Tabelião Pacheco de Medeiros, Muriaé [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=-21.1308577,-42.3684826)
+  - **Documented life (1867–1913):** Catedral de São Sebastião, Leopoldina (Praça Dom Helvécio 25)
+  [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Sao%20Sebastiao%2C%20Leopoldina%2C%20MG)
 
-  - **Death (after 1913; inferred before c.1940):** the Fazenda da Concórdia / Tebas zone (distrito de Tebas, Leopoldina), MG [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)
+  - **Documented life (1875–1913), Muriaé (his louvado/suplente/creditor town):** Matriz de São
+  Paulo Apóstolo + Fórum Tabelião Pacheco de Medeiros, Muriaé [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=-21.1308577,-42.3684826)
+
+  - **Death (after July 1913; before November 1957):** not located; last documented at Muriaé
+  (FAN-0008), MG [APPROX] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=-21.1308577,-42.3684826)
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** Sua própria letra sobrevive desde 1884: uma petição ao juiz de órfãos para concluir a partilha, havia muito atrasada, de um espólio Toledo, escrita e assinada por ele — "Simplicio Joze Ferr.ª Armond" (PRB-0002). A mesma assinatura fecha papéis do foro de Muriaé que ele jurou ou testemunhou décadas depois — um termo como suplente de arbitrador, c.1906–07 (FAN-0005), e o encerramento de um inventário em 26 de julho de 1913 (FAN-0008), ambos contexto FAN. (As palavras "Estou sciente", que este perfil antes citava junto à assinatura, não estão em PRB-0002; a pesquisa de recuperação as relata da p.42 do inventário de Matilde de 1879, página não catalogada aqui [LEAD].)
+  - **[PROVEN records]** Nascido Toledo, assinava "Armond". O inventário de seu pai, José Cezário de
+  Toledo Lima, arrola-o como herdeiro n.º 6, "Simplicio José Ferreira de Tolledo, solteiro de
+  quatorze annos" (título de 7 de março de 1867, PRB-0008), e ele assinou "Simplicio Joze Ferr.a de
+  Tolledo" em 20 de maio de 1868 (PRB-0008). Uma assinatura de 8 de maio de 1869 lê-se "Simplicio
+  [uncertain: a] José Ferr.a e [uncertain: Armonde]" (PRB-0008, fl.62v); a partir de fevereiro de
+  1872 assina "Simplicio José Ferr.a Armond", e manteve esse nome pelo resto da vida. A justiça
+  continuou escrevendo "de Tolledo" até abril de 1876. Um mesmo processo guarda os dois nomes: a
+  divisão da Fazenda do Retiro de 1876 arrola "Simplicio José Ferreira de Tolledo e sua m.er" entre
+  "D. Claudina Blandina de Jezus e seus filhos", e em outubro de 1877 ele assina a intimação "Por
+  mim e minha Mulher Elizia Balbina de Tolledo Simplicio Joze Ferr.a Armond[e]" (PRB-0017). Por que
+  adotou o nome não se sabe (ver "O sobrenome Armond").
 
-  - **[PROVEN]** Exerceu dois cargos policiais consecutivos: 2.º suplente do subdelegado do distrito de Boa Família (Muriaé, 1899, GOV-0005) e 3.º suplente do delegado de polícia de São Paulo do Muriaé (1902, GOV-0006). Ambos eram cargos honorários não remunerados — a categoria exata de cargo gratuito definida pela Lei nº 261 de 1841 — mas marcadores de confiança cívica no sistema de governança local republicano estabelecido após 1889.
+  - **[PROVEN record; identidade forte]** Casou-se com sua prima-irmã. Em 27 de novembro de 1871 a
+  Câmara Eclesiástica do Rio de Janeiro dispensou-o e a Eliza Balbina de Toledo (P-0017), "moradores
+  no Curato do Senhor Bom Jesus do Rio Pardo", do impedimento de consanguinidade em segundo grau da
+  linha transversal igual (PAR-0143). Os pais dos dois, José Cezário e Francisco Leocádio de Toledo,
+  eram irmãos, de modo que os mesmos avós, Ladisláo Egídio Ferreira de Toledo e Mathilde Maria de
+  Jesus, aparecem duas vezes na ascendência desta família, uma por ele e outra por ela [INFERENCE a
+  partir da cadeia de famílias modelada].
 
-  - **[CONTEXTUAL]** A República de 1889 aboliu a estrutura de governança local do Império e a substituiu pelo sistema de delegados/subdelegados; as nomeações de Simplício em 1899 e 1902 são, portanto, atos do novo governo republicano, não do imperial. Ele adaptou-se de um regime político para outro sem perder a posição.
+  - **[PROVEN]** Sua própria letra sobrevive desde 1884: uma petição ao juiz de órfãos para concluir
+  a partilha, havia muito atrasada, do espólio de sua avó Mathilde Maria de Jesus, escrita e
+  assinada por ele — "Simplicio Joze Ferr.ª Armond" (PRB-0002). A mesma assinatura fecha papéis do
+  foro de Muriaé que ele jurou ou testemunhou décadas depois — um termo como suplente de arbitrador,
+  c.1906–07 (FAN-0005), e o encerramento de um inventário em 26 de julho de 1913 (FAN-0008), ambos
+  contexto FAN. (As palavras "Estou sciente", que este perfil antes citava junto à assinatura, não
+  estão em PRB-0002; a pesquisa de recuperação as relata da p.42 do inventário de Matilde de 1879,
+  página não catalogada aqui [LEAD].)
 
-  - **[PROVEN]** Aparece em um aviso de consórcio de loteria de 1881 (NWS-0004, O Leopoldinense, 23 de julho de 1881) ao lado de uma série de Toledos, com sua parte lançada como "Simplicio José Ferreira Armond & Jeronymo". Os bilhetes ficavam em poder do depositário Ladisláo Egydio Ferreira de Toledo — não seu sogro nem o Ladisláo mais velho (P-0056, falecido antes de seu inventário de 1867), mas um homônimo mais novo, muito provavelmente o Ladisláo "solteiro, de 23 annos" das listas de herdeiros (PRB-0001, PRB-0006) [INFERRED]. Esse Ladisláo figura na linha de José Cezário em 1879 (PRB-0006) e entre os filhos de José Cezário no cálculo de 1885, ao lado do próprio Simplício; seria, portanto, irmão de Simplício, se a avaliação de 2026-12-18 se confirmar (ver Identidade). Este perfil o dava como irmão de Eliza, segundo o modelo que a faz filha de José Cezário, hipótese desde 2026-12-18. Isso coloca Simplício no mundo social Toledo quase duas décadas antes de seus cargos policiais — posição alcançada pela família, pelo casamento e provavelmente pelo nascimento, não pelo esforço individual [INFERRED].
+  - **[PROVEN]** Exerceu dois cargos policiais consecutivos: 2.º suplente do subdelegado do distrito
+  de Boa Família (Muriaé, 1899, GOV-0005) e 3.º suplente do delegado de polícia de São Paulo do
+  Muriaé (1902, GOV-0006). Ambos eram cargos honorários não remunerados — a categoria exata de cargo
+  gratuito definida pela Lei nº 261 de 1841 — mas marcadores de confiança cívica no sistema de
+  governança local republicano estabelecido após 1889.
 
-  - **[contexto FAN — lido aqui nas imagens disponíveis]** Escrivães do foro de Muriaé o tratavam por "Capitão": "o Cap.m Simplicio José Ferreira Armond", intimado a prestar juramento como louvado em 26 de julho de 1900 (FAN-0004), e "o Capitão Simplicio José Ferreira Armond, Supplente de arbitrador" num termo de medição de c.1906–07 (FAN-0005). Isso corrige a linha anterior deste perfil, "NÃO Capitão", que seguia a constatação da pesquisa de recuperação de que não havia ocorrência primária. Em que se apoiava o título — uma patente da Guarda Nacional ou mera cortesia local — não é dito, e nenhuma patente foi localizada [OPEN].
+  - **[CONTEXTUAL]** A República de 1889 aboliu a estrutura de governança local do Império e a
+  substituiu pelo sistema de delegados/subdelegados; as nomeações de Simplício em 1899 e 1902 são,
+  portanto, atos do novo governo republicano, não do imperial. Ele adaptou-se de um regime político
+  para outro sem perder a posição.
 
-  - **[INFERRED — decisão do proprietário pendente]** Seus pais não estão modelados, mas a evidência lida em 2026-12-18 aponta para José Cezário de Toledo Lima × Claudina Brandina de Jesus: o título de 1879 o marca com um "N" (neto) a lápis como representante da linha deles no inventário de Mathilde Maria de Jesus (PRB-0006), o cálculo de 1885 do mesmo inventário o conta entre os oito filhos do casal, e o registro de nascimento de sua filha Aurora, de 1892, nomeia José Cezario de Toledo × "Blandina" Maria de Jesus como avós paternos (CIV-0060). Isso inverte o velho enigma: a pergunta já não é quem foi seu pai, mas por que um filho desse casal Toledo assinava "Ferreira Armond" — algo sem explicação, que não se deve adivinhar pelo sobrenome [OPEN]. (Este item dizia antes que seus pais eram inteiramente desconhecidos e lia o sobrenome como uma paternidade Armond reconhecida.)
+  - **[PROVEN]** Aparece em um aviso de consórcio de loteria de 1881 (NWS-0004, O Leopoldinense, 23
+  de julho de 1881) ao lado de uma série de Toledos, com sua parte lançada como "Simplicio José
+  Ferreira Armond & Jeronymo". Os bilhetes ficavam em poder do depositário Ladisláo Egydio Ferreira
+  de Toledo — não o Ladisláo mais velho (P-0056, avô de Simplício, falecido antes de seu inventário
+  de 1867), mas um homônimo mais novo, muito provavelmente o próprio irmão mais novo de Simplício, o
+  Ladisláo "solteiro, de 23 annos" das listas de herdeiros (PRB-0001, PRB-0006), nomeado entre os
+  filhos de José Cezário em 1867, 1879 e 1885 [INFERRED]. Mostra-o dentro do círculo Toledo de
+  Leopoldina quase duas décadas antes de seus cargos policiais — a família em que nascera.
 
-  - **[CONTEXTUAL]** Toda a sua vida adulta nos papéis do foro da Mata (c.1875–1913) situa-se na era de auge do café na Zona da Mata Mineira: a Estrada de Ferro Leopoldina chegou à região em 1875 (o ano de seu primeiro aparecimento nos registros de Muriaé), possibilitando a exportação do café e acelerando a economia das fazendas a que ele servia como oficial judicial e, depois, autoridade policial. Quando a economia cafeeira começou seu longo declínio após 1888, seus filhos herdaram um mundo já em contração.
+  - **[contexto FAN — lido aqui nas imagens disponíveis]** Escrivães do foro de Muriaé o tratavam
+  por "Capitão": "o Cap.m Simplicio José Ferreira Armond", intimado a prestar juramento como louvado
+  em 26 de julho de 1900 (FAN-0004), e "o Capitão Simplicio José Ferreira Armond, Supplente de
+  arbitrador" num termo de medição de c.1906–07 (FAN-0005). Em que se apoiava o título — uma patente
+  da Guarda Nacional ou mera cortesia local — não é dito, e nenhuma patente foi localizada [OPEN].
+
+  - **[CONTEXTUAL]** Sua vida adulta nos papéis do foro da Mata (c.1872–1913) situa-se na era de
+  auge do café na Zona da Mata Mineira: a Estrada de Ferro Leopoldina chegou à região em 1875 (o ano
+  de seu primeiro aparecimento nos registros de Muriaé), possibilitando a exportação do café e
+  acelerando a economia das fazendas a que ele servia como oficial judicial e, depois, autoridade
+  policial. Quando a economia cafeeira começou seu longo declínio após 1888, seus filhos herdaram um
+  mundo já em contração.
 
   ## Identidade
 
-  Adulto, sempre **Simplício José Ferreira Armond** (também *Armand / Armonde*) [PROVEN] —
-  na lista de herdeiros Toledo de 1881 (PRB-0001) todo herdeiro Toledo leva um sobrenome
-  Toledo; só Simplício assina "Ferreira Armond". Se ele é também o "Simplicio José Ferreira
-  de Tolledo solteiro de quatorze annos" do inventário de 1867 de José Cezário (PRB-0008,
-  item 6) é o conflito 16 do STATUS. O modelo ainda os mantém separados (aquele menino é
-  filho documentado da F-0026, não esta pessoa), mas a avaliação do pesquisador principal em
-  2026-12-18 é a de que são um só homem [INFERRED, forte — não provado]: no título de 1879 do
-  inventário de Mathilde Maria de Jesus ele está, com um "N" (neto) a lápis, exatamente no
-  lugar daquele filho entre os representantes de José Cezário (PRB-0006, folha 9); o cálculo
-  de 1885 do mesmo inventário o conta entre os oito filhos de José Cezário × Claudina; tinha
-  "quarenta annos" em 1892 (CIV-0060), como teria o menino de quatorze anos de março de 1867;
-  e entre as assinaturas dos herdeiros de 8 de maio de 1869 uma lê-se "Simplicio [uncertain:
-  a] José Ferr.a e [uncertain: Armonde]" (PRB-0008, fl. 62v). Por que ele escrevia
-  "Armond(e)" e não "Toledo" não tem explicação e não se deve adivinhar pelo sobrenome
-  [OPEN]. (Este perfil dizia antes que ele nunca usou "de Toledo", que vinha de uma família
-  Armond e se casou COM a família Toledo, e que o Simplício de 1867 era outro homem; essas
-  afirmações estão superadas como fato — ver as notas de 2026-12-18 (f).)
+  Adulto, **Simplício José Ferreira Armond** (também *Armand, Armonde, Armondes, Almandes*); nascido
+  filho da família Toledo da Fazenda da Concórdia e escrito **Simplicio José Ferreira de Tolledo**
+  pela justiça até 1876 [strong-evidence]. O nome preferido segue sua assinatura autógrafa
+  ("Simplicio Joze Ferr.a Armond", PRB-0002) e todos os registros posteriores a 1876; a forma Toledo
+  é mantida como variante de nome, com suas fontes.
 
-  - **Pais:** não modelados. A evidência aponta agora para José Cezário de Toledo Lima
-  (P-0054) × Claudina Brandina de Jesus (P-0055) [INFERRED — decisão do proprietário
-  pendente, conflito 16 do STATUS]: o cálculo de 1885 do inventário de Mathilde (não guardado
-  neste repositório; lido na cópia do produtor) nomeia "Simplicio José Ferreira Armond e sua
-  mulher Dona Elisa Balbina de Toledo" entre os filhos do casal, e o CIV-0060 dá como avós
-  paternos de sua filha José Cezario de Toledo × "Blandina" Maria de Jesus. Ele continua sem
-  família de nascimento até a decisão do proprietário [OPEN].
+  - **Pais: José Cezário de Toledo Lima (P-0054) × Claudina Brandina (Blandina) de Jesus (P-0055)**,
+  família F-0026 — strong-evidence desde 2026-12-19 (conflito 16 do STATUS, resolvido). Ele é o
+  herdeiro n.º 6 do casal no título de 7 de março de 1867, "Simplicio José Ferreira de Tolledo,
+  solteiro de quatorze annos" (PRB-0008), e os registros que o acompanham depois concordam. Em 1867
+  a petição dos credores nomeia "Simplicio José Ferreira de Tolledo" entre os herdeiros do "casal de
+  D. Claudina Blandina de Jesus, viuva do fallecido José Cesario de Tolledo Lima" (PRB-0018, p.28),
+  e em 5 de dezembro de 1870 o mandado de penhora do Banco do Brasil nomeia-o entre a "viuva,
+  filhos, e genros do finado José Cezario de Tolledo Lima" (PRB-0019, p.162). A divisão da Fazenda
+  do Retiro de 1876–1877 (PRB-0017) é decisiva: "D. Claudina Blandina de Jezus e seus filhos quaes:
+  … Simplicio José Ferreira de Tolledo e sua m.er" (petição, 3 de abril de 1876, fl.2); "Simplicio
+  Joze Ferreira [uncertain: Almondes / Armondes] [e] sua mulher Elizia Balbina de Toledo" (certidão
+  do oficial, 11 de maio de 1876, fl.6); e a assinatura dele por si e pela mulher, "Simplicio Joze
+  Ferr.a Armond[e]" (22 de outubro de 1877, fl.114) — um só Simplício entre as partes, com a mesma
+  mulher: um só homem [STRONG].
 
-  - **Nascimento:** c.1845–1853 [INFERRED] — nenhum batismo localizado; já era adulto,
-  casado e oficial nomeado pela justiça em meados da década de 1870. Trate o limite
-  superior como frágil: "c.1853" ecoa em parte a idade do "Simplicio José Ferreira de
-  Tolledo" de 1867 (14 anos em 1867, PRB-0008 / PRB-0009), e portanto não é evidência
-  independente sobre este homem [INFERRED]; os "quarenta annos" de 1892 (CIV-0060) dão agora
-  c.1852 de forma independente, e, se ele for aquele menino de 1867 (ver acima), as duas idades
-  concordam [INFERRED]. **Naturalidade [contexto FAN — FAN-0017, lida nas imagens guardadas em
-  2026-10-10]:** o auto de aprovação do testamento cerrado de Antonio Moreira de Carvalho, S.
-  Paulo do Muriaé, 15 de abril de 1905 (guardado numa cópia feita na abertura do testamento, em
-  março de 1919, ou depois), lista entre as suas cinco testemunhas, "todos residentes nesta
-  cidade", "Simplicio José Ferreira Armond, natural de Barbacena, commerciante" — o primeiro
-  registro conhecido que diz onde nasceu um homem com o seu nome. Na leitura do auto, outra
-  testemunha reclamou contra a própria naturalidade declarada e o tabelião lançou uma ressalva;
-  a de Simplício ficou sem reclamação. Por ser um registro FAN — contexto, não evidência — não
-  define aqui naturalidade estruturada, e a identidade é forte, não provada: o filho Simplício
-  Filho (n. c.1887, pista de árvore) teria cerca de 18 anos, embora a testemunha não seja
-  qualificada como "Filho". "Natural de" pode designar o município ou termo, que na década de
-  1840 ainda se estendia fundo pela Mata [CONTEXTUAL]. (Até 2026-10-10 esta linha era uma PISTA
-  informada em 2026-10-09 pela pesquisa de recuperação; as imagens guardadas confirmam a
-  cláusula palavra por palavra.)
+  - **Os espólios posteriores dizem o mesmo.** No inventário de Mathilde Maria de Jesus (PRB-0006)
+  ele é o representante n.º 5 de José Cezário no título de 1879, marcado com um "N" (neto) a lápis,
+  e na partilha de 1 de agosto de 1885 "Simplicio José Ferreira Armond e sua mulher Dona Eliza
+  Balbina de Toledo" está em quinto lugar entre os oito filhos de José Cezário × Claudina, duas
+  vezes (fl.363v–364 e fl.372). A certidão de herdeiros de julho de 1881 arrola-o na linha de José
+  Cezário, "de quem são representantes" (PRB-0009, fl.181r); o pai de Eliza estava então vivo, de
+  modo que ela não tinha ali lugar próprio, e ele figura em direito próprio [STRONG INFERENCE pela
+  estrutura da lista]. O nascimento civil de sua filha Aurora, em 1892, nomeia José Cezario de
+  Toledo × "Blandina" Maria de Jesus como avós paternos dela (CIV-0060). O vínculo fica em
+  strong-evidence, não confirmado, porque não se guarda batismo nem assento de casamento que nomeie
+  seus pais. (O modelo anterior — dois Simplícios diferentes, com Eliza como filha de José Cezário —
+  fica retirado; seu histórico é mantido nas notas.)
 
-  - **Casamento:** casou-se com Eliza Balbina de Toledo (P-0017), c.1868–1872, em Bom
-  Jesus do Rio Pardo (Argirita) [LEAD] — deduzido de registros posteriores; o assento de
-  casamento ainda não foi obtido. Deve estar no livro 1 de casamentos de Argirita
-  (1860–1882), guardado na própria paróquia de Argirita — não no Arquivo Arquidiocesano de
-  Juiz de Fora, que guarda os registros de Mar de Espanha e de Taruaçu, mas nada de Argirita —
-  e não digitalizado. O assento pode nomear seus pais, embora o arquivo de Juiz de Fora
-  advirta que os assentos de casamento desta região raramente declaram filiação.
+  - **Não confundir com outro Simplício de Tolledo.** Em Rio Pomba, um Simplício de Tolledo já
+  estava morto em 8 de abril de 1869, quando se propôs um tutor para seus filhos órfãos (COARPE
+  55800893, lido pelo produtor) [LEAD — não guardado]. Ele não pode ser o herdeiro n.º 6, que
+  continua assinando em 1869, 1870, 1872, 1873, 1876, 1877 e 1882, e as listas de herdeiros de
+  1879–1885 não têm um segundo Simplício.
 
-  - **Filhos:** Marfisa Ferreira Armond (n. c.1873 — 89 anos em seu óbito de 1962,
-  CIV-0013; uma genealogia publicada relata seu batismo em Piacatuba em 15 de fevereiro de
-  1873 [LEAD]); Aristão Ferreira Armond (P-0008, c.1879–1957, CIV-0005); e Aristides
+  - **Nascimento: c.1852** [INFERENCE]. Era "solteiro de quatorze annos" em 7 de março de 1867
+  (PRB-0008) e "de quarenta annos" em 13 de setembro de 1892 (CIV-0060, E-0153); tomadas à letra, as
+  duas idades se sobrepõem entre março e setembro de 1852, mas idades declaradas costumam ser
+  imprecisas. **Naturalidade, em conflito:** "natural de Thebas" em 1892, segundo declarou o filho
+  (CIV-0060; hipótese), contra "natural de Barbacena" em 1905 (FAN-0017, contexto FAN: a cláusula de
+  testemunhas de uma aprovação de testamento em S. Paulo do Muriaé, lida em voz alta sem reclamação;
+  identidade forte, não provada, pois o filho Simplício Filho, n. c.1887 segundo uma pista de
+  árvore, não está excluído). Nenhuma das duas é um registro de nascimento. "Thebas" designa o
+  distrito formado em torno da Concórdia só em 1880–83; em 1851–1853 a fazenda ficava no Curato do
+  Senhor Bom Jesus do Rio Pardo (hoje Argirita), termo de Mar de Espanha, comarca do Rio Pomba
+  [leitura do produtor sobre os atos de limites]. Em janeiro de 1852 seus avós eram "moradores do
+  districto do Rio Pardo, termo da … Villa do Mar d'Hespanha" (PRB-0018), e escrituras da família de
+  1851–52 foram feitas na Fazenda do Paraizo, distrito do Feijão Cru, termo de Mar de Espanha
+  (PRB-0019). "Natural de Barbacena" não pode ser lido como jurisdição para um nascimento em
+  1851–1853, porque a área do Rio Pardo já tinha saído do termo de Barbacena em 1839 [INFERENCE do
+  produtor, forte]; se reflete um nascimento ou batismo real ali, a associação, por um escrivão, do
+  nome Armond a Barbacena, ou o filho, está em aberto.
+
+  - **Batismo: não localizado.** Não está na Matriz de Barbacena, lida página por página de setembro
+  de 1851 a junho de 1853 (negativa delimitada), e nenhum batismo de filho de José Cezário ×
+  Claudina apareceu nos livros de Leopoldina e das Mercês pesquisados pelo índice de texto do
+  FamilySearch (limite só de OCR). Os próprios livros do curato do Rio Pardo (desde 1838), onde o
+  assento mais provavelmente está, não foram microfilmados e estão guardados na casa paroquial de
+  Argirita [INFERENCE].
+
+  - **Menoridade e tutela, 1866–1871.** Seu pai morreu sem testamento em 2 de setembro de 1866,
+  quando Simplício tinha cerca de quatorze anos (PRB-0008). Os herdeiros menores eram representados
+  pelo tutor Aureliano Christino da Silva Lima, marido de sua irmã Josephina Christina e, nas
+  palavras dele mesmo, "Primo e genro do fallecido José Cezario de Toledo Lima" (PRB-0018, setembro
+  de 1868) — seu cunhado e primo de seu pai; no inventário, seu curador era o tio paterno Aureliano
+  de Salles Toledo (PRB-0008, PRB-0018). Sua parte no espólio do pai foi paga na partilha de 20 de
+  setembro de 1869 "de sua legitima paterna", uma de oito partes de 1:651$507 (PRB-0008). Em
+  dezembro de 1870 ainda era menor sob aquele tutor (PRB-0019, p.162), e em 6 de dezembro o oficial
+  citou pessoalmente "Sinpelisio Jose Fereira de Toledo" na Fazenda da Concordia, distrito do Rio
+  Pardo (PRB-0019, p.164): ele morava então na fazenda da mãe viúva [STRONG]. Não se encontrou
+  prestação de contas de tutela, licença para casar nem emancipação em seu próprio nome (negativa
+  delimitada do índice de Leopoldina e do catálogo online).
+
+  - **Casamento:** casou-se com sua prima-irmã Eliza Balbina de Toledo (P-0017), filha do irmão de
+  seu pai, Francisco Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (P-0062), depois da
+  dispensa de 27 de novembro de 1871 (PAR-0143, E-0155), em Bom Jesus do Rio Pardo (Argirita)
+  [INFERENCE quanto ao lugar e ao intervalo]. O assento de casamento não está guardado: deve estar
+  no livro 1 de casamentos de Argirita (1860–1882), entre dezembro de 1871 e o fim de 1872, guardado
+  na própria paróquia e não digitalizado. Pode nomear os dois pares de pais, embora o arquivo de
+  Juiz de Fora advirta que os assentos de casamento desta região raramente declaram filiação. O
+  registro do Rio dá apenas o impedimento; a árvore de parentesco por trás dele estaria no processo
+  de dispensa, no Arquivo da Cúria Metropolitana do Rio de Janeiro (ACMRJ). Os dois pedidos cabem ao
+  proprietário.
+
+  - **Filhos:** Marfisa Ferreira Armond (n. c.1873 — 89 anos em seu óbito de 1962, CIV-0013; uma
+  genealogia publicada relata seu batismo em Piacatuba em 15 de fevereiro de 1873 [LEAD]); Aristides
   Ferreira Armand (n. c.1875), em cujo casamento de 1894 ele foi nomeado pai e testemunha
-  (CIV-0023) [PROVEN]. A árvore do FamilySearch acrescenta mais cinco — Julia (1882–1958),
-  Aurora (1883), Rosalina (1885), Simplício Filho (1887) e Tereza (1888) — apenas por dados
-  de árvore, sem registro que nomeie os pais disponível aqui [LEAD].
+  (CIV-0023); Venancio José Ferreira Armond, que registrou o nascimento da irmã Aurora em 1892;
+  Aristão Ferreira Armond (P-0008, c.1879–1957, CIV-0005); e Aurora, nascida em Boa Família em 10 de
+  setembro de 1892 (CIV-0060) [PROVEN]. A árvore do FamilySearch acrescenta Julia (1882–1958),
+  Rosalina (1885), Simplício Filho (1887) e Tereza (1888), apenas por dados de árvore [LEAD]; sua
+  "Aurora (1883)" fica superada quanto ao ano pelo CIV-0060.
 
-  - **Nascimento:** c.1852 em Thebas (Tebas), segundo declarou o filho no registro de nascimento de Aurora em 1892 — "commerciante, de quarenta annos de idade, natural de Thebas" (CIV-0060, E-0153) [hipótese — um só informante; o FAN-0017 de 1905 diz "natural de Barbacena"].
+  - **Óbito:** depois de 1902 [PROVEN] (NWS-0003); vivo em 26 de julho de 1913, quando testemunhou o
+  encerramento de um inventário em Muriaé (FAN-0008, contexto FAN) — a data mais recente guardada;
+  já falecido em 1 de novembro de 1957, quando o óbito de Aristão o diz "falecido" (CIV-0005). O
+  PRB-0011, antes lido como nomeando-o herdeiro numa partilha de c.1919, é um extrato da folha do
+  casal na partilha de 1885, de modo que nada do que se guarda o mostra vivo depois de 1913. Nenhum
+  registro de óbito nem inventário próprio foi encontrado numa varredura de 2026-08-13 nos índices
+  automatizados (óbitos civis e Full-Text do FamilySearch, índice de inventários do COARPE) — uma
+  negativa relatada, anterior ao padrão de 44 variantes de sobrenome, a ser lida como negativa só
+  das formas com R.
 
+  ## O sobrenome Armond
 
-  - **Óbito:** depois de 1902 [PROVEN] (NWS-0003); vivo em 26 de julho de 1913, quando
-  testemunhou o encerramento de um inventário em Muriaé (FAN-0008, contexto FAN) — a data
-  mais recente guardada. O PRB-0011, antes lido como nomeando-o herdeiro numa partilha de
-  Leopoldina de c.1919, é um extrato da folha de pagamento do casal na partilha de 1885 do
-  espólio de Mathilde Maria de Jesus (identificado em 2026-12-18; não se sabe quando o extrato
-  foi escrito), de modo que já não sustenta sua presença documentada até c.1919; a datação
-  dessa partilha em 1919–21 pela pesquisa de recuperação, com ele herdeiro vivo até 14 de
-  outubro de 1921, referia-se à mesma folha e já não se apoia nela. Data exata de óbito não
-  localizada: uma varredura de 2026-08-13 nos índices automatizados (óbitos civis e
-  Full-Text do FamilySearch, índice de inventários do COARPE) não achou registro de óbito
-  nem inventário próprio — uma negativa relatada, anterior ao padrão de 44 variantes de
-  sobrenome, a ser lida como negativa só das formas com R.
+  **O que se sabe** [PROVEN records]. A justiça escreveu-o "de Tolledo" de 1867 a abril de 1876: o
+  título de 7 de março de 1867 (PRB-0008), os processos comerciais de 1867–1871 (PRB-0018; PRB-0019,
+  ainda assim em dezembro de 1870 – abril de 1871), as listas de destinatários das circulares do
+  inventário de 1870 e de 1873 (inventário de Ladisláo, processo do PRB-0009, segundo a leitura do
+  produtor) e a petição da divisão de 1876 (PRB-0017, fl.2). Suas próprias assinaturas seguem esta
+  ordem: "Simplicio Joze Ferr.a de Tolledo" (20 de maio de 1868, PRB-0008); "Simplicio [uncertain:
+  a] José Ferr.a e [uncertain: Armonde]" (8 de maio de 1869, PRB-0008, fl.62v); "Simplicio José
+  Ferr.a de Tolledo" de novo (20 de maio de 1870, assinando a rogo de sua irmã Mathildes Olimpia,
+  processo do PRB-0009, fl.17v, segundo a leitura do produtor); depois "Simplicio José Ferr.a
+  Armond" a partir de 14 de fevereiro de 1872 (um recibo na Concórdia, processo do PRB-0009, fl.37v,
+  segundo a leitura do produtor) e em 1873, 1876, 1877 (PRB-0017, fl.114), 1882, 1884 (PRB-0002) e
+  até 1913 (FAN-0008). A dispensa de 1871 escreve "Fer.a Al[m]andes" (PAR-0143), o oficial de 1876
+  "[uncertain: Almondes / Armondes]" (PRB-0017, fl.6). A mudança foi gradual, 1869–1872, e não uma
+  troca limpa, e a justiça ficou atrás dela.
+
+  **"Ferreira"** vem muito provavelmente da sua própria família, e não dos Ferreira Armonde de
+  Barbacena: o avô é "Ladislau Egídio Ferreira" no batismo de José Cezário de 1813 (PAR-0050) e
+  "Ladisláo Egídio Ferreira de Toledo" depois, e seu irmão mais novo era Ladisláo Egydio Ferreira de
+  Toledo (PRB-0006, PRB-0009) [INFERENCE].
+
+  **O que não se sabe** [OPEN]: por que adotou "Armond(e)", de quem, e quando exatamente. Nenhum
+  registro guardado o explica. Nas páginas lidas, nenhum Armonde aparece como credor, devedor,
+  testemunha, avaliador, procurador, tutor ou padrinho nos três inventários Toledo (PRB-0006,
+  PRB-0008, PRB-0009), nem em nenhuma das 823 páginas dos processos comerciais de 1867–1877 e da
+  divisão (PRB-0017, PRB-0018, PRB-0019) — negativas delimitadas do produtor, de 2026-12-19, que
+  valem só para as páginas lidas. Não se deve adivinhar a resposta pelo sobrenome.
+
+  - **Uma madrinha Armonde** [LEAD — secundária]. A tese de Lacerda (PUB-0002, pp.200–201) resume o
+  testamento de D. Ana Quitéria Umbelina de Barbosa, irmã solteira dos irmãos Armonde de Barbacena,
+  feito em agosto de 1854, como deixando "100$000 para o afilhado Simplício". Tal como está, a pista
+  é fraca: o resumo não dá ao afilhado sobrenome, idade nem pais; Simplício era nome comum, e vários
+  meninos com esse nome foram batizados em Barbacena em 1842–1854; seu próprio batismo não está na
+  Matriz de Barbacena em 1851–1853, e sua família morava no distrito do Rio Pardo; e não se mostra
+  nenhum laço entre os Toledo e Ana Quitéria. A que Simplício ela se referia não está demonstrado. O
+  testamento está apenso ao inventário dela (AHMPAJS, Barbacena, 1865, caixa 04, nº de ordem 12); há
+  um pedido redigido para o proprietário.
+
+  - **Um uso familiar do nome?** [LEAD] Na circular de 26 de abril de 1873 do inventário de
+  Ladisláo, o ciente de seu irmão lê-se "Ladislau Egidio Ferre Armond" (processo do PRB-0009, fl.76,
+  segundo a leitura do produtor; quem escreveu a linha é incerto); em todos os outros lugares esse
+  irmão é "de Toledo". Se ele também o usava, o nome foi tomado no nível da família, e não só por
+  Simplício [INFERENCE].
+
+  - **Um compadre de Barbacena** [LEAD]. José Antunes Vieira, "natural de Barbacena", declarou-se
+  "Compadre da Justificante" — Claudina — como testemunha no inventário de José Cezário em 1867
+  (PRB-0008). É um laço com Barbacena, não com um Armonde.
+
+  - **Encerradas como pistas de filiação.** As buscas de 2026-10-08 e 2026-10-09 procuravam um pai
+  Armond: o fogo de 1831 de "An.to Ferr.a A[…]ndes" em Santa Rita do Meia Pataca (GOV-0013; "Antonio
+  Ferreira Almondes" numa transcrição publicada) e um "Antonio Ferreira Armondes" que declarou
+  terras ali em 1856; o "Simplicio José Ferreira" do registro de terras de Tombos de 1854–57; o
+  liberto "Simplício, pardo claro" do testamento de 1856 do Conde de Prados; Simplício José Ferreira
+  da Fonseca; batismos de um Simplício em Barbacena em 1840–1856; o inventário de 1849, em
+  Cataguases, de Joaquim Ferreira Drumond; e as negativas delimitadas dos mapas de população de
+  1819–1839 (Meia Pataca, Presídio, Ibertioga, Ibitipoca, o distrito de Juiz de Fora — GOV-0012 — e
+  Cágado). Com seus pais modelados, nenhum deles pode ser o fogo de seus pais; dizem respeito,
+  quando muito, só à origem do nome. Seus detalhes estão guardados em data/record-coverage.yaml e
+  logs/LOG.md.
+
+  - **O tronco de Barbacena e suas raízes terceirenses** [LEAD]. A tese de Lacerda (PUB-0002, f.
+  55–56), seguindo um material genealógico digitado e inédito de 2008, de Paulo Ribeiro Luz, faz do
+  patriarca do tronco, Francisco Ferreira Armonde (f. 1751), neto de Belchior da Ponte Cardoso ×
+  Mariana Fagundes, da Terceira, modelados neste arquivo como F-0062. Esse casal só poderia ser
+  antepassado do dono se Simplício descendesse dos Ferreira Armonde de Barbacena — o que, sendo
+  Toledo a linha de seu pai, teria de passar por uma parte não modelada de sua ascendência, como os
+  pais desconhecidos de sua mãe Claudina; nada do que se guarda o sugere [INFERENCE]. Tomar o nome
+  de um padrinho ou protetor não faria dele descendente algum.
 
   ## Posição social e profissão
 
-  - **Autoridade policial suplente na comarca de Muriaé, 1899–1902** [PROVEN] — 2.º
-  suplente do subdelegado do distrito de Boa Família, Muriaé, por ato publicado na gazeta
-  oficial Minas Geraes de 28 de julho de 1899 (GOV-0005), seu cargo documentado mais
-  antigo; depois 3.º suplente do delegado de polícia de São Paulo do Muriaé por ato de 10
-  de setembro de 1902 (gazeta Minas Geraes, 11 de setembro de 1902, GOV-0006, o primário
-  oficial; reproduzido em O Pharol, NWS-0003). Ambos eram cargos honorários não remunerados
-  (cargos gratuitos).
+  - **Herdeiro e condômino por nascimento nos espólios da família** [PROVEN records]. No do pai, sua
+  própria legítima paterna na partilha de 1869 (PRB-0008). Na divisão da Fazenda do Retiro de
+  1876–1877, entre "D. Claudina Blandina de Jezus e seus filhos" (PRB-0017). No de sua avó Mathilde
+  Maria de Jesus, como representante n.º 5 de José Cezário no título de 1879 (PRB-0006), na lista de
+  herdeiros (PRB-0001) e na certidão (PRB-0009) de 1881, em sua petição de 1884 como "herdeiro da
+  finada D. Mathilde Maria de Jezus" (PRB-0002) e na partilha de 1 de agosto de 1885 (PRB-0006). Ali
+  o lançamento único do casal, de 1:539$738 (fl.378; folha fl.454v–457), junta duas partes de neto:
+  659$888, o que recebeu cada filho de José Cezário, e 879$850, o que recebeu cada filho de
+  Francisco Leocádio — 659$888 + 879$850 = 1:539$738 [INFERENCE — aritmética sobre cifras que estão
+  cada uma na página; nenhuma página declara a divisão]. Não foi pago em direito da mulher: na linha
+  de José Cezário o casal é "Simplicio José Ferreira Armond e sua mulher Dona Eliza", na de
+  Francisco Leocádio "Dona Elisa Baldoina de Toledo e seu marido Simplicio".
 
-  - **Nomeado em nome próprio no título de herdeiros de 1879** [PROVEN — PRB-0006] — no
-  inventário de Mathilde Maria de Jesus ele é o representante n.º 5 do filho dela, José
-  Cezário, herdeiro n.º 4: "Simplicio José Ferreira Armond, cazado com D. Eliza Balbina de
-  Tolledo. 5º", com um "N" (neto) a lápis por cima; Eliza é nomeada apenas como sua mulher.
-  Isto substitui o item anterior "Atuou como representante legal de sua esposa": a leitura de
-  que seu nome vinha antes do dela por ser seu representante legal, conforme a lei do século
-  XIX, não tem apoio no documento e foi retirada em 2026-12-18.
+  - **Credor da avó** — a relação de dívidas do inventariante de dezembro de 1880 registra 200$000
+  que o Dr. Arthur Teixeira Leite "pagou por ordem da inventariada ao credor desta Simplicio J.e
+  Ferr.a Armond" (PRB-0006, fl.100, segundo a leitura do produtor; não relido aqui) [LEAD].
 
-  - **Louvado / arbitrador nomeado pelo juízo em processos de outras famílias** [contexto
-  FAN, não fontes] — intimado a prestar juramento como louvado num inventário de Muriaé, julho
-  de 1900 (FAN-0004); juramentado como suplente de arbitrador para a medição e divisão de uma
-  fazenda em Dores da Vitória, c.1906–07 (FAN-0005); proposto como louvado numa partilha de
-  Muriaé sem data (FAN-0009); e procurador de duas partes numa partilha de Muriaé de 1907
-  (FAN-0006). São papéis funcionais em registros de terceiros, lidos de prévias do Full-Text;
-  mostram uma função recorrente de confiança, letramento e prestígio, não fatos sobre sua
-  família. A pesquisa de recuperação relata ainda uma nomeação como louvado em Muriaé em 27
-  de julho de 1905 (espólio de Ubaldo Martins de Paiva), não disponível aqui [LEAD]. Nenhum
-  registro disponível o mostra como curador.
+  - **Autoridade policial suplente na comarca de Muriaé, 1899–1902** [PROVEN] — 2.º suplente do
+  subdelegado do distrito de Boa Família, Muriaé, por ato publicado na gazeta oficial Minas Geraes
+  de 28 de julho de 1899 (GOV-0005), seu cargo documentado mais antigo; depois 3.º suplente do
+  delegado de polícia de São Paulo do Muriaé por ato de 10 de setembro de 1902 (gazeta Minas Geraes,
+  11 de setembro de 1902, GOV-0006, o primário oficial; reproduzido em O Pharol, NWS-0003). Ambos
+  eram cargos honorários não remunerados (cargos gratuitos).
 
-  - **Letrado** [PROVEN] — escreveu e assinou sua própria petição de 1884 ("Simplicio Joze
-  Ferr.ª Armond", PRB-0002); sua assinatura fecha também FAN-0005 (c.1906–07) e FAN-0008
-  (1913).
+  - **Louvado / arbitrador nomeado pelo juízo em processos de outras famílias** [contexto FAN, não
+  fontes] — intimado a prestar juramento como louvado num inventário de Muriaé, julho de 1900
+  (FAN-0004); juramentado como suplente de arbitrador para a medição e divisão de uma fazenda em
+  Dores da Vitória, c.1906–07 (FAN-0005); proposto como louvado numa partilha de Muriaé sem data
+  (FAN-0009); e procurador de duas partes numa partilha de Muriaé de 1907 (FAN-0006). São papéis
+  funcionais em registros de terceiros; mostram uma função recorrente de confiança, letramento e
+  prestígio, não fatos sobre sua família. A pesquisa de recuperação relata ainda uma nomeação como
+  louvado em Muriaé em 27 de julho de 1905 (espólio de Ubaldo Martins de Paiva), não disponível aqui
+  [LEAD]. Nenhum registro disponível o mostra como curador.
 
-  - **Herdeiro no espólio de Mathilde Maria de Jesus** [PROVEN] — o título de 1879 (PRB-0006,
-  ver acima), a lista de herdeiros de 1881 (PRB-0001), a petição de 1884 (PRB-0002) e o extrato
-  (PRB-0011) da folha de pagamento do casal na partilha de 1885, que paga a "Simplicio José
-  Ferreira Armond e sua mulher Dona Elisa Baldoina de Toledo" 1:539$738 — pela recapitulação,
-  uma parte como filho de José Cezário somada à de Eliza como filha de Francisco Leocádio
-  [aritmética INFERRED]. Era, portanto, herdeiro por sangue, como leem o título de 1879 e o
-  cálculo de 1885, e também por casamento [INFERRED, forte — decisão do proprietário pendente].
-  (O título anterior, "herdeiro por casamento", com o PRB-0011 lido como espólio de c.1919 pago
-  em direito de Eliza, está superado.)
+  - **Letrado** [PROVEN] — escreveu e assinou sua própria petição de 1884 ("Simplicio Joze Ferr.ª
+  Armond", PRB-0002); sua assinatura fecha também FAN-0005 (c.1906–07) e FAN-0008 (1913), e ele
+  assinou pela irmã em 1870 e pela mulher em 1877 (processo do PRB-0009, PRB-0017).
 
-  - **Condômino rural em Muriaé** [contexto FAN — FAN-0007] — arrolado entre os condôminos
-  da fazenda "Vae e Volta ou Dezengano" numa medição de 1910. A pesquisa de recuperação relata
-  também uma divisão de terras de 1919 em Muriaé realizada em sua casa, e linhas do índice do
-  COARPE de Muriaé de três ações cíveis de 1888 em que ele foi parte contra um "Cesário José
-  de Toledo" — nome usado por parentes Toledo por afinidade (PRB-0006, PRB-0009) [LEAD —
-  registro e linhas de índice não disponíveis aqui].
+  - **Commerciante** — assim o declarou o filho em 1892 (CIV-0060, a fonte de sua ocupação
+  estruturada), e assim o qualificou o tabelião em 1905 (FAN-0017, contexto FAN). Que comércio era
+  não é dito [OPEN].
 
-  - **Pagamentos recebidos, 1883 — um credor?** [contexto FAN — FAN-0002] — a conta prestada
-  por D. Rita Maria Ferreira (Leopoldina; receitas de venda de café de 1882–83, num processo
-  do FamilySearch indexado em 1885) lança pagamentos "a Simplicio J. Ferr.a Armond" de 34$000
-  e 57$600 (20 de janeiro de 1883) e 269$000 (16 de agosto de 1883), 360$600 ao todo. O livro
-  não diz a que se referiam; lê-los como reembolso de dinheiro que ele emprestara — um homem
-  de capital — é interpretação da pesquisa de recuperação [INFERRED].
+  - **Condômino rural em Muriaé** [contexto FAN — FAN-0007] — arrolado entre os condôminos da
+  fazenda "Vae e Volta ou Dezengano" numa medição de 1910. A pesquisa de recuperação relata ainda
+  uma divisão de terras de 1919 em Muriaé feita em sua casa, e linhas do índice do COARPE de Muriaé
+  de três ações cíveis de 1888 em que ele era parte contra um "Cesário José de Toledo" — nome que
+  existia na sua própria família (seu tio paterno Cezario José de Toledo foi o inventariante de
+  Mathilde, PRB-0006, PRB-0009), embora não se mostre de qual homem se trata [LEAD — registro e
+  linhas do índice não disponíveis aqui].
 
-  - **Tratado por "Capitão"** por escrivães do foro de Muriaé em 1900 e c.1906–07 (FAN-0004,
-  FAN-0005 — ver Fatos interessantes). Nenhuma patente foi localizada, então não o apresente
-  como cargo que se mostre ter ocupado [OPEN].
+  - **Pagamentos recebidos, 1883 — um credor?** [contexto FAN — FAN-0002] — a conta prestada por D.
+  Rita Maria Ferreira (Leopoldina; recibos de venda de café de 1882–83, num processo do FamilySearch
+  indexado em 1885) lança pagamentos "a Simplicio J. Ferr.a Armond" de 34$000 e 57$600 (20 de
+  janeiro de 1883) e 269$000 (16 de agosto de 1883), 360$600 ao todo. O livro não diz a que se
+  referiam; lê-los como reembolso de dinheiro que ele emprestou é interpretação da pesquisa de
+  recuperação [INFERRED].
 
-  - **Qualificado como "commerciante" em 1905** [contexto FAN — FAN-0017] — ao testemunhar a
-  aprovação do testamento cerrado de um terceiro em S. Paulo do Muriaé, a 15 de abril de 1905,
-  é qualificado "natural de Barbacena, commerciante": o primeiro registro guardado que dá uma
-  ocupação para um homem com o seu nome. É a qualificação do tabelião num registro FAN, não uma
-  fonte, de modo que não entra entre as suas ocupações estruturadas; que comércio era, não se
-  diz [OPEN].
+  - **Tratado por "Capitão"** pelos escrivães do foro de Muriaé em 1900 e c.1906–07 (FAN-0004,
+  FAN-0005 — ver Fatos interessantes). Nenhuma patente foi localizada, de modo que não se deve
+  apresentá-lo como cargo que se mostre ter ocupado [OPEN].
 
-  Período documentado de atividade: c.1875–1913 (o fim em c.1919–21 apoiava-se na datação
-  retirada do PRB-0011), entre Leopoldina, Muriaé e Argirita
-  (Zona da Mata Mineira).
+  Período documentado: de 1867, como herdeiro menor, a 1913; atividade adulta c.1872–1913, entre Rio
+  Pardo, Leopoldina e Muriaé (Zona da Mata Mineira).
 
   ## Família e rede social
 
-  **[PROVEN record; identity STRONG]** Simplício e Eliza eram primos-irmãos. A Câmara Eclesiástica do
-  Rio de Janeiro dispensou "Simplicio José Fer.a Al[m]andes" e "Eli[z]a Bal-duina de Toledo",
-  "moradores no Curato do Senhor Bom Jesus do Rio Pardo", do impedimento de consanguinidade "no 2º
-  grão de linha transversal igual" a 27 de novembro de 1871 (PAR-0143). [INFERRED] Um dos pais de
-  Simplício era irmão de um dos pais de Eliza; a provisão não nomeia pais, pelo que não diz qual,
-  e nenhuma filiação é modelada a partir dela. O cálculo de 1885 fornece o par provável: põe
-  Simplício entre os filhos de José Cezário e Eliza entre os de Francisco Leocádio de Toledo (ver
-  Identidade), e os dois homens eram irmãos, ambos filhos de Mathilde Maria de Jesus (PRB-0006;
-  "meu Irmão", PRB-0008) [INFERRED — decisão do proprietário pendente]. (Este parágrafo nomeava
-  antes José Cezário e Claudina como pais de Eliza.) A provisão também data o casamento: no Rio
-  Pardo, a partir do fim de novembro de 1871 [INFERRED].
+  **Nascido no clã Toledo da Fazenda da Concórdia** [strong-evidence]. Seu pai, José Cezário de
+  Toledo Lima (P-0054), foi batizado em São João del-Rei em 1813 (PAR-0050) e morreu em 2 de
+  setembro de 1866 (PRB-0008); sua mãe, Claudina Brandina (Blandina) de Jesus (P-0055), "natural do
+  Rio Pardo deste Termo", declarou quarenta anos em setembro de 1868 (PRB-0018), estava viva na
+  divisão de abril de 1876 e é dita "já fallecida" em julho de 1876 [INFERENCE quanto ao intervalo
+  do óbito]; os pais dela são desconhecidos. Seus avós paternos eram Ladisláo Egídio Ferreira de
+  Toledo (P-0056) e Mathilde Maria de Jesus (P-0027), casados em São João del-Rei em 1810 (PAR-0023;
+  F-0027). Era o sexto de nove filhos, todos registrados como filhos documentados da F-0026: José
+  Augusto de Toledo Lima (o mais velho; vivo em abril de 1876, ausente do título de 1879), Maria
+  Dulcelina de Toledo, Mathildes Olympia da Paixão, Josephina Christina da Silva Lima (mulher de
+  Aureliano Christino da Silva Lima; já falecida em 1879), Maria Bulandina (Claudina, Blandina) de
+  Toledo (mulher de Manoel Marques Jorge), Simplício, Ladisláo Egydio Ferreira de Toledo, Geraldo
+  Augusto de Toledo Lima e Josepha Olympia da Paixão.
 
-  Casou-se com a família Toledo, proprietária da Fazenda da Concórdia — e, pela avaliação de
-  2026-12-18, nasceu nela; Eliza era neta de Ladisláo Egídio Ferreira de Toledo e Matilde Maria
-  de Jesus, e, por essa avaliação, ele também. O "SEGUNDO casamento Armond–Toledo" antes lido no
-  inventário de Ladisláo ("[Philos?] José Ferreira Armond") fica retirado: lida na imagem em
-  2026-12-18 (fl.129, cópia do produtor, não guardada), a declaração arrola os filhos legítimos
-  de Maria Joaquina de Jesus com Francisco Leocádio de Toledo como "Mathilde - Francisca -
-  Lindolpho José de Toledo - Antonia Augusta de Toledo - Elisa hoje casada com Simplicio José
-  Ferreira Armond - Adolpho" [PROVEN record] — a própria Eliza, os mesmos seis do cálculo de 1885
-  do PRB-0006 (nota do PRB-0009).
+  **Casou-se com sua prima-irmã** [PROVEN record; identidade forte]. A Câmara Eclesiástica do Rio de
+  Janeiro dispensou "Simplicio José Fer.a Al[m]andes" e "Eli[z]a Bal-duina de Toledo", "moradores no
+  Curato do Senhor Bom Jesus do Rio Pardo", do impedimento de consanguinidade "no 2º grão de linha
+  transversal igual" em 27 de novembro de 1871 (PAR-0143). Eliza era filha do irmão de seu pai,
+  Francisco Leocádio de Toledo (P-0061) × Maria Joaquina de Jesus (P-0062, f. 1866), família F-0030:
+  o crédito de Francisco Leocádio de 1859 chama José Cezário de "meu Irmão" (PRB-0008, fl.46), e em
+  1877 ele assina "por M.a Mãi Matildes Maria de Jezus" (PRB-0017, fl.114). Se Francisco Leocádio
+  era filho de Ladisláo × Mathilde, como está modelado e como esses registros favorecem, ou genro
+  deles, como lê uma transcrição de 1882 (conflito 15 do STATUS), não está fechado; em qualquer das
+  leituras Simplício e Eliza eram primos-irmãos e netos de Ladisláo [INFERENCE].
 
-  Uma assinatura transcrita como "Ladislao Egidio [Ferre?] [Armonde?]" figura ao lado das de
-  Simplício e Eliza na intimação da partilha de 1873 no inventário de Ladisláo (p.150 da
-  transcrição) [LEAD — leitura incerta, imagem não verificada]: um parente, um lapso do
-  escrivão ou uma transcrição errada do Ladisláo de Toledo mais novo.
+  **Parentesco com o dono** (derivado da cadeia de family_ids). Simplício é trisavô de Juan
+  (Ahnentafel 16), por Aristão (P-0008, 8) e Geraldo Paz Armond (P-0004, 4), do lado paterno. Seus
+  pais, José Cezário × Claudina, são os Ahnentafel 32/33 — avós paternos de Aristão, bisavós de
+  Geraldo e tetravós de Juan; os pais de Eliza são os 34/35. Como o casal era de primos-irmãos,
+  Ladisláo × Mathilde aparecem duas vezes, nos 64/65 por Simplício e nos 68/69 por Eliza — um
+  colapso de ascendência —, e a ascendência Toledo acima deles também é alcançada duas vezes.
+
+  **Cuidado com homônimo.** Uma leitura da audiência de 13 de novembro de 1880 no inventário de
+  Ladisláo dá "Simplicio José Ferreira Armond e sua mulher Maria Dulcelina de Toledo" (PRB-0009,
+  fl.136) — um lapso do escrivão ou do leitor: Maria Dulcelina, solteira em 1879 e em 1881, era irmã
+  dele. Isso não indica uma segunda esposa.
 
   Fora do círculo Toledo, papéis judiciais e notariais de Muriaé o situam entre os homens de
-  confiança da comarca de 1875 a 1913 — assinando a rogo de uma outorgante analfabeta
-  (FAN-0001), testemunha instrumentária de uma escritura de 1889 (FAN-0003), louvado, arbitrador, procurador e
-  testemunha (FAN-0004 a FAN-0009), e uma das cinco testemunhas instrumentárias da aprovação
-  de um testamento cerrado em 1905, ao lado de um advogado, um solicitador, um comerciante
-  natural de Portugal tratado por Capitão e um tipógrafo (FAN-0017) — tudo contexto FAN, não
-  registros sobre sua família.
+  confiança da comarca de 1875 a 1913 — assinando por um outorgante analfabeto (FAN-0001),
+  testemunha instrumentária de uma escritura de 1889 (FAN-0003), louvado, arbitrador, procurador e
+  testemunha (FAN-0004 a FAN-0009) e uma das cinco testemunhas instrumentárias da aprovação de um
+  testamento cerrado em 1905, ao lado de um advogado, um solicitador, um comerciante português
+  tratado por Capitão e um tipógrafo (FAN-0017) — tudo contexto FAN, não registros sobre sua
+  família.
 
   ## O que podemos extrapolar
 
-  Simplício está no início de um arco de três gerações — Simplício → Aristão (P-0008) → Geraldo
-  (P-0004) — que vai de um notável letrado e detentor de cargos da Zona da Mata a um padeiro
-  urbano sem terra duas gerações depois. A queda só parece abrupta até que sua posição seja
-  decomposta: os registros em mãos mostram um ponto de partida bem mais raso do que "rico".
-  [INFERRED]
+  Simplício está à frente de um arco de três gerações — Simplício → Aristão (P-0008) → Geraldo
+  (P-0004) — que vai de um notável letrado da Zona da Mata, titular de cargos, a um padeiro urbano
+  sem terras duas gerações depois. A queda só parece abrupta até que sua posição seja decomposta: os
+  registros disponíveis mostram um ponto de partida muito mais raso do que "rico". [INFERRED]
 
-  - **Como a posição foi adquirida — cargo, casamento e esforço próprio, não capital fundiário
-  herdado** [INFERRED]. Seus títulos documentados eram funções, não propriedade transmissível, e
-  a camada de remuneração sob eles era tênue: os cargos de suplente de delegado eram cargos
-  honorários não remunerados (cargos gratuitos, no sistema de delegados da Lei nº 261 de 1841), e
-  note-se que ele nunca ocupou um posto titular — foi *2.º* suplente de subdelegado em 1899
-  (GOV-0005) e *3.º* suplente de delegado em 1902 (GOV-0006, NWS-0003), classificado para servir
-  apenas quando chamado. Suas nomeações como louvado/arbitrador (FAN-0004, FAN-0005, FAN-0009 —
-  contexto FAN) teriam pago somente custas por diligência cobradas de cada espólio, conforme o
-  Regimento de Custas — renda episódica, obtida quando um juiz o nomeava para um espólio
-  específico, que terminava com a nomeação e não passava a herdeiro algum. [CONTEXTUAL — por
-  função] Seus títulos, portanto, compravam posição e confiança, não salário nem base de capital.
-  A terra da casa não era só de Eliza: a folha do casal de 1885 traz uma parte como filho de José
-  Cezário ao lado da dela como filha de Francisco Leocádio [aritmética INFERRED], de modo que, pela
-  avaliação de 2026-12-18, ele herdou no mundo Toledo além de casar-se nele — embora o que chegou
-  a cada um fosse uma fração de quotas de valor (adiante), não uma base de capital. (Este item
-  dizia antes que ele se casou em vez de herdar e que, como Armond natural ou colateral, tampouco
-  herdou coisa alguma do tronco Armond — leitura agora em questão.) Uma ressalva: em 1910 ele figura entre os condôminos da fazenda "Vae e Volta ou
-  Dezengano", em Muriaé (FAN-0007, contexto FAN); como veio a ter essa parte não é dito.
+  - **Nascido numa família de terras, mas como um herdeiro entre muitos** [PROVEN records; leitura
+  INFERRED]. Era o sexto de nove filhos de um fazendeiro de café que morreu sem testamento quando
+  Simplício tinha cerca de quatorze anos. O espólio de José Cezário — cafezais de cerca de 32.000
+  pés, casa de morada, paiol e engenho, uma casa de negócio à beira da estrada, criação e dez
+  pessoas escravizadas avaliadas em cerca de 800$000 a 1:700$000 cada uma — foi dividido em setembro
+  de 1869 entre a viúva e oito herdeiros (PRB-0008). Trazia também dívidas: a partir de 1867 os
+  negociantes do Rio Leal & Santos processaram a viúva e os herdeiros pela conta de José Cezário, e
+  o Banco do Brasil executou a sentença contra eles, com uma penhora feita na Concórdia em dezembro
+  de 1870 (PRB-0018, PRB-0019). O que lhe chegou do pai foi a parte de um menor, guardada por um
+  tutor, de um espólio já perseguido por credores [INFERRED].
 
-  - **A terra na qual se casou era uma posse comum, hipotecada e já em dispersão** [registros
-  PROVEN; leitura INFERRED]. A Fazenda da Concórdia entra nos registros em 1856 não como espólio de
-  um homem, mas como uma posse de 200 alqueires declarada por José Cesário de Toledo Lima "por
-  minha Mãe, irmãos e cunhados" (GOV-0003): uma posse familiar indivisa desde seu primeiro registro
-  legal, sob a Lei de Terras de 1850. Seu dinheiro também circulava dentro da família: em 1859
-  Francisco Leocádio de Toledo, ele próprio copossuidor declarado da mesma fazenda, assinou um
-  crédito a "meu Irmão" José Cesário por 3:885$000 a um por cento ao mês, ainda por pagar quando a
-  partilha de 1869 o repartiu entre a viúva e os herdeiros de José Cesário como ativo (PRB-0008 com
-  GOV-0003). E em 1877 parte dele já estava sendo liquidada: um conjunto de netos Toledo
-  vendeu "duas sortes de terras de cultura em commum na Fazenda da Concordia" ao Capitão Antonio
-  Belizandro dos Reis Meirelles, vários deles assinando de São João del-Rei e do Rio de Janeiro
-  (PRB-0003). Eliza não é nomeada entre esses vendedores, de modo que sua quota parece ter
-  permanecido no espólio indiviso. Aquilo com que Simplício se casou — e em que, pela avaliação
-  de 2026-12-18, nasceu — era uma fração de um bem comum
-  hipotecado, do qual os próprios coerdeiros já se desfaziam e se afastavam — não uma fazenda.
+  - **Como a posição foi adquirida — cargo e família, não capital herdado** [INFERRED]. Seus títulos
+  documentados eram funções, não propriedade transmissível, e a camada de remuneração por baixo
+  deles era fina: os postos de suplente de delegado eram cargos honorários não remunerados (cargos
+  gratuitos no sistema de delegados da Lei nº 261 de 1841), e note-se que ele nunca ocupou um posto
+  titular — era o *2.º* suplente de um subdelegado em 1899 (GOV-0005) e o *3.º* suplente de um
+  delegado em 1902 (GOV-0006, NWS-0003), escalado para servir só quando chamado. Suas nomeações de
+  louvado / arbitrador (FAN-0004, FAN-0005, FAN-0009 — contexto FAN) teriam rendido apenas custas
+  por diligência cobradas de cada espólio pelo Regimento de Custas — renda episódica, ganha quando
+  um juiz nomeava um homem para um espólio determinado, que terminava com a nomeação e não passava a
+  herdeiro algum. [CONTEXTUAL — baseado no papel] Seus títulos compravam posição e confiança, não um
+  salário nem uma base de capital. Uma ressalva: em 1910 ele figura entre os condôminos da fazenda
+  "Vae e Volta ou Dezengano", em Muriaé (FAN-0007, contexto FAN); como chegou a ter essa parte não é
+  dito.
 
-  - **O que essa herança de fato pagou, em números** [cifras PROVEN; aritmética INFERRED]. A
+  - **A terra da família era um bem comum, hipotecado e já em dispersão** [PROVEN records; leitura
+  INFERRED]. A Fazenda da Concórdia entra no registro em 1856 não como o espólio de um homem, mas
+  como uma posse de 200 alqueires declarada por José Cesário de Toledo Lima "por minha Mãe, irmãos e
+  cunhados" — em nome da mãe, dos irmãos e dos cunhados (GOV-0003): um bem comum familiar indiviso
+  desde seu primeiro registro legal sob a Lei de Terras de 1850. Seu dinheiro também circulava
+  dentro da família: em 1859 Francisco Leocádio de Toledo, ele próprio declarado compossuidor da
+  mesma fazenda e mais tarde sogro de Simplício, assinou ao "meu Irmão" José Cesário um crédito de
+  3:885$000 a um por cento ao mês, ainda por pagar quando a partilha de 1869 o repartiu como ativo
+  entre a viúva e os herdeiros de José Cesário (PRB-0008 com GOV-0003). E em 1877 parte dela estava
+  sendo liquidada: um conjunto de netos Toledo vendeu "duas sortes de terras de cultura em commum na
+  Fazenda da Concordia" ao Capitão Antonio Belizandro dos Reis Meirelles, vários deles assinando de
+  São João del-Rei e do Rio de Janeiro (PRB-0003). Nem Simplício nem Eliza são nomeados entre esses
+  vendedores. Aquilo em que ele nasceu, e o que Eliza trouxe, eram frações do mesmo bem comum
+  hipotecado, cujos coerdeiros já vendiam suas partes e se mudavam — não uma fazenda.
+
+  - **O que o espólio da avó realmente pagou, em cifras** [PROVEN figures; aritmética INFERRED]. A
   medida mais nítida da real posição econômica da família é a folha de pagamento do casal na
-  partilha de 1.º de agosto de 1885 do espólio de Mathilde Maria de Jesus (lida na cópia do
-  produtor, não guardada aqui) e o seu extrato em letra posterior, o PRB-0011 ("vê-se o pagamento
-  ao herdeiro Simplicio José Ferreira Armond, casado com Dona Eliza Baldoina de Tollêdo …"). A
-  folha paga a "Simplicio José Ferreira Armond e sua mulher Dona Elisa Baldoina de Toledo"
-  1:539$738 ao todo — pela recapitulação, 659$888, a parte de cada filho de José Cezário, mais
-  879$850, a parte de cada filho de Francisco Leocádio [aritmética INFERRED]: duas partes de netos
-  numa só verba, não um pagamento em direito de sua mulher. E não paga bens, mas *quotas de valor*
-  em cada bem: "na casa de morada por dous contos de reis, somente" 72$910; no paiol 9$113; no
-  moinho 3$645; nas metades do engenho e do ventilador 14$582; depois, no extrato, 51$037 em 3.388
-  ares de matta virgem e 508$546 em 45.012 ares de capoeiras (cifra gasta antes lida como 50$546
-  ou 508$546 [uncertain]), com ao menos mais uma gleba continuando fora da página. Medido contra um
-  parâmetro dos próprios papéis da família — as dez pessoas escravizadas avaliadas no espólio de
-  1867 de José Cezário, entre cerca de 800$000 e 1:700$000 cada uma (PRB-0008) —, todo o quinhão do
-  casal, duas heranças somadas, não valia mais do que uma das mais caras dessas pessoas, e a
-  comparação é nominal. [cifras PROVEN; a comparação é INFERRED e nominal] (Até 2026-12-18 este item
-  lia o PRB-0011 como um espólio à parte de c.1919, pago em direito de Eliza, e confrontava apenas
-  as verbas legíveis, de cerca de 151$000 a 700$000, com a mais barata dessas pessoas; essa leitura
-  está superada.)
+  partilha de 1 de agosto de 1885 do espólio de Mathilde Maria de Jesus (PRB-0006, fl.454v–457) e
+  seu extrato em letra posterior, o PRB-0011. A folha paga a "Simplicio José Ferreira Armond e sua
+  mulher Dona Elisa Baldoina de Toledo" 1:539$738 ao todo — duas partes de neto num só lançamento —
+  e paga não bens, mas *quotas de valor* em cada bem: frações de duas dívidas devidas ao espólio e
+  de quatro pessoas escravizadas, depois "na casa de morada por dous contos de reis, somente"
+  72$910, no paiol 9$113, no moinho 3$645, nas metades do engenho e do ventilador 14$582, e outras
+  frações de cafeeiros, de um milharal e de terras de matta virgem e capoeira (51$037 em 3.388 ares
+  de matta virgem e 508$546 em 45.012 ares de capoeiras, no extrato). Medido contra uma referência
+  dos próprios papéis da família — as dez pessoas escravizadas avaliadas no espólio de 1867 de José
+  Cezário em cerca de 800$000 a 1:700$000 cada uma (PRB-0008) —, todo o quinhão do casal, duas
+  heranças juntas, não valia mais que uma das mais caras daquelas pessoas, e a comparação é nominal.
+  [PROVEN figures; a comparação de referência INFERRED e nominal]
 
-  - **A herança partível, visível como aritmética** [registro PROVEN; lei CONTEXTUAL]. Essa folha é
-  o que a sucessão partível brasileira parece no papel. Um herdeiro não recebe a casa, o moinho e o
-  engenho; recebe "sómente" uma fração declarada do valor de cada um — 72$910 de uma casa de morada,
-  metade de um engenho, metade de um ventilador. Os espólios eram divididos igualmente entre todos
-  os filhos e, depois, entre os filhos destes, de modo que uma fazenda em operação vira um livro de
-  fatias indivisas em duas gerações. A mesma lei dividiria de novo a quota do próprio Simplício
-  entre Marfisa, Aristão, Aristides e os irmãos.
+  - **A herança partível, tornada visível como aritmética** [PROVEN record; lei CONTEXTUAL]. Essa
+  folha é a aparência, no papel, da sucessão partível brasileira. O herdeiro não recebe a casa, o
+  moinho e o engenho; recebe "somente" uma fração declarada do valor de cada um — 72$910 de uma casa
+  de morada, metade de um engenho, metade de um ventilador. Os espólios se dividiam igualmente entre
+  todos os filhos e de novo entre os filhos destes, de modo que uma fazenda em funcionamento se
+  torna, em duas gerações, um livro-razão de fatias indivisas. A mesma lei dividiria depois a parte
+  do próprio Simplício entre Marfisa, Aristão, Aristides e seus irmãos.
 
-  - **E o espólio ainda levou mais de seis anos para ser partilhado** [documentos PROVEN; leitura
-  INFERRED]. O inventário de Mathilde Maria de Jezus já estava aberto em abril de 1879, quando se
+  - **E o espólio ainda levou mais de seis anos para ser dividido** [PROVEN documents; leitura
+  INFERRED]. O inventário de Mathilde Maria de Jezus estava aberto em abril de 1879, quando se
   lavrou o título de herdeiros (PRB-0006); seus herdeiros foram arrolados de novo em 1881
   (PRB-0001); em fevereiro de 1884 Simplício ainda peticionava ao juiz de órfãos para pôr fim à
-  demora, escrevendo de próprio punho que, pelo seu próprio interesse, nada requereria, mas que
-  tinha "parentes colateraes em estado de indigencia" a quem o recebimento dos haveres muito
-  aliviaria (PRB-0002); e o auto de partilha é de 1.º de agosto de 1885 (lido na cópia do
-  produtor). Capital congelado em inventário não rende nada e não sustenta ninguém, e a petição
-  dele é evidência direta de que coerdeiros desta família "proprietária" estavam na indigência
-  enquanto esperavam. (Até 2026-12-18 este item datava a folha de pagamento PRB-0011 de c.1919 e
-  descrevia um congelamento de quarenta anos que atravessava a abolição de 1888; o PRB-0011 é um
-  extrato da folha de 1885, de modo que essa leitura está superada — os dois espólios foram
-  partilhados antes de 1888, o de José Cezário em 1869 (PRB-0008) e o de Mathilde em 1885.)
+  demora, escrevendo de próprio punho que por seu próprio interesse nada pediria, mas que tinha
+  "parentes colateraes em estado de indigencia" a quem o recebimento de suas partes aliviaria
+  (PRB-0002); e o auto de partilha é de 1 de agosto de 1885 (PRB-0006). Capital congelado em
+  inventário nada rende e nada financia, e sua própria petição é prova direta de que coerdeiros
+  dessa família "de terras" estavam na indigência enquanto esperavam.
 
-  - **A instrução era um privilégio comprado e ligado à classe — e ainda estava sendo comprada em sua
-  casa** [CONTEXTUAL; o letramento é PROVEN]. Seu próprio letramento (a petição de 1884 escrita e
-  assinada de próprio punho, PRB-0002) foi muito provavelmente prático e autoadquirido, a competência necessária para atuar
-  como escrivão-avaliador dentro do mundo proprietário Toledo e do foro. Que ela chegou à geração
-  seguinte está documentado: sua filha Aristides assinou o próprio nome em seu casamento de 1894
-  (CIV-0023). Mas a escolarização oitocentista na Mata rural era comprada, não pública, e tinha de
-  ser recomprada a cada geração; uma competência adquirida para um papel não se reproduz sozinha, e
-  caiu junto com o dinheiro.
+  - **A instrução era um privilégio comprado, ligado à classe — e ainda se comprava em sua casa**
+  [CONTEXTUAL; o letramento PROVEN]. Seu próprio letramento (a petição de 1884 escrita e assinada de
+  próprio punho, PRB-0002) está documentado; onde aprendeu não está [OPEN]. Que chegou à geração
+  seguinte também está documentado: sua filha Aristides assinou o próprio nome em seu casamento de
+  1894 (CIV-0023). Mas a escolarização oitocentista na Mata rural era comprada, não pública, e tinha
+  de ser recomprada a cada geração; uma competência não se reproduz sozinha, e caiu à medida que o
+  dinheiro caiu.
 
   - **Sua posição era local, pessoal e intransferível** [PROVEN; leitura de classe INFERRED]. O
-  casamento de sua filha, em 1894, foi celebrado em São Fernando do Divizório "em casa de residencia
-  do cidadão Simplicio José Ferreira Armand" — o juiz de paz, o escrivão e as testemunhas, entre
-  elas um "Dr. Augusto Ferr. de Macedo", foram até a casa dele (CIV-0023). Cinco anos depois ele era
-  nomeado 2.º suplente do subdelegado daquele mesmo distrito de Boa Família (GOV-0005). É a textura
-  de um notável de vizinhança em quem se confia: autoridade ligada ao homem e à sua casa em um
-  distrito, não um cargo com salário ou uma jurisdição que se pudesse transmitir. O mesmo registro
-  marca o teto dessa posição — sua filha de 19 anos é lançada como "do serviço domestico" e casa-se
-  com um lavrador de 24 anos, um agricultor que trabalha a terra, e não um casamento para dentro da
-  classe fazendeira.
+  casamento de sua filha em 1894 foi celebrado em São Fernando do Divizório "em casa de residencia
+  do cidadão Simplicio José Ferreira Armand" — o juiz de paz, o oficial do registro e as
+  testemunhas, entre elas um "Dr. Augusto Ferr. de Macedo", foram à sua casa (CIV-0023). Cinco anos
+  depois ele foi nomeado segundo suplente do subdelegado desse mesmo distrito de Boa Família
+  (GOV-0005). Essa é a textura de um notável de vizinhança de confiança: autoridade ligada ao homem
+  e à sua casa num distrito, não um cargo com salário ou uma jurisdição que pudesse ser transmitida.
+  O mesmo registro marca o teto dessa posição — sua filha de 19 anos é lançada "do serviço
+  domestico" e se casa com um lavrador de 24 anos, um agricultor que trabalhava a terra, não um
+  casamento na classe dos fazendeiros.
 
-  Assim, Simplício é o auge que não foi auge [INFERRED] — a geração mais impressionante da família no
-  papel (cargos, um título judicial de confiança, crédito provável), mas erguida sobre renda
-  contingente e uma base de terra hipotecada, por casamento e em fragmentação, e não sobre capital
-  próprio transmissível. É por isso que a queda posterior até um neto padeiro sem terra não é fortuna
-  perdida nem mistério: havia pouca fortuna transmissível a perder. Seu único dinheiro visível era
-  da mesma espécie contingente — os 360$600 pagos a ele em 1883 pela conta de café de D. Rita Maria
-  Ferreira (FAN-0002), crédito comercial se fossem reembolso de dinheiro emprestado (o livro não o
-  diz) —, e crédito só vale o que valem os cafezais dos devedores.
+  Assim, Simplício é o auge que não foi auge [INFERRED] — a geração mais impressionante da família
+  no papel (cargos, um título judicial de confiança, provável crédito), mas construída sobre renda
+  contingente e sobre frações de uma base fundiária Toledo comum, hipotecada e em fragmentação, e
+  não sobre capital herdável próprio. É por isso que a queda posterior até um neto padeiro sem
+  terras não é nem uma fortuna perdida nem um mistério: havia pouca fortuna transmissível a perder.
+  Seu único dinheiro visível era do mesmo tipo contingente — os 360$600 pagos a ele em 1883 da conta
+  de café de D. Rita Maria Ferreira (FAN-0002), crédito comercial se fossem reembolsos de dinheiro
+  emprestado (o livro não diz) — e o crédito só é tão sólido quanto as fazendas de café dos
+  devedores.
 
-  Quanto às suas origens, esse mesmo perfil — chefe de casa letrado, avaliador de confiança do juízo,
-  suplente de polícia, genro dos Toledo — é o de um homem estabelecido dentro da sociedade local
-  respeitável, não o de um marginalizado. Adulto, usou de forma consistente o sobrenome "Ferreira
-  Armond". Este perfil lia isso antes como uma paternidade Armond reconhecida, e o arco
-  socioeconômico como apoio discreto à hipótese do filho natural; desde 2026-12-18 a evidência
-  aponta, em vez disso, para José Cezário × Claudina como seus pais [INFERRED — decisão do
-  proprietário pendente; ver Identidade], o que deixa sem explicação o sobrenome, não a
-  paternidade — e não cabe explicá-lo por suposição. [INFERRED] Nessa leitura, sua filiação era
-  conhecida em vida e estava escrita nos próprios inventários da família (PRB-0006; o cálculo de
-  1885), de modo que a antiga lacuna era dos registros lidos aqui, não ocultação. Uma medida de como até essa posição se
-  apagou: quando Aristão morreu em 1957, o declarante foi um não parente, agindo "no impedimento
-  ocasional de membros da família do falecido", e as naturalidades de Simplício e de Eliza foram ambas
-  lançadas como "Ignorado" (CIV-0005). Em duas gerações a família já não sabia dizer de onde viera seu
-  notável da Zona da Mata.
+  Sua filiação nunca foi um segredo: estava escrita nos próprios autos judiciais da família de 1867
+  a 1885 (PRB-0008, PRB-0017, PRB-0006), e o que precisa de explicação é o nome que ele escolheu,
+  não quem foram seus pais. O que se apagou foi a memória. Quando Aristão morreu em 1957, o
+  declarante era um não parente que agia "no impedimento ocasional de membros da família do
+  falecido", e as naturalidades de Simplício e de Eliza foram ambas lançadas como "Ignorado"
+  (CIV-0005). Em duas gerações, ninguém à mão sabia dizer de onde viera o notável da Zona da Mata da
+  família. [INFERRED]
 
   ## Questões em aberto
 
-  - Seus pais — a evidência de 2026-12-18 aponta para José Cezário de Toledo Lima × Claudina
-  Brandina de Jesus (ver Identidade) [INFERRED]; a decisão do proprietário sobre o conflito 16 do
-  STATUS está pendente. Um registro que declare diretamente sua filiação — o casamento de Argirita
-  (ver Identidade), seu batismo ou seu registro de óbito — resolveria a questão. [OPEN]
+  - **Por que "Armond"** — ver "O sobrenome Armond". Os registros com mais chance de responder são o
+  seu batismo (os padrinhos), o testamento de 1854 de Ana Quitéria Umbelina de Barbosa (AHMPAJS,
+  Barbacena) e o assento de casamento. [OPEN]
 
-  - Por que ele escrevia "Ferreira Armond(e)" e não "Toledo" — sem explicação; não se deve
-  adivinhar pelo sobrenome. [OPEN]
+  - **Seu batismo, c.1852** — mais provavelmente nos livros do curato do Rio Pardo, não
+  microfilmados, na paróquia de Argirita; a Matriz de Barbacena é negativa para setembro de 1851 –
+  junho de 1853. Há um pedido redigido para o proprietário. [OPEN]
 
-  - **A rodada de pesquisa de 2026-10-09 (pistas; o auto de 1905 do item (1) está agora
-  guardado como FAN-0017, contexto FAN, desde 2026-10-10; formulada antes da evidência de
-  2026-12-18 sobre seus pais, ver o item seguinte):** (1) o "natural de Barbacena" de
-  1905 (FAN-0017; ver Identidade) leva a busca do batismo aos livros
-  paroquiais de Barbacena; (2) o candidato Simplício José Ferreira da Fonseca (n. c.1813, de
-  Tombos e São José do Paraíba) é dado como excluído como pai legítimo — nem o inventário de
-  1865 da primeira mulher nem o dele, de 1894, listam um Simplício Armond; (3) os batismos de
-  um Simplício em Barbacena entre 1840 e 1856 achados até agora — um filho natural de Bárbara
-  Generosa de Jesus batizado c.1842 e lançado tardiamente em 1889, e filhos legítimos de outros
-  casais em 1845, 1851 e 1854 — nenhum nomeia um Armond, e nenhum pode ser preferido; o que
-  decide é uma idade declarada em algum registro dele (os autos de Muriaé de 1906–1915 que
-  indexam o sobrenome como "Almond" são a melhor aposta); (4) o inventário de 1849, em
-  Cataguases, de Joaquim Ferreira Drumond (leitura antes tomada por "Armondes") × Maria Joanna
-  foi pedido gratuitamente ao COARPE.
+  - **O assento de casamento** — livro 1 de casamentos de Argirita, dezembro de 1871 – 1872; há um
+  pedido redigido para o proprietário. [OPEN]
 
-  - **A busca da filiação, em 2026-10-08** — cada item abaixo é uma pista ou uma negativa;
-  nenhum nomeia seus pais, e nenhuma pessoa pode ser criada a partir de qualquer deles. Desde
-  2026-12-18, com seus pais agora apontados em José Cezário × Claudina (ver Identidade; decisão
-  do proprietário pendente), estas buscas Armond dizem respeito à origem do seu sobrenome, e não
-  a quem foram seus pais.
+  - **O processo de dispensa** por trás da provisão de 27 de novembro de 1871 — no ACMRJ (Rio de
+  Janeiro); declararia a árvore de parentesco e os avós comuns. Cabe ao proprietário decidir (o
+  arquivo cobra uma taxa de busca). [OPEN]
 
-  - **Santa Rita do Meia Pataca, 1831** (GOV-0013) [LEAD] — o fogo 68 é um lavrador branco
-  casado de 23 anos, "An.to Ferr.a A[…]ndes", com sua mulher H[e]ngelica Maria, 24. Nossa
-  imagem não resolve o sobrenome; a transcrição publicada pelo Projeto Compartilhar (Joana
-  Capella) lê "Antonio Ferreira Almondes" e fecha o fogo com o casal sozinho. Se Almondes é
-  uma forma de Armond, por troca de L por R, é interpretação, não leitura, e o assento nada
-  declara sobre filiação.
+  - **Naturalidade: Thebas (1892) ou Barbacena (1905)** — ver Identidade. [OPEN]
 
-  - **Meia Pataca, 1838–39** [negativa delimitada relatada] — o lado da recuperação leu o mapa
-  de 1838 (APM MP-CX.03-DOC.18 — antes dado como "caixa 93"; 120 fogos, não 118, relidos nas
-  imagens em 2026-10-09, com 44 variantes de sobrenome): nenhum Armond, e o casal de 1831 ausente. Um "Simplicio … 17 … Ibitipoca" no fogo 57 é um da Silva nascido
-  c.1821, não este homem.
+  - **A família de sua mãe** — os pais de Claudina são desconhecidos (ver P-0055). [OPEN]
 
-  - **Meia Pataca, 1856** [LEAD — relatado pela pesquisa de recuperação; registro não
-  disponível aqui] — um "Antonio Ferreira Armondes" declarou uma fazenda de cerca de 600
-  alqueires na freguesia de Santa Rita do Meia Pataca em 2 de janeiro de 1856, comprada ao
-  finado Antonio Teixeira de Siqueira (APM Terras Públicas TP 120, reg. nº 53). Não declara
-  idade, cônjuge, pais nem filhos. Se for o chefe do fogo de 1831, o casal talvez nunca tenha
-  deixado a região mais ampla — o mapa de 1838–39 cobria só o distrito, e a freguesia criada
-  em 1851 era maior —, mas a correspondente que o forneceu adverte que pode haver dois homens
-  do mesmo nome. A mesma pesquisa relata um depoimento de 1904 em Cataguases lembrando um
-  Antonio Ferreira Armond, com um filho José, numa Fazenda Boa Vista nessa órbita [LEAD].
+  - **Quem escreveu "Ladislau Egidio Ferre Armond"** na circular de 1873 (ver O sobrenome Armond).
+  [OPEN]
 
-  - **Registro de terras de Tombos, 1854–57** [LEAD — só linha de índice] — o índice de Nilza
-  Cantoni arrola um "Simplicio José Ferreira", local "santo antonio", p. 26. Este homem era
-  então criança, de modo que o declarante é no máximo um candidato a seu pai; aguarda-se a
-  própria página, e se ela declara filiação.
+  - **Em que se apoiava o "Capitão" de FAN-0004 / FAN-0005.** [OPEN]
 
-  - **Um "Simplício, pardo claro" liberto, 1856** [LEAD — relatado a partir de uma tese; o
-  testamento não está disponível] — a tese de Resende (UFMG, 2008) relata que o testamento de
-  1856 do Conde de Prados (Dr. Camilo Maria Ferreira Armond; AHMPAS, 1SVC Cx. 61/17) fez
-  batizar como libertas "suas crias", entre elas "Simplício, pardo claro", cada uma com um
-  legado de 2:000$000. "Crias" não é "filhos", e nada ainda liga essa criança a este homem; o
-  teste gratuito é um batismo em Barbacena, c.1840–56, de um Simplício batizado liberto pelo
-  Dr. Camilo.
+  - **Seu registro de óbito** — não localizado; depois de julho de 1913 e antes de novembro de 1957.
+  [OPEN]
 
-  - **O tronco de Barbacena** [LEAD] — o inventário de 1845 de Honório José Ferreira Armonde
-  só é conhecido por sua carta precatória de Mariana (lida pelo lado da recuperação), que
-  nomeia seis signatários adultos "Ferreira Armonde" sem declarar sua filiação: nem confirma
-  nem exclui o tronco, e os autos principais de Barbacena são o registro decisivo. Os
-  testamentos dos irmãos sem filhos Antônio José (f. 1852) e Lino José (f. 1870) Ferreira
-  Armonde seguem como a via ainda não testada do filho natural.
-
-  - **As raízes terceirenses do tronco de Barbacena** [LEAD] — a tese de Lacerda (PUB-0002,
-  f. 55–56), seguindo um material genealógico digitado e particular de 2008, de Paulo Ribeiro
-  Luz, faz do patriarca do tronco, Francisco Ferreira Armonde (f. 1751), filho de Gaspar de
-  Souto Maior e de Margarida das Candeyas Machado e neto paterno de Belchior da Ponte Cardoso
-  e de Mariana Fagundes, da Terceira; o nome Armonde, diz ela, veio de seu avô materno, um
-  Capitão Francisco Ferreira Ermonde ou Armonde. Belchior e Mariana estão modelados neste
-  arquivo (F-0062) como o tronco da Terceira, com o filho Gaspar de Souto Maior (P-0131); desde
-  2026-10-10 já não ficam acima da linha Toledo de Eliza, porque Gaspar Ferreira (P-0092) era
-  outro homem. Esta é, portanto, a única via pela qual poderiam ser antepassados do dono: se a
-  genealogia de Lacerda/Luz e a ponte Piacatuba–Barbacena se sustentarem, a própria linha de
-  Simplício chegaria a esse casal terceirense. Dois elos não provados estão no caminho — uma genealogia digitada e inédita, não
-  vista aqui, cujos assentos paroquiais a tese não cita, e uma ponte que nenhum registro ainda
-  sustenta —, de modo que isto não muda
-  nenhuma conclusão; eleva o que está em jogo no teste do tronco de Barbacena acima. Desde
-  2026-12-18, com seus pais apontados no casal Toledo José Cezário × Claudina, esta via diria
-  respeito, no máximo, à origem do seu sobrenome, não à sua própria ascendência [INFERRED].
-
-  - **Negativas delimitadas** (relatadas, salvo quando citadas): não existem livros de batismo
-  do Meia Pataca para 1832–1853 (segundo Nilza Cantoni); nenhum outro Armond em nenhum dos
-  dois mapas de Cataguases; Presídio 1819, Ibertioga 1831 e 1834, e Ibitipoca 1831, todos
-  limpos com 44 variantes — o último enfraquece, sem fechar, a indicação da "Serra de
-  Ibitipoca"; o distrito de Juiz de Fora em 1831 (GOV-0012, varrido aqui); e o mapa do Cágado
-  de 1831, negativa só das formas com R (as imagens se perderam, de modo que não pode ser
-  revarrido com formas em L como Almond-/Almend-). Um zero numa lista nada prova sobre outros
-  anos ou registros não indexados.
+  - [RESOLVIDO 2026-12-19] Seus pais — José Cezário de Toledo Lima × Claudina Brandina de Jesus
+  (F-0026, strong-evidence); ver Identidade e a nota de 2026-12-19.
 
   - [RESOLVIDO 2026-12-18 (f)] "[Philos?] José Ferreira Armond" era leitura errada de "Simplicio
-  José Ferreira Armond" — o próprio Simplício, como marido de Eliza (nota do PRB-0009).
-
-  - Quem assinou como "Ladislao Egidio [Ferre?] [Armonde?]" na intimação da partilha de 1873
-  (ver Família e rede social)? [OPEN]
-
-  - Em que se apoiava o "Capitão" de FAN-0004 / FAN-0005. [OPEN]
-
-  - Seus próprios registros de nascimento/batismo e óbito — nenhum localizado. [OPEN]
+  José Ferreira Armond" — o próprio Simplício, como marido de Eliza (PRB-0009, fl.129).
 
   ## Fontes disponíveis (neste repositório)
+
+  - PRB-0008 (inventário de José Cezário, 1866–1870 — o título de 7 de março de 1867, herdeiro n.º 6
+  "Simplicio José Ferreira de Tolledo, solteiro de quatorze annos"; suas assinaturas de 1868 e 1869;
+  a partilha de 20 de setembro de 1869, sua legítima paterna) · PRB-0018 (Leal & Santos contra
+  Mathilde Maria de Jesus, Claudina e os herdeiros de José Cezário, Leopoldina, 1867–1870 — nomeado
+  entre os herdeiros) · PRB-0019 (a execução dessa sentença pelo Banco do Brasil, 1870–1877 — o
+  mandado de penhora de 5 de dezembro de 1870 e a certidão na Fazenda da Concordia de 6 de dezembro
+  de 1870) · PRB-0017 (divisão da Fazenda do Retiro, Leopoldina, 1876–1877 — entre os filhos de
+  Claudina, citado com a mulher, e sua assinatura "Armond[e]").
+
+  - PRB-0006 (inventário de Mathilde Maria de Jesus — o título de 1879, representante n.º 5 de José
+  Cezário com um "N" a lápis; a partilha de 1 de agosto de 1885, quinto dos oito filhos de José
+  Cezário, e a folha do casal de 1:539$738) · PRB-0009 (processo do inventário de Ladisláo — a
+  declaração de 1880 "Elisa hoje casada com Simplicio José Ferreira Armond"; a certidão de herdeiros
+  de 1881, na linha de José Cezário) · PRB-0001 (lista de herdeiros de 1881 — "casado com D. Eliza
+  Balbina de Toledo") · PRB-0002 (petição de 1884 — sua assinatura autógrafa) · PRB-0011 (um extrato
+  posterior da folha do casal de 1885; antes tomado por uma partilha de c.1919).
 
   - PAR-0143 (provisão da Câmara Eclesiástica do Rio, 27 nov. 1871 — dispensa de consanguinidade em
   2.º grau: Simplício e Eliza eram primos-irmãos; moradores no Rio Pardo).
 
-  - CIV-0005 (óbito de 1957 de Aristão, nomeia Simplício) · CIV-0013 (óbito de 1962 de
-  Marfiza, nomeia Simplício e Eliza) · CIV-0023 (casamento de 1894 de Aristides × João
-  Braga — Simplício nomeado pai e testemunha) · CIV-0060 (nascimento civil de 1892 da filha Aurora — "commerciante, de quarenta annos, natural de Thebas"; a cláusula dos avós conflita com o modelo atual da F-0026, mas concorda com o cálculo de 1885, ver notas).
+  - CIV-0005 (óbito de 1957 de Aristão, nomeia Simplício) · CIV-0013 (óbito de 1962 de Marfiza,
+  nomeia Simplício e Eliza) · CIV-0023 (casamento de 1894 de Aristides × João Braga — Simplício
+  nomeado pai e testemunha) · CIV-0060 (nascimento civil de 1892 da filha Aurora — "commerciante, de
+  quarenta annos, natural de Thebas"; avós paternos José Cezario de Toledo × "Blandina" Maria de
+  Jesus, maternos Francisco Leocadio de Toledo × Maria Joaquina de Jesus).
 
-  - PRB-0001 (lista de herdeiros Toledo de 1881 — "casado com D. Eliza Balbina de
-  Toledo") · PRB-0002 (petição de 1884 — sua assinatura autógrafa) · PRB-0006 / PRB-0008
-  / PRB-0009 (inventários Toledo; a extensão de PRB-0009 de 22-set-2026, certidão de
-  herdeiros folio 181r, out. 1881, nomeia "Simplício José Ferreira Armond casado com Dona
-  Elisa Balbina de Toledo" — o registro mais explícito do casamento que sobrevive; a
-  "distinção dos dois Simplícios" antes tirada desses inventários está em questão desde
-  2026-12-18 — o PRB-0006, folha 9, o lança com um "N" (neto) a lápis na linha de José
-  Cezário, ver as notas) · PRB-0011 (extrato, em letra posterior, da folha de pagamento do
-  casal na partilha de 1885 do espólio de Mathilde Maria de Jesus — quotas de valor na fazenda;
-  antes tomado por uma partilha Toledo de c.1919 paga em direito de Eliza).
+  - GOV-0005 (gazeta Minas Geraes, 1899 — 2.º suplente do subdelegado, Boa Família, Muriaé) ·
+  GOV-0006 (gazeta Minas Geraes, 1902 — 3.º suplente do delegado, São Paulo do Muriaé; o primário
+  oficial de NWS-0003) · NWS-0003 (O Pharol, 1902 — reprodução do ato de 1902) · NWS-0004 (O
+  Leopoldinense, 1881 — o consórcio de loteria do círculo Toledo).
 
-  - GOV-0005 (gazeta Minas Geraes, 1899 — 2.º suplente do subdelegado, Boa Família,
-  Muriaé) · GOV-0006 (gazeta Minas Geraes, 1902 — 3.º suplente do delegado, São Paulo do
-  Muriaé; o primário oficial de NWS-0003) · NWS-0003 (O Pharol, 1902 — reprodução do ato de
-  1902) · NWS-0004 (O Leopoldinense, 1881 — o consórcio de loteria do círculo Toledo).
+  - GOV-0012 (mapa de população do distrito de Juiz de Fora de 1831 — negativa delimitada, contexto)
+  · GOV-0013 (mapa de população de Santa Rita do Meia Pataca de 1831, fls. 16 — fogo 68, sobrenome
+  não resolvido aqui; só contexto, antes uma pista de filiação).
 
-  - GOV-0012 (mapa de população do distrito de Juiz de Fora de 1831 — negativa delimitada,
-  contexto) · GOV-0013 (mapa de população de Santa Rita do Meia Pataca de 1831, fls. 16 —
-  fogo 68, sobrenome não resolvido aqui; context_only, uma PISTA de filiação).
+  - Contexto FAN, não fontes: FAN-0001 (procuração de 1875 em Muriaé — signatário) · FAN-0002 (conta
+  de D. Rita Maria Ferreira, 1882–83 — recebedor) · FAN-0003 (escritura de 1889 em Muriaé —
+  testemunha instrumentária) · FAN-0004 (1900 — louvado, "Cap.m") · FAN-0005 (c.1906–07 — suplente
+  de arbitrador, "Capitão") · FAN-0006 (1907 — procurador) · FAN-0007 (1910 — condômino da fazenda
+  Vae e Volta) · FAN-0008 (1913 — testemunha) · FAN-0009 (sem data — louvado proposto) · FAN-0017
+  (1905, em cópia de 1919 ou posterior — testemunha de uma aprovação de testamento; "natural de
+  Barbacena, commerciante").
 
-  - Contexto FAN, não fontes: FAN-0001 (procuração de 1875 em Muriaé — signatário) ·
-  FAN-0002 (conta de D. Rita Maria Ferreira, 1882–83 — recebedor) · FAN-0003 (escritura de
-  1889 em Muriaé — testemunha instrumentária) · FAN-0004 (1900 — louvado, "Cap.m") · FAN-0005 (c.1906–07 —
-  suplente de arbitrador, "Capitão") · FAN-0006 (1907 — procurador) · FAN-0007 (1910 —
-  condômino da fazenda Vae e Volta) · FAN-0008 (1913 — testemunha) · FAN-0009 (sem data —
-  louvado proposto) · FAN-0017 (1905, em cópia de 1919 ou posterior — testemunha de uma
-  aprovação de testamento; "natural de Barbacena, commerciante").
+  - GOV-0009 · GOV-0010 · GOV-0011 (APM Secretaria de Governo, sesmarias e queixa, 1791–1805,
+  Barbacena — só contexto; documentam os Ferreira Armonde de Barbacena [José, Francisco e Marianno
+  como proprietários adjacentes distintos] e não nomeiam nem Simplício nem um Toledo).
 
-  - GOV-0009 · GOV-0010 · GOV-0011 (APM Secretaria de Governo, sesmarias e queixa,
-  1791–1805, Barbacena — apenas contexto; documentam o tronco Armond mais amplo ativo em
-  Barbacena [José, Francisco e Marianno como proprietários adjacentes distintos]; não nomeiam
-  Simplício diretamente, mas delimitam o espaço de busca do ramo colateral).
-
-  - GOV-0002 e PUB-0002 nomeiam um Simplício DIFERENTE e mais velho, de Barbacena
-  (Tenente-Coronel, n.~1785) — um homônimo, não este.
+  - PUB-0002 (Lacerda 2010, os Ferreira Armonde de Barbacena — o "afilhado Simplício" de Ana
+  Quitéria, pp.200–201 [LEAD]). GOV-0002 e PUB-0002 nomeiam também um Simplício DIFERENTE e mais
+  velho, de Barbacena (Tenente-Coronel, n.~1785) — um homônimo, não este.
 
   ## Contexto regional e migratório
 
-  Toda a sua vida documentada (c.1875–1913) situa-se na Zona da Mata Mineira — Leopoldina,
-  Muriaé, Argirita — a fronteira cafeeira do século XIX que abriu os antes proibidos
-  "Sertões do Leste" (abertos pela Carta Régia de 13 de maio de 1808, que declarou guerra
-  aos Botocudos) e atraiu a geração Toledo/Armond das terras altas rumo ao leste, para
-  terras férteis próximas do mercado do Rio. Nenhuma saída da Mata está documentada para
-  ele; seus cargos judiciais são os de um homem estabelecido naquela sociedade de fronteira
-  em expansão. [CONTEXTUAL] A paróquia de origem de seu próprio ramo Armond — se a família
-  veio de Barbacena para leste — permanece a lacuna em aberto (desde 2026-12-18, uma questão
-  sobre a origem do seu sobrenome, já que seus pais estão agora apontados, até a decisão do
-  proprietário, em José Cezário × Claudina), embora um registro FAN de 1905
-  agora o declare "natural de Barbacena" (FAN-0017 — contexto, não evidência; ver Identidade) e
-  nenhum batismo tenha sido ainda localizado; os três documentos da APM
-  Secretaria de Governo (GOV-0009/0010/0011) estabelecem Francisco, José e Marianno como
-  proprietários adjacentes distintos em Barbacena c.1791–1805, delimitando (mas ainda não
-  resolvendo) essa questão. As pistas vivas estão agora na órbita do Meia Pataca /
-  Cataguases e no tronco de Barbacena (ver Questões em aberto).
+  Nasceu c.1852 nas terras de café da família Toledo no curato do Rio Pardo (depois distrito de
+  Tebas), e toda a sua vida registrada (1867–1913) situa-se na Zona da Mata Mineira — Rio Pardo e
+  Leopoldina, depois Muriaé —, a fronteira cafeeira do século XIX que abriu os antes proibidos
+  "Sertões do Leste" (abertos pela Carta Régia de 13 de maio de 1808, que declarou guerra aos
+  Botocudos). Seus avós tinham descido das terras altas de São João del-Rei / Barbacena: casaram-se
+  em São João del-Rei em 1810 (PAR-0023), batizaram ali o pai dele em 1813 (PAR-0050) e uma filha em
+  Barbacena em 1821 (PAR-0017), e Ladisláo comprou a Fazenda da Concórdia em 1848 (PRB-0017, papéis
+  de título, segundo a leitura do produtor). Ativo nos papéis do foro de Muriaé desde 1875
+  (FAN-0001), na década de 1890 morava do lado de Muriaé — Boa Família e a cidade de São Paulo do
+  Muriaé (CIV-0023, CIV-0060, GOV-0005) —, onde seus papéis judiciais são os de um homem
+  estabelecido naquela sociedade de fronteira. Nenhuma saída da Mata está documentada para ele.
+  [CONTEXTUAL] A velha pergunta sobre de onde viera "o seu ramo Armond" é agora uma pergunta só
+  sobre o nome (ver O sobrenome Armond).
 
   ## Onde ir hoje
 
-  - **Casamento (~1868–72):** Matriz do Senhor Bom Jesus, Argirita, MG (hist. Bom Jesus do Rio Pardo) — Rua Catulino Vasconcelos 204, Centro [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=-21.61000,-42.83583)
+  - **Batismo (c.1852) e casamento (dezembro de 1871 – 1872):** Matriz do Senhor Bom Jesus,
+  Argirita, MG (hist. Bom Jesus do Rio Pardo) — Rua Catulino Vasconcelos 204, Centro [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=-21.61000,-42.83583)
 
-  - **Vida documentada (1875–1913):** Catedral de São Sebastião, Leopoldina (Praça Dom Helvécio 25) [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Sao%20Sebastiao%2C%20Leopoldina%2C%20MG)
+  - **Nasceu e cresceu (c.1852–1871):** a Fazenda da Concórdia dos Toledo, distrito de Tebas
+  (Leopoldina), MG [APPROX] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)
 
-  - **Vida documentada (1875–1913), Muriaé (sua cidade de louvado/suplente/credor):** Matriz de São Paulo Apóstolo + Fórum Tabelião Pacheco de Medeiros, Muriaé [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=-21.1308577,-42.3684826)
+  - **Vida documentada (1867–1913):** Catedral de São Sebastião, Leopoldina (Praça Dom Helvécio 25)
+  [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Sao%20Sebastiao%2C%20Leopoldina%2C%20MG)
 
-  - **Óbito (depois de 1913; inferido antes de c.1940):** a zona da Fazenda da Concórdia / Tebas (distrito de Tebas, Leopoldina), MG [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Tebas%2C%20Leopoldina%2C%20MG)
+  - **Vida documentada (1875–1913), Muriaé (sua cidade de louvado/suplente/credor):** Matriz de São
+  Paulo Apóstolo + Fórum Tabelião Pacheco de Medeiros, Muriaé [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=-21.1308577,-42.3684826)
+
+  - **Óbito (depois de julho de 1913; antes de novembro de 1957):** não localizado; documentado pela
+  última vez em Muriaé (FAN-0008), MG [APPROX] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=-21.1308577,-42.3684826)

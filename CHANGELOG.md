@@ -5,6 +5,22 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Fixed — Simplício's and Eliza's parentage swapped on new court records; PRB-0007 redated (2026-12-19)
+
+- STATUS conflict 16 resolved on the 2026-12-19 retrieval drop (`0abec5f7…`, 221 scans value-gated): Simplício
+  (P-0016) is now a child of José Cezário de Toledo Lima × Claudina Brandina de Jesus (F-0026, strong-evidence) and Eliza
+  (P-0017) of Francisco Leocádio de Toledo × Maria Joaquina de Jesus (F-0030, strong-evidence, five siblings as documented
+  children); her F-0026 links are kept as rejected; the documented child "Simplício José Ferreira de Toledo" folded into
+  P-0016; two misread documented children removed from F-0026.
+- New sources PRB-0017 (the 1876–1877 divisão of the Fazenda do Retiro, 20 pages), PRB-0018 and PRB-0019 (COARPE
+  38406677 and 38408625, 12 and 10 pages extracted losslessly from the archive PDFs); PRB-0006 (+19 pages, the 1885
+  partilha) and PRB-0009 (+9 pages, the 1873 circular and the 1880 hearing) extended; DOC-0190–DOC-0192.
+- PRB-0007 redated 1862 → 1872 (its image is fl. 82 of PRB-0017); Ladisláo's "d. before 2 Aug 1862" bound withdrawn
+  wherever it was used. Claudina's death event narrowed to 1876–1879.
+- Profiles and notes (EN/PT): P-0016, P-0017, P-0054, P-0055, P-0061, P-0062, P-0056, P-0027, P-0059, P-0060; F-0006,
+  F-0026, F-0027, F-0030; GOV-0003; record coverage; STATUS (conflict 16 resolved, objective now the surname and
+  Liliosa); the family story (EN/PT) and a What's-new correction; LOG.
+
 ### Fixed — Eliza Balbina de Toledo's parentage lowered to hypothesis; PRB-0006 re-read on the images (2026-12-18)
 
 - On the owner's approval, F-0026's child links for Eliza (P-0017) to José Cezário (P-0054) and Claudina (P-0055)

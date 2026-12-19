@@ -6,6 +6,55 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-19 — STATUS conflict 16 resolved: Simplício is José Cezário × Claudina's son; Eliza is Francisco Leocádio's daughter
+
+Question: is Simplício José Ferreira Armond (P-0016) the heir no. 6 "Simplicio José Ferreira de Tolledo" of José Cezário
+de Toledo Lima × Claudina Brandina de Jesus (F-0026), and if so, how did he come to bear the surname Armond? Request sent
+to the retrieval agent on 2026-12-19; its answer arrived in drop `0abec5f7…` (findings/CONSUMER-REQUESTS-2026-12-19.md,
+three passes, 823 + pages read). Owner: "please do your work" (process the drop, promote).
+
+Read and promoted (images checked here for every decisive reading; 221 producer scans value-gated, 0 untriaged):
+- **PRB-0017** (new) — divisão judicial da Fazenda do Retiro, Leopoldina, 1876–1877 (COARPE 38403115; DGS 108614033
+  imgs 00123–00339; 20 pages held). Petição of 3 Apr 1876 (fl.2): "D. Claudina Blandina de Jezus e seus filhos quaes: …
+  Simplicio José Ferreira de Tolledo e sua m.er"; the oficial's certidão of 11 May 1876 (fl.6): "Simplicio Joze Ferreira
+  [Almondes / Armondes] sua mulher Elizia Balbina de Toledo"; the intimação of 22 Oct 1877 (fl.114): "Por mim e minha
+  Mulher Elizia Balbina de Tolledo Simplicio Joze Ferr.a Armond[e]". One man [STRONG]. Its img 00277 is byte-identical
+  to PRB-0007, which is therefore dated 2 Aug 1872, not 1862 ("se- / tenta e dois"); PRB-0007, F-0027, F-0030, PRB-0009,
+  GOV-0003, P-0059, P-0060, the inventory and coverage corrected; Ladisláo's "d. before 2 Aug 1862" bound withdrawn.
+- **PRB-0018** (new) — COARPE 38406677, Leal & Santos v. the Toledo widows and heirs, 1867–1870 (12 pages held): the
+  1867 heirs incl. "Simplicio José Ferreira de Tolledo"; Claudina "de quarenta annos de idade, viuva, natural do Rio Pardo
+  deste Termo" (1868); the tutor Aureliano Christino da Silva Lima "Primo e genro" of José Cezário; the 1852 mortgage.
+- **PRB-0019** (new) — COARPE 38408625, the Banco do Brasil's execution, 1870–1877 (10 pages held): mandado de penhora
+  of 5 Dec 1870 naming "Simplicio José Ferreira de Tolledo" first among José Cezário's minor children, cited at the
+  Fazenda da Concordia on 6 Dec 1870; Maria Blandina "filha do finado José Cezario … e D. Claudina Blandina de Jesus".
+- **PRB-0006** extended (19 pages): the 1885 partilha — Simplício "e sua mulher" fifth of José Cezário × Claudina's eight
+  children (fl.363v–364, fl.372); "Quarto. Dona Elisa Baldoina de Toledo e seu marido Simplicio José Ferreira Armond"
+  among Francisco Leocádio × Maria Joaquina's six (fl.375–375v); 1:539$738 = 659$888 + 879$850 [INFERENCE]; Francisco
+  Leocádio "falleceo sem testam.to em 6 de Setembro de 1883" (sworn declaration, fl.343).
+- **PRB-0009** extended (9 pages): the 1873 circular addressed to "Simplicio José Ferreira de Tolledo" and acknowledged
+  "Simplicio José Ferr.a Armond"; the hearing of 14 Aug 1880 (Maria Joaquina d. 1866 leaving "… Elisa hoje casada com
+  Simplicio José Ferreira Armond …") with the 1866 funeral-mass certidão. Corrected: the 1881 certidão's date (23 Jul) and
+  clerk; José Cezário's run lists exactly eight; "Margi de Jesus" was "Maria José de Jesus"; Mathilde did not sign herself.
+- Not promoted: the 1895 marriage of Maria Blandina × José Jorge (candidate; neutral); a Rio Pomba tutela of a different,
+  older Simplício de Tolledo, dead by 1869 (namesake); the 197 other divisão pages (reviewed, no family content).
+
+Negatives (retrieval side, bounds in its file): no inventário of Claudina; no orphans'-court file of Simplício; his
+baptism not in the Barbacena Matriz Sep 1851 – Jun 1853 (page by page); the José Cezário × Claudina marriage not in
+Barbacena 1838–1842 or Conceição da Barra 1838–1842; no burial of a young Simplício de Toledo; no Armonde in any of the
+three Toledo inventários or the two commercial cases.
+
+Conclusion: model B. Applied: P-0016 added to F-0026 (strong-evidence); P-0017's F-0026 links rejected (kept) and P-0017
+added to F-0030 (strong-evidence) with her five siblings as documented children; the documented child "Simplício José
+Ferreira de Toledo" folded into P-0016; "Cesário José de Toledo" and "Antonio Ladislau de Toledo" removed from F-0026
+(another line). Strong-evidence, not confirmed: no baptism or marriage act naming the parents is held.
+
+Open: why "Armond(e)". He signs "de Tolledo" (1868, 1870), "Ferr.a e [Armonde]" (1869), "Armond(e)" from 1872; the
+courts write "de Tolledo" to April 1876. "Ferreira" is his grandfather Ladisláo Egídio Ferreira de Toledo's [INFERENCE].
+Best lead: D. Ana Quitéria Umbelina de Barbosa, sister of the Barbacena Armonde brothers, left "100$000 para o afilhado
+Simplício" in 1854 (Lacerda pp.200–201) [LEAD; which Simplício not shown]. Owner decisions drafted by the retrieval side
+(nothing sent): the Argirita parish (marriage, baptism 1851–1853, siblings' baptisms), the ACMRJ (dispensation process,
+fee), the AHMPAJS (Ana Quitéria's 1865 inventário).
+
 ## 2026-12-18 (f) — PRB-0006 checked on the images: Eliza's parentage (STATUS conflict 16)
 
 Question: in Mathilde Maria de Jesus's inventário (PRB-0006), who is heir #4 and in what capacity does Eliza Balbina de
