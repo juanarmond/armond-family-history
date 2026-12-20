@@ -236,7 +236,7 @@
 :is(.branch-dot, .branch-tag, .branch-card, .branch-card-stripe-part, .branch-row, .mobile-row) {
   --bc: var(--b);
   /* A family colour as text (tags, surnames): on parchment a light hue is darkened until it
-     reads at 4.5:1 (Engracio's gold); in the dark theme it is --bc itself. */
+     reads at 4.5:1; in the dark theme it is --bc itself. */
   --bc-ink: color-mix(in oklab, var(--b) 72%, var(--ink));
 }
 @supports (color: oklch(from red l c h)) {
@@ -1121,7 +1121,7 @@ a:focus-visible {
 /* How-to guide — a navigation-first help overlay. Reuses .story-panel / .story-head
    (centred card on desktop, full-screen sheet on mobile); this styles only its body. */
 /* Floating "?" — the persistent help affordance for the bare tree / focus view.
-   Bottom-left (the "Ask" pill now takes the conventional bottom-right FAB spot); no
+   Bottom-left (Ask AI takes the conventional bottom-right FAB spot); no
    overlap with the right-edge detail/story/updates panels because the script hides it
    whenever a modal is open. Desktop only (mobile uses the nav "?"). */
 /* Install the app — appears when the browser offers an install (beforeinstallprompt). A round
@@ -1175,32 +1175,33 @@ a:focus-visible {
 .help-fab:active { transform: translateY(1px); }
 .help-fab[hidden] { display: none; }
 
-/* Family-history AI assistant — a floating "Ask" pill (bottom-right, clear of the
-   bottom-left "?") that opens a chat overlay reusing the .story-panel shell. */
+/* Family-history AI assistant — the floating Ask AI button (bottom-right, clear of the
+   bottom-left "?") that opens a chat overlay reusing the .story-panel shell. A round robot button
+   the size of "?" and the install button, in the brand green: the tree fits itself to the window's
+   width, so a labelled pill would cover the bottom-right card at any size. aria-label and title
+   carry the name "Ask AI". */
 .assistant-fab {
   position: fixed;
   z-index: 15;
   bottom: 1.4rem;
   right: 1.4rem;
-  display: inline-flex;
-  align-items: center;
-  gap: .5rem;
-  padding: .7rem 1.1rem;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
   border: 1px solid var(--gold);
-  border-radius: 2rem;
+  border-radius: 50%;
   background: var(--green-fill-deep);
   color: var(--on-green);
-  font-family: var(--sans);
-  font-size: .85rem;
-  font-weight: 600;
   cursor: pointer;
   box-shadow: var(--shadow-md);
   transition: background .15s ease, box-shadow .15s ease, transform .12s ease;
 }
-.assistant-fab:hover { background: var(--gold); box-shadow: 0 0 0 1px var(--gold), var(--shadow-md); }
+.assistant-fab:hover { background: var(--gold); color: var(--on-gold); box-shadow: 0 0 0 1px var(--gold), var(--shadow-md); }
 .assistant-fab:active { transform: translateY(1px); }
 .assistant-fab[hidden] { display: none; }
-.assistant-fab-icon { width: 1.15rem; height: 1.15rem; flex: 0 0 auto; }
+.assistant-fab-icon { width: 1.4rem; height: 1.4rem; }
 .panel-ai-icon { width: 1.1rem; height: 1.1rem; display: block; }
 
 /* The assistant panel reuses .story-panel positioning; override to a fixed-height

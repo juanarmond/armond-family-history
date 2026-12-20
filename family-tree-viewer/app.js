@@ -1333,7 +1333,7 @@ function closeReader() {
   syncHeader();
 }
 
-// The assistant pill's chat glyph, copied for another button or the chat's empty state.
+// The Ask AI button's robot glyph, copied for another button or the chat's empty state.
 function fabIconClone() {
   const icon = document.querySelector("#assistant-fab .assistant-fab-icon");
   return icon ? icon.cloneNode(true) : null;

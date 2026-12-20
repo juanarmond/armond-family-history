@@ -5,6 +5,19 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Engracio's family colour is plum; Ask AI is a round button (2026-12-20)
+
+- The Engracio line is drawn in plum (`#6f458c`, lilac in the dark theme) instead of gold (`#b07d2b`),
+  which was nearly the "hypothesis" evidence gold (`#ab7526`; OKLab distance 0.02). Plum is the one
+  free hue: terracotta and copper sit as close to the conflict red and hypothesis gold (0.03–0.05),
+  while plum is at least 0.10 from every evidence colour and every other family colour in both themes.
+  Family-colour text still meets 4.5:1. The branch-picker mockup follows.
+- Desktop: Ask AI is a round green robot button the size of "?" and the install button, at the
+  bottom-right. The labelled pill covered the bottom-right tree card (Celina Bohrer) at 1024–1600px
+  wide, because the tree fits itself to the window's width. At nine common window sizes no button now
+  covers any text on a card. The help text names it "the Ask AI robot button" (EN/PT); its hover text
+  is dark on gold (`--on-gold`).
+
 ### Fixed — Viewer accessibility and two layout defects (2026-12-20)
 
 - Desktop: the install offer is a round icon button the size of "?", stacked just above it, instead

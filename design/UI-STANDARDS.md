@@ -45,8 +45,10 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 - Tree cards stay slim (name and flag, years, place, evidence and source count); a living person
   is a one-line "Private living person" placeholder.
 - Panels keep their desktop controls (×, ?, robot): the person page and What's new are side drawers;
-  the Story is a centred card; ? and the Ask AI pill float at the bottom. When the browser offers an
-  install, a round install button the size of ? sits just above it — never a wide pill over the cards.
+  the Story is a centred card; ? (bottom-left) and Ask AI (bottom-right, a round green robot button)
+  float at the bottom, both the size of ?. When the browser offers an install, a round install button
+  of the same size sits just above ?. Never a wide pill over the cards: the tree fits itself to the
+  window's width, so its bottom corners always hold a card.
 - The search box shows its full hint only when the hint fits whole, else the short one ("Search…"),
   measured live (`fitsInField`) — never a hint cut off mid-word.
 - The phone frame must not leak into desktop: phone rules live inside `@media (max-width: 700px)`.

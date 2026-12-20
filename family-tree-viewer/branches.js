@@ -15,7 +15,7 @@ export const SUBJECT_ID = "P-0001";
 // strong / hypothesis).
 export const BRANCHES = [
   { key: "armond", rootId: "P-0004", label: "Armond", colour: "#2f5d43", river: 1, side: "paternal" },
-  { key: "engracio", rootId: "P-0005", label: "Engracio", colour: "#b07d2b", river: 2, side: "paternal" },
+  { key: "engracio", rootId: "P-0005", label: "Engracio", colour: "#6f458c", river: 2, side: "paternal" },
   { key: "muniz", rootId: "P-0006", label: "Muniz", colour: "#3d6b8c", river: 3, side: "maternal" },
   { key: "bohrer", rootId: "P-0007", label: "Bohrer", colour: "#8c4a5a", river: 4, side: "maternal" },
 ];
