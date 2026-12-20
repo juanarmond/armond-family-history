@@ -425,10 +425,12 @@ main {
   min-width: 0;
 }
 .toolbar .field-person { flex: 2 1 11rem; min-width: 16.5rem; }
-.toolbar .field-gen { flex: 0 1 5.5rem; }
+.toolbar .field-gen { flex: 0 0 auto; min-width: 5.5rem; } /* never narrower than its label */
 .toolbar .search-field { flex: 3 1 8rem; position: relative; }
 .toolbar .field-lang { flex: 0 1 8rem; }
-.toolbar #reset-view { flex: 0 0 auto; align-self: flex-end; }
+/* Reset view · What's new · Family Story travel together: when the row is too narrow they wrap
+   as one group to a second row, aligned right, so no button is ever left alone on a line. */
+.toolbar-actions { display: flex; flex: 0 0 auto; gap: .6rem; align-self: flex-end; margin-left: auto; }
 
 /* Live search results dropdown, anchored under the search input. */
 .search-results {
@@ -517,7 +519,7 @@ a:focus-visible {
 
 
 /* The toolbar's own buttons only — not the buttons inside the search results list. */
-.toolbar > button {
+.toolbar-actions > button {
   min-height: 2.85rem;
   padding: .65rem 1rem;
   border: 1px solid var(--green-fill-deep);
@@ -533,8 +535,15 @@ a:focus-visible {
   box-shadow: var(--shadow-xs);
   transition: background .15s ease, transform .12s ease, box-shadow .15s ease;
 }
-.toolbar > button:hover { background: var(--green-fill-deep); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
-.toolbar > button:active { transform: translateY(1px); }
+.toolbar-actions > button:hover { background: var(--green-fill-deep); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
+.toolbar-actions > button:active { transform: translateY(1px); }
+/* Below 1440px the toolbar tightens a little (gaps, the search box's starting width, button
+   padding and tracking) so it stays one row down to 1280px in both languages. */
+@media (max-width: 1439px) {
+  .toolbar, .toolbar-actions { gap: .5rem; }
+  .toolbar .search-field { flex-basis: 6.5rem; }
+  .toolbar-actions > button { padding-inline: .8rem; letter-spacing: .07em; }
+}
 
 /* ---------- Archive counts (inline in the desktop masthead) ---------- */
 
@@ -2248,9 +2257,7 @@ body.is-mobile .portrait a.portrait-maplink, body.is-mobile .story-content a.por
   .toolbar .field-gen,
   .toolbar .search-field,
   .toolbar .field-lang,
-  .toolbar #reset-view,
-  .toolbar .updates-button,
-  .toolbar .story-button { flex-basis: 100%; }
+  .toolbar .toolbar-actions { flex-basis: 100%; }
   .tree-viewport { padding: 2rem 1rem 3rem; }
 }
 

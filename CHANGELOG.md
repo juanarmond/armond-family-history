@@ -5,6 +5,16 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Fixed — The desktop toolbar keeps one row down to 1280px (2026-12-20)
+
+- At 1280px "Family Story" wrapped onto a row of its own (and at 1366px in Portuguese). Below
+  1440px the toolbar now tightens slightly (gaps, button padding and tracking, the search box's
+  starting width), so it stays one row from 1280px up in both languages. Narrower, Reset view ·
+  What's new · Family Story wrap together as one right-aligned group under the fields, so no button
+  is left alone on a line. The Portuguese reset button reads "Redefinir" (it was "Redefinir
+  visualização"), and the Generations field is never narrower than its label, which touched the
+  next one.
+
 ### Changed — Engracio's family colour is plum; Ask AI is a round button (2026-12-20)
 
 - The Engracio line is drawn in plum (`#6f458c`, lilac in the dark theme) instead of gold (`#b07d2b`),
