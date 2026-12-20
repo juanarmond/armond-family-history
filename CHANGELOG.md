@@ -15,8 +15,9 @@ also remain traceable through source records and research logs.
   text meets WCAG AA (4.5:1). Every hard-coded colour that had to change is now a `:root` variable with a value for
   each theme (fills and the text on them, badge and caution panels, research tags, the tree canvas, overlays); family
   colours are drawn through `--bc` (the same hue at one even lightness in dark) and the logo follows the theme.
-- Small fixes on the way: text on a gold hover is now dark (`--on-gold`) for contrast; the masthead drops its counts
-  below 860px so the title, Appearance and logo keep one row. Help (EN/PT) gains a "Light or dark" step;
+- Small fixes on the way: text on a gold hover is now dark (`--on-gold`) for contrast; the masthead hides its tagline
+  below 1440px (rather than cutting it short beside Appearance) and its counts below 860px, so the title, Appearance
+  and logo keep one row. Help (EN/PT) gains a "Light or dark" step;
   `resolveTheme` and the shared storage key are tested; `design/UI-STANDARDS.md` and the viewer README describe it.
 
 ### Fixed — Simplício's and Eliza's parentage swapped on new court records; PRB-0007 redated (2026-12-19)

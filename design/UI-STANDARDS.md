@@ -39,7 +39,7 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 
 - Masthead → toolbar (Families · Start person · Generations · Find a person · Language · Reset view ·
   What's new · Family Story) → tree. The masthead is one slim bar (title, tagline, the archive's
-  counts, Appearance as three icons, logo — the tagline gives way below 1280px and the counts below
+  counts, Appearance as three icons, logo — the tagline gives way below 1440px and the counts below
   860px) and the toolbar one row at 1440px in both languages, so the tree fills the rest of the
   screen.
 - Tree cards stay slim (name and flag, years, place, evidence and source count); a living person
