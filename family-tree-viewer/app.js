@@ -514,7 +514,8 @@ function createPersonCard(person, relationship, options = {}) {
   button.type = "button";
   button.className = `person-card ${options.root ? "root-card" : ""} ${options.reference ? "reference-card" : ""}`.trim();
   button.style.setProperty("--edge", statusColours[status] || statusColours.unknown);
-  button.setAttribute("aria-label", t("card.aria", { name: person.name }));
+  // No aria-label: the card's own text (name, years, place, evidence, sources) is its name, so
+  // what a screen reader or voice control hears matches what is on screen (WCAG 2.5.3).
 
   const name = el("strong", "person-name", person.name);
   if (isLiving(person)) {
@@ -946,11 +947,26 @@ function setSearchAll(all) {
 function updateSearchPlaceholder() {
   if (!elements.search) return;
   // On a phone the families chip sits beside the box and names the scope, so keep it short.
-  elements.search.placeholder = isMobile()
-    ? t("control.searchShort")
-    : state.scope.size
-      ? t("control.searchScoped", { families: scopeLabel() })
-      : t("control.searchPlaceholder");
+  // On desktop the full hint, unless the box is too narrow to show it whole (Portuguese, a
+  // narrow window): then the short one, never a hint cut off mid-word.
+  const short = t("control.searchShort");
+  const full = state.scope.size
+    ? t("control.searchScoped", { families: scopeLabel() })
+    : t("control.searchPlaceholder");
+  elements.search.placeholder = isMobile() || !fitsInField(elements.search, full) ? short : full;
+}
+
+// Whether text set in the field's placeholder style fits inside its padding box. A field not
+// laid out yet (hidden, zero width) counts as fitting; the resize observer checks again.
+let measureContext = null;
+function fitsInField(input, text) {
+  if (!input.clientWidth) return true;
+  const box = getComputedStyle(input);
+  const hint = getComputedStyle(input, "::placeholder");
+  measureContext ??= document.createElement("canvas").getContext("2d");
+  measureContext.font = `${hint.fontStyle} ${hint.fontWeight} ${hint.fontSize} ${hint.fontFamily}`;
+  const room = input.clientWidth - parseFloat(box.paddingLeft) - parseFloat(box.paddingRight);
+  return measureContext.measureText(text).width <= room;
 }
 
 // Live autocomplete, each match a tappable row; works by tap (mobile) and click/Enter
@@ -1400,7 +1416,9 @@ function renderTranscript(container, text) {
 // rules, `[label](url)` links (Google Maps links rendered as 📍 chips), and
 // [PROVEN]/[INFERRED]/[LEAD]/[CONTEXTUAL]/[DOCUMENTED]/[OPEN]/[STRONG]/[RESOLVED]/[APPROX]
 // evidence tags styled as chips. Built from DOM nodes (no innerHTML).
-function renderPortrait(container, text) {
+// level: the heading level of a "## " section ("### " and "#### " sit one below), so the
+// headings follow the panel's own title without skipping a level.
+function renderPortrait(container, text, level = 4) {
   container.textContent = "";
   const inline = (parent, s) => {
     const re = /\[([^\]]+?)\]\((https?:\/\/[^)\s]+)\)|\*\*(.+?)\*\*|\*(?!\*)([^*]+?)\*|\[(PROVEN|INFERRED|LEAD|CONTEXTUAL|DOCUMENTED|OPEN|STRONG|RESOLVED|APPROX|UNLOCATED)(?:[^\]]*)?\]/g;
@@ -1441,8 +1459,9 @@ function renderPortrait(container, text) {
     const mh = line.match(/^(#{2,4})\s+(.*)$/);
     if (mh) {
       para = null; ul = null;
-      const h = document.createElement(mh[1].length <= 2 ? "h4" : "h5");
-      h.className = "portrait-h";
+      const major = mh[1].length <= 2;
+      const h = document.createElement(`h${major ? level : level + 1}`);
+      h.className = major ? "portrait-h portrait-major" : "portrait-h portrait-minor";
       inline(h, mh[2]);
       container.appendChild(h);
       continue;
@@ -1646,11 +1665,15 @@ function openReader(source) {
 
   const dialog = document.createElement("div");
   dialog.className = "reader-dialog";
+  dialog.setAttribute("role", "dialog");
+  dialog.setAttribute("aria-modal", "true");
+  dialog.setAttribute("aria-labelledby", "reader-title");
 
   const title = localeText(source.title, source.titlePt) || source.id;
   const header = document.createElement("div");
   header.className = "reader-header";
   const heading = recordTitle(source, "reader-heading");
+  heading.id = "reader-title";
   const closeBtn = button("✕", "reader-close", closeReader);
   closeBtn.setAttribute("aria-label", t("reader.close"));
   const headerBtns = document.createElement("div");
@@ -1683,6 +1706,12 @@ function openReader(source) {
   } else {
     leftPane = imagePane(single.url);
   }
+  // A scrolling pane takes keyboard focus, so the record can be read without a mouse.
+  if (leftPane && !leftPane.matches("iframe")) {
+    leftPane.tabIndex = 0;
+    leftPane.setAttribute("role", "region");
+    leftPane.setAttribute("aria-label", title);
+  }
 
   const right = document.createElement("div");
   right.className = "reader-transcript-pane";
@@ -1692,9 +1721,13 @@ function openReader(source) {
   const absBtn = button(t("reader.abstract"), "reader-tab");
   const textEl = document.createElement("div");
   textEl.className = "reader-transcript";
+  textEl.tabIndex = 0;
+  textEl.setAttribute("role", "region");
+  textEl.setAttribute("aria-label", t("reader.transcription"));
   const showTxn = () => {
     txnBtn.classList.add("active");
     absBtn.classList.remove("active");
+    textEl.setAttribute("aria-label", t("reader.transcription"));
     if (source.transcription)
       renderTranscript(textEl, localeText(source.transcription, source.transcriptionPt));
     else textEl.textContent = t("reader.noTranscript");
@@ -1702,6 +1735,7 @@ function openReader(source) {
   const showAbs = () => {
     absBtn.classList.add("active");
     txnBtn.classList.remove("active");
+    textEl.setAttribute("aria-label", t("reader.abstract"));
     textEl.textContent = localeText(source.abstract, source.abstractPt) || t("reader.noTranscript");
   };
   txnBtn.addEventListener("click", showTxn);
@@ -1772,7 +1806,6 @@ function sourceList(sources) {
       lastGroup = source.group;
       const groupHeader = document.createElement("li");
       groupHeader.className = "source-group-title";
-      groupHeader.setAttribute("role", "presentation");
       groupHeader.textContent = GROUP_LABELS[source.group] || "";
       ul.append(groupHeader);
     }
@@ -1980,7 +2013,7 @@ async function openStory() {
     const text = await loadStory(i18n.contentLang);
     // The story is written as four rivers; a reader following some families gets theirs first.
     const rivers = state.scope.size && !state.storyFullOrder ? scopeBranches().map((branch) => branch.river) : [];
-    renderPortrait(elements.storyContent, rivers.length ? reorderStory(text, rivers) : text);
+    renderPortrait(elements.storyContent, rivers.length ? reorderStory(text, rivers) : text, 3);
     if (state.scope.size) elements.storyContent.prepend(storyScopeNote());
     if (opening) elements.storyContent.scrollTop = 0;
   } catch {
@@ -2187,7 +2220,7 @@ async function submitAssistant() {
       // Render the answer's markdown (bold names, italic source-forms, bullet lists,
       // headings) with the same safe DOM renderer the profiles/story use, then turn
       // entity IDs (people, documents) into clickable navigation links.
-      renderPortrait(bot, data.answer.trim());
+      renderPortrait(bot, data.answer.trim(), 3);
       linkifyAssistant(bot);
       linkifyAssistantNames(bot);
     } else {
@@ -3205,7 +3238,7 @@ function showHomeView(view) {
 function mobileBlock(title, content) {
   const section = document.createElement("section");
   section.className = "mobile-section";
-  section.append(el("h3", "mobile-section-title", title), content);
+  section.append(el("h2", "mobile-section-title", title), content);
   return section;
 }
 
@@ -3555,7 +3588,10 @@ function renderBranchPanel() {
     footer.append(cta, el("p", "branch-hint", t("branch.welcomeHint")));
     // Android offers an install prompt; iPhone users get the steps in the guide instead.
     if (deferredInstallPrompt) {
-      const install = button(`📲 ${t("install.fab")}`, "branch-install", () => promptInstall().then(() => install.remove()));
+      const install = button(undefined, "branch-install", () => promptInstall().then(() => install.remove()));
+      // The same "install" glyph as the desktop install button, before the label.
+      install.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 15.5v2A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5v-2"/></svg>';
+      install.append(el("span", undefined, t("install.fab")));
       footer.append(install);
     }
   } else {
@@ -3709,6 +3745,9 @@ function bindEvents() {
       if (event.data && event.data.type === "open-updates") openUpdates();
     });
   }
+
+  // The search box narrows with the window and with the longer Portuguese labels: re-fit its hint.
+  if (elements.search && "ResizeObserver" in window) new ResizeObserver(updateSearchPlaceholder).observe(elements.search);
 
   // Switch layouts when the viewport crosses the mobile breakpoint (e.g. rotate).
   MOBILE_QUERY.addEventListener("change", () => {

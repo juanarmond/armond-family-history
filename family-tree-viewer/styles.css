@@ -233,10 +233,21 @@
 /* A family colour as drawn (--bc): the BRANCHES colour itself (--b, set per element by app.js) on
    parchment; in the dark theme the same hue raised to one even lightness, so stripes, dots and tag
    text stay readable. Declared on every element that receives --b; children inherit --bc. */
-:is(.branch-dot, .branch-tag, .branch-card, .branch-card-stripe-part, .branch-row, .mobile-row) { --bc: var(--b); }
+:is(.branch-dot, .branch-tag, .branch-card, .branch-card-stripe-part, .branch-row, .mobile-row) {
+  --bc: var(--b);
+  /* A family colour as text (tags, surnames): on parchment a light hue is darkened until it
+     reads at 4.5:1 (Engracio's gold); in the dark theme it is --bc itself. */
+  --bc-ink: color-mix(in oklab, var(--b) 72%, var(--ink));
+}
+@supports (color: oklch(from red l c h)) {
+  :is(.branch-dot, .branch-tag, .branch-card, .branch-card-stripe-part, .branch-row, .mobile-row) {
+    --bc-ink: oklch(from var(--b) min(l, .5) c h);
+  }
+}
 @media screen {
   :root[data-theme="dark"] :is(.branch-dot, .branch-tag, .branch-card, .branch-card-stripe-part, .branch-row, .mobile-row) {
     --bc: color-mix(in oklab, var(--b) 60%, var(--ink));
+    --bc-ink: var(--bc);
   }
   @supports (color: oklch(from red l c h)) {
     :root[data-theme="dark"] :is(.branch-dot, .branch-tag, .branch-card, .branch-card-stripe-part, .branch-row, .mobile-row) {
@@ -500,6 +511,9 @@ a:focus-visible {
   border-color: var(--green);
   box-shadow: 0 0 0 3px var(--ring);
 }
+/* The record reader's scrolling panes take keyboard focus (arrow keys scroll them). */
+.reader-image-pane:focus-visible,
+.reader-transcript:focus-visible { outline: 2px solid var(--green); outline-offset: -2px; }
 
 
 /* The toolbar's own buttons only — not the buttons inside the search results list. */
@@ -1074,7 +1088,7 @@ a:focus-visible {
 
 .story-content { color: var(--ink); font-size: 1.02rem; line-height: 1.75; overflow-wrap: break-word; }
 .story-content .portrait-h { font-family: var(--sans); font-weight: 700; }
-.story-content h4.portrait-h {
+.story-content .portrait-major {
   font-size: 1.15rem;
   letter-spacing: .01em;
   text-transform: none;
@@ -1083,8 +1097,8 @@ a:focus-visible {
   border-top: 1px solid var(--rule-strong);
   color: var(--gold-ink);
 }
-.story-content h4.portrait-h:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
-.story-content h5.portrait-h { font-size: .98rem; color: var(--ink); margin: 1.35rem 0 .4rem; letter-spacing: 0; text-transform: none; }
+.story-content .portrait-major:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.story-content .portrait-minor { font-size: .98rem; color: var(--ink); margin: 1.35rem 0 .4rem; letter-spacing: 0; text-transform: none; }
 .story-content .portrait-p { margin: 0 0 .95rem; }
 .story-content .portrait-list { margin: 0 0 .95rem; padding-left: 1.2rem; }
 .story-content .portrait-list li { margin: 0 0 .5rem; }
@@ -1110,30 +1124,29 @@ a:focus-visible {
    Bottom-left (the "Ask" pill now takes the conventional bottom-right FAB spot); no
    overlap with the right-edge detail/story/updates panels because the script hides it
    whenever a modal is open. Desktop only (mobile uses the nav "?"). */
-/* Android Chrome install prompt — appears when the browser fires beforeinstallprompt.
-   Sits above the "?" help FAB (bottom-left). Hidden by default; shown via JS. */
+/* Install the app — appears when the browser offers an install (beforeinstallprompt). A round
+   icon button the size of "?" and stacked just above it, so the pair stays a narrow column at the
+   tree's bottom-left corner instead of a wide pill over the cards. Hidden by default; shown via JS. */
 .install-fab {
   position: fixed;
   z-index: 15;
-  bottom: 5.6rem;
+  bottom: 5rem;
   left: 1.4rem;
-  display: inline-flex;
-  align-items: center;
-  gap: .35rem;
-  min-height: var(--tap);
-  padding: .5rem .9rem;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
   border: 1px solid var(--gold);
-  border-radius: 2rem;
+  border-radius: 50%;
   background: var(--card);
   color: var(--green-deep);
-  font-family: var(--sans);
-  font-size: .8rem;
-  font-weight: 600;
   cursor: pointer;
   box-shadow: var(--shadow-md);
-  white-space: nowrap;
   transition: background .15s ease, box-shadow .15s ease, transform .12s ease;
 }
+.branch-install svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.install-fab svg { width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
 .install-fab:hover { background: var(--gold-soft); box-shadow: 0 0 0 1px var(--gold), var(--shadow-md); }
 .install-fab:active { transform: translateY(1px); }
 .install-fab[hidden] { display: none; }
@@ -1702,7 +1715,7 @@ a:focus-visible {
   .story-subtitle { font-size: .92rem; }
   .story-note { font-size: .76rem; }
   .story-content { font-size: 1rem; }
-  .story-content h4.portrait-h { font-size: 1.08rem; margin-top: 1.6rem; }
+  .story-content .portrait-major { font-size: 1.08rem; margin-top: 1.6rem; }
   .story-content hr { width: 62%; }
 }
 
@@ -2068,16 +2081,16 @@ button.source-link { cursor: pointer; }
 .portrait .portrait-h { font-family: var(--sans); font-weight: 700; text-transform: uppercase; color: var(--gold-ink); }
 /* "## " major section heading — matches the detail panel's .detail-section h3,
    with a dividing rule above each section (mirrors .detail-section border) */
-.portrait h4.portrait-h {
+.portrait .portrait-major {
   font-size: var(--text-min);
   letter-spacing: .14em;
   margin: 1.5rem 0 .8rem;
   padding-top: 1.4rem;
   border-top: 1px solid var(--rule);
 }
-.portrait h4.portrait-h:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.portrait .portrait-major:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
 /* "### " sub-heading — subordinate to the section title, no divider */
-.portrait h5.portrait-h { font-size: var(--text-min); letter-spacing: .12em; color: var(--muted); margin: 1rem 0 .35rem; }
+.portrait .portrait-minor { font-size: var(--text-min); letter-spacing: .12em; color: var(--muted); margin: 1rem 0 .35rem; }
 .portrait .portrait-p { margin: 0 0 .6rem; }
 .portrait .portrait-list { margin: 0 0 .6rem; padding-left: 1.1rem; }
 .portrait .portrait-list li { margin: 0 0 .3rem; }
@@ -2393,7 +2406,7 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
   border-color: color-mix(in srgb, var(--bc) 40%, transparent);
   border-radius: 999px;
   background: color-mix(in srgb, var(--bc) var(--tint), transparent);
-  color: var(--bc);
+  color: var(--bc-ink);
   font-family: var(--sans);
   font-size: var(--text-min);
   font-style: normal;
@@ -2557,7 +2570,7 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
 .branch-option-title { font-family: var(--serif); font-size: 1.12rem; font-weight: 600; }
 .branch-card.is-everything .branch-option-title { font-size: 1.25rem; }
 .branch-option-sub { color: var(--muted); font-family: var(--sans); font-size: .8rem; }
-.branch-option-surnames { color: var(--bc); font-family: var(--sans); font-size: .8rem; font-weight: 600; }
+.branch-option-surnames { color: var(--bc-ink); font-family: var(--sans); font-size: .8rem; font-weight: 600; }
 .branch-card .branch-dots { margin-top: .25rem; }
 .branch-card .branch-dot { width: .7rem; height: .7rem; border: 0; }
 .branch-card .branch-dot + .branch-dot { margin-left: .2rem; }
@@ -2661,7 +2674,9 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
 }
 .round-help:hover { background: var(--gold-soft); border-color: var(--gold); }
 .branch-install {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: .4rem;
   min-height: var(--tap);
   margin: .7rem auto 0;
   padding: .45rem .9rem;

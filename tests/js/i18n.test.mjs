@@ -40,7 +40,7 @@ test("t interpolates and falls back to English then to the key", () => {
   const pt = createI18n("pt-BR");
   assert.equal(en.t("detail.sources"), "Sources");
   assert.equal(pt.t("detail.sources"), "Fontes");
-  assert.equal(pt.t("card.aria", { name: "Ann" }), "Abrir detalhes de Ann");
+  assert.equal(pt.t("control.searchScoped", { families: "Armond" }), "Buscar em Armond…");
   assert.equal(en.t("does.not.exist"), "does.not.exist");
 });
 

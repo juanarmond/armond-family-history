@@ -241,9 +241,9 @@
   </aside>
   <div id="assistant-backdrop" class="panel-backdrop" hidden></div>
 
-  <aside id="branch-panel" class="story-panel branch-panel" role="dialog" aria-modal="true" aria-labelledby="branch-title" hidden>
+  <div id="branch-panel" class="story-panel branch-panel" role="dialog" aria-modal="true" aria-labelledby="branch-title" hidden>
     <div id="branch-content" class="branch-content"></div>
-  </aside>
+  </div>
   <div id="branch-backdrop" class="panel-backdrop" hidden></div>
 
   <!-- Mobile only: the four sections one thumb-tap away (hidden on wider screens by CSS). -->
@@ -285,13 +285,15 @@
     <span class="assistant-fab-label" data-i18n="assistant.fab">Ask AI</span>
   </button>
 
-  <button id="install-fab" class="install-fab desktop-only" type="button" data-i18n-aria="install.fab" aria-label="Add to home screen" hidden>📲 <span data-i18n="install.fab">Add to home screen</span></button>
+  <button id="install-fab" class="install-fab desktop-only" type="button" data-i18n-aria="install.fab" data-i18n-title="install.fab" aria-label="Install the app" title="Install the app" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 15.5v2A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5v-2"/></svg>
+  </button>
   <button id="help-fab" class="help-fab desktop-only" type="button" data-i18n-aria="guide.button" data-i18n-title="guide.button" aria-label="Help" title="Help" hidden>?</button>
 
   <!-- Phone only: Appearance at the foot of the home screen (desktop has it beside the logo). -->
-  <div id="footer-theme" class="footer-theme phone-only">
-    <span class="footer-theme-label" data-i18n="theme.label">Appearance</span>
-  </div>
+  <section id="footer-theme" class="footer-theme phone-only" aria-labelledby="footer-theme-label">
+    <span id="footer-theme-label" class="footer-theme-label" data-i18n="theme.label">Appearance</span>
+  </section>
 
   <footer class="site-footer">
     <span data-i18n="footer.text">Read-only static visualisation. Repository YAML remains the canonical source of truth. Visitor statistics are collected anonymously (cookieless, no personal data stored).</span>

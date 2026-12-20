@@ -45,7 +45,10 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 - Tree cards stay slim (name and flag, years, place, evidence and source count); a living person
   is a one-line "Private living person" placeholder.
 - Panels keep their desktop controls (×, ?, robot): the person page and What's new are side drawers;
-  the Story is a centred card; ? and the Ask AI pill float at the bottom.
+  the Story is a centred card; ? and the Ask AI pill float at the bottom. When the browser offers an
+  install, a round install button the size of ? sits just above it — never a wide pill over the cards.
+- The search box shows its full hint only when the hint fits whole, else the short one ("Search…"),
+  measured live (`fitsInField`) — never a hint cut off mid-word.
 - The phone frame must not leak into desktop: phone rules live inside `@media (max-width: 700px)`.
 
 ## Theme — only the `:root` variables in `styles.css`
@@ -74,6 +77,7 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 - Family colours live only in `BRANCHES` (`branches.js`), applied as `--b`, and must never resemble
   an evidence colour. CSS draws them through `--bc` (the colour itself in light; the same hue at one
   even lightness in dark), declared on every element that receives `--b` — never `var(--b)` directly.
+  Family colour as *text* (tags, surnames) uses `--bc-ink`, darkened on parchment to 4.5:1.
 - Fonts: `--serif` for names, headings and reading text; `--sans` for labels, buttons, tags and
   small print.
 - Shape: `--radius-sm` (rows, inputs), `--radius` (blocks), `--radius-lg` (cards, sheets), `999px`
@@ -96,6 +100,10 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 - **Buttons:** primary green full-width pill (`.branch-cta`); secondary outlined pill
   (`.update-chip`, `.home-browse`); round **?** in the bars.
 - Touch targets at least `2.75rem`; phone inputs at 16px so iOS does not zoom.
+- Accessibility: a control's accessible name contains its visible text (no `aria-label` that
+  replaces a card's own words); a scrolling pane takes keyboard focus; headings never skip a level
+  (`renderPortrait` takes the level); overlays are `role="dialog"` with a label; content sits in a
+  landmark.
 
 ## Text and language
 
@@ -128,6 +136,7 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
    **390×844** and **360×760** (phone: both bars, no sideways scroll, full title, no "…" on names)
    and **1440×900** (desktop: no phone frame).
 3. Check both languages — Portuguese is often 20–30% longer — and both themes (Light and Dark).
+   Run axe-core (WCAG 2.2 AA plus best practice) on the main screens in both themes: no violations.
 4. Re-run `node design/mockups/capture.mjs`; update the captions in `mobile.html` / `desktop.html`,
    the concept mockup (`branch-picker.html`) and the "last captured" line in
    [`mockups/README.md`](mockups/README.md) to match what shipped.

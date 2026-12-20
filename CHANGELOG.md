@@ -5,6 +5,21 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Fixed — Viewer accessibility and two layout defects (2026-12-20)
+
+- Desktop: the install offer is a round icon button the size of "?", stacked just above it, instead
+  of a wide pill that covered the bottom-left tree card; the welcome page's install button uses the
+  same icon instead of an emoji. The search box shows its full hint only when it fits whole, else
+  "Search…" / "Buscar…" — no more "Buscar por nom" cut off in Portuguese.
+- An axe-core audit (WCAG 2.2 AA plus best practice) of 24 screens on desktop and phone, in both
+  themes, now finds no violations except one best-practice note (the phone's person focus view has
+  no level-one heading). Fixed: family colour as text (`--bc-ink`, Engracio's gold was 3.1:1) and the
+  terms page's stale grey (3.5:1) now meet 4.5:1; tree cards take their visible text as their
+  accessible name; the record reader is a labelled dialog whose scrolling panes take keyboard focus;
+  the source list's group titles are valid list items; story and phone headings no longer skip a
+  level; the families panel is a `div` dialog; the phone's Appearance switch and the terms page sit in
+  landmarks, and the terms page marks its Portuguese half `lang="pt-BR"`.
+
 ### Added — Light and dark themes in the viewer (2026-12-20)
 
 - The viewer and the terms page follow the device's light or dark setting (Auto, the default); Appearance (Auto ·
