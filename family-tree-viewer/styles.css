@@ -59,6 +59,63 @@
   --field: #fffdf6;
   --badge: #b3412f;
 
+  /* Fills in the brand colours, and the text that sits on a green, gold or family-colour fill. */
+  --green-fill: #2f5d43;
+  --green-fill-deep: #234833;
+  --on-green: #fbf6ea;
+  --on-gold: #2b2312;
+  --on-branch: #fff;
+
+  /* The tinted panel behind each evidence badge (and the matching What's new kind). */
+  --confirmed-bg: #eaf2ec;
+  --confirmed-rule: #bcd4c2;
+  --strong-bg: #eaf0f6;
+  --strong-rule: #c3d1e0;
+  --hypothesis-bg: #f6eed7;
+  --hypothesis-rule: #e3cf9d;
+  --hypothesis-ink: #8a5f1f;
+  --conflict-bg: #f6e6e1;
+  --conflict-rule: #e0bcb3;
+  --rejected: #8f4d4d;
+
+  /* Cautions and errors — never evidence. */
+  --caution-bg: #f7e7e2;
+  --caution-rule: #e0bcb3;
+  --caution-ink: #7c352c;
+  --error-bg: #fbeee9;
+  --error-rule: #b4451f;
+  --error-ink: #8f2f12;
+
+  /* Research tags in the portrait and the story: proven, inferred, lead. */
+  --tier-proven: #1c6b3f;
+  --tier-proven-bg: rgba(28, 107, 63, .12);
+  --tier-inferred: #8a5a12;
+  --tier-inferred-bg: rgba(169, 132, 63, .15);
+  --tier-lead: #8a3b2e;
+  --tier-lead-bg: rgba(138, 59, 46, .12);
+  --gold-tint: rgba(169, 132, 63, .12);
+
+  /* The tree's canvas, the glass behind its zoom controls, and the page's soft glow. */
+  --canvas: #fbf6ea;
+  --canvas-2: #f5eeda;
+  --canvas-glow: rgba(255, 253, 246, .9);
+  --canvas-edge: rgba(255, 255, 255, .5);
+  --glass: rgba(251, 246, 234, .94);
+  --wash: rgba(255, 255, 255, .28);
+  --glow-gold: rgba(169, 132, 63, .12);
+  --glow-green: rgba(47, 93, 67, .1);
+  --hairline: rgba(41, 36, 26, .25);
+  --hairline-soft: rgba(41, 36, 26, .12);
+  --backdrop: rgba(41, 34, 20, .42);
+  --reader-backdrop: rgba(26, 21, 12, .74);
+  --emblem-shadow: rgba(48, 38, 18, .22);
+  --bar-shadow: rgba(48, 38, 18, .35);
+
+  /* How strongly a family colour tints the background behind it (tags, the chosen card). */
+  --tint: 7%;
+  /* The chosen option of a segmented switch (EN | PT, Appearance), raised off its track. */
+  --raised: #fbf6ea;
+
   --radius-sm: 5px;
   --radius: 7px;
   --radius-lg: 11px;
@@ -76,6 +133,118 @@
   --shell-max: 150rem;
 }
 
+/* ---------- Dark theme ----------
+   The same roles at night: warm, ink-dark surfaces, parchment text, and the brand, evidence and
+   family colours lifted so they read on a dark ground (text still meets WCAG AA, 4.5:1, on every
+   surface). index.html sets data-theme on <html> before the first paint — the visitor's choice,
+   else the device's setting — and app.js keeps it in step. Screens only: print stays light. */
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --paper: #15130e;
+    --paper-2: #1b1812;
+    --card: #24201a;
+    --card-2: #1e1b15;
+    --ink: #efe7d4;
+    --ink-2: #d9cfb8;
+    --muted: #b5aa91;
+    --faint: #a2967c;
+
+    --rule: #3a3429;
+    --rule-strong: #50483a;
+    --tree-line: #7d6f52;
+
+    --green: #86c29c;
+    --green-deep: #a8d8b8;
+    --green-soft: #1f3327;
+    --gold: #b8934f;
+    --gold-ink: #d8b673;
+    --gold-bright: #d9b35f;
+    --gold-soft: #3a301f;
+    --ring: rgba(134, 194, 156, .35);
+
+    --confirmed: #7cc596;
+    --strong: #97b8e0;
+    --hypothesis: #dca857;
+    --unknown: #9d9278;
+    --conflict: #e8927f;
+    --rejected: #d28c8c;
+
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, .35);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, .3), 0 3px 10px rgba(0, 0, 0, .28);
+    --shadow-md: 0 18px 36px -16px rgba(0, 0, 0, .65), 0 6px 14px -10px rgba(0, 0, 0, .5);
+    --shadow-lg: -26px 0 64px -24px rgba(0, 0, 0, .75);
+
+    --field: #2b2720;
+    --badge: #c4472f;
+
+    --green-fill: #2f6a4a;
+    --green-fill-deep: #26573d;
+    --on-green: #f4eddc;
+    --on-gold: #1d170c;
+    --on-branch: #15130e;
+
+    --confirmed-bg: #1b2d21;
+    --confirmed-rule: #34543f;
+    --strong-bg: #1b2532;
+    --strong-rule: #364a63;
+    --hypothesis-bg: #2f2615;
+    --hypothesis-rule: #5e4a28;
+    --hypothesis-ink: #e0b169;
+    --conflict-bg: #33201c;
+    --conflict-rule: #623c34;
+
+    --caution-bg: #33201b;
+    --caution-rule: #623c34;
+    --caution-ink: #f0b6a8;
+    --error-bg: #36201a;
+    --error-rule: #b8573a;
+    --error-ink: #f3b6a2;
+
+    --tier-proven: #7fc79a;
+    --tier-proven-bg: rgba(127, 199, 154, .14);
+    --tier-inferred: #e0b066;
+    --tier-inferred-bg: rgba(224, 176, 102, .14);
+    --tier-lead: #eb9c8c;
+    --tier-lead-bg: rgba(235, 156, 140, .13);
+    --gold-tint: rgba(216, 182, 115, .12);
+
+    --canvas: #211d17;
+    --canvas-2: #1b1813;
+    --canvas-glow: rgba(255, 236, 196, .05);
+    --canvas-edge: rgba(255, 255, 255, .04);
+    --glass: rgba(36, 32, 26, .92);
+    --wash: rgba(255, 255, 255, .03);
+    --glow-gold: rgba(201, 162, 75, .08);
+    --glow-green: rgba(90, 160, 120, .06);
+    --hairline: rgba(255, 255, 255, .22);
+    --hairline-soft: rgba(255, 255, 255, .12);
+    --backdrop: rgba(5, 4, 2, .62);
+    --reader-backdrop: rgba(0, 0, 0, .8);
+    --emblem-shadow: rgba(0, 0, 0, .45);
+    --bar-shadow: rgba(0, 0, 0, .55);
+
+    --tint: 14%;
+    --raised: #38322a;
+  }
+}
+
+/* A family colour as drawn (--bc): the BRANCHES colour itself (--b, set per element by app.js) on
+   parchment; in the dark theme the same hue raised to one even lightness, so stripes, dots and tag
+   text stay readable. Declared on every element that receives --b; children inherit --bc. */
+:is(.branch-dot, .branch-tag, .branch-card, .branch-card-stripe-part, .branch-row, .mobile-row) { --bc: var(--b); }
+@media screen {
+  :root[data-theme="dark"] :is(.branch-dot, .branch-tag, .branch-card, .branch-card-stripe-part, .branch-row, .mobile-row) {
+    --bc: color-mix(in oklab, var(--b) 60%, var(--ink));
+  }
+  @supports (color: oklch(from red l c h)) {
+    :root[data-theme="dark"] :is(.branch-dot, .branch-tag, .branch-card, .branch-card-stripe-part, .branch-row, .mobile-row) {
+      --bc: oklch(from var(--b) .72 c h);
+    }
+  }
+}
+
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 
@@ -89,8 +258,8 @@ body {
   min-width: 320px;
   overflow-x: hidden;
   background:
-    radial-gradient(1200px 560px at 100% -10%, rgba(169, 132, 63, .12), transparent 70%),
-    radial-gradient(1000px 520px at -8% -4%, rgba(47, 93, 67, .1), transparent 70%),
+    radial-gradient(1200px 560px at 100% -10%, var(--glow-gold), transparent 70%),
+    radial-gradient(1000px 520px at -8% -4%, var(--glow-green), transparent 70%),
     linear-gradient(180deg, var(--paper), var(--paper-2));
   background-attachment: fixed;
   color: var(--ink);
@@ -160,9 +329,59 @@ h1 {
   flex: 0 0 auto;
   width: 3rem;
   height: 3rem;
-  filter: drop-shadow(0 8px 18px rgba(48, 38, 18, .22));
+  filter: drop-shadow(0 8px 18px var(--emblem-shadow));
 }
 .emblem { display: block; width: 100%; height: 100%; }
+/* The logo's colours follow the theme (the SVG's own fills are the light-theme fallback). */
+.emblem-disc { fill: var(--card); }
+.emblem-ring { stroke: var(--gold); }
+.emblem-ring-inner { stroke: var(--gold-bright); }
+.emblem-tree { stroke: var(--green); }
+.emblem-root { fill: var(--green); }
+.emblem-nodes { fill: var(--gold); }
+.emblem-star { fill: var(--gold-bright); }
+
+/* Appearance: Auto · Light · Dark. Auto follows the device. Desktop shows it as three icons beside
+   the logo; a phone shows it, labelled, at the foot of the home screen. */
+.theme-switch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  gap: .15rem;
+  padding: .18rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--paper-2);
+}
+.theme-switch button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  min-width: var(--tap);
+  min-height: var(--tap);
+  padding: 0 .8rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: .8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s ease, color .15s ease, box-shadow .15s ease;
+}
+.theme-switch button:hover { color: var(--ink); }
+.theme-switch button[aria-pressed="true"] { background: var(--raised); color: var(--green-deep); box-shadow: var(--shadow-xs); }
+.theme-switch button:focus-visible { outline: 2px solid var(--green); outline-offset: 1px; }
+.theme-switch svg { flex: none; width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.theme-switch .theme-icon-fill { fill: currentColor; stroke: none; }
+.header-theme { display: flex; flex: 0 0 auto; }
+/* One pixel of track around the buttons keeps the switch the logo's height (the masthead stays slim). */
+.header-theme .theme-switch { padding: 1px; }
+.header-theme .theme-switch button { padding: 0; }
+.header-theme .theme-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.footer-theme { flex-direction: column; align-items: center; gap: .55rem; margin: 0 0 1.4rem; }
+.footer-theme-label { color: var(--muted); font-size: var(--text-min); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
 
 /* ---------- Main / toolbar ---------- */
 
@@ -286,10 +505,10 @@ a:focus-visible {
 .toolbar > button {
   min-height: 2.85rem;
   padding: .65rem 1rem;
-  border: 1px solid var(--green-deep);
+  border: 1px solid var(--green-fill-deep);
   border-radius: var(--radius-sm);
-  background: var(--green);
-  color: #f6f1e2;
+  background: var(--green-fill);
+  color: var(--on-green);
   font-family: var(--sans);
   font-size: .78rem;
   font-weight: 600;
@@ -299,7 +518,7 @@ a:focus-visible {
   box-shadow: var(--shadow-xs);
   transition: background .15s ease, transform .12s ease, box-shadow .15s ease;
 }
-.toolbar > button:hover { background: var(--green-deep); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
+.toolbar > button:hover { background: var(--green-fill-deep); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
 .toolbar > button:active { transform: translateY(1px); }
 
 /* ---------- Archive counts (inline in the desktop masthead) ---------- */
@@ -319,6 +538,10 @@ a:focus-visible {
   letter-spacing: .11em;
   text-transform: uppercase;
 }
+/* Narrower still, the counts give way so the title, Appearance and the logo keep one row. */
+@media (max-width: 860px) {
+  .summary { display: none; }
+}
 
 /* ---------- Tree canvas ---------- */
 
@@ -330,8 +553,8 @@ a:focus-visible {
   overflow: hidden;
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius-lg);
-  background: linear-gradient(180deg, #fbf6ea, #f5eeda);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .5), var(--shadow-sm);
+  background: linear-gradient(180deg, var(--canvas), var(--canvas-2));
+  box-shadow: inset 0 0 0 1px var(--canvas-edge), var(--shadow-sm);
 }
 
 .tree-controls {
@@ -345,7 +568,7 @@ a:focus-visible {
   padding: .32rem;
   border: 1px solid var(--rule-strong);
   border-radius: 999px;
-  background: rgba(251, 246, 234, .94);
+  background: var(--glass);
   box-shadow: var(--shadow-sm);
   backdrop-filter: blur(4px);
 }
@@ -390,8 +613,8 @@ a:focus-visible {
   overflow: auto;
   padding: 3.5rem 2.5rem 4rem;
   background:
-    radial-gradient(120% 90% at 50% -10%, rgba(255, 253, 246, .9), transparent 60%),
-    linear-gradient(180deg, #fbf6ea, #f5eeda);
+    radial-gradient(120% 90% at 50% -10%, var(--canvas-glow), transparent 60%),
+    linear-gradient(180deg, var(--canvas), var(--canvas-2));
   scrollbar-width: thin;
   scrollbar-color: var(--rule-strong) transparent;
 }
@@ -562,7 +785,7 @@ a:focus-visible {
   padding: .7rem 1rem;
   border: 1px dashed var(--rule-strong);
   border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, .28);
+  background: var(--wash);
   color: var(--muted);
   font-family: var(--sans);
   font-size: .7rem;
@@ -663,7 +886,7 @@ a:focus-visible {
 .person-flag svg {
   width: 1.15em;
   height: auto;
-  border: 0.5px solid rgba(41, 36, 26, .25);
+  border: 0.5px solid var(--hairline);
   border-radius: 1.5px;
 }
 
@@ -715,10 +938,10 @@ a:focus-visible {
 }
 /* Tree-card badges are exempt from the 12 px floor: tree text scales with the tree's zoom. */
 .card-meta .badge { font-size: .6rem; }
-.badge.confirmed { background: #eaf2ec; border-color: #bcd4c2; color: var(--confirmed); }
-.badge.strong-evidence { background: #eaf0f6; border-color: #c3d1e0; color: var(--strong); }
-.badge.hypothesis { background: #f6eed7; border-color: #e3cf9d; color: #8a5f1f; }
-.badge.conflict { background: #f6e6e1; border-color: #e0bcb3; color: var(--conflict); }
+.badge.confirmed { background: var(--confirmed-bg); border-color: var(--confirmed-rule); color: var(--confirmed); }
+.badge.strong-evidence { background: var(--strong-bg); border-color: var(--strong-rule); color: var(--strong); }
+.badge.hypothesis { background: var(--hypothesis-bg); border-color: var(--hypothesis-rule); color: var(--hypothesis-ink); }
+.badge.conflict { background: var(--conflict-bg); border-color: var(--conflict-rule); color: var(--conflict); }
 
 .reference-card { opacity: .74; }
 .reference-card::after {
@@ -771,7 +994,7 @@ a:focus-visible {
   position: fixed;
   z-index: calc(var(--z-page) - 1);
   inset: 0;
-  background: rgba(41, 34, 20, .42);
+  background: var(--backdrop);
   backdrop-filter: blur(2px);
 }
 
@@ -779,11 +1002,11 @@ a:focus-visible {
 .toolbar .story-button {
   flex: 0 0 auto;
   align-self: flex-end;
-  background: var(--green-deep);
-  color: #fbf6ea;
+  background: var(--green-fill-deep);
+  color: var(--on-green);
   border-color: var(--gold);
 }
-.toolbar .story-button:hover { background: var(--gold); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
+.toolbar .story-button:hover { background: var(--gold); color: var(--on-gold); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
 
 .story-panel {
   position: fixed;
@@ -951,8 +1174,8 @@ a:focus-visible {
   padding: .7rem 1.1rem;
   border: 1px solid var(--gold);
   border-radius: 2rem;
-  background: var(--green-deep);
-  color: #fbf6ea;
+  background: var(--green-fill-deep);
+  color: var(--on-green);
   font-family: var(--sans);
   font-size: .85rem;
   font-weight: 600;
@@ -1004,8 +1227,8 @@ a:focus-visible {
 .assistant-msg.user {
   align-self: flex-end;
   max-width: 80%;
-  background: var(--green-deep);
-  color: #fbf6ea;
+  background: var(--green-fill-deep);
+  color: var(--on-green);
   border-bottom-right-radius: 4px;
   box-shadow: var(--shadow-xs);
 }
@@ -1018,7 +1241,7 @@ a:focus-visible {
   border-bottom-left-radius: 4px;
   box-shadow: var(--shadow-xs);
 }
-.assistant-msg.bot.error { border-color: #b4451f; color: #8f2f12; background: #fbeee9; }
+.assistant-msg.bot.error { border-color: var(--error-rule); color: var(--error-ink); background: var(--error-bg); }
 
 /* Subtle entrance for each new message (disabled under reduced-motion). */
 @media (prefers-reduced-motion: no-preference) {
@@ -1187,8 +1410,8 @@ a:focus-visible {
   padding: .6rem 1.15rem;
   border: 1px solid var(--gold);
   border-radius: 8px;
-  background: var(--green-deep);
-  color: #fbf6ea;
+  background: var(--green-fill-deep);
+  color: var(--on-green);
   font-family: var(--sans);
   font-weight: 600;
   cursor: pointer;
@@ -1313,8 +1536,8 @@ a:focus-visible {
   padding: .65rem 1.6rem;
   border: 0;
   border-radius: var(--radius-sm);
-  background: var(--green);
-  color: #f6f1e2;
+  background: var(--green-fill);
+  color: var(--on-green);
   font-family: var(--sans);
   font-size: .78rem;
   font-weight: 600;
@@ -1323,7 +1546,7 @@ a:focus-visible {
   cursor: pointer;
   box-shadow: var(--shadow-xs);
 }
-.guide-gotit:hover { background: var(--green-deep); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
+.guide-gotit:hover { background: var(--green-fill-deep); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
 .guide-gotit:active { transform: translateY(1px); }
 
 /* What's new / Novidades — a right-edge slide-in drawer of recent additions. */
@@ -1402,9 +1625,9 @@ a:focus-visible {
   text-transform: uppercase;
   white-space: nowrap;
 }
-.update-kind--milestone { background: #eaf2ec; border-color: #bcd4c2; color: var(--confirmed); }
-.update-kind--document { background: #eaf0f6; border-color: #c3d1e0; color: var(--strong); }
-.update-kind--correction { background: #f6eed7; border-color: #e3cf9d; color: #8a5f1f; }
+.update-kind--milestone { background: var(--confirmed-bg); border-color: var(--confirmed-rule); color: var(--confirmed); }
+.update-kind--document { background: var(--strong-bg); border-color: var(--strong-rule); color: var(--strong); }
+.update-kind--correction { background: var(--hypothesis-bg); border-color: var(--hypothesis-rule); color: var(--hypothesis-ink); }
 .update-date { font-family: var(--sans); font-size: var(--text-min); color: var(--muted); }
 .update-title { margin: 0 0 .6rem; font-size: .98rem; line-height: 1.45; color: var(--ink); }
 .update-links { display: flex; flex-wrap: wrap; gap: .4rem; }
@@ -1512,11 +1735,11 @@ a:focus-visible {
 .detail-caution {
   margin: 0 0 1.1rem;
   padding: .7rem .9rem;
-  border: 1px solid #e0bcb3;
+  border: 1px solid var(--caution-rule);
   border-left: 3px solid var(--conflict);
   border-radius: var(--radius-sm);
-  background: #f7e7e2;
-  color: #7c352c;
+  background: var(--caution-bg);
+  color: var(--caution-ink);
   font-size: .88rem;
   line-height: 1.45;
 }
@@ -1639,7 +1862,7 @@ a:focus-visible {
 }
 .source-limitation {
   margin: .55rem 0 0;
-  color: #8a5f1f;
+  color: var(--hypothesis-ink);
   font-size: .8rem;
   font-style: italic;
   line-height: 1.45;
@@ -1666,10 +1889,10 @@ a:focus-visible {
   gap: .3rem;
   min-height: var(--tap);
   padding: .34rem .75rem;
-  border: 1px solid var(--green);
+  border: 1px solid var(--green-fill);
   border-radius: 999px;
-  background: var(--green);
-  color: #f6f1e2;
+  background: var(--green-fill);
+  color: var(--on-green);
   font-family: var(--sans);
   font-size: var(--text-min);
   font-weight: 600;
@@ -1677,7 +1900,7 @@ a:focus-visible {
   text-decoration: none;
   transition: background .15s ease, border-color .15s ease, color .15s ease;
 }
-.source-link:hover { background: var(--green-deep); border-color: var(--gold); }
+.source-link:hover { background: var(--green-fill-deep); border-color: var(--gold); }
 .source-link.external {
   background: transparent;
   border-color: var(--rule-strong);
@@ -1687,8 +1910,8 @@ a:focus-visible {
 .source-none { color: var(--faint); font-size: var(--text-min); font-style: italic; }
 button.source-link { cursor: pointer; }
 .source-flagged { border-left: 3px solid var(--conflict); padding-left: .6rem; }
-.reader-open { background: var(--gold); border-color: var(--gold); color: #2b2312; }
-.reader-open:hover { background: var(--gold-bright); border-color: var(--green-deep); color: #2b2312; }
+.reader-open { background: var(--gold); border-color: var(--gold); color: var(--on-gold); }
+.reader-open:hover { background: var(--gold-bright); border-color: var(--green-deep); color: var(--on-gold); }
 
 /* Facsimile + transcript reading view */
 .reader-overlay {
@@ -1699,7 +1922,7 @@ button.source-link { cursor: pointer; }
   align-items: center;
   justify-content: center;
   padding: 2.2rem;
-  background: rgba(26, 21, 12, .74);
+  background: var(--reader-backdrop);
 }
 .reader-dialog {
   display: flex;
@@ -1782,7 +2005,7 @@ button.source-link { cursor: pointer; }
 .reader-page:last-child { margin-bottom: 0; }
 .reader-page-label {
   font-family: var(--sans); font-size: var(--text-min); font-weight: 600; letter-spacing: .08em;
-  text-transform: uppercase; color: var(--gold, #a9843f); align-self: flex-start; margin: 0 0 .3rem .1rem;
+  text-transform: uppercase; color: var(--gold); align-self: flex-start; margin: 0 0 .3rem .1rem;
 }
 /* No fill behind a page: a page still arriving shows the dark pane, not a white block. */
 .reader-page-img { max-width: 100%; height: auto; display: block; box-shadow: 0 1px 7px rgba(0, 0, 0, .5); cursor: zoom-in; }
@@ -1826,7 +2049,7 @@ button.source-link { cursor: pointer; }
   font-weight: 600;
   cursor: pointer;
 }
-.reader-tab.active { background: var(--green); border-color: var(--green); color: #f6f1e2; }
+.reader-tab.active { background: var(--green-fill); border-color: var(--green-fill); color: var(--on-green); }
 .reader-transcript {
   flex: 1;
   overflow: auto;
@@ -1837,7 +2060,7 @@ button.source-link { cursor: pointer; }
   color: var(--ink);
   white-space: pre-wrap;
 }
-.txn-gap { color: var(--muted); font-style: italic; background: rgba(169, 132, 63, .12); border-radius: 3px; padding: 0 .15em; }
+.txn-gap { color: var(--muted); font-style: italic; background: var(--gold-tint); border-radius: 3px; padding: 0 .15em; }
 
 /* Portrait / Retrato — evidence-tiered narrative */
 .portrait { font-family: var(--serif); font-size: .94rem; line-height: 1.6; color: var(--ink); }
@@ -1860,15 +2083,15 @@ button.source-link { cursor: pointer; }
 .portrait hr { border: 0; border-top: 1px solid var(--rule); margin: .9rem 0; }
 /* Tags wrap like text: a long one ("[LEAD — owner's knowledge; …]") must not push the page sideways. */
 .portrait .tier, .story-content .tier { font-family: var(--mono, monospace); font-size: .72em; font-weight: 600; letter-spacing: .02em; border-radius: 3px; padding: 0 .28em; overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.portrait .tier-proven, .portrait .tier-documented { color: #1c6b3f; background: rgba(28, 107, 63, .12); }
-.portrait .tier-inferred, .portrait .tier-strong { color: #8a5a12; background: rgba(169, 132, 63, .15); }
-.portrait .tier-lead, .portrait .tier-open, .portrait .tier-contextual { color: #8a3b2e; background: rgba(138, 59, 46, .12); }
-.portrait .tier-resolved { color: #1c6b3f; background: rgba(28, 107, 63, .12); }
-.portrait .tier-approx { color: #8a5a12; background: rgba(169, 132, 63, .15); }
-.portrait .tier-unlocated, .story-content .tier-unlocated { color: #8a3b2e; background: rgba(138, 59, 46, .12); }
-.story-content .tier-proven, .story-content .tier-documented, .story-content .tier-resolved { color: #1c6b3f; background: rgba(28, 107, 63, .12); }
-.story-content .tier-inferred, .story-content .tier-strong, .story-content .tier-approx { color: #8a5a12; background: rgba(169, 132, 63, .15); }
-.story-content .tier-lead, .story-content .tier-open, .story-content .tier-contextual { color: #8a3b2e; background: rgba(138, 59, 46, .12); }
+.portrait .tier-proven, .portrait .tier-documented { color: var(--tier-proven); background: var(--tier-proven-bg); }
+.portrait .tier-inferred, .portrait .tier-strong { color: var(--tier-inferred); background: var(--tier-inferred-bg); }
+.portrait .tier-lead, .portrait .tier-open, .portrait .tier-contextual { color: var(--tier-lead); background: var(--tier-lead-bg); }
+.portrait .tier-resolved { color: var(--tier-proven); background: var(--tier-proven-bg); }
+.portrait .tier-approx { color: var(--tier-inferred); background: var(--tier-inferred-bg); }
+.portrait .tier-unlocated, .story-content .tier-unlocated { color: var(--tier-lead); background: var(--tier-lead-bg); }
+.story-content .tier-proven, .story-content .tier-documented, .story-content .tier-resolved { color: var(--tier-proven); background: var(--tier-proven-bg); }
+.story-content .tier-inferred, .story-content .tier-strong, .story-content .tier-approx { color: var(--tier-inferred); background: var(--tier-inferred-bg); }
+.story-content .tier-lead, .story-content .tier-open, .story-content .tier-contextual { color: var(--tier-lead); background: var(--tier-lead-bg); }
 
 /* Profile/story inline links; Google Maps links (the "Where to go today" section)
    render as tappable 📍 map chips on desktop and mobile. */
@@ -1877,11 +2100,11 @@ button.source-link { cursor: pointer; }
 .portrait a.portrait-maplink, .story-content a.portrait-maplink {
   display: inline-flex; align-items: center; gap: .15em;
   font-family: var(--sans); font-size: .82em; font-weight: 600; text-decoration: none;
-  color: var(--green-deep); background: var(--gold-soft, rgba(169, 132, 63, .14));
+  color: var(--green-deep); background: var(--gold-soft);
   border: 1px solid var(--gold); border-radius: 999px;
   padding: .1em .6em; margin: 0 .05em; line-height: 1.6; white-space: nowrap; vertical-align: baseline;
 }
-.portrait a.portrait-maplink:hover, .story-content a.portrait-maplink:hover { background: var(--gold); color: var(--green-deep); }
+.portrait a.portrait-maplink:hover, .story-content a.portrait-maplink:hover { background: var(--gold); color: var(--on-gold); }
 body.is-mobile .portrait a.portrait-maplink, body.is-mobile .story-content a.portrait-maplink { padding: .32em .72em; font-size: .9em; }
 
 /* "More details" link under the biography → opens the Portrait layer; What's new's "Read more"
@@ -1972,7 +2195,7 @@ body.is-mobile .portrait a.portrait-maplink, body.is-mobile .story-content a.por
   margin: 0 .18rem;
   vertical-align: -2px;
   border-radius: 2px;
-  box-shadow: 0 0 0 1px rgba(41, 36, 26, .12);
+  box-shadow: 0 0 0 1px var(--hairline-soft);
 }
 .visitor-part { white-space: nowrap; }
 .visitor-sep { opacity: .55; }
@@ -2157,7 +2380,7 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
   width: .62rem;
   height: .62rem;
   border-radius: 50%;
-  background: var(--b);
+  background: var(--bc);
   border: 1.5px solid var(--field);
 }
 .branch-dot + .branch-dot { margin-left: -.22rem; }
@@ -2166,10 +2389,10 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
 .branch-tag {
   padding: .05rem .45rem;
   border: 1px solid var(--rule-strong);
-  border-color: color-mix(in srgb, var(--b) 40%, transparent);
+  border-color: color-mix(in srgb, var(--bc) 40%, transparent);
   border-radius: 999px;
-  background: color-mix(in srgb, var(--b) 7%, transparent);
-  color: var(--b);
+  background: color-mix(in srgb, var(--bc) var(--tint), transparent);
+  color: var(--bc);
   font-family: var(--sans);
   font-size: var(--text-min);
   font-style: normal;
@@ -2232,7 +2455,7 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
   font-weight: 600;
   cursor: pointer;
 }
-.segmented button[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: var(--shadow-xs); }
+.segmented button[aria-pressed="true"] { background: var(--raised); color: var(--ink); box-shadow: var(--shadow-xs); }
 .search-results .segmented { position: sticky; top: .4rem; z-index: 1; margin: .4rem .5rem .3rem; }
 .search-more {
   display: block;
@@ -2320,18 +2543,20 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
   text-align: left;
   cursor: pointer;
 }
-.branch-card-stripe { position: absolute; top: 0; bottom: 0; left: 0; width: .38rem; background: var(--b); }
+.branch-card-stripe { position: absolute; top: 0; bottom: 0; left: 0; display: flex; flex-direction: column; width: .38rem; background: var(--bc); }
+/* Everything: the four family colours stacked down one stripe. */
+.branch-card-stripe-part { flex: 1; background: var(--bc); }
 .branch-card[aria-pressed="true"] {
-  border-color: var(--b);
-  background: color-mix(in srgb, var(--b) 7%, var(--card));
-  box-shadow: 0 0 0 1.5px var(--b), var(--shadow-xs);
+  border-color: var(--bc);
+  background: color-mix(in srgb, var(--bc) var(--tint), var(--card));
+  box-shadow: 0 0 0 1.5px var(--bc), var(--shadow-xs);
 }
 .branch-card.is-everything { padding-top: .95rem; padding-bottom: .95rem; }
 .branch-option-body { display: grid; flex: 1; gap: .15rem; min-width: 0; }
 .branch-option-title { font-family: var(--serif); font-size: 1.12rem; font-weight: 600; }
 .branch-card.is-everything .branch-option-title { font-size: 1.25rem; }
 .branch-option-sub { color: var(--muted); font-family: var(--sans); font-size: .8rem; }
-.branch-option-surnames { color: var(--b); font-family: var(--sans); font-size: .8rem; font-weight: 600; }
+.branch-option-surnames { color: var(--bc); font-family: var(--sans); font-size: .8rem; font-weight: 600; }
 .branch-card .branch-dots { margin-top: .25rem; }
 .branch-card .branch-dot { width: .7rem; height: .7rem; border: 0; }
 .branch-card .branch-dot + .branch-dot { margin-left: .2rem; }
@@ -2343,12 +2568,12 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
   height: 1.5rem;
   border: 1.5px solid var(--rule-strong);
   border-radius: 50%;
-  color: #fff;
+  color: var(--on-branch);
   font-family: var(--sans);
   font-size: .85rem;
   font-weight: 700;
 }
-[aria-pressed="true"] > .branch-check { background: var(--b); border-color: var(--b); }
+[aria-pressed="true"] > .branch-check { background: var(--bc); border-color: var(--bc); }
 [aria-pressed="true"] > .branch-check::after { content: "✓"; }
 .branch-row {
   display: flex;
@@ -2385,28 +2610,28 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
   box-shadow: 0 1px 2px rgba(0, 0, 0, .25);
   transition: left .15s ease;
 }
-[aria-pressed="true"] > .branch-switch { background: var(--b); }
+[aria-pressed="true"] > .branch-switch { background: var(--bc); }
 [aria-pressed="true"] > .branch-switch::after { left: 1.27rem; }
 .branch-footer {
   position: sticky;
   bottom: 0;
   margin: 1rem calc(-1 * var(--branch-pad)) 0;
   padding: .9rem var(--branch-pad) calc(1.3rem + env(safe-area-inset-bottom));
-  background: linear-gradient(to bottom, rgba(246, 239, 221, 0), var(--card-2) 30%);
+  background: linear-gradient(to bottom, transparent, var(--card-2) 30%);
 }
 .branch-cta {
   width: 100%;
   min-height: 3rem;
   border: 0;
   border-radius: 999px;
-  background: var(--green);
-  color: #fff;
+  background: var(--green-fill);
+  color: var(--on-green);
   font-family: var(--sans);
   font-size: .95rem;
   font-weight: 700;
   cursor: pointer;
 }
-.branch-cta:hover { background: var(--green-deep); }
+.branch-cta:hover { background: var(--green-fill-deep); }
 .branch-hint { margin: .6rem 0 0; color: var(--muted); font-family: var(--sans); font-size: .76rem; text-align: center; }
 .branch-share-button { display: block; width: 100%; margin-bottom: .6rem; border-radius: 999px; font-family: var(--sans); text-align: center; }
 .branch-share-url { display: block; margin: -.2rem 0 .7rem; color: var(--ink-2); font-size: .8rem; word-break: break-all; user-select: all; }
@@ -2450,7 +2675,7 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
 }
 
 /* Mobile home: the grandparents, the surname index. */
-.mobile-row.has-branch-edge { border-left: 4px solid var(--b); }
+.mobile-row.has-branch-edge { border-left: 4px solid var(--bc); }
 .home-married { margin: .1rem .2rem 0; color: var(--muted); font-size: .85rem; }
 .home-browse {
   display: block;
@@ -2562,6 +2787,7 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
   body.welcome-open .header-lang { order: 2; display: flex; }
   .header-lang .branch-lang { width: 6.2rem; }
   .header-help { order: 3; display: grid; }
+  .footer-theme { display: flex; }
   body.header-help-off .header-help { visibility: hidden; }
 
   /* Bottom bar */
@@ -2578,7 +2804,7 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
     padding: .3rem .3rem env(safe-area-inset-bottom);
     border-top: 1px solid var(--rule-strong);
     background: var(--card);
-    box-shadow: 0 -6px 18px -12px rgba(48, 38, 18, .35);
+  box-shadow: 0 -6px 18px -12px var(--bar-shadow);
   }
   body.welcome-open .tabbar, body.sheet-open .tabbar { display: none; }
   .tab {

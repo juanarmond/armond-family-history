@@ -5,6 +5,20 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — Light and dark themes in the viewer (2026-12-20)
+
+- The viewer and the terms page follow the device's light or dark setting (Auto, the default); Appearance (Auto ·
+  Light · Dark) lets a visitor choose — three icons beside the logo on desktop, a labelled switch at the foot of the
+  phone's home screen — and the choice is kept on the device. A pre-paint script draws the theme before the first
+  paint; print stays light.
+- The dark theme is a warm, ink-dark palette with parchment text; brand, evidence and family colours are lifted so
+  text meets WCAG AA (4.5:1). Every hard-coded colour that had to change is now a `:root` variable with a value for
+  each theme (fills and the text on them, badge and caution panels, research tags, the tree canvas, overlays); family
+  colours are drawn through `--bc` (the same hue at one even lightness in dark) and the logo follows the theme.
+- Small fixes on the way: text on a gold hover is now dark (`--on-gold`) for contrast; the masthead drops its counts
+  below 860px so the title, Appearance and logo keep one row. Help (EN/PT) gains a "Light or dark" step;
+  `resolveTheme` and the shared storage key are tested; `design/UI-STANDARDS.md` and the viewer README describe it.
+
 ### Fixed — Simplício's and Eliza's parentage swapped on new court records; PRB-0007 redated (2026-12-19)
 
 - STATUS conflict 16 resolved on the 2026-12-19 retrieval drop (`0abec5f7…`, 221 scans value-gated): Simplício

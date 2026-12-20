@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <meta name="description" content="A private, evidence-led family history — four family lines converging in one person.">
   <title data-i18n="page.title">Four Rivers</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -13,6 +13,16 @@
   <!-- Android/Chrome install + status-bar tint. -->
   <link rel="manifest" href="site.webmanifest">
   <meta name="theme-color" content="#2f5d43">
+  <!-- The theme before the first paint, so a dark page never flashes light: the visitor's
+       Appearance choice (THEME_STORAGE_KEY in branches.js), else the device's setting. -->
+  <script>
+    (function () {
+      var choice = null;
+      try { choice = localStorage.getItem("armond-viewer-theme"); } catch (e) { /* storage unavailable */ }
+      var dark = choice === "dark" || (choice !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
   <!-- Capture beforeinstallprompt before any module script loads; app.js reads
        window.__installPrompt on init so the event is never missed. -->
@@ -42,12 +52,14 @@
     </section>
     <div id="header-lang" class="header-lang phone-only"></div>
     <button id="header-help" class="round-help header-help phone-only" type="button" data-i18n-aria="guide.button" data-i18n-title="guide.button" aria-label="Help" title="Help">?</button>
+    <!-- Desktop only: Auto · Light · Dark beside the logo (a phone has it at the foot of the home screen). -->
+    <div id="header-theme" class="header-theme desktop-only"></div>
     <button id="home-button" class="brand-emblem" type="button" data-i18n-aria="header.start" data-i18n-title="header.start" aria-label="Choose your families" title="Choose your families">
       <svg viewBox="0 0 72 72" class="emblem" aria-hidden="true" focusable="false">
-        <circle cx="36" cy="36" r="32" fill="#fbf6ea"/>
-        <circle cx="36" cy="36" r="32" fill="none" stroke="#a9843f" stroke-width="2"/>
-        <circle cx="36" cy="36" r="27.5" fill="none" stroke="#c9a24b" stroke-width="1"/>
-        <g fill="none" stroke="#2f5d43" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle class="emblem-disc" cx="36" cy="36" r="32" fill="#fbf6ea"/>
+        <circle class="emblem-ring" cx="36" cy="36" r="32" fill="none" stroke="#a9843f" stroke-width="2"/>
+        <circle class="emblem-ring-inner" cx="36" cy="36" r="27.5" fill="none" stroke="#c9a24b" stroke-width="1"/>
+        <g class="emblem-tree" fill="none" stroke="#2f5d43" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
           <path d="M36 49 L36 44 L27 44 L27 39"/>
           <path d="M36 49 L36 44 L45 44 L45 39"/>
           <path d="M27 39 L27 34 L22 34 L22 29.5"/>
@@ -55,7 +67,7 @@
           <path d="M45 39 L45 34 L40 34 L40 29.5"/>
           <path d="M45 39 L45 34 L50 34 L50 29.5"/>
         </g>
-        <g fill="#a9843f">
+        <g class="emblem-nodes" fill="#a9843f">
           <circle cx="22" cy="29.5" r="2"/>
           <circle cx="32" cy="29.5" r="2"/>
           <circle cx="40" cy="29.5" r="2"/>
@@ -63,8 +75,8 @@
           <circle cx="27" cy="39" r="2.3"/>
           <circle cx="45" cy="39" r="2.3"/>
         </g>
-        <circle cx="36" cy="49" r="2.9" fill="#2f5d43"/>
-        <path d="M36 13.4 l1.5 3.05 3.35.45 -2.45 2.35 .6 3.3 -2.95 -1.6 -2.95 1.6 .6 -3.3 -2.45 -2.35 3.35 -.45 z" fill="#c9a24b"/>
+        <circle class="emblem-root" cx="36" cy="49" r="2.9" fill="#2f5d43"/>
+        <path d="M36 13.4 l1.5 3.05 3.35.45 -2.45 2.35 .6 3.3 -2.95 -1.6 -2.95 1.6 .6 -3.3 -2.45 -2.35 3.35 -.45 z" class="emblem-star" fill="#c9a24b"/>
       </svg>
     </button>
   </header>
@@ -275,6 +287,11 @@
 
   <button id="install-fab" class="install-fab desktop-only" type="button" data-i18n-aria="install.fab" aria-label="Add to home screen" hidden>📲 <span data-i18n="install.fab">Add to home screen</span></button>
   <button id="help-fab" class="help-fab desktop-only" type="button" data-i18n-aria="guide.button" data-i18n-title="guide.button" aria-label="Help" title="Help" hidden>?</button>
+
+  <!-- Phone only: Appearance at the foot of the home screen (desktop has it beside the logo). -->
+  <div id="footer-theme" class="footer-theme phone-only">
+    <span class="footer-theme-label" data-i18n="theme.label">Appearance</span>
+  </div>
 
   <footer class="site-footer">
     <span data-i18n="footer.text">Read-only static visualisation. Repository YAML remains the canonical source of truth. Visitor statistics are collected anonymously (cookieless, no personal data stored).</span>

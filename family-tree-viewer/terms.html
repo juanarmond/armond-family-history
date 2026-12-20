@@ -6,6 +6,16 @@
   <title>Terms &amp; attribution · Armond Family History</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="color-scheme" content="light dark">
+  <!-- The viewer's Appearance choice (THEME_STORAGE_KEY in branches.js), else the device's setting. -->
+  <script>
+    (function () {
+      var choice = null;
+      try { choice = localStorage.getItem("armond-viewer-theme"); } catch (e) { /* storage unavailable */ }
+      var dark = choice === "dark" || (choice !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    })();
+  </script>
   <style>
     :root {
       --paper: #f1e8d5;
@@ -19,6 +29,21 @@
       --gold:  #a9843f;
       --serif: Georgia, "Times New Roman", serif;
       --sans:  system-ui, -apple-system, sans-serif;
+    }
+    /* The viewer's dark theme (styles.css), for the same roles. */
+    @media screen {
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --paper: #15130e;
+        --card:  #24201a;
+        --ink:   #efe7d4;
+        --ink-2: #d9cfb8;
+        --muted: #b5aa91;
+        --rule:  #3a3429;
+        --rule-strong: #50483a;
+        --green: #86c29c;
+        --gold:  #b8934f;
+      }
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { background: var(--paper); color: var(--ink); font-family: var(--serif); }

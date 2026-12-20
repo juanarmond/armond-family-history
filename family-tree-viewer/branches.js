@@ -358,6 +358,14 @@ export const GUIDE_STORAGE_KEY = "armond-viewer-guide-seen-v1";
 export const BRANCH_STORAGE_KEY = "armond-viewer-branches";
 // The curated What's new entries this device has already seen, for the unread badge.
 export const UPDATES_SEEN_KEY = "armond-updates-seen-v1";
+// Appearance: "auto" (follow the device's light or dark setting), "light" or "dark". Absent means
+// auto. index.html and terms.html read the same key in their pre-paint script.
+export const THEME_STORAGE_KEY = "armond-viewer-theme";
+export const THEME_CHOICES = ["auto", "light", "dark"];
+
+// The theme to draw: the visitor's choice, else the device's setting (anything unknown is auto).
+export const resolveTheme = (choice, deviceDark) =>
+  (choice === "light" || choice === "dark" ? choice : deviceDark ? "dark" : "light");
 
 // ---------- Family Story ----------
 // The story is written as four "## RIVER …" chapters (in Portuguese "## RIO …"). For a scoped

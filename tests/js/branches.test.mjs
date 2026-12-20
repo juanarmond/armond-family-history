@@ -28,6 +28,9 @@ import {
   storyChapters,
   surnameIndex,
   surnameKey,
+  resolveTheme,
+  THEME_CHOICES,
+  THEME_STORAGE_KEY,
   updateKey,
   yearOfDate,
 } from "../../family-tree-viewer/branches.js";
@@ -229,4 +232,23 @@ test("publicPeopleCount never counts the living", () => {
   assert.equal(publicPeopleCount(archive), 2, "living and unrecorded privacy are both left out");
   assert.equal(publicPeopleCount({}), 0);
   assert.equal(publicPeopleCount(undefined), 0);
+});
+
+test("resolveTheme: a chosen theme wins; auto, unset or unknown follows the device", () => {
+  assert.deepEqual(THEME_CHOICES, ["auto", "light", "dark"]);
+  for (const deviceDark of [false, true]) {
+    assert.equal(resolveTheme("light", deviceDark), "light");
+    assert.equal(resolveTheme("dark", deviceDark), "dark");
+    for (const choice of ["auto", null, undefined, "sepia"]) {
+      assert.equal(resolveTheme(choice, deviceDark), deviceDark ? "dark" : "light");
+    }
+  }
+});
+
+test("the pages' pre-paint theme scripts read the same storage key as the app", () => {
+  for (const page of ["index.html", "terms.html"]) {
+    const html = readFileSync(new URL(`../../family-tree-viewer/${page}`, import.meta.url), "utf8");
+    assert.ok(html.includes(`localStorage.getItem("${THEME_STORAGE_KEY}")`), `${page} reads ${THEME_STORAGE_KEY}`);
+    assert.ok(html.includes('content="light dark"'), `${page} declares both colour schemes`);
+  }
 });

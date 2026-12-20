@@ -26,6 +26,9 @@ import {
   sortUpdates,
   surnameIndex,
   SUBJECT_ID,
+  THEME_CHOICES,
+  THEME_STORAGE_KEY,
+  resolveTheme,
   updateKey,
   UPDATES_SEEN_KEY,
   visibleParents,
@@ -248,13 +251,15 @@ const elements = {
   headerHelp: document.querySelector("#header-help"),
   headerBack: document.querySelector("#header-back"),
   headerLang: document.querySelector("#header-lang"),
+  headerTheme: document.querySelector("#header-theme"),
+  footerTheme: document.querySelector("#footer-theme"),
 };
 
 const statusColours = {
   confirmed: "var(--confirmed)",
   "strong-evidence": "var(--strong)",
   hypothesis: "var(--hypothesis)",
-  rejected: "#8f4d4d",
+  rejected: "var(--rejected)",
   unknown: "var(--unknown)",
 };
 
@@ -325,6 +330,48 @@ function storageGet(key) {
 function storageSet(key, value) {
   try { localStorage.setItem(key, value); } catch { /* storage unavailable */ }
 }
+// ---------- Appearance: Auto · Light · Dark ----------
+// The visitor's choice, remembered on this device; Auto follows the device's light or dark
+// setting, live. index.html draws the theme before the first paint; this keeps it in step.
+const deviceDark = window.matchMedia("(prefers-color-scheme: dark)");
+const THEME_ICONS = {
+  auto: '<circle cx="12" cy="12" r="8.2"/><path class="theme-icon-fill" d="M12 3.8a8.2 8.2 0 0 1 0 16.4z"/>',
+  light: '<circle cx="12" cy="12" r="3.9"/><path d="M12 2.6v2.1M12 19.3v2.1M2.6 12h2.1M19.3 12h2.1M5.35 5.35l1.5 1.5M17.15 17.15l1.5 1.5M5.35 18.65l1.5-1.5M17.15 6.85l1.5-1.5"/>',
+  dark: '<path d="M19.6 14.9A8.1 8.1 0 0 1 9.1 4.4a8.1 8.1 0 1 0 10.5 10.5z"/>',
+};
+function themeChoice() {
+  const stored = storageGet(THEME_STORAGE_KEY);
+  return THEME_CHOICES.includes(stored) ? stored : "auto";
+}
+// Draw the theme, and bring every Appearance switch on screen up to date (state and language).
+function applyTheme() {
+  const choice = themeChoice();
+  document.documentElement.dataset.theme = resolveTheme(choice, deviceDark.matches);
+  for (const group of document.querySelectorAll(".theme-switch")) {
+    group.setAttribute("aria-label", t("theme.label"));
+    for (const option of group.querySelectorAll("button")) {
+      option.setAttribute("aria-pressed", String(option.dataset.theme === choice));
+      option.title = t(`theme.${option.dataset.theme}.title`);
+      option.querySelector(".theme-label").textContent = t(`theme.${option.dataset.theme}`);
+    }
+  }
+}
+function themeSwitch() {
+  const group = el("div", "theme-switch");
+  group.setAttribute("role", "group");
+  for (const choice of THEME_CHOICES) {
+    const option = button(undefined, undefined, () => {
+      storageSet(THEME_STORAGE_KEY, choice);
+      applyTheme();
+    });
+    option.dataset.theme = choice;
+    option.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${THEME_ICONS[choice]}</svg>`;
+    option.append(el("span", "theme-label"));
+    group.append(option);
+  }
+  return group;
+}
+
 const isStandalone = () => window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 const isShown = (element) => Boolean(element) && !element.hidden;
 // Give focus back to whatever had it before a layer opened.
@@ -1048,6 +1095,7 @@ function setLocale(locale) {
   renderBranchChips();
   updateSearchPlaceholder();
   syncLanguageSwitches();
+  applyTheme();
   if (isShown(elements.branchPanel)) renderBranchPanel();
   if (isShown(elements.guidePanel)) renderGuide();
   if (isShown(elements.storyPanel)) openStory();
@@ -2334,6 +2382,7 @@ function renderGuideNav(container, name) {
   ];
   if (mobile) rows.push([t("guide.start.bottom.label"), t("guide.tabs.body")]);
   if (ASSISTANT_API) rows.push([t("guide.ai.title"), mobile ? t("guide.ai.body.mobile") : t("guide.ai.body.desktop")]);
+  rows.push([t("guide.theme.title"), mobile ? t("guide.theme.mobile") : t("guide.theme.desktop")]);
   rows.forEach(([title, body], index) => steps.append(guideStep(index + 1, title, body)));
   container.append(steps);
 
@@ -3412,14 +3461,17 @@ function branchOption(key, title, subtitle, colourKeys, pressed) {
   button.className = welcome ? `branch-card${key === "all" ? " is-everything" : ""}` : "branch-row";
   button.dataset.branchKey = key;
   button.setAttribute("aria-pressed", String(pressed));
-  const colour = key === "all" ? "var(--green)" : state.branches.byKey[key].colour;
+  const colour = key === "all" ? "var(--green-fill)" : state.branches.byKey[key].colour;
   button.style.setProperty("--b", colour);
   if (welcome) {
     const stripe = document.createElement("span");
     stripe.className = "branch-card-stripe";
     if (key === "all") {
-      stripe.style.background = `linear-gradient(${state.branches.list.map((branch, i, all) =>
-        `${branch.colour} ${(i / all.length) * 100}% ${((i + 1) / all.length) * 100}%`).join(", ")})`;
+      for (const branch of state.branches.list) {
+        const part = el("span", "branch-card-stripe-part");
+        part.style.setProperty("--b", branch.colour);
+        stripe.append(part);
+      }
     }
     button.append(stripe);
   } else {
@@ -3854,6 +3906,11 @@ async function initialise() {
   applyStaticTranslations();
   // The top bar's EN | PT (shown on the family question), built once in the chosen language.
   if (elements.headerLang) elements.headerLang.replaceChildren(languageSwitch());
+  // Appearance beside the logo (desktop) and at the foot of the home screen (phone).
+  elements.headerTheme?.replaceChildren(themeSwitch());
+  elements.footerTheme?.append(themeSwitch());
+  applyTheme();
+  deviceDark.addEventListener("change", applyTheme);
   // Independent of the tree data — fetch in parallel; failures stay silent. The What's new feed
   // starts loading now so the unread badge is ready as soon as the families are known.
   initVisitorWelcome();

@@ -25,6 +25,8 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 - Pages open *between* the bars (`top: var(--header-h)`; `bottom: var(--tabbar-h)`). Only the
   family question (the start page) and the families sheet (which has its own Done) may cover the
   bottom bar.
+- **Appearance** (Auto · Light · Dark) sits at the foot of the home screen, labelled, above the
+  footer — never in the bars.
 - Phone pages carry no close (×), help or Ask AI buttons of their own — the bars provide them. Mark
   such desktop controls `desktop-only` and the bars' controls `phone-only`; never hide them one by one.
 - The families chip sits beside the search box, never in the top bar; the title must always fit in
@@ -37,8 +39,9 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 
 - Masthead → toolbar (Families · Start person · Generations · Find a person · Language · Reset view ·
   What's new · Family Story) → tree. The masthead is one slim bar (title, tagline, the archive's
-  counts, logo) and the toolbar one row at 1440px in both languages, so the tree fills the rest of
-  the screen.
+  counts, Appearance as three icons, logo — the tagline gives way below 1280px and the counts below
+  860px) and the toolbar one row at 1440px in both languages, so the tree fills the rest of the
+  screen.
 - Tree cards stay slim (name and flag, years, place, evidence and source count); a living person
   is a one-line "Private living person" placeholder.
 - Panels keep their desktop controls (×, ?, robot): the person page and What's new are side drawers;
@@ -47,15 +50,30 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 
 ## Theme — only the `:root` variables in `styles.css`
 
+- Two themes, one set of roles. `:root` holds the light (parchment) values and
+  `:root[data-theme="dark"]` (screens only — print stays light) the dark ones; **every new variable
+  gets both**, and dark text meets the same 4.5:1. The pre-paint script in `index.html` (and
+  `terms.html`) sets `data-theme` from the visitor's Appearance choice (`THEME_STORAGE_KEY`,
+  `resolveTheme` in `branches.js`), else the device's `prefers-color-scheme`; `app.js` keeps it in
+  step. Auto is the default.
+
 - Parchment `--paper` / `--paper-2`; cards `--card` / `--card-2`; text `--ink` / `--ink-2` /
   `--muted` / `--faint`; lines `--rule` / `--rule-strong`.
 - Brand `--green` / `--green-deep` and `--gold` / `--gold-soft`. Gold *text* uses `--gold-ink`: `--gold` is
   too light to read (under 3.5:1) and is kept for rules, frames and fills. Text colours meet WCAG AA
   (4.5:1) on every parchment and card background.
+- `--green` / `--green-deep` are for text, lines and outlines (they turn light in the dark theme). A
+  green *fill* uses `--green-fill` / `--green-fill-deep`, and text on a fill uses `--on-green`,
+  `--on-gold` or `--on-branch`. The chosen option of a segmented switch uses `--raised`.
+- Tinted panels: `--confirmed-bg` / `--confirmed-rule` (and `strong`, `hypothesis`, `conflict`)
+  behind badges; `--caution-*` and `--error-*` for warnings and failures (never evidence);
+  `--tier-*` for the research tags in the portrait and story; `--canvas*`, `--glass`, `--backdrop`
+  and the other surface variables for the tree's canvas and overlays.
 - Evidence colours — **only** for how well something is proven: `--confirmed`, `--strong`,
   `--hypothesis`, `--conflict`.
 - Family colours live only in `BRANCHES` (`branches.js`), applied as `--b`, and must never resemble
-  an evidence colour.
+  an evidence colour. CSS draws them through `--bc` (the colour itself in light; the same hue at one
+  even lightness in dark), declared on every element that receives `--b` — never `var(--b)` directly.
 - Fonts: `--serif` for names, headings and reading text; `--sans` for labels, buttons, tags and
   small print.
 - Shape: `--radius-sm` (rows, inputs), `--radius` (blocks), `--radius-lg` (cards, sheets), `999px`
@@ -109,7 +127,7 @@ These rules govern every change to the viewer (`family-tree-viewer/`) and its re
 2. Build the privacy-filtered site (`uv run --frozen python scripts/build_pages_site.py`) and check
    **390×844** and **360×760** (phone: both bars, no sideways scroll, full title, no "…" on names)
    and **1440×900** (desktop: no phone frame).
-3. Check both languages — Portuguese is often 20–30% longer.
+3. Check both languages — Portuguese is often 20–30% longer — and both themes (Light and Dark).
 4. Re-run `node design/mockups/capture.mjs`; update the captions in `mobile.html` / `desktop.html`,
    the concept mockup (`branch-picker.html`) and the "last captured" line in
    [`mockups/README.md`](mockups/README.md) to match what shipped.
