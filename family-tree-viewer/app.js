@@ -2409,7 +2409,7 @@ function renderGuideNav(container, name) {
   const rows = [
     [t("guide.families.title"), mobile ? t("guide.families.mobile") : t("guide.families.desktop")],
     [t("guide.move.title"), mobile ? t("guide.move.mobile") : t("guide.move.desktop")],
-    [t("guide.home.title"), t(mobile ? "guide.home.mobile" : "guide.home.desktop", { name })],
+    [t("guide.home.title"), t(mobile ? "guide.home.mobile" : "guide.home.desktop", { name, reset: t("control.reset") })],
     [t("guide.search.title"), t("guide.search.body")],
     [t("guide.records.title"), mobile ? t("guide.records.mobile") : t("guide.records.desktop")],
   ];

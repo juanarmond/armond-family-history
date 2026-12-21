@@ -417,8 +417,8 @@ main {
 }
 
 /* Each control is a bottom-aligned column (small-caps label over its field).
-   The search field grows to absorb slack, so Reset stays content-sized at the
-   end of the row rather than wrapping to a full-width cell. */
+   The search field grows to absorb slack, so the action buttons stay content-sized
+   at the end of the row. */
 .toolbar > label {
   display: flex;
   flex-direction: column;
@@ -430,7 +430,7 @@ main {
 .toolbar .field-lang { flex: 0 1 8rem; }
 /* Reset view · What's new · Family Story travel together: when the row is too narrow they wrap
    as one group to a second row, aligned right, so no button is ever left alone on a line. */
-.toolbar-actions { display: flex; flex: 0 0 auto; gap: .6rem; align-self: flex-end; margin-left: auto; }
+.toolbar-actions { display: flex; flex: 0 0 auto; gap: inherit; margin-left: auto; }
 
 /* Live search results dropdown, anchored under the search input. */
 .search-results {
@@ -518,7 +518,7 @@ a:focus-visible {
 .reader-transcript:focus-visible { outline: 2px solid var(--green); outline-offset: -2px; }
 
 
-/* The toolbar's own buttons only — not the buttons inside the search results list. */
+/* The toolbar's action buttons (Reset view · What's new · Family Story). */
 .toolbar-actions > button {
   min-height: 2.85rem;
   padding: .65rem 1rem;
@@ -540,7 +540,7 @@ a:focus-visible {
 /* Below 1440px the toolbar tightens a little (gaps, the search box's starting width, button
    padding and tracking) so it stays one row down to 1280px in both languages. */
 @media (max-width: 1439px) {
-  .toolbar, .toolbar-actions { gap: .5rem; }
+  .toolbar { gap: .5rem; }
   .toolbar .search-field { flex-basis: 6.5rem; }
   .toolbar-actions > button { padding-inline: .8rem; letter-spacing: .07em; }
 }
@@ -1024,13 +1024,11 @@ a:focus-visible {
 
 /* Family Story — a centered long-form reading overlay for the convergence narrative. */
 .toolbar .story-button {
-  flex: 0 0 auto;
-  align-self: flex-end;
   background: var(--green-fill-deep);
   color: var(--on-green);
   border-color: var(--gold);
 }
-.toolbar .story-button:hover { background: var(--gold); color: var(--on-gold); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
+.toolbar .story-button:hover { background: var(--gold); color: var(--on-gold); }
 
 .story-panel {
   position: fixed;
@@ -1575,13 +1573,11 @@ a:focus-visible {
 
 /* What's new / Novidades — a right-edge slide-in drawer of recent additions. */
 .toolbar .updates-button {
-  flex: 0 0 auto;
-  align-self: flex-end;
   background: var(--gold-soft);
   color: var(--green-deep);
   border-color: var(--gold);
 }
-.toolbar .updates-button:hover { background: var(--gold); box-shadow: 0 0 0 1px var(--gold), var(--shadow-xs); }
+.toolbar .updates-button:hover { background: var(--gold); }
 
 .updates-panel {
   position: fixed;
@@ -2253,11 +2249,6 @@ body.is-mobile .portrait a.portrait-maplink, body.is-mobile .story-content a.por
 @media (max-width: 620px) {
   .site-header { align-items: flex-start; padding-top: 2.25rem; }
   .brand-emblem { width: 4rem; height: 4rem; }
-  .toolbar .field-person,
-  .toolbar .field-gen,
-  .toolbar .search-field,
-  .toolbar .field-lang,
-  .toolbar .toolbar-actions { flex-basis: 100%; }
   .tree-viewport { padding: 2rem 1rem 3rem; }
 }
 
@@ -2355,9 +2346,6 @@ button.mobile-row:active { transform: translateY(1px); background: var(--card-2)
 @media (max-width: 700px) {
   /* Stop iOS from zooming the page when a form control gains focus. */
   select, input[type="search"] { font-size: 16px; }
-  /* Generations only affects the pedigree, which is hidden in the focus view. */
-  .toolbar .field-gen { display: none; }
-
   /* The person page and the portrait open between the bars (see "One frame"). */
   .detail-panel { padding: 1.3rem 1.15rem 2.6rem; border-left: 0; }
   .portrait-panel { border-left: 0; box-shadow: none; }

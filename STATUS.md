@@ -78,11 +78,8 @@ _Resume checkpoint refreshed 2026-12-21._ Ordered queue; per-record detail lives
 6. **Colonial Toledo ancestry (2026-12-21):** Rodrigues Valle on Ruivães registers to generation 13 (P-0001 = 1; the
    producer's "12"); Izabel Ribeira's four grandparents (Machado Pestana of Rosais, São Jorge; Garcia Fontoura × Ribeira
    de Lima); the Toledo apex at São João del-Rei (F-0045, confirmed); the Mello × Cordeira parents via Viana and Manga
-   (blog photographs, capped at strong-evidence). _Next:_ ★ ADB Ruivães baptisms 1656–59, deaths 1637–63 (which Maria
-   Gonçalves, P-0157), baptisms c.1661–72 (Eusébia); ★ FamilySearch São João del-Rei: Joaquim José's baptism (DGS
-   004644143) and Gaspar × Gertrudes's marriage (before 1739; the producer has paused FamilySearch after rate-limit
-   warnings); ★ ADVCT Viana; the Manga book's custodian and folio; the AHU document numbers (GOV-0014, GOV-0015);
-   off-line, João Valle's 1781 and Inácio's 1760 inventários (São João del-Rei) and the 1714 Braga dispensation.
+   (blog photographs, capped at strong-evidence). _Next:_ Joaquim José's baptism and Gaspar × Gertrudes's marriage at São
+   João del-Rei first; the per-record queue is in `record-coverage` (P-0057, P-0078, P-0079, P-0092, P-0093).
 
 ## Current blockers and dependencies
 
