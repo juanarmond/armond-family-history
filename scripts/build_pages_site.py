@@ -36,7 +36,10 @@ paths of publishable records are.
 
 Only the scans of publishable (deceased-only) records are copied into the site,
 under their repository-relative evidence/ path. Sources are written into their
-category subfolders to match the viewer's per-category fetch paths.
+category subfolders to match the viewer's per-category fetch paths. A JPEG longer
+than SCAN_MAX_SIDE on its long side is published as a reduced copy under the same
+path, so the site stays under GitHub Pages' 1 GB limit; the repository keeps the
+original bytes, and the build fails if the site would still exceed the limit.
 
 A multi-page PDF is also rendered into page images, because iOS draws only the first
 page of a PDF embedded in a page. A short PDF shows every page; a book or thesis lists
@@ -47,12 +50,13 @@ record's file reference gains a site-only ``rendered_pages`` list that the viewe
 from __future__ import annotations
 
 import copy
+import hashlib
 import json
 import shutil
 from pathlib import Path
 
 import pypdfium2 as pdfium
-from PIL import Image
+from PIL import Image, ImageOps
 import yaml
 
 from build_knowledge_base import (
@@ -131,6 +135,59 @@ def reduce_record(record: dict, fields: tuple[str, ...]) -> dict:
 MAX_PAGES_WITHOUT_LIST = 40
 # Rendered width in pixels: printed text stays legible when a phone enlarges the page.
 PAGE_WIDTH = 1400
+# Published scans: a JPEG longer than this on its long side is published as a reduced
+# copy under the same path. Handwriting stays legible on a phone or a laptop, and the
+# largest archive scans (about 3000 × 4200 px) no longer push the site past GitHub
+# Pages' 1 GB limit. The repository keeps the archive's bytes unchanged.
+SCAN_MAX_SIDE = 2400
+SCAN_QUALITY = 80
+# Reduced copies, keyed by the original's SHA-256, so a rebuild (and `make check`,
+# which builds the site) does not redo them. Gitignored.
+SCAN_CACHE = ".pages-scan-cache"
+# GitHub Pages refuses a published site larger than 1 GB: fail the build instead.
+SITE_LIMIT_BYTES = 1_000_000_000
+
+
+def published_scan(rel: str) -> Path:
+    """The file to publish for one evidence scan: the scan itself, or a reduced copy of it.
+
+    Only a readable JPEG whose long side exceeds SCAN_MAX_SIDE is reduced, and only when
+    the reduced copy is smaller; anything else is published byte for byte.
+    """
+    src = ROOT / rel
+    if src.suffix.lower() not in (".jpg", ".jpeg"):
+        return src
+    digest = hashlib.sha256(src.read_bytes()).hexdigest()
+    stem = ROOT / SCAN_CACHE / f"{digest}-{SCAN_MAX_SIDE}-q{SCAN_QUALITY}"
+    reduced, keep = stem.with_suffix(".jpg"), stem.with_suffix(".keep")
+    if reduced.exists():
+        return reduced
+    if keep.exists():
+        return src
+    stem.parent.mkdir(parents=True, exist_ok=True)
+    partial = stem.with_suffix(".partial")
+    try:
+        with Image.open(src) as image:
+            if max(image.size) <= SCAN_MAX_SIDE:
+                keep.touch()
+                return src
+            icc = image.info.get("icc_profile")
+            small = ImageOps.exif_transpose(image)
+            if small.mode not in ("RGB", "L"):
+                small = small.convert("RGB")
+            small.thumbnail((SCAN_MAX_SIDE, SCAN_MAX_SIDE), Image.LANCZOS)
+            small.save(partial, "JPEG", quality=SCAN_QUALITY, optimize=True, progressive=True,
+                       **({"icc_profile": icc} if icc else {}))
+    except OSError:  # not a readable image: publish it as it is
+        partial.unlink(missing_ok=True)
+        keep.touch()
+        return src
+    if partial.stat().st_size >= src.stat().st_size:
+        partial.unlink()
+        keep.touch()
+        return src
+    partial.replace(reduced)
+    return reduced
 
 
 def render_tiff(path: str) -> list[dict]:
@@ -141,6 +198,7 @@ def render_tiff(path: str) -> list[dict]:
     """
     with Image.open(ROOT / path) as image:
         rendered = image.convert("RGB")
+    rendered.thumbnail((SCAN_MAX_SIDE, SCAN_MAX_SIDE), Image.LANCZOS)
     rel = f"{path.rsplit('.', 1)[0]}-display.jpg"
     (OUTPUT / rel).parent.mkdir(parents=True, exist_ok=True)
     rendered.save(OUTPUT / rel, "JPEG", quality=85, optimize=True, progressive=True)
@@ -365,8 +423,14 @@ def main() -> None:
             continue
         dest = OUTPUT / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(src, dest)
+        shutil.copyfile(published_scan(rel), dest)
         copied += 1
+
+    site_bytes = sum(path.stat().st_size for path in OUTPUT.rglob("*") if path.is_file())
+    if site_bytes > SITE_LIMIT_BYTES:
+        raise SystemExit(
+            f"The built site is {site_bytes / 1e9:.2f} GB; GitHub Pages refuses a site over 1 GB."
+        )
 
     print(
         "Built privacy-filtered Pages site:",
@@ -377,7 +441,8 @@ def main() -> None:
         f"{len(public_sources)} sources,",
         f"{len(public_fan)} fan,",
         f"{copied} evidence scans,",
-        f"{rendered_pages} PDF pages and TIFFs rendered",
+        f"{rendered_pages} PDF pages and TIFFs rendered,",
+        f"{site_bytes / 1e6:,.0f} MB in all",
     )
     print(
         "  + knowledge base:",

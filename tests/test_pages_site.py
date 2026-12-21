@@ -20,6 +20,7 @@ from pathlib import Path
 
 import pypdfium2 as pdfium
 import yaml
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 # build_pages_site imports its sibling build_knowledge_base as a top-level module.
@@ -302,6 +303,43 @@ class PagesSiteFailsClosedTest(unittest.TestCase):
         for path in self.site.rglob("*"):
             if path.suffix in {".yaml", ".json"}:
                 self.assertNotIn(self.UNSURE_NAME, path.read_text(encoding="utf-8"), path.name)
+
+
+class PublishedScanTest(unittest.TestCase):
+    """An oversized JPEG is published as a reduced copy; anything else is published as it is."""
+
+    def setUp(self) -> None:
+        self._tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self._tmp.name)
+        self._saved = build_pages_site.ROOT
+        build_pages_site.ROOT = self.root
+
+    def tearDown(self) -> None:
+        build_pages_site.ROOT = self._saved
+        self._tmp.cleanup()
+
+    def _jpeg(self, name: str, size: tuple[int, int], mode: str = "RGB") -> str:
+        path = self.root / "evidence" / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        Image.linear_gradient("L").resize(size).convert(mode).save(path, "JPEG", quality=95)
+        return f"evidence/{name}"
+
+    def test_oversized_jpeg_is_reduced_and_cached(self) -> None:
+        rel = self._jpeg("big.jpg", (3000, 4200), mode="L")
+        published = build_pages_site.published_scan(rel)
+        self.assertNotEqual(published, self.root / rel)
+        with Image.open(published) as image:
+            self.assertEqual(max(image.size), build_pages_site.SCAN_MAX_SIDE)
+            self.assertEqual(image.mode, "L")
+        self.assertLess(published.stat().st_size, (self.root / rel).stat().st_size)
+        self.assertEqual(build_pages_site.published_scan(rel), published)
+
+    def test_small_or_unreadable_scan_is_published_as_is(self) -> None:
+        small = self._jpeg("small.jpg", (1000, 1500))
+        self.assertEqual(build_pages_site.published_scan(small), self.root / small)
+        fake = self.root / "evidence" / "fake.jpg"
+        fake.write_bytes(b"\xff\xd8\xff\xe0 fake")
+        self.assertEqual(build_pages_site.published_scan("evidence/fake.jpg"), fake)
 
 
 if __name__ == "__main__":

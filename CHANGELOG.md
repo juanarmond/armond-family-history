@@ -5,6 +5,14 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — The Pages site publishes reduced copies of oversized scans (2026-12-21)
+
+- The built site had grown to about 1.07 GB, past GitHub Pages' 1 GB limit, almost all of it full-resolution scans.
+  A JPEG longer than 2400 px on its long side is now published as a reduced copy (quality 80) under the same path, so the
+  viewer's links still resolve; the repository keeps the archive's bytes unchanged. The site is now about 0.75 GB.
+  Reductions are cached by SHA-256 in the gitignored `.pages-scan-cache/`, so a rebuild (and `make check`) takes
+  seconds, and the build fails if the site would still exceed 1 GB.
+
 ### Added — The colonial ancestors above Ladisláo × Mathilde; Júlia's 1903 inventário; conflict 15 resolved (2026-12-21)
 
 - Retrieval drop `dfb7e146…` value-gated (110 producer scans: 105 promoted, 4 reviewed-lead, 1 FAN); evidence transfer
