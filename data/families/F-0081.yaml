@@ -1,0 +1,54 @@
+schema_version: 1
+id: F-0081
+partners:
+- person_id: P-0160
+  role: spouse
+- person_id: P-0161
+  role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+  - PAR-0161
+  notes:
+  - text: >-
+      Pedro Francisco of Santa Leocádia (P-0160) and his wife Francisca Gonçalves (P-0161), named as
+      the parents of the groom João Francisco in the 1650 Ruivães marriage (PAR-0161). Their own
+      marriage act is not held; strong-evidence on the single "e de sua m.er" statement.
+    text_pt: >-
+      Pedro Francisco, de Santa Leocádia (P-0160), e sua mulher Francisca Gonçalves (P-0161),
+      nomeados pais do noivo João Francisco no casamento de 1650 em Ruivães (PAR-0161). O ato de
+      casamento deles não está guardado; strong-evidence pela única declaração "e de sua m.er".
+children:
+- person_id: P-0158
+  parent_relationships:
+  - parent_id: P-0160
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0161
+    notes:
+    - text: >-
+        "João Fr.co f.o de P.o Fr.co de S.ta Locaja e de sua m.er Fr.ca Glz" (PAR-0161).
+        Strong-evidence: direct in the groom's act; the groom's identity with Eusébia's father is
+        itself strong-evidence (F-0080).
+      text_pt: >-
+        "João Fr.co f.o de P.o Fr.co de S.ta Locaja e de sua m.er Fr.ca Glz" (PAR-0161).
+        Strong-evidence: direto no ato do noivo; a identidade do noivo com o pai de Eusébia é ela
+        mesma strong-evidence (F-0080).
+  - parent_id: P-0161
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0161
+    notes: []
+  notes: []
+event_ids: []
+notes:
+- text: >-
+    Pedro Francisco (P-0160) × Francisca Gonçalves (P-0161) of Santa Leocádia, São Martinho de
+    Ruivães, Braga, Portugal; parents of João Francisco (P-0158). Modelled 2026-12-21 from PAR-0161
+    alone (drop dfb7e146, generation 12). Juan's 10×-great-grandparents by the modelled chain.
+  text_pt: >-
+    Pedro Francisco (P-0160) × Francisca Gonçalves (P-0161), de Santa Leocádia, São Martinho de
+    Ruivães, Braga, Portugal; pais de João Francisco (P-0158). Modelado em 2026-12-21 só a partir de
+    PAR-0161 (entrega dfb7e146, geração 12). Undecavós (10×) de Juan pela cadeia modelada.

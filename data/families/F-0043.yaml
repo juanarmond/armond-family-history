@@ -6,42 +6,138 @@ partners:
 - person_id: P-0089
   role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
   - PAR-0036
+  - PAR-0152
+  - PAR-0154
+  - PAR-0162
   notes:
   - text: >-
-      Gonçalo Rodrigues (P-0088) and Elebia Francisca (P-0089), named as the married
-      parents ("e de sua molher") of the groom João Rodrigues (P-0080) in the 13 May 1716
-      Ruivais marriage (PAR-0036). Their own marriage act is not held; the union is
-      attested by their son's stated legitimacy and the "sua molher" wording.
+      Gonçalo Rodrigues (P-0088) and Elebia Francisca (P-0089), named as the married parents ("e de
+      sua molher") of the groom João Rodrigues (P-0080) in the 13 May 1716 Ruivais marriage
+      (PAR-0036). Their own marriage act is not held; the union is attested by their son's stated
+      legitimacy and the "sua molher" wording.
+  - text: >-
+      Upgraded strong-evidence → confirmed on 2026-12-21: their own marriage act is now held — 8
+      October 1690 at São Martinho de Ruivães (PAR-0152; event E-0166) — and Gonçalo's 1708 burial
+      calls him "homem de Euzebia Francisca desta villa" (PAR-0154); their son Inácio names them
+      "meo Pay Gonçallo Roiz e … Eurebia Fran.ca" (PAR-0162). Superseded: "Their own marriage act is
+      not held", and the forename "Elebia" (it is Euzebia/Eusébia).
+    text_pt: >-
+      Elevado de strong-evidence a confirmed em 2026-12-21: o ato de casamento do casal está agora
+      guardado — 8 de outubro de 1690 em São Martinho de Ruivães (PAR-0152; evento E-0166) — e o
+      óbito de Gonçalo em 1708 chama-o "homem de Euzebia Francisca desta villa" (PAR-0154); o filho
+      Inácio nomeia-os "meo Pay Gonçallo Roiz e … Eurebia Fran.ca" (PAR-0162). Superado: "o ato de
+      casamento do casal não está guardado", e o prenome "Elebia" (é Euzebia/Eusébia).
 children:
 - person_id: P-0080
   parent_relationships:
   - parent_id: P-0088
     relationship_type: biological
-    status: strong-evidence
+    status: confirmed
     source_ids:
     - PAR-0036
+    - PAR-0153
+    - PAR-0162
     notes:
     - text: >-
-        João Rodrigues (P-0080) is named "filho de Gonçallo Roiz [Rodrigues] e de sua
-        molher Elebia Francisca" in his 1716 Ruivais marriage (PAR-0036). Modelled
-        2026-08-13 from that record (previously an unmodelled lead). Strong-evidence: the
-        identification of the 1716 groom with P-0080 rests on the name-pair, parish and
-        timeline match to P-0078's 1728 Ruivais baptism (PAR-0035).
+        João Rodrigues (P-0080) is named "filho de Gonçallo Roiz [Rodrigues] e de sua molher Elebia
+        Francisca" in his 1716 Ruivais marriage (PAR-0036). Modelled 2026-08-13 from that record
+        (previously an unmodelled lead). Strong-evidence: the identification of the 1716 groom with
+        P-0080 rests on the name-pair, parish and timeline match to P-0078's 1728 Ruivais baptism
+        (PAR-0035).
+    - text: >-
+        Upgraded to confirmed on 2026-12-21: his own baptism names the parents (22 May 1691, "João
+        f.o de G.co Roiz de Ruivais, e de sua m.er Eusevia F.ca", PAR-0153), and his brother Inácio,
+        "filho legitimo de Gon.lo Roiz e de s.a molher Eurebia Fran.ca", calls him "meu Irmão João
+        Roiz", husband of Joanna Gonçalves and father of João Roiz Valle (PAR-0162) — which also
+        resolves the identification of the 1716 groom with P-0078's father. The 1716 act reads
+        "Euzebia Francisca" on re-reading (not "Elebia").
+      text_pt: >-
+        Elevado a confirmed em 2026-12-21: o próprio batismo nomeia os pais (22 de maio de 1691,
+        "João f.o de G.co Roiz de Ruivais, e de sua m.er Eusevia F.ca", PAR-0153), e o irmão Inácio,
+        "filho legitimo de Gon.lo Roiz e de s.a molher Eurebia Fran.ca", chama-o "meu Irmão João
+        Roiz", marido de Joanna Gonçalves e pai de João Roiz Valle (PAR-0162) — o que resolve também
+        a identificação do noivo de 1716 com o pai de P-0078. O ato de 1716 lê-se "Euzebia
+        Francisca" na releitura (não "Elebia").
   - parent_id: P-0089
     relationship_type: biological
-    status: strong-evidence
+    status: confirmed
     source_ids:
     - PAR-0036
-    notes: []
+    - PAR-0153
+    - PAR-0162
+    notes:
+    - text: >-
+        Confirmed 2026-12-21 for the same records as the paternal link: PAR-0036 ("Euzebia
+        Francisca"), PAR-0153 ("Eusevia F.ca") and PAR-0162 ("Eurebia Fran.ca"). His bynames "de
+        Eusébia" (PAR-0156, PAR-0163) are taken from her name.
+      text_pt: >-
+        Confirmado em 2026-12-21 pelos mesmos registos do vínculo paterno: PAR-0036 ("Euzebia
+        Francisca"), PAR-0153 ("Eusevia F.ca") e PAR-0162 ("Eurebia Fran.ca"). Os apelidos dele "de
+        Eusébia" (PAR-0156, PAR-0163) vêm do nome dela.
   notes: []
-event_ids: []
+documented_children:
+- name: Inácio Rodrigues Guimarães
+  source_ids:
+  - PAR-0162
+  lifespan: >-
+    born Ruivães c. 1700; died 9 September 1760, Borda do Campo (Barbacena), Minas Gerais
+  note: >-
+    Alferes; unmarried; "natural da freg.a de S. Martinho da Villa de Ruivaes … filho legitimo de
+    Gon.lo Roiz e de s.a molher Eurebia Fran.ca ja defuntos"; aged "Sessenta annos pouco mais ou
+    menos" at death. His will of 1758 makes his nephew João Rodrigues Valle (P-0078) first executor
+    and chief legatee (PAR-0162). He witnessed P-0078's 1751 marriage as "Ignacio Rodrigues
+    Guimaraens" (PAR-0034). His Ruivães baptism was not found (the 1785 priest's certificate, ANTT,
+    reported by the retrieval side).
+- name: Antonio Rodrigues
+  source_ids:
+  - PAR-0162
+  lifespan: "born Ruivães; living in Portugal in 1758"
+  note: >-
+    Inácio's brother "meu Irmão Ant.o Roiz", to whom he leaves 200$000 and half of a credit sent to
+    "minha patria"; father of Manoel Rodrigues Valle, "andante deste Caminho das Minas" (PAR-0162).
+    [LEAD, not held] The retrieval side reports a Ruivães baptism of an Antonio son of Gonçalo and
+    Eusébia in 1706.
+- name: Izabel Rodrigues
+  source_ids:
+  - PAR-0162
+  lifespan: "born Ruivães; a widow in 1758"
+  note: >-
+    Inácio's sister "minha Irmam Izabel Roiz viuva", heir of the other half of the same credit, with
+    a daughter whose name he did not know (PAR-0162). [LEAD, not held] The 1785 priest's certificate
+    reportedly gives an Izabel born February 1699.
+event_ids:
+- E-0166
 notes:
 - text: >-
-    Gonçalo Rodrigues (P-0088) × Elebia Francisca (P-0089) of São Martinho de Ruivais,
-    Braga, Portugal; parents of João Rodrigues (P-0080). Modelled 2026-08-13 from the 1716
-    Ruivais marriage (PAR-0036), extending the maternal Toledo line to Juan's
-    8×-great-grandparents. Gonçalo is read "já defunto" in PAR-0036 (preferred) and
-    "de Frades" in the lower-resolution retrieval synthesis (conflict preserved on P-0088).
+    Gonçalo Rodrigues (P-0088) × Elebia Francisca (P-0089) of São Martinho de Ruivais, Braga,
+    Portugal; parents of João Rodrigues (P-0080). Modelled 2026-08-13 from the 1716 Ruivais marriage
+    (PAR-0036), extending the maternal Toledo line to Juan's 8×-great-grandparents. Gonçalo is read
+    "já defunto" in PAR-0036 (preferred) and "de Frades" in the lower-resolution retrieval synthesis
+    (conflict preserved on P-0088).
+- text: >-
+    2026-12-21 (drop dfb7e146, corrections C1, C2, C11 verified on the images): the wife is Eusébia
+    (Euzebia) Francisca — "Elebia"/"Estêbia" were misreadings of PAR-0036, superseded; Gonçalo was
+    "desta villa de Ruivais" (PAR-0154), and the "de Frades" alternative is rejected (PAR-0036 reads
+    "ia defunto" on re-reading; a Gonçalo Rodrigues × Angela Pereira of Frades is another man). Both
+    spouses were of Ruivães: Eusébia's father was "de Santa Leocádia", a lugar of the same parish
+    (PAR-0152, PAR-0161). Children held: João (P-0080), Inácio, Antonio and Izabel. [LEADS, not
+    held] Joseph (bapt. April 1693) and Manoel (1696) are reported by the retrieval side from the
+    register and the 1785 ANTT certificate; Gonçalo's sister Anna married Eusébia's brother Pedro
+    Francisco on the same day in 1690 (the next entry, not on the held image). Juan's
+    8×-great-grandparents by the modelled chain (ten generations above him, through P-0080, P-0078,
+    Ritta P-0058, Ladisláo P-0056 and José Cezário P-0054).
+  text_pt: >-
+    2026-12-21 (entrega dfb7e146, correções C1, C2, C11 verificadas nas imagens): a mulher é Eusébia
+    (Euzebia) Francisca — "Elebia"/"Estêbia" foram leituras erradas de PAR-0036, superadas; Gonçalo
+    era "desta villa de Ruivais" (PAR-0154), e a alternativa "de Frades" é rejeitada (PAR-0036 lê-se
+    "ia defunto" na releitura; um Gonçalo Rodrigues × Angela Pereira, de Frades, é outro homem).
+    Ambos eram de Ruivães: o pai de Eusébia era "de Santa Leocádia", lugar da mesma freguesia
+    (PAR-0152, PAR-0161). Filhos guardados: João (P-0080), Inácio, Antonio e Izabel. [PISTAS, não
+    guardadas] Joseph (bat. abril de 1693) e Manoel (1696) são relatados pelo lado da recolha a
+    partir do registo e do certificado da ANTT de 1785; Anna, irmã de Gonçalo, casou com Pedro
+    Francisco, irmão de Eusébia, no mesmo dia de 1690 (o assento seguinte, fora da imagem guardada).
+    Nonavós (8×) de Juan pela cadeia modelada (dez gerações acima dele, por P-0080, P-0078, Ritta
+    P-0058, Ladisláo P-0056 e José Cezário P-0054).

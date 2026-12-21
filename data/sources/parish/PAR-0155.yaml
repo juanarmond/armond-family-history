@@ -1,0 +1,103 @@
+schema_version: 1
+id: PAR-0155
+title: >-
+  Burial register entry of Eusébia Francisca, widow, died 9 December 1746, São Martinho de Ruivães
+  (Braga, Portugal)
+title_pt: >-
+  Assento de óbito de Eusébia Francisca, viúva, falecida em 9 de dezembro de 1746, São Martinho de
+  Ruivães (Braga, Portugal)
+record_type: Parish burial register entry (óbito, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+reading_reliability: complete
+event_date:
+  kind: exact
+  value: "1746-12-09"
+  original_text: >-
+    "Aos nove dias do mes de Dezembro de mil e sete sentos e quarenta e seis annos, faleceu"
+event_place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+repository:
+  name: >-
+    Arquivo Distrital de Braga (Universidade do Minho), digitised parish registers
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho), Arquidiocese de Braga; original registers
+    held by the Arquivo Distrital de Braga
+  collection: Registos paroquiais de São Martinho de Ruivães (PT/UM-ADB/PRQ/PVRM14)
+  book: >-
+    Deaths, book 0038 (1699–1753); third entry of the right-hand page (numbered 229)
+  image: Digital frame 00420
+  catalogue_reference: >-
+    PT/UM-ADB/PRQ/PVRM14/003/0038 (ADB description id 1015541), digital frame 00420. Delivered
+    through the research/from-retrieval/ handoff dfb7e146… as
+    rec-rodrigues-valle-eusebia-obito-1746-ruivaes.jpg (producer path
+    evidence/images/rec-rodrigues-valle-eusebia-obito-1746-ruivaes.jpg) and promoted 2026-12-21.
+  repository_path: evidence/parish/PAR-0155-eusebia-francisca-death-1746-ruivaes.jpg
+access_date: "2026-12-21"
+language: pt-PT
+transcription: >-
+  [São Martinho de Ruivães, livro de óbitos (PVRM14/003/0038), terceira entrada da página da direita
+  (229); frame 00420. Read on the image 2026-12-21 with enlarged crops. " / " marks a line break.]
+
+  [Margin:] "Teve 1.o, 2.o e 3.o off.o de 7 [padres] cada hu' e 9 lições" [uncertain]
+
+  "Aos nove dias do mes de Dezembro de mil e sete sentos e quaren-/ta e seis annos, faleceu da vida
+  presente com todos os Sa-/cramentos devidos Eusevia Francisca viuva desta villa e / freguezia de
+  São Martinho de Ruyvaes, e foi sepultada no / dia seguinte à porta principal desta Igreja da parte
+  de / dentro: fes testamento [uncertain: nuncupativo] em o qual deyxou os usos, e / Custumes desta
+  Igreja e alem destes duas Missas a São Pedro de / [uncertain: Rates], duas em Braga no seu Altar,
+  hua por sua tenção outra pela / alma de seu marido, hua à Senhora da Abbadia e duas ao [uncertain:
+  Sacra-]/mento; e por verdade fis este assento, dia, mes, e era ut supra / O R.dor Fr. Fran.co
+  Xavier Fr.a de Az.do"
+
+  [The other entries of the opening (Custodia Pereyra, Gervasio da Costa Bragança, a boy son of
+  Ignacio Gil Pereyra, Domingos Alvares, Maria Gonçalves, Antonio Ribeiro and others, 1746) are of
+  other families and are not transcribed.]
+abstract: >-
+  Original Ruivães burial entry: on 9 December 1746 Eusébia Francisca, widow, of the villa and
+  parish of São Martinho de Ruivães, died with all the sacraments and was buried next day inside the
+  church by the main door; she made a will leaving Masses for her own intention and for the soul of
+  her husband (unnamed). This is the death of Eusébia Francisca (P-0089), widow of Gonçalo Rodrigues
+  (P-0088, †1708).
+abstract_pt: >-
+  Assento original de óbito em Ruivães: a 9 de dezembro de 1746 faleceu com todos os sacramentos
+  Eusébia Francisca, viúva, da vila e freguesia de São Martinho de Ruivães, sepultada no dia
+  seguinte dentro da igreja, junto à porta principal; fez testamento deixando missas por sua
+  intenção e pela alma do marido (não nomeado). É o óbito de Eusébia Francisca (P-0089), viúva de
+  Gonçalo Rodrigues (P-0088, †1708).
+reliability:
+  assessment: >-
+    Direct primary evidence of the death, date, place and widowhood. Identity with P-0089 is
+    strong-evidence: the name is rare in the register, she is a widow of the villa, and Gonçalo died
+    in 1708 as "homem de Euzebia Francisca desta villa"; the husband is not named.
+  informant: >-
+    Reitor Fr. Francisco Xavier Ferreira de Azevedo, São Martinho de Ruivães (1746).
+  limitations: >-
+    The husband is not named and no age is given; the list of pious bequests is partly uncertain.
+digital_file:
+  path: evidence/parish/PAR-0155-eusebia-francisca-death-1746-ruivaes.jpg
+  sha256: "42523f1313e62feda7d8e33336e2ba941d3a869d2250841f2ee088e3c1de407f"
+linked_people:
+- P-0089
+linked_families: []
+linked_events:
+- E-0174
+linked_places: []
+private: false
+notes:
+- text: >-
+    Provenance. Read and filed by the retrieval agent in its 2026-12-20 colonial-ancestors research
+    (findings/armond-toledo.md §"★★ 2026-12-20 (d)") as
+    rec-rodrigues-valle-eusebia-obito-1746-ruivaes.jpg; synced in handoff dfb7e146…; read on the
+    image here and promoted 2026-12-21 on the owner's instruction (owner 2026-12-21: 'please do your
+    work' (drop dfb7e146)). The held file is byte-identical to the producer file (SHA-256 checked).
+  text_pt: >-
+    Proveniência. Lido e arquivado pelo agente de recolha na sua pesquisa dos antepassados coloniais
+    de 2026-12-20 (findings/armond-toledo.md §"★★ 2026-12-20 (d)") como
+    rec-rodrigues-valle-eusebia-obito-1746-ruivaes.jpg; sincronizado na entrega dfb7e146…; lido na
+    imagem aqui e promovido a 2026-12-21 por instrução do proprietário (owner 2026-12-21: 'please do
+    your work' (drop dfb7e146)). O ficheiro guardado é idêntico byte a byte ao do produtor (SHA-256
+    verificado).

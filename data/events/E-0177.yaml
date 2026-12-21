@@ -1,0 +1,33 @@
+schema_version: 1
+id: E-0177
+event_type: death
+date:
+  kind: exact
+  value: "1781-06-22"
+  original_text: >-
+    "Aos vinte e dois dias do mes de Junho de mil e sete centos e oitenta e hum annos faleceu"
+place_text: >-
+  Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena), Comarca do Rio das Mortes, Minas
+  Gerais, Brazil; buried inside the Matriz in the Franciscan habit
+participants:
+- person_id: P-0078
+  role: principal
+- person_id: P-0079
+  role: spouse
+  role_detail: >-
+    named in the burial entry ("cazado com Izabel Ribeira nesta freguezia")
+status: confirmed
+source_ids:
+- PAR-0163
+notes:
+- text: >-
+    Death of João Rodrigues Valle (P-0078), "cazado com Izabel Ribeira nesta freguezia", on 22 June
+    1781 at the Borda do Campo, with the sacraments of penance and the Eucharist; accompanied by
+    eight priests and the Irmandades of the Santíssimo and the Almas, buried inside the Matriz; he
+    had made a solemn will (PAR-0163). Supersedes, 2026-12-21, "No death record located" on P-0078.
+  text_pt: >-
+    Óbito de João Rodrigues Valle (P-0078), "cazado com Izabel Ribeira nesta freguezia", a 22 de
+    junho de 1781 na Borda do Campo, com os sacramentos da penitência e da eucaristia; acompanhado
+    por oito sacerdotes e pelas Irmandades do Santíssimo e das Almas, sepultado dentro da Matriz;
+    tinha feito testamento solene (PAR-0163). Supera, 2026-12-21, o "Nenhum registro de óbito
+    localizado" de P-0078.

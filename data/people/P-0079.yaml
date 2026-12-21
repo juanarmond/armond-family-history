@@ -1,219 +1,477 @@
 schema_version: 1
 id: P-0079
-preferred_name: Isabel Ribeiro
+preferred_name: Izabel Ribeira
 privacy: deceased
 sex: female
 nationality: Brazilian
 name_variants:
-- value: Isabel Ribeiro
-  type: source
-  source_ids:
-  - PAR-0034
-- value: Isabel Ribeyro
-  type: source
-  source_ids:
-  - PAR-0034
 - value: Izabel Ribeira
   type: source
   source_ids:
   - PAR-0018
+  - PAR-0165
+  - PAR-0049
+  - PAR-0163
+  - GOV-0015
   note: >-
-    Recorded as "Izabel Ribeira" in her daughter Ritta Angélica's 1783 marriage
-    (PAR-0018), naming her among Ritta's parents.
+    Her usual form: in her son João's baptism (1751), her daughter Ritta's baptism (1764) and marriage
+    (1783), her husband's 1781 burial and will ("cazado com Izabel Ribeira", "sou Cazado Com Izabel
+    Ribeira de quem tenho doze filhos", PAR-0163, read on the image 2026-12-21), and her own 1785
+    petition and justification. Preferred name since 2026-12-21.
+- value: Izabel Ribeyro
+  type: source
+  source_ids:
+  - PAR-0164
+  note: As written in the original register of her 1751 marriage (margin "Izabel Ribeyro").
+- value: Isabel Ribeyro
+  type: source
+  source_ids:
+  - PAR-0034
+  note: As printed in the modern certified transcript of the 1751 marriage.
+- value: Izabel Ribeiro
+  type: source
+  source_ids:
+  - PAR-0166
+  note: As written in her son Ignacio's 1754 baptism.
+- value: Isabel Ribeiro
+  type: other
+  source_ids:
+  - PAR-0034
+  - GOV-0015
+  note: >-
+    Modern normalised form, used in the title of the certidão PAR-0034 and in the AHU catalogue of
+    GOV-0015; this repository's preferred name until 2026-12-21.
+- value: Dona Izabel Ribeira
+  type: source
+  source_ids:
+  - GOV-0015
+  - PAR-0170
+  note: >-
+    With the honorific: "D. Izabel Rib.ra" in her 1785 petition and "Dona Izabel Ribeira" in the
+    annexed justification; also "Dona Izabel Ribeira" in her grandson Francisco's 1792 baptism.
 event_ids:
 - E-0112
 - E-0070
 - E-0076
+- E-0177
+- E-0178
+- E-0187
+- E-0190
 family_ids:
 - F-0038
 - F-0046
+deliberate_omissions:
+- field: death
+  reason: >-
+    No death record proven. She was alive, a widow and unmarried in June–December 1785 (GOV-0015). A
+    Borda do Campo burial of 26 [uncertain: January] 1823 of an "Izabel Ribeira" names no spouse and no
+    age; it is a candidate only (triaged reviewed-lead), so no death event is created.
+  reason_pt: >-
+    Nenhum óbito provado. Estava viva, viúva e não recasada em junho–dezembro de 1785 (GOV-0015). Um
+    óbito da Borda do Campo de 26 de [incerto: janeiro] de 1823 de uma "Izabel Ribeira" não nomeia
+    cônjuge nem idade; é apenas candidato (triado reviewed-lead), pelo que não se cria evento de óbito.
 notes:
 - text: >-
-    Wife of João Rodrigues Valle (P-0078); married 22 February 1751 at the Matriz de
-    Nossa Senhora da Piedade da Borda do Campo (Barbacena), family F-0038 (PAR-0034).
-    "Natural e baptizada nesta freguesia" (Borda do Campo), legitimate daughter of
-    Manoel Nado Pestana and Anna Francisca (named in PAR-0034; now modelled as P-0094
-    × P-0095, family F-0046, on strong (informant-reported) evidence — no records of
-    their own located). Her daughter Rita's 1764 baptism (PAR-0049) corroborates this
-    couple as Rita's maternal grandparents and adds — ink-damaged, so a lead — that
-    Manoel Pestana was "natural da freguesia de Nossa Senhora do Rosário da Ilha de São
-    Jorge" (Açores), the Azorean origin behind the couple's Portuguese nationality
-    (P-0094/P-0095) — kept as a tentative read until a clearer image or corroborating
-    record.
+    Wife of João Rodrigues Valle (P-0078); married 22 February 1751 at the Matriz de Nossa Senhora da
+    Piedade da Borda do Campo (Barbacena), family F-0038 (original register PAR-0164; certidão PAR-0034;
+    E-0070). "Natural e baptizada nesta freguezia", legitimate daughter of Manoel Machado Pestana and
+    Anna Francisca (P-0094 × P-0095, family F-0046) — now confirmed by her marriage and her children's
+    baptisms of 1751, 1754 and 1764 (PAR-0165, PAR-0166, PAR-0049). Her grandparents are modelled:
+    João Machado Pestana × Anna Pereira Maciel of Rosais, São Jorge (F-0083), and Lourenço Garcia
+    Fontoura of the termo of Barcelos × Izabel Ribeira de Lima of São Paulo (F-0084), both from her
+    brother Manoel's 1749 baptism (PAR-0167).
   text_pt: >-
-    Esposa de João Rodrigues Valle (P-0078); casou-se em 22 de fevereiro de 1751
-    na Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena), família
-    F-0038 (PAR-0034). "Natural e baptizada nesta freguesia" (Borda do Campo),
-    filha legítima de Manoel Nado Pestana e Anna Francisca (nomeados em PAR-0034; agora
-    modelados como P-0094 × P-0095, família F-0046, com base em evidência forte
-    (informada) — nenhum registro próprio localizado). O batismo de 1764 de sua filha
-    Rita (PAR-0049) corrobora este casal como avós maternos de Rita e acrescenta —
-    danificado por tinta, portanto uma pista — que Manoel Pestana era "natural da
-    freguesia de Nossa Senhora do Rosário da Ilha de São Jorge" (Açores), a origem
-    açoriana por trás da nacionalidade portuguesa do casal (P-0094/P-0095) — mantida
-    como leitura tentativa até uma imagem mais nítida ou registro corroborante.
+    Mulher de João Rodrigues Valle (P-0078); casou-se em 22 de fevereiro de 1751 na Matriz de Nossa
+    Senhora da Piedade da Borda do Campo (Barbacena), família F-0038 (assento original PAR-0164;
+    certidão PAR-0034; E-0070). "Natural e baptizada nesta freguezia", filha legítima de Manoel Machado
+    Pestana e Anna Francisca (P-0094 × P-0095, família F-0046) — agora confirmado pelo seu casamento e
+    pelos batismos dos filhos de 1751, 1754 e 1764 (PAR-0165, PAR-0166, PAR-0049). Os avós estão
+    modelados: João Machado Pestana × Anna Pereira Maciel, dos Rosais, São Jorge (F-0083), e Lourenço
+    Garcia Fontoura, do termo de Barcelos × Izabel Ribeira de Lima, de São Paulo (F-0084), ambos pelo
+    batismo do irmão Manoel em 1749 (PAR-0167).
 - text: >-
-    Mother of Ritta Angélica Rodrigues (P-0058), who married Joaquim José Ferreira
-    de Toledo (P-0057); hence a direct maternal-line ancestor of Eliza Balbina de
-    Toledo (P-0017). The child link (Isabel as Rita's mother) is now PRIMARY via
-    Rita's own 1764 baptism (PAR-0049), which names her — superseding the earlier
-    strong-evidence name-match (PAR-0018). See F-0038.
+    Name (correction C4, 2026-12-21). Preferred name changed from "Isabel Ribeiro" to "Izabel Ribeira",
+    the form of most of her own records; "Isabel Ribeiro" is kept as a variant. SUPERSEDED: the form
+    "Izabel (Isabel) Ribeiro de Lima" used in the retrieval research profile, in a published genealogy
+    and in the abstract of PAR-0049 is not hers — no record of her carries "de Lima". "Izabel Ribeira de
+    Lima" is her maternal grandmother (P-0167), so named in the 1745 marriage of her aunt Izabel
+    Francisca (PAR-0168); she carried that grandmother's forename and surname.
   text_pt: >-
-    Mãe de Ritta Angélica Rodrigues (P-0058), que se casou com Joaquim José
-    Ferreira de Toledo (P-0057); portanto, uma ancestral direta da linha materna
-    de Eliza Balbina de Toledo (P-0017). A ligação filial (Isabel como mãe de Rita) é
-    agora PRIMÁRIA por meio do próprio batismo de 1764 de Rita (PAR-0049), que a
-    nomeia — superando a anterior correspondência de nomes de evidência forte
-    (PAR-0018). Ver F-0038.
+    Nome (correção C4, 2026-12-21). Nome preferido mudado de "Isabel Ribeiro" para "Izabel Ribeira", a
+    forma da maioria dos seus próprios registos; "Isabel Ribeiro" fica como variante. SUPERADO: a forma
+    "Izabel (Isabel) Ribeiro de Lima" usada no perfil de pesquisa da recolha, numa genealogia publicada
+    e no resumo de PAR-0049 não é dela — nenhum registo seu traz "de Lima". "Izabel Ribeira de Lima" é a
+    avó materna (P-0167), assim nomeada no casamento de 1745 da tia Izabel Francisca (PAR-0168); ela
+    levou o nome próprio e o apelido dessa avó.
 - text: >-
-    Nationality Brazilian: "natural e baptizada nesta freguesia" (Borda do Campo /
-    Barbacena, MG) per PAR-0034 — a documented birthplace. No birth or death record
-    located.
+    Nationality Brazilian: born and baptised in the Borda do Campo parish (E-0112; PAR-0164, PAR-0034,
+    PAR-0166, PAR-0049). Her grandson Francisco's baptism at the Capela da Ressaca, 22 July 1792, names
+    her "Dona Izabel Ribeira, natural e baptizada na Capella do Ribeiraõ de Barbacena" (FamilySearch DGS
+    110737932 image 170, read on the image 2026-12-21; PAR-0170 — cited on the "Dona Izabel Ribeira"
+    variant, and to be added to E-0112 with its reciprocal link). Her son João (1751) and
+    Ignacio (1754) and her brother Manoel (1749) were baptised at that Ribeirão chapel.
   text_pt: >-
-    Nacionalidade brasileira: "natural e baptizada nesta freguesia" (Borda do
-    Campo / Barbacena, MG) conforme PAR-0034 — um local de nascimento
-    documentado. Nenhum registro de nascimento ou óbito localizado.
+    Nacionalidade brasileira: nascida e batizada na freguesia da Borda do Campo (E-0112; PAR-0164,
+    PAR-0034, PAR-0166, PAR-0049). O batismo do neto Francisco na Capela da Ressaca, 22 de julho de 1792,
+    nomeia-a "Dona Izabel Ribeira, natural e baptizada na Capella do Ribeiraõ de Barbacena" (FamilySearch
+    DGS 110737932 imagem 170, lido na imagem em 2026-12-21; PAR-0170 — citado na variante "Dona Izabel
+    Ribeira", e a acrescentar a E-0112 com o vínculo recíproco). Os filhos João
+    (1751) e Ignacio (1754) e o irmão Manoel (1749) foram batizados nessa capela do Ribeirão.
+- text: >-
+    Widow by June 1785 and tutor of her children (E-0187; GOV-0015): as "D. Izabel Rib.ra Viuva que ficou
+    do Cap.m Joaõ Roiz Valle" she petitioned the Crown to be tutor of her minor children "enquanto se naõ
+    cazar"; the juiz de órfãos took her justification at the Arraial da Igreja Nova from 14 June 1785,
+    naming her son-in-law Joaquim José Ferreira de Toledo (P-0057) interim tutor; a witness, Manoel
+    Joaquim de Araujo, 31, declared himself her cousin; Lisbon granted the provisão on 20 December 1785.
+  text_pt: >-
+    Viúva em junho de 1785 e tutora dos filhos (E-0187; GOV-0015): como "D. Izabel Rib.ra Viuva que
+    ficou do Cap.m Joaõ Roiz Valle" requereu à Coroa ser tutora dos filhos menores "enquanto se naõ
+    cazar"; o juiz de órfãos fez a sua justificação no Arraial da Igreja Nova a partir de 14 de junho de
+    1785, nomeando tutor interino o genro Joaquim José Ferreira de Toledo (P-0057); uma testemunha,
+    Manoel Joaquim de Araujo, 31 anos, declarou-se seu primo; Lisboa passou a provisão em 20 de dezembro
+    de 1785.
+- text: >-
+    Mother of Ritta Angélica Rodrigues (P-0058), who married Joaquim José Ferreira de Toledo (P-0057);
+    the child link is primary via Ritta's 1764 baptism (PAR-0049), corroborated by her 1783 marriage
+    (PAR-0018). Her husband's will of 18 May 1781 names twelve living children — Maria, Anna, Manoel,
+    Ritta, Custodia, Francisca, Victoria, Joaquim, Francisco, Izabel, Joze and Ignacio (PAR-0163, read on
+    the image 2026-12-21); the 1754 baptism of Ignacio (PAR-0166) and the 1751 baptism of João, who is
+    not among the twelve (PAR-0165), are recorded on F-0038, where the other children are to be merged.
+  text_pt: >-
+    Mãe de Ritta Angélica Rodrigues (P-0058), que casou com Joaquim José Ferreira de Toledo (P-0057); o
+    vínculo filial é primário pelo batismo de Ritta em 1764 (PAR-0049), corroborado pelo casamento dela
+    em 1783 (PAR-0018). O testamento do marido de 18 de maio de 1781 nomeia doze filhos vivos — Maria,
+    Anna, Manoel, Ritta, Custodia, Francisca, Victoria, Joaquim, Francisco, Izabel, Joze e Ignacio
+    (PAR-0163, lido na imagem em 2026-12-21); o batismo de Ignacio de 1754 (PAR-0166) e o de João de 1751,
+    que não está entre os doze (PAR-0165), estão registados em F-0038, onde os outros filhos devem ser
+    juntados.
+- text: >-
+    Leads not promoted (2026-12-21). (1) Candidate baptism, Borda do Campo, 19 November 1738: "Izabel
+    filha de Manoel" — the parents' surnames, the mother and the godparents are faded past reading
+    (FamilySearch DGS 4531674 image 642). The date matches a compiled study, but identity is unproven;
+    if it were hers she married at about twelve, the canonical minimum. (2) Candidate burial, Borda do
+    Campo matriz, 26 [uncertain: January] 1823 (FS index: February): "Izabel Ribeira", buried in a
+    sepultura da Fábrica with the Irmandades do Santíssimo, Almas and Boa Morte and about ten priests
+    saying mass — no spouse, no age (FamilySearch DGS 4531682 image 584, read 2026-12-21). The burial's
+    scale fits a captain's widow of standing, but the name is common. Next action: the 1781 inventory
+    of João Valle (Juízo dos Órfãos, Vila de São José; Museu Regional / IPHAN, São João del-Rei), which
+    would state her age.
+  text_pt: >-
+    Pistas não promovidas (2026-12-21). (1) Batismo candidato, Borda do Campo, 19 de novembro de 1738:
+    "Izabel filha de Manoel" — os apelidos dos pais, a mãe e os padrinhos estão apagados (FamilySearch
+    DGS 4531674 imagem 642). A data coincide com um estudo compilado, mas a identidade não está provada;
+    se fosse o dela, teria casado com cerca de doze anos, o mínimo canónico. (2) Óbito candidato, matriz
+    da Borda do Campo, 26 de [incerto: janeiro] de 1823 (índice FS: fevereiro): "Izabel Ribeira",
+    sepultada em sepultura da Fábrica com as Irmandades do Santíssimo, Almas e Boa Morte e cerca de dez
+    sacerdotes a dizer missa — sem cônjuge nem idade (FamilySearch DGS 4531682 imagem 584, lido em
+    2026-12-21). A escala do enterro condiz com a viúva de um capitão com posição, mas o nome é comum.
+    Próxima ação: o inventário de 1781 de João Valle (Juízo dos Órfãos, Vila de São José; Museu Regional
+    / IPHAN, São João del-Rei), que declararia a idade dela.
+- text: >-
+    2026-12-21 (cross-reference) — She was widowed on 22 June 1781, when her husband was buried in the
+    Matriz of the Borda do Campo "cazado com Izabel Ribeira" (PAR-0163; E-0177). In his will of 18 May
+    1781 he "nomeyo e instituo por erdeira do Remanescente de minha terça … minha mulher Izabel Rib.ra"
+    (PAR-0163; E-0178) — the free third's remainder, beside her own meação.
+  text_pt: >-
+    2026-12-21 (referência cruzada) — Enviuvou a 22 de junho de 1781, quando o marido foi sepultado na
+    Matriz da Borda do Campo "cazado com Izabel Ribeira" (PAR-0163; E-0177). No testamento de 18 de maio
+    de 1781 ele "nomeyo e instituo por erdeira do Remanescente de minha terça … minha mulher Izabel
+    Rib.ra" (PAR-0163; E-0178) — o remanescente da terça, além da sua própria meação.
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** Stated "natural e baptizada nesta freguesia" of the Borda do Campo (Barbacena) in the 1751 marriage act (PAR-0034) — a documented local birth that makes her the Brazilian half of a cross-Atlantic couple, and the reason her husband acquired a parish.
 
-  - **[PROVEN]** The witnesses at her wedding were **Coronel Joseph Lopes de Oliveira** and Ignacio Rodrigues Guimaraens; thirteen years later the godmother at her daughter Ritta's baptism was **Maria, daughter of José Lopes de Oliveira** (PAR-0049). Since the groom was a newly-arrived Portuguese immigrant, the likelier reading is that the Lopes de Oliveira connection came through *her* side — the local family's standing, lent to the marriage.
+  - **[PROVEN]** She was a "Dona" by 1785: the girl married in 1751 with no honorific signed her petition
+  to the Queen as "D. Izabel Rib.ra", widow of a Capitão (GOV-0015), and her grandson's baptism of 1792
+  calls her "Dona Izabel Ribeira" too.
 
-  - **[INFERRED]** If the ink-damaged reading of her daughter's 1764 baptism holds, her father Manoel Nado Pestana was a native of the Ilha de São Jorge (Açores). That would make her a Brazilian-born daughter of Azorean parents — so her own "local" status was itself only one generation deep, in a district where almost everyone was recently from somewhere.
 
-  - **[INFERRED]** Her daughter Ritta's 1783 marriage records her as "Izabel Ribeira" (PAR-0018) — a different phonetic rendering of the same woman. "Ribeiro / Ribeyro / Ribeira" across three acts is scribal convention, not inconsistency.
+  - **[PROVEN]** Widowed with minors still at home, she asked the Crown to let her be their tutor herself
+  "enquanto se naõ cazar" — and got it (Lisbon, 20 December 1785). Four witnesses swore that she lived
+  "com onestidade e recolhimento", kept and educated "seus filhos e filhas", and had increased the estate
+  "com aumento louvavel" (GOV-0015).
 
-  - **[CONTEXTUAL]** Her 1751 marriage at the Matriz de N.S. da Piedade da Borda do Campo places her in colonial Minas Gerais near the peak of the gold economy: the Barbacena district lay on the road between the mining heartland and the Atlantic coast, drew Portuguese immigrants, and produced exactly the mixed-origin couples she and João represent.
+
+  - **[PROVEN]** Her ancestry is Atlantic three ways: an Azorean father from Rosais, São Jorge (Manoel
+  Machado Pestana); a mother born at São José del-Rei (Anna Francisca); and, behind her mother, a
+  Minhoto grandfather from the termo of Barcelos and a paulista grandmother, Izabel Ribeira de Lima, whose
+  name she bore (PAR-0167).
+
+
+  - **[PROVEN]** The "de Lima" long attached to her is her grandmother's. No record of her own uses it
+  (correction C4).
+
+
+  - **[PROVEN]** The estate on the Rio Alberto Dias that her husband bought from her parents — by 1773
+  "tres Fazendas" made into one — bordered on the north and east the fazenda of the Tenente Coronel José
+  Lopes de Oliveira (GOV-0014; AHU Cx. 112 D. 8899). If he is the Coronel Joseph Lopes de Oliveyra who witnessed her
+  wedding in 1751, and whose daughter held Ritta at the font in 1764, that tie was in part neighbourhood
+  through her family's land. [PROVEN for the boundary; the identification and the inference INFERRED]
+
 
   ## Identity
 
-  **Isabel Ribeiro** (also *Isabel Ribeyro*; recorded *Izabel Ribeira* in her daughter's marriage). Brazilian — "natural e baptizada nesta freguesia" of the Borda do Campo (Barbacena, Minas Gerais) per the 1751 marriage act [PROVEN of the documented birthplace] (PAR-0034). (The retrieval synthesis's "de Lima" and "birth/parents unknown" are superseded by that held certidão.) Mother of Ritta Angélica Rodrigues (P-0058) and so 2nd-great-grandmother of Eliza Balbina de Toledo (P-0017) on the maternal Toledo line.
 
-  - **Parents:** legitimate daughter of Manoel Nado Pestana and Anna Francisca — named in PAR-0034 and modelled as P-0094 × P-0095 (family F-0046) on strong-evidence; their Azorean origin (Ilha de São Jorge, per the tentative PAR-0049 read) and their own records remain a [LEAD].
+  **Izabel Ribeira** (also *Izabel Ribeyro* 1751, *Izabel Ribeiro* 1754, *Dona Izabel Ribeira* 1785/1792;
+  normalised *Isabel Ribeiro*). Brazilian — "natural e baptizada nesta freguezia" of the Borda do Campo
+  (1751), baptised at its Capela do Ribeirão (1792). [PROVEN]
 
-  - **Marriage:** married João Rodrigues Valle (P-0078) on 22 February 1751 at the Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena) — [PROVEN] (PAR-0034; E-0070; family F-0038).
 
-  - **Birth and death:** no record located beyond the statement of her local birth in the 1751 act, independently echoed by Ritta's 1764 baptism, which records her mother "natural desta freguesia" (PAR-0049). [OPEN]
+  **Position in the tree.** Mother of Ritta Angélica Rodrigues (P-0058); 2nd-great-grandmother of both
+  Simplício José Ferreira Armond (P-0016) and Eliza Balbina de Toledo (P-0017); 6×-great-grandmother of
+  Juan Carlos Muniz Armond (P-0001), through Ritta and Ladisláo Egydio Ferreira de Toledo (P-0056).
+
+
+  - **Parents:** Manoel Machado Pestana (P-0094) × Anna Francisca (P-0095), family F-0046 — [confirmed]
+  by her marriage (PAR-0164, PAR-0034) and three of her children's baptisms (PAR-0165, PAR-0166, PAR-0049).
+
+  - **Grandparents:** João Machado Pestana × Anna Pereira Maciel (F-0083); Lourenço Garcia Fontoura ×
+  Izabel Ribeira de Lima (F-0084) — [strong-evidence], from her brother Manoel's 1749 baptism (PAR-0167).
+
+  - **Marriage:** João Rodrigues Valle (P-0078), 22 February 1751, Matriz da Borda do Campo — [PROVEN]
+  (PAR-0164; PAR-0034; E-0070).
+
+  - **Birth:** Borda do Campo parish; date unknown (E-0112). A candidate baptism of 19 November 1738 is a
+  lead only. [OPEN]
+
+  - **Widowhood:** before 14 June 1785 (E-0187). **Death:** not proven; a candidate burial of 1823 is a
+  lead only. [OPEN]
+
 
   ## Standing and profession
 
-  - **Nothing is recorded of her in her own right** — no occupation, no property, no act in which she is a party. As for almost every married woman of her time and place, the archive knows her as a daughter, a bride and a mother. [OPEN]
 
-  - **Literacy — [UNCLASSIFIABLE]:** no signable held record; the 1751 certidão and the 1764 baptism carry the officiant's hand, not hers.
+  - **Widow and tutor** [PROVEN]: granted the tutela of her own children by royal provisão in 1785 — a
+  grant that, in her petition's words, needed "especial graça de V. Mag.e dispensando na Ley em
+  contrario"; the justification credited her with governing the household and increasing the estate.
 
-  - **Her standing was what she brought to the marriage rather than what she held:** local birth, local baptism, local parents and — on the evidence of the witness list — a family that could bring a Coronel to a wedding. [PROVEN for the origin; the attribution of the Coronel tie to her side INFERRED]
+  - **The honorific "Dona"** appears for her by 1785 [PROVEN]; she was not so styled in 1751 — a sign of
+  the household's rise [INFERRED].
+
+  - **Literacy — [UNCLASSIFIABLE]:** her petition was written by a procurator in Lisbon and the
+  justification by the escrivão; no signature of hers is held.
+
 
   ## Family and social network
 
-  - **Husband:** João Rodrigues Valle (P-0078), a Portuguese immigrant from Ruivais, Braga.
 
-  - **Daughter (our line):** Ritta Angélica Rodrigues (P-0058) [PROVEN], who married Joaquim José Ferreira de Toledo (P-0057). Ritta's 1764 baptism (PAR-0049; E-0076) names her as the mother — "Isabel Ribeira, natural desta freguesia" — so the P-0079 → P-0058 link is primary; her 1783 marriage also names the mother "Izabel Ribeira" (PAR-0018), corroborating it.
+  - **Husband:** João Rodrigues Valle (P-0078), Portuguese, of Ruivães (Braga); Capitão by the time of his
+  death (GOV-0015); died 1781.
 
-  - **Her documented circle:** Coronel Joseph Lopes de Oliveira and Ignacio Rodrigues Guimaraens witnessed her marriage (1751); Silvestre de Lima, *solteiro*, and Maria, daughter of José Lopes de Oliveira, were her daughter's godparents (1764), "todos desta freguesia". The same local house at both events, thirteen years apart. [PROVEN]
+  - **Children:** Ritta Angélica Rodrigues (P-0058) [PROVEN]; João, baptised 17 November 1751 (their first
+  known child, nine months after the wedding) and Ignacio, baptised 1 December 1754 (documented children
+  of F-0038); her husband's will of 18 May 1781 names twelve living children — Maria, Anna, Manoel,
+  Ritta, Custodia, Francisca, Victoria, Joaquim, Francisco, Izabel, Joze and Ignacio (PAR-0163). João of
+  1751 is not among them.
 
-  - **Her parents** (P-0094 × P-0095) are named only in her marriage act, with no records of their own; if the 1764 reading holds, they were Azorean migrants to the Borda do Campo. [LEAD]
+  - **Brother:** Manoel, baptised 29 September 1749 (PAR-0167). **Aunt:** Izabel Francisca de Jesus, wife
+  of João Marques Vianna (PAR-0168).
+
+  - **Her documented circle:** Coronel Joseph Lopes de Oliveyra and Ignacio Rodriguez Guimaraens
+  (witnesses, 1751); Silvestre de Lima and Maria, daughter of José Lopes de Oliveira (Ritta's
+  godparents, 1764); her son-in-law Joaquim José Ferreira de Toledo (interim tutor, 1785); a cousin,
+  Manoel Joaquim de Araujo of the Fazenda do Jacob (witness, 1785). [PROVEN]
+
 
   ## What we can extrapolate
 
-  - **Her value in this marriage was structural, and it was the more valuable half** [INFERRED]. He brought youth, a crossing and no land; she brought a parish. In a colonial district, being "natural e baptizada nesta freguesia" meant baptismal kin, neighbours, godparent obligations and a name people recognised — the social collateral an immigrant could not purchase at any price. The marriage is a straightforward exchange of what each side had, and the record of who attended shows it worked.
 
-  - **The Coronel almost certainly came through her** [INFERRED]. A Portuguese immigrant of twenty-two, in the district a few years at most, does not by himself command the district's senior militia officer as a wedding witness; a local bride's family plausibly does. The persistence of the tie — the same Lopes de Oliveira house as godparents in 1764 — reads as a standing relationship of her family's, extended to the household she founded.
+  - **A third-generation settler family, not a newcomer's** [INFERRED]. Her mother was born in the comarca
+  and her maternal grandmother in São Paulo; her "natural desta freguezia" rested on two generations of
+  settlement in the Rio das Mortes district. The 1751 groom, a recent Minho immigrant, married into
+  that.
 
-  - **"Local" in the Borda do Campo of 1751 meant one generation deep** [LEAD-contingent / CONTEXTUAL]. If her father was from the Ilha de São Jorge, she was a first-generation Brazilian, and the "natural desta freguesia" that gave her husband his footing was itself the product of an earlier crossing. The Barbacena district was a society of recent arrivals in which one generation of residence already conferred the standing that newcomers married for.
+  - **Land came with her** [INFERRED]. Her husband's main holding — the fazenda at São Miguel on the Rio
+  Alberto Dias — was bought from her father and mother (GOV-0014; AHU Cx. 112 D. 8899). The marriage gave João
+  Valle both a local family and its land.
 
-  - **Nothing she had was transmissible as property, and everything she had was transmissible as position** [INFERRED / CONTEXTUAL]. No dowry, holding or inheritance is documented for her. What passed down was placement: her daughter Ritta, baptised with the Coronel's daughter as godmother, married the son of a Capitão in 1783. Brazilian partible succession would have split any material estate equally among her children; what it could not split, and what actually carried this family upward, was the network she had been born into.
+  - **She ran the house after 1781** [INFERRED from GOV-0015]. Asking to be tutor herself, to keep the
+  children "debaixo de sua administraçaõ", and proving the estate had grown, she was the head of the
+  Valle household for at least the years after her husband's death.
 
-  - **Education was not part of her inheritance either way** [CONTEXTUAL]. Schooling in colonial Minas was a purchased, class-linked privilege, and for women of even propertied houses it was rarely bought. Her verdict stays unclassifiable because no record ever asked her to write — the same structural silence that surrounds every woman in this cluster, and which only breaks, in the negative, three generations later when her descendant Mathilde Maria de Jesus is attested signing *a rogo*.
 
   ## Open questions
 
-  - Her own baptism and death, which should sit in the Borda do Campo / Barbacena registers. [OPEN]
 
-  - The further identity of her parents, Manoel Nado Pestana × Anna Francisca, and whether the Ilha de São Jorge origin holds. A clearer image of the 1764 grandparent clause, or an Azorean record, would settle it. [OPEN / LEAD]
+  - Her baptism (the 1738 candidate is unreadable) and her death (the 1823 candidate names no spouse).
+  The 1781 inventory of João Valle would give her age. [OPEN]
 
-  - Whether the Lopes de Oliveira tie was hers or her husband's. No record states it; the inference above rests on the chronology. [OPEN]
+  - The twelve children of the 1781 will, and which were the minors of 1785. [OPEN — to be merged]
+
 
   ## Sources held (this repository)
 
-  - PAR-0034 (1751 Borda do Campo marriage certidão — her marriage, her local birth, her parents and the witnesses) · PAR-0049 (1764 Barbacena baptism of her daughter Ritta — names her as the mother, "natural desta freguesia", and the godparents; the primary that makes the P-0079 → P-0058 link direct) · PAR-0018 (1783 Barbacena marriage of her daughter Ritta — corroborates the child link).
+
+  - PAR-0164 (original 1751 marriage) · PAR-0034 (its certidão) · PAR-0165 (1751 baptism of her son João)
+  · PAR-0166 (1754 baptism of her son Ignacio) · PAR-0049 (1764 baptism of her daughter Ritta) · PAR-0018
+  (1783 marriage of Ritta) · GOV-0015 (1785 petition and tutela) · PAR-0167 (1749 baptism of her brother
+  Manoel — her grandparents) · PAR-0168 (1745 marriage of her aunt — her grandmother's full name).
+
+  - PAR-0163 (her husband's 1781 burial and will — "Cazado Com Izabel Ribeira", twelve children) ·
+  GOV-0014 (the 1773 sesmaria, AHU Cx. 112 D. 8899 — the land bought from her parents) · PAR-0170 (her
+  grandson Francisco's 1792 baptism — "natural e baptizada na Capella do Ribeiraõ de Barbacena").
+
 
   ## Regional and migration context
 
-  A Barbacena-born woman of the Borda do Campo district in the Campo das Vertentes of Minas Gerais, she married a Minho immigrant — the Brazilian half of a colonial-Brazil plus north-west-Portugal couple typical of the 18th-century Barbacena free-colonist milieu. [CONTEXTUAL] The Minho → Minas emigration driver attaches to her husband's Rodrigues/Valle line, not securely to her own: an ink-damaged reading of her daughter Ritta's 1764 baptism names her father, Manoel Nado Pestana, as a native of Nossa Senhora do Rosário, Ilha de São Jorge (Açores) — which, if confirmed, would re-root her paternal side to the Azores rather than to the Braga-Minho line, and would make hers a household descended from an earlier and quite separate Atlantic crossing. [LEAD]
+
+  Born and married in the Borda do Campo, the parish of Barbacena on the Caminho Novo between the mines
+  and Rio de Janeiro, in the Comarca do Rio das Mortes. [CONTEXTUAL] Her parents' and grandparents'
+  origins — Azores, Minho, São Paulo — are the three currents that settled that district in the first
+  half of the eighteenth century. [CONTEXTUAL]
+
 
   ## Where to go today
 
-  - **Where she was born, married and lived (Borda do Campo):** Catedral N.S. da Piedade, Barbacena, MG (municipality anchor; rural holdings unpinned) [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)
+
+  - **Where she was baptised, married and widowed:** Catedral Basílica de Nossa Senhora da Piedade,
+  Barbacena, MG (the Ribeirão chapel and the Alberto Dias fazenda are not pinned) [APPROX] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** Declarada "natural e baptizada nesta freguesia" da Borda do Campo (Barbacena) no ato de casamento de 1751 (PAR-0034) — nascimento local documentado que faz dela a metade brasileira de um casal transatlântico e a razão pela qual seu marido adquiriu uma freguesia.
 
-  - **[PROVEN]** As testemunhas de seu casamento foram o **Coronel Joseph Lopes de Oliveira** e Ignacio Rodrigues Guimaraens; treze anos depois, a madrinha no batismo de sua filha Ritta foi **Maria, filha de José Lopes de Oliveira** (PAR-0049). Como o noivo era um imigrante português recém-chegado, a leitura mais provável é que a ligação com os Lopes de Oliveira viesse do lado *dela* — a posição da família local, emprestada ao casamento.
+  - **[PROVEN]** Era "Dona" em 1785: a moça que casou em 1751 sem tratamento assinou o requerimento à
+  Rainha como "D. Izabel Rib.ra", viúva de um Capitão (GOV-0015), e o batismo do neto em 1792 também a
+  chama "Dona Izabel Ribeira".
 
-  - **[INFERRED]** Se a leitura danificada por tinta do batismo de sua filha em 1764 se sustentar, seu pai Manoel Nado Pestana era natural da Ilha de São Jorge (Açores). Isso faria dela filha, nascida no Brasil, de pais açorianos — de modo que sua própria condição de "local" tinha apenas uma geração de profundidade, num distrito em que quase todos vinham havia pouco de algum lugar.
 
-  - **[INFERRED]** O casamento de sua filha Ritta em 1783 a registra como "Izabel Ribeira" (PAR-0018) — outra grafia fonética da mesma mulher. "Ribeiro / Ribeyro / Ribeira" em três atos é convenção de escrivão, não inconsistência.
+  - **[PROVEN]** Viúva com filhos menores em casa, pediu à Coroa para ser ela própria a tutora "enquanto
+  se naõ cazar" — e conseguiu (Lisboa, 20 de dezembro de 1785). Quatro testemunhas juraram que vivia "com
+  onestidade e recolhimento", mantinha e educava "seus filhos e filhas" e aumentara os bens "com aumento
+  louvavel" (GOV-0015).
 
-  - **[CONTEXTUAL]** Seu casamento de 1751 na Matriz de N.S. da Piedade da Borda do Campo a situa nas Minas Gerais coloniais perto do auge da economia do ouro: o distrito de Barbacena ficava na estrada entre o coração minerador e o litoral atlântico, atraía imigrantes portugueses e produzia exatamente os casais de origem mista que ela e João representam.
+
+  - **[PROVEN]** A sua ascendência é atlântica de três maneiras: pai açoriano dos Rosais, São Jorge
+  (Manoel Machado Pestana); mãe nascida em São José del-Rei (Anna Francisca); e, por trás da mãe, um avô
+  minhoto do termo de Barcelos e uma avó paulista, Izabel Ribeira de Lima, cujo nome ela levou
+  (PAR-0167).
+
+
+  - **[PROVEN]** O "de Lima" que há muito lhe davam é da avó. Nenhum registo seu o usa (correção C4).
+
+
+  - **[PROVEN]** A fazenda do Rio Alberto Dias que o marido comprou aos pais dela — em 1773 "tres
+  Fazendas" feitas numa só — confrontava, a norte e a leste, com a fazenda do Tenente Coronel José Lopes
+  de Oliveira (GOV-0014; AHU Cx. 112 D. 8899). Se ele é o Coronel Joseph Lopes de Oliveyra que testemunhou o seu
+  casamento em 1751, e cuja filha levou Ritta à pia em 1764, esse laço foi em parte vizinhança pela terra
+  da família dela. [PROVEN quanto à confrontação; a identificação e a inferência são INFERRED]
+
 
   ## Identidade
 
-  **Isabel Ribeiro** (também *Isabel Ribeyro*; registrada *Izabel Ribeira* no casamento da filha). Brasileira — "natural e baptizada nesta freguesia" da Borda do Campo (Barbacena, Minas Gerais), conforme o ato de casamento de 1751 [PROVEN quanto ao local de nascimento documentado] (PAR-0034). (O "de Lima" e o "nascimento/pais desconhecidos" da síntese de recuperação estão superados por essa certidão disponível.) Mãe de Ritta Angélica Rodrigues (P-0058) e, portanto, trisavó de Eliza Balbina de Toledo (P-0017) na linha materna Toledo.
 
-  - **Pais:** filha legítima de Manoel Nado Pestana e Anna Francisca — nomeados em PAR-0034 e modelados como P-0094 × P-0095 (família F-0046) com base em evidência forte; a origem açoriana deles (Ilha de São Jorge, conforme a leitura tentativa de PAR-0049) e seus próprios registros permanecem [LEAD].
+  **Izabel Ribeira** (também *Izabel Ribeyro* 1751, *Izabel Ribeiro* 1754, *Dona Izabel Ribeira*
+  1785/1792; normalizado *Isabel Ribeiro*). Brasileira — "natural e baptizada nesta freguezia" da Borda
+  do Campo (1751), batizada na sua Capela do Ribeirão (1792). [PROVEN]
 
-  - **Casamento:** casou-se com João Rodrigues Valle (P-0078) em 22 de fevereiro de 1751 na Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena) — [PROVEN] (PAR-0034; E-0070; família F-0038).
 
-  - **Nascimento e óbito:** nenhum registro localizado além da declaração de nascimento local no ato de 1751, ecoada de modo independente pelo batismo de Ritta em 1764, que registra a mãe "natural desta freguesia" (PAR-0049). [OPEN]
+  **Posição na árvore.** Mãe de Ritta Angélica Rodrigues (P-0058); trisavó tanto de Simplício José
+  Ferreira Armond (P-0016) como de Eliza Balbina de Toledo (P-0017); heptavó de Juan Carlos Muniz Armond
+  (P-0001), por Ritta e Ladisláo Egydio Ferreira de Toledo (P-0056).
+
+
+  - **Pais:** Manoel Machado Pestana (P-0094) × Anna Francisca (P-0095), família F-0046 — [confirmado]
+  pelo casamento (PAR-0164, PAR-0034) e por três batismos de filhos (PAR-0165, PAR-0166, PAR-0049).
+
+  - **Avós:** João Machado Pestana × Anna Pereira Maciel (F-0083); Lourenço Garcia Fontoura × Izabel
+  Ribeira de Lima (F-0084) — [evidência forte], pelo batismo do irmão Manoel em 1749 (PAR-0167).
+
+  - **Casamento:** João Rodrigues Valle (P-0078), 22 de fevereiro de 1751, Matriz da Borda do Campo —
+  [PROVEN] (PAR-0164; PAR-0034; E-0070).
+
+  - **Nascimento:** freguesia da Borda do Campo; data desconhecida (E-0112). Um batismo candidato de 19
+  de novembro de 1738 é só pista. [OPEN]
+
+  - **Viuvez:** antes de 14 de junho de 1785 (E-0187). **Óbito:** não provado; um óbito candidato de 1823
+  é só pista. [OPEN]
+
 
   ## Posição social e profissão
 
-  - **Nada está registrado sobre ela em nome próprio** — nenhuma ocupação, nenhuma propriedade, nenhum ato em que seja parte. Como para quase toda mulher casada de seu tempo e lugar, o arquivo a conhece como filha, noiva e mãe. [OPEN]
 
-  - **Alfabetização — [UNCLASSIFIABLE]:** nenhum registro assinável disponível; a certidão de 1751 e o batismo de 1764 trazem a mão do celebrante, não a dela.
+  - **Viúva e tutora** [PROVEN]: obteve por provisão régia, em 1785, a tutela dos próprios filhos —
+  graça que, nas palavras do requerimento, exigia "especial graça de V. Mag.e dispensando na Ley em
+  contrario"; a justificação creditava-lhe o governo da casa e o aumento dos bens.
 
-  - **Sua posição era o que trouxe ao casamento, e não o que possuía:** nascimento local, batismo local, pais locais e — pela lista de testemunhas — uma família capaz de levar um Coronel a um casamento. [PROVEN quanto à origem; a atribuição do vínculo com o Coronel ao lado dela é INFERRED]
+  - **O tratamento "Dona"** aparece para ela em 1785 [PROVEN]; não o tinha em 1751 — sinal da subida da
+  casa [INFERRED].
+
+  - **Alfabetização — [UNCLASSIFIABLE]:** o requerimento foi escrito por procurador em Lisboa e a
+  justificação pelo escrivão; nenhuma assinatura sua está guardada.
+
 
   ## Família e rede social
 
-  - **Marido:** João Rodrigues Valle (P-0078), imigrante português de Ruivais, Braga.
 
-  - **Filha (nossa linha):** Ritta Angélica Rodrigues (P-0058) [PROVEN], casada com Joaquim José Ferreira de Toledo (P-0057). O batismo de Ritta em 1764 (PAR-0049; E-0076) a nomeia mãe — "Isabel Ribeira, natural desta freguesia" —, de modo que o vínculo P-0079 → P-0058 é primário; o casamento de 1783 também nomeia a mãe "Izabel Ribeira" (PAR-0018), corroborando-o.
+  - **Marido:** João Rodrigues Valle (P-0078), português, de Ruivães (Braga); Capitão à data da morte
+  (GOV-0015); morto em 1781.
 
-  - **Seu círculo documentado:** o Coronel Joseph Lopes de Oliveira e Ignacio Rodrigues Guimaraens testemunharam seu casamento (1751); Silvestre de Lima, *solteiro*, e Maria, filha de José Lopes de Oliveira, foram padrinhos de sua filha (1764), "todos desta freguesia". A mesma casa local nos dois eventos, com treze anos de intervalo. [PROVEN]
+  - **Filhos:** Ritta Angélica Rodrigues (P-0058) [PROVEN]; João, batizado em 17 de novembro de 1751 (o
+  primeiro filho conhecido, nove meses após o casamento) e Ignacio, batizado em 1 de dezembro de 1754
+  (filhos documentados de F-0038); o testamento do marido de 18 de maio de 1781 nomeia doze filhos vivos
+  — Maria, Anna, Manoel, Ritta, Custodia, Francisca, Victoria, Joaquim, Francisco, Izabel, Joze e Ignacio
+  (PAR-0163). O João de 1751 não está entre eles.
 
-  - **Seus pais** (P-0094 × P-0095) são nomeados apenas em seu ato de casamento, sem registros próprios; se a leitura de 1764 se sustentar, eram migrantes açorianos na Borda do Campo. [LEAD]
+  - **Irmão:** Manoel, batizado em 29 de setembro de 1749 (PAR-0167). **Tia:** Izabel Francisca de Jesus,
+  mulher de João Marques Vianna (PAR-0168).
+
+  - **O seu círculo documentado:** o Coronel Joseph Lopes de Oliveyra e Ignacio Rodriguez Guimaraens
+  (testemunhas, 1751); Silvestre de Lima e Maria, filha de José Lopes de Oliveira (padrinhos de Ritta,
+  1764); o genro Joaquim José Ferreira de Toledo (tutor interino, 1785); um primo, Manoel Joaquim de
+  Araujo, da Fazenda do Jacob (testemunha, 1785). [PROVEN]
+
 
   ## O que podemos extrapolar
 
-  - **Seu valor neste casamento era estrutural, e era a metade mais valiosa** [INFERRED]. Ele trouxe juventude, uma travessia e nenhuma terra; ela trouxe uma freguesia. Num distrito colonial, ser "natural e baptizada nesta freguesia" significava parentela de pia, vizinhos, obrigações de compadrio e um nome que as pessoas reconheciam — o colateral social que um imigrante não podia comprar a preço algum. O casamento é uma troca direta do que cada lado tinha, e o registro de quem compareceu mostra que funcionou.
 
-  - **O Coronel quase certamente veio por ela** [INFERRED]. Um imigrante português de vinte e dois anos, no distrito havia poucos anos no máximo, não comanda sozinho o oficial miliciano mais graduado como testemunha de casamento; a família de uma noiva local, plausivelmente, sim. A persistência do vínculo — a mesma casa Lopes de Oliveira como padrinhos em 1764 — lê-se como relação estabelecida da família dela, estendida à casa que fundou.
+  - **Uma família de povoadores de terceira geração, não de recém-chegados** [INFERRED]. A mãe nasceu na
+  comarca e a avó materna em São Paulo; o seu "natural desta freguezia" assentava em duas gerações de
+  povoamento no Rio das Mortes. O noivo de 1751, imigrante minhoto recente, casou nisso.
 
-  - **"Local", na Borda do Campo de 1751, significava uma geração de profundidade** [dependente de LEAD / CONTEXTUAL]. Se seu pai era da Ilha de São Jorge, ela era brasileira de primeira geração, e o "natural desta freguesia" que deu pé ao marido era, ele próprio, produto de uma travessia anterior. O distrito de Barbacena era uma sociedade de chegados recentes, em que uma geração de residência já conferia a posição pela qual os recém-vindos se casavam.
+  - **A terra veio com ela** [INFERRED]. A posse principal do marido — a fazenda de São Miguel no Rio
+  Alberto Dias — foi comprada ao pai e à mãe dela (GOV-0014; AHU Cx. 112 D. 8899). O casamento deu a João Valle uma
+  família local e a sua terra.
 
-  - **Nada do que ela tinha era transmissível como propriedade, e tudo o que tinha era transmissível como posição** [INFERRED / CONTEXTUAL]. Nenhum dote, posse ou herança está documentado em seu nome. O que desceu foi colocação: sua filha Ritta, batizada com a filha do Coronel por madrinha, casou-se em 1783 com o filho de um Capitão. A sucessão partível brasileira teria dividido qualquer espólio material igualmente entre seus filhos; o que ela não podia dividir, e o que de fato levou esta família para cima, foi a rede em que ela nasceu.
+  - **Governou a casa depois de 1781** [INFERRED de GOV-0015]. Ao pedir para ser ela a tutora, para ter os
+  filhos "debaixo de sua administraçaõ", e ao provar que os bens tinham crescido, foi a cabeça da casa
+  Valle pelo menos nos anos seguintes à morte do marido.
 
-  - **A educação também não fez parte de sua herança, em nenhum sentido** [CONTEXTUAL]. A escolarização nas Minas coloniais era privilégio comprado e ligado à classe e, para mulheres mesmo de casas proprietárias, raramente era comprada. Seu veredito permanece inclassificável porque nenhum registro jamais lhe pediu que escrevesse — o mesmo silêncio estrutural que cerca todas as mulheres deste conjunto e que só se rompe, pela negativa, três gerações adiante, quando sua descendente Mathilde Maria de Jesus é atestada assinando *a rogo*.
 
   ## Questões em aberto
 
-  - Seu próprio batismo e óbito, que deveriam estar nos registros da Borda do Campo / Barbacena. [OPEN]
 
-  - A identidade ulterior de seus pais, Manoel Nado Pestana × Anna Francisca, e se a origem na Ilha de São Jorge se sustenta. Uma imagem mais nítida da cláusula dos avós de 1764, ou um registro açoriano, resolveria. [OPEN / LEAD]
+  - O seu batismo (o candidato de 1738 é ilegível) e o óbito (o candidato de 1823 não nomeia cônjuge). O
+  inventário de 1781 de João Valle daria a idade dela. [OPEN]
 
-  - Se o vínculo com os Lopes de Oliveira era dela ou do marido. Nenhum registro o declara; a inferência acima se apoia na cronologia. [OPEN]
+  - Os doze filhos do testamento de 1781, e quais eram os menores de 1785. [OPEN — a juntar]
+
 
   ## Fontes disponíveis (neste repositório)
 
-  - PAR-0034 (certidão de casamento na Borda do Campo, 1751 — seu casamento, seu nascimento local, seus pais e as testemunhas) · PAR-0049 (batismo de sua filha Ritta em Barbacena, 1764 — nomeia-a mãe, "natural desta freguesia", e dá os padrinhos; a fonte primária que torna direto o vínculo P-0079 → P-0058) · PAR-0018 (casamento de sua filha Ritta em Barbacena, 1783 — corrobora o vínculo filial).
+
+  - PAR-0164 (casamento original de 1751) · PAR-0034 (a sua certidão) · PAR-0165 (batismo de 1751 do
+  filho João) · PAR-0166 (batismo de 1754 do filho Ignacio) · PAR-0049 (batismo de 1764 da filha Ritta) ·
+  PAR-0018 (casamento de Ritta em 1783) · GOV-0015 (requerimento e tutela de 1785) · PAR-0167 (batismo de
+  1749 do irmão Manoel — os avós) · PAR-0168 (casamento de 1745 da tia — o nome completo da avó).
+
+  - PAR-0163 (óbito e testamento do marido em 1781 — "Cazado Com Izabel Ribeira", doze filhos) ·
+  GOV-0014 (a sesmaria de 1773, AHU Cx. 112 D. 8899 — a terra comprada aos pais dela) · PAR-0170 (batismo
+  do neto Francisco em 1792 — "natural e baptizada na Capella do Ribeiraõ de Barbacena").
+
 
   ## Contexto regional e migratório
 
-  Mulher nascida em Barbacena, do distrito da Borda do Campo, no Campo das Vertentes de Minas Gerais, casou-se com um imigrante minhoto — a metade brasileira de um casal Brasil colonial mais noroeste de Portugal, típico do meio de colonos livres de Barbacena no século XVIII. [CONTEXTUAL] O motor de emigração Minho → Minas liga-se à linha Rodrigues/Valle do marido, e não com segurança à dela: uma leitura danificada por tinta do batismo de sua filha Ritta em 1764 nomeia seu pai, Manoel Nado Pestana, como natural de Nossa Senhora do Rosário, Ilha de São Jorge (Açores) — o que, se confirmado, reenraizaria seu lado paterno nos Açores, e não na linha Braga-Minho, e faria da sua uma casa descendente de uma travessia atlântica anterior e bem distinta. [LEAD]
+
+  Nascida e casada na Borda do Campo, a freguesia de Barbacena no Caminho Novo entre as minas e o Rio de
+  Janeiro, na comarca do Rio das Mortes. [CONTEXTUAL] As origens dos pais e avós — Açores, Minho, São
+  Paulo — são as três correntes que povoaram esse distrito na primeira metade do século XVIII.
+  [CONTEXTUAL]
+
 
   ## Onde ir hoje
 
-  - **Onde nasceu, casou e viveu (Borda do Campo):** Catedral N.S. da Piedade, Barbacena, MG (âncora municipal; as posses rurais não estão fixadas) [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)
+
+  - **Onde foi batizada, casou e enviuvou:** Catedral Basílica de Nossa Senhora da Piedade, Barbacena, MG
+  (a capela do Ribeirão e a fazenda do Alberto Dias não estão localizadas) [APPROX] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)

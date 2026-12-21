@@ -1,0 +1,41 @@
+schema_version: 1
+id: E-0166
+event_type: marriage
+date:
+  kind: exact
+  value: "1690-10-08"
+  original_text: "\"Aos oito de Outubro de mil, e seis.tos e Noventa\""
+place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+participants:
+- person_id: P-0088
+  role: spouse
+- person_id: P-0089
+  role: spouse
+- person_id: P-0156
+  role: parent
+- person_id: P-0157
+  role: parent
+- person_id: P-0158
+  role: parent
+- person_id: P-0159
+  role: parent
+status: confirmed
+source_ids:
+- PAR-0152
+notes:
+- text: >-
+    Marriage of Gonçalo Rodrigues (P-0088), son of Gonçalo Jorge (P-0156) × Maria Gonçalves
+    (P-0157), and Eusébia Francisca (P-0089), daughter of João Francisco of Santa Leocádia (P-0158)
+    × Madalena [Fr.a?] (P-0159), on 8 October 1690 at São Martinho de Ruivães, officiant Sebastião
+    Rodrigues; witnesses Januario de Penna, Pedro Rodrigues and Miguel Dias (PAR-0152). Confirmed:
+    the couple's own act, consistent with their son's 1691 baptism, Gonçalo's 1708 burial and
+    Inácio's will. Supersedes, 2026-12-21, the conclusion that the couple married outside Ruivães.
+  text_pt: >-
+    Casamento de Gonçalo Rodrigues (P-0088), filho de Gonçalo Jorge (P-0156) × Maria Gonçalves
+    (P-0157), com Eusébia Francisca (P-0089), filha de João Francisco, de Santa Leocádia (P-0158) ×
+    Madalena [Fr.a?] (P-0159), a 8 de outubro de 1690 em São Martinho de Ruivães, celebrante
+    Sebastião Rodrigues; testemunhas Januario de Penna, Pedro Rodrigues e Miguel Dias (PAR-0152).
+    Confirmed: é o ato do próprio casal, coerente com o batismo do filho em 1691, o óbito de Gonçalo
+    em 1708 e o testamento de Inácio. Supera, 2026-12-21, a conclusão de que o casal casara fora de
+    Ruivães.

@@ -1,0 +1,22 @@
+schema_version: 1
+id: E-0191
+event_type: birth
+date:
+  kind: before
+  text: Before about 1720 (not stated)
+  latest: 1720
+  calculation: >-
+    Father of a child baptised on 7 January 1739 (PAR-0171), so born by about 1720 at the latest [INFERRED]. No age is held.
+place_text: >-
+  The Kingdom of Portugal — "natural do Reino" (PAR-0170); town and parish not stated
+participants:
+- person_id: P-0092
+  role: principal
+status: strong-evidence
+source_ids:
+- PAR-0170
+notes:
+- text: >-
+    Created 2026-12-21. Birthplace from his grandson Francisco's 1792 baptism: "Gaspar Francisco Ferreira natural do Reino" (PAR-0170) — "o Reino" being, in a Minas register of the period, the Kingdom of Portugal as opposed to the colony. Informant-reported a generation later, hence strong-evidence. No parish is named; nothing is inferred from the surname. The rejected Terceira identification (P-0131; owner decision 2026-10-10, STATUS conflict 18) is not revived by this: "do Reino" names no island and the Terceira man died there in 1727.
+  text_pt: >-
+    Criado em 2026-12-21. Naturalidade pelo batismo do neto Francisco em 1792: "Gaspar Francisco Ferreira natural do Reino" (PAR-0170) — sendo "o Reino", num livro mineiro da época, o Reino de Portugal por oposição à colónia. Informação dada uma geração depois, por isso strong-evidence. Não se nomeia freguesia; nada se infere do apelido. A identificação terceirense rejeitada (P-0131; decisão do proprietário de 2026-10-10, conflito 18 do STATUS) não é reaberta por isto: "do Reino" não nomeia ilha e o homem da Terceira morreu lá em 1727.

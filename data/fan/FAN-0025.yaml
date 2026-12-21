@@ -1,0 +1,95 @@
+schema_version: 1
+id: FAN-0025
+title: >-
+  5 August 1731 Rosais marriage of Manoel de Avila Marques and Maria [uncertain surname], with Joam
+  Machado Pestana as a witness
+title_pt: >-
+  Casamento de Manoel de Avila Marques e Maria [apelido incerto] nos Rosais, 5 de agosto de 1731,
+  tendo Joam Machado Pestana como testemunha
+record_type: Parish marriage register entry (casamento, original) — witness
+record_category: other
+usage: context
+event_date:
+  kind: exact
+  value: "1731-08-05"
+  original_text: >-
+    "Aos sinco dias do mes de Agosto de mil sete sentos trinta, e hum annos" [day uncertain on a
+    1111×808 px image]
+event_place_text: >-
+  Igreja Paroquial de Nossa Senhora do Rosário, Lugar dos Rosais, Ilha de São Jorge, Açores, Portugal
+repository:
+  name: Culturaçores — Biblioteca Digital (Região Autónoma dos Açores)
+  archive_or_registry: >-
+    Paróquia de Nossa Senhora do Rosário dos Rosais, Ilha de São Jorge (Diocese de Angra); register
+    held by the Arquivo Regional, Angra do Heroísmo
+  collection: SJR-VL-ROSAIS-C-1731-1741 (Rosais marriages, 1731–1741)
+  page: fol. 113 (right-hand page of the opening), first entry
+  image: Culturaçores SJR-VL-ROSAIS-C-1731-1741, image 0005
+  catalogue_reference: >-
+    Culturaçores SJR-VL-ROSAIS-C-1731-1741, image 0005. Found by the retrieval agent (2026-12-20) and
+    synced in handoff dfb7e146… as rec-rodrigues-valle-pestana-joao-testemunha-1731-rosais.jpg
+    (1111×808 px); value-gated by agent B2 and catalogued here 2026-12-21.
+access_date: "2026-12-21"
+language: pt-PT
+transcription: >-
+  [Right-hand page (fol. 113), first entry. Read on the image (1111×808 px) with enlarged crops on
+  2026-12-21 (agent B2 and the integration pass); the low resolution leaves several words uncertain,
+  marked. " / " marks a line break.] "Aos sinco dias do mes de Agosto de mil sete sentos / trinta, e
+  hum annos, nesta Parochial Igr.a de N. Snr.a do Rozario / Lugar dos Rozaes desta Ilha de S. George,
+  aonde os contrahentes / sam naturaes, e freguezes, e satisfizeram ao preceito da qua-/resma proxima
+  passada de 731, feitas as denunciaçoens / na forma do [uncertain: Sagrado Concilio], sem se
+  descobrir impedimento algum se rece-/beram solemnem.te in facie Ecclesiae por palavras de prez.te /
+  Manoel de Avila Marques, filho de Ant.o Dias Marques / ja defunto, e de sua m.er Maria de Avila de
+  [uncertain: Ribeira], / com Maria [uncertain: Alvares], f.a de Manoel [uncertain: Alvares Machado,
+  digo Mattos] / e de Izabel Fr.a [uncertain] ja defunta, naturaes e fre-/guezes desta sobredita
+  Parochial, em prezença de mim / Braz de Miranda Maciel, Cura [uncertain], e das testemunhas / que se
+  acharam prezentes, Joam Machado Pestana e Ant.o / Teixeira homens cazados mor.es neste ditto lugar,
+  e [uncertain: lhe dei] / as bençoens conforme os Ritos da S. M. Igr.a de Roma; e p.a constar / fis
+  este assento que assignei com as sobreditas test.as dia era ut / supra." [Signatures:] "Braz de
+  Miranda Maciel" / "Ant.o [uncertain: Vaz] Teixeira" / "Joam + M.do Pestana" — the witness signs with
+  a cross between his forename and "M.do Pestana", the same abbreviation of Machado as in his
+  granddaughter Izabel's 1751 marriage (PAR-0164).
+abstract: >-
+  Marriage at Nossa Senhora do Rosário, Rosais (São Jorge), on [uncertain: 5] August 1731 of Manoel de
+  Avila Marques, son of the late Ant.o Dias Marques, and a Maria whose surname and parents are only
+  partly legible, before the cura Braz de Miranda Maciel. The witnesses were "Joam Machado Pestana e
+  Ant.o Teixeira homens cazados mor.es neste dito lugar"; João signs "Joam + M.do Pestana" with a
+  cross. If the witness is João Machado Pestana (P-0164) [probable identification], he was alive,
+  married and living at Rosais in August 1731, which bounds his death (before 10 May 1739, E-0186)
+  from below, and he marked rather than signed. FAN context.
+abstract_pt: >-
+  Casamento em Nossa Senhora do Rosário, Rosais (São Jorge), a [uncertain: 5] de agosto de 1731, de
+  Manoel de Avila Marques, filho do falecido Ant.o Dias Marques, com uma Maria cujo apelido e pais só
+  em parte se leem, perante o cura Braz de Miranda Maciel. As testemunhas foram "Joam Machado Pestana
+  e Ant.o Teixeira homens cazados mor.es neste dito lugar"; João assina "Joam + M.do Pestana" com uma
+  cruz. Se a testemunha for João Machado Pestana (P-0164) [identificação provável], estava vivo,
+  casado e morador nos Rosais em agosto de 1731, o que limita por baixo a sua morte (antes de 10 de
+  maio de 1739, E-0186), e fazia sinal em vez de assinar. Contexto FAN.
+digital_file:
+  path: evidence/references/FAN-0025.jpg
+  sha256: 966939cb741acbae99a9830ae08c9dbf11d1366098f209120541d56ae161bf08
+participants:
+- person_id: P-0164
+  role: testemunha (witness)
+  note: >-
+    "Joam Machado Pestana", a married man living in the Lugar dos Rosais, 5 August 1731; signs with a
+    cross [probable identification: same full name, same lugar, a married man in 1731; his son Bento
+    calls him "ja defunto" in May 1739, PAR-0169].
+linked_places: []
+private: false
+notes:
+- text: >-
+    FAN context only, never evidence for a genealogical conclusion (record_category "other": the FAN
+    schema has no parish-register category). A third-party marriage in which João Machado Pestana
+    appears only as a witness — hence a FAN entity, not a source (agent B2 had no FAN ID to allocate;
+    created in the integration pass). Identification with P-0164 probable, not stated: the record gives
+    no parentage or wife for the witness. Evidence transfer authorised: owner 2026-12-21: 'please do
+    your work' (drop dfb7e146); copied byte for byte (SHA-256 verified) on 2026-12-21.
+  text_pt: >-
+    Contexto FAN apenas, nunca evidência para uma conclusão genealógica (record_category "other": o
+    esquema FAN não tem categoria de registo paroquial). Um casamento de terceiros em que João Machado
+    Pestana aparece só como testemunha — por isso uma entidade FAN, não uma fonte (o agente B2 não tinha
+    ID FAN a atribuir; criada na passagem de integração). A identificação com P-0164 é provável, não
+    declarada: o registo não dá filiação nem mulher da testemunha. Transferência de evidência
+    autorizada: owner 2026-12-21: 'please do your work' (drop dfb7e146); copiada byte a byte (SHA-256
+    verificado) em 2026-12-21.

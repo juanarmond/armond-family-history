@@ -1,0 +1,27 @@
+schema_version: 1
+id: E-0167
+event_type: death
+date:
+  kind: exact
+  value: "1708-10-13"
+  original_text: >-
+    "Aos treze dias do mes de Outubro de mil e sete centos e oito annos faleceo"
+place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+participants:
+- person_id: P-0088
+  role: principal
+- person_id: P-0089
+  role: spouse
+status: confirmed
+source_ids:
+- PAR-0154
+notes:
+- text: >-
+    Death of Gonçalo Rodrigues (P-0088), "homem de Euzebia Francisca desta villa de Ruivais", on 13
+    October 1708, intestate (PAR-0154); consistent with "ia defunto" at his son's 1716 marriage
+    (PAR-0036). Supersedes, 2026-12-21, "death unknown, before 1716".
+  text_pt: >-
+    Óbito de Gonçalo Rodrigues (P-0088), "homem de Euzebia Francisca desta villa de Ruivais", a 13
+    de outubro de 1708, sem testamento (PAR-0154); coerente com o "ia defunto" no casamento do filho
+    em 1716 (PAR-0036). Supera, 2026-12-21, "óbito desconhecido, antes de 1716".

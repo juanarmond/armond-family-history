@@ -1,0 +1,55 @@
+schema_version: 1
+id: F-0082
+partners:
+- person_id: P-0162
+  role: spouse
+- person_id: P-0163
+  role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+  - PAR-0161
+  notes:
+  - text: >-
+      Vicente Ferreira da Botica (P-0162) and his wife Cn.a [Catarina?] Dias (P-0163), named as the
+      parents of the bride Madalena Dias in the 1650 Ruivães marriage (PAR-0161). Their own marriage
+      act is not held; strong-evidence on the single "e de sua m.er" statement.
+    text_pt: >-
+      Vicente Ferreira da Botica (P-0162) e sua mulher Cn.a [Catarina?] Dias (P-0163), nomeados pais
+      da noiva Madalena Dias no casamento de 1650 em Ruivães (PAR-0161). O ato de casamento deles
+      não está guardado; strong-evidence pela única declaração "e de sua m.er".
+children:
+- person_id: P-0159
+  parent_relationships:
+  - parent_id: P-0162
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0161
+    notes:
+    - text: >-
+        "Madallena Dias f.a de Vicente Ferreira da Botica e de sua m.er Cn.a Dias" (PAR-0161).
+        Strong-evidence: direct in the bride's act; her identity with Eusébia's mother is itself
+        strong-evidence (F-0080).
+      text_pt: >-
+        "Madallena Dias f.a de Vicente Ferreira da Botica e de sua m.er Cn.a Dias" (PAR-0161).
+        Strong-evidence: direto no ato da noiva; a identidade dela com a mãe de Eusébia é ela mesma
+        strong-evidence (F-0080).
+  - parent_id: P-0163
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0161
+    notes: []
+  notes: []
+event_ids: []
+notes:
+- text: >-
+    Vicente Ferreira (P-0162) × Cn.a [Catarina?] Dias (P-0163) of the lugar da Botica, São Martinho
+    de Ruivães, Braga, Portugal; parents of Madalena Dias (P-0159). Modelled 2026-12-21 from
+    PAR-0161 alone (drop dfb7e146, generation 12). Juan's 10×-great-grandparents by the modelled
+    chain.
+  text_pt: >-
+    Vicente Ferreira (P-0162) × Cn.a [Catarina?] Dias (P-0163), do lugar da Botica, São Martinho de
+    Ruivães, Braga, Portugal; pais de Madalena Dias (P-0159). Modelado em 2026-12-21 só a partir de
+    PAR-0161 (entrega dfb7e146, geração 12). Undecavós (10×) de Juan pela cadeia modelada.

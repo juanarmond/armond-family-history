@@ -1,0 +1,22 @@
+schema_version: 1
+id: E-0192
+event_type: birth
+date:
+  kind: before
+  text: Before about 1725 (not stated)
+  latest: 1725
+  calculation: >-
+    Mother of a child baptised on 7 January 1739 (PAR-0171), so born by about 1725 at the latest [INFERRED]. No age is held.
+place_text: >-
+  Cidade de São Paulo, Capitania de São Paulo, Brazil — "natural da Cid.e de S. Paulo" (PAR-0170)
+participants:
+- person_id: P-0093
+  role: principal
+status: strong-evidence
+source_ids:
+- PAR-0170
+notes:
+- text: >-
+    Created 2026-12-21. Birthplace from her grandson Francisco's 1792 baptism: "Gertrudes Maria de Toledo natural da Cid.e de S. Paulo" (PAR-0170). Informant-reported a generation later, hence strong-evidence. Her parents are not named in any held record.
+  text_pt: >-
+    Criado em 2026-12-21. Naturalidade pelo batismo do neto Francisco em 1792: "Gertrudes Maria de Toledo natural da Cid.e de S. Paulo" (PAR-0170). Informação dada uma geração depois, por isso strong-evidence. Os pais dela não são nomeados em nenhum registo guardado.

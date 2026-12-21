@@ -1,0 +1,98 @@
+schema_version: 1
+id: F-0079
+partners:
+- person_id: P-0156
+  role: spouse
+- person_id: P-0157
+  role: spouse
+partner_relationship:
+  status: confirmed
+  source_ids:
+  - PAR-0151
+  - PAR-0152
+  - PAR-0160
+  notes:
+  - text: >-
+      Gonçalo Jorge (P-0156) and Maria Gonçalves (P-0157) are named as husband and wife ("e de sua
+      m.er") in three Ruivães records: the 1660 baptism of their son Gonçalo (PAR-0151), his 1690
+      marriage (PAR-0152) and the 1714 marriage of their son Domingos Rodrigues Valle (PAR-0160).
+      Confirmed as a union on that coherent body of evidence. Which marriage act is theirs is open:
+      a "G.lo Jorge de Ruivaes" married a "M.a Glz" on 18 July 1655 (daughter of Silvestre Gonçalves
+      de Valle × Maria Gonçalves) and again — or another man of that name did — on 28 July 1659
+      (daughter of João Gonçalves [Golespa?] × Madalena Gonçalves); both images were read and kept
+      as candidates (triage reviewed-lead), not promoted.
+    text_pt: >-
+      Gonçalo Jorge (P-0156) e Maria Gonçalves (P-0157) são nomeados marido e mulher ("e de sua
+      m.er") em três registos de Ruivães: o batismo do filho Gonçalo em 1660 (PAR-0151), o casamento
+      dele em 1690 (PAR-0152) e o casamento do filho Domingos Rodrigues Valle em 1714 (PAR-0160).
+      Confirmado como união com base nesse conjunto coerente. Qual é o ato de casamento deles está
+      em aberto: um "G.lo Jorge de Ruivaes" casou com uma "M.a Glz" a 18 de julho de 1655 (filha de
+      Silvestre Gonçalves de Valle × Maria Gonçalves) e de novo — ou outro homem do mesmo nome — a
+      28 de julho de 1659 (filha de João Gonçalves [Golespa?] × Madalena Gonçalves); as duas imagens
+      foram lidas e ficam como candidatas (triagem reviewed-lead), não promovidas.
+children:
+- person_id: P-0088
+  parent_relationships:
+  - parent_id: P-0156
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0152
+    - PAR-0151
+    notes:
+    - text: >-
+        Gonçalo Rodrigues (P-0088) is named "f.o de G.co Jorge de Ruivais, e de sua m.er M.a G[lz]"
+        in his own 1690 marriage (PAR-0152); the 1660 baptism of "G.lo f.o de G.lo Gorge de Ruivaes
+        e de sua m.er M.a Glz" (PAR-0151) is identified with him by the same parents, villa and age.
+        Strong-evidence (modelled 2026-12-21): one direct statement in the groom's act, with a
+        baptism matched to him by name and place; the producer tiers this generation STRONG.
+      text_pt: >-
+        Gonçalo Rodrigues (P-0088) é dito "f.o de G.co Jorge de Ruivais, e de sua m.er M.a G[lz]" no
+        seu próprio casamento de 1690 (PAR-0152); o batismo de 1660 de "G.lo f.o de G.lo Gorge de
+        Ruivaes e de sua m.er M.a Glz" (PAR-0151) identifica-se com ele pelos mesmos pais, vila e
+        idade. Strong-evidence (modelado em 2026-12-21): uma declaração direta no ato do noivo, com
+        um batismo ligado a ele por nome e lugar; o produtor classifica esta geração STRONG.
+  - parent_id: P-0157
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0152
+    - PAR-0151
+    notes:
+    - text: >-
+        Mother named in the same two records ("M.a Glz"). Which of the two candidate Maria Gonçalves
+        she was is open (see P-0157).
+      text_pt: >-
+        Mãe nomeada nos mesmos dois registos ("M.a Glz"). Qual das duas Maria Gonçalves candidatas
+        era está em aberto (ver P-0157).
+  notes: []
+documented_children:
+- name: Domingos Rodrigues Valle
+  source_ids:
+  - PAR-0160
+  lifespan: "born Ruivães; married 21 June 1714; deceased by 1793"
+  note: >-
+    "Domingos Rodrigues Valle f.o legitimo de G.co George [e] sua molher Maria Gonçalves desta villa
+    de Ruivais", married Izabel Gonçalves, sister of Joanna Gonçalves (P-0081), at Ruivães on 21
+    June 1714 (PAR-0160). Father of Manoel Rodrigues Valle (buried Barbacena 1793, "filho Legitimo
+    de Domingos Rodrigues Valle, e de Izabel Gonçalves ja defuntos", reported by the retrieval side,
+    not held). A "Domingos Rodrigues Valle" witnessed João Rodrigues Valle's 1728 baptism (PAR-0035)
+    [INFERENCE: the same man].
+event_ids: []
+notes:
+- text: >-
+    Gonçalo Jorge (P-0156) × Maria Gonçalves (P-0157) of the villa of Ruivães, São Martinho de
+    Ruivães, Braga, Portugal; parents of Gonçalo Rodrigues (P-0088). Modelled 2026-12-21 from
+    PAR-0151, PAR-0152 and PAR-0160 (drop dfb7e146, generation 11). Juan's 9×-great-grandparents by
+    the modelled chain. No marriage event: the act is open between the 1655 and 1659 candidates. A
+    further son of a Gonçalo Jorge of Ruivães, Balthesar, stood godfather in 1691 (PAR-0153); his
+    mother is not named, so he is not listed here. [LEAD, not held] The retrieval side reports a
+    1684 record naming the couple and Gonçalo's sister Anna (married 1690).
+  text_pt: >-
+    Gonçalo Jorge (P-0156) × Maria Gonçalves (P-0157), da vila de Ruivães, São Martinho de Ruivães,
+    Braga, Portugal; pais de Gonçalo Rodrigues (P-0088). Modelado em 2026-12-21 a partir de
+    PAR-0151, PAR-0152 e PAR-0160 (entrega dfb7e146, geração 11). Decavós (9×) de Juan pela cadeia
+    modelada. Sem evento de casamento: o ato está em aberto entre os candidatos de 1655 e 1659.
+    Outro filho de um Gonçalo Jorge de Ruivães, Balthesar, foi padrinho em 1691 (PAR-0153); a mãe
+    não é nomeada, por isso não entra aqui. [PISTA, não guardada] O lado da recolha relata um
+    registo de 1684 que nomeia o casal e Anna, irmã de Gonçalo (casada em 1690).

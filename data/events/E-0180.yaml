@@ -1,0 +1,38 @@
+schema_version: 1
+id: E-0180
+event_type: marriage
+date:
+  kind: exact
+  value: "1650-06-21"
+  original_text: "\"Aos vinte e hum dias do mes de Junho de mil e seiscentos e cincoenta\""
+place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+participants:
+- person_id: P-0158
+  role: spouse
+- person_id: P-0159
+  role: spouse
+- person_id: P-0160
+  role: parent
+- person_id: P-0161
+  role: parent
+- person_id: P-0162
+  role: parent
+- person_id: P-0163
+  role: parent
+status: strong-evidence
+source_ids:
+- PAR-0161
+notes:
+- text: >-
+    Marriage of João Francisco (P-0158), son of Pedro Francisco of Santa Leocádia (P-0160) ×
+    Francisca Gonçalves (P-0161), and Madalena Dias (P-0159), daughter of Vicente Ferreira da Botica
+    (P-0162) × Cn.a [Catarina?] Dias (P-0163), on 21 June 1650 at São Martinho de Ruivães, officiant
+    Amaro Dias (PAR-0161). Strong-evidence: the act is direct, but that this couple are Eusébia
+    Francisca's parents rests on names, place and dates (PAR-0152).
+  text_pt: >-
+    Casamento de João Francisco (P-0158), filho de Pedro Francisco, de Santa Leocádia (P-0160) ×
+    Francisca Gonçalves (P-0161), com Madalena Dias (P-0159), filha de Vicente Ferreira da Botica
+    (P-0162) × Cn.a [Catarina?] Dias (P-0163), a 21 de junho de 1650 em São Martinho de Ruivães,
+    celebrante Amaro Dias (PAR-0161). Strong-evidence: o ato é direto, mas que este casal seja o dos
+    pais de Eusébia Francisca assenta em nomes, lugar e datas (PAR-0152).

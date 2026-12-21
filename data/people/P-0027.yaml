@@ -12,6 +12,7 @@ name_variants:
   - PRB-0017
   - PRB-0018
   - PRB-0019
+  - PRB-0020
 - value: Mathilde Maria de Jezus
   type: source
   source_ids:
@@ -23,6 +24,7 @@ name_variants:
   - PAR-0017
   - PAR-0023
   - PAR-0050
+  - PRB-0020
 - value: Mathilde Luiza de Toledo
   type: source
   source_ids:
@@ -278,6 +280,36 @@ notes:
     o Termo de Louvaçao pessoalmente" da terceira nota (estava viva, mas assinaram por ela) e
     as frases de decisão pendente da nota de 2026-12-18 (f); as notas acima ficam como
     histórico.
+- text: >-
+    2026-12-21 — New record PRB-0020, the 1884 prestação de contas of her estate (COARPE 38406941;
+    61 images held), read on the image for the key passages. (1) Her IOU of 8 March 1877 at the
+    Concórdia, for 400$000 lent by Antonio José da Silva, copied by the escrivão when the original
+    was returned in 1884: "por não saber ler e nem escrever pedi ao meu filho Francisco Leocadio de
+    Toledo que por mim assignasse … A rogo de minha mãe Mathildes Maria de Jesus. Francisco Leocadio
+    de Toledo" (image 00287) — her literacy, in her own voice, and her own word for Francisco
+    Leocádio; with the embargos pages read on the image, this resolved STATUS conflict 15 as "son"
+    (F-0027). (2) Her son Cezario José, her inventariante, calls Ladisláo and her "seus finados
+    pais" (images 00283, 00307). (3) Simplício José Ferreira Armond's running account "A D.ª
+    Mathildes Maria de Jesus", 12 October 1877 – 29 April 1879, from an older balance, 298$860 in
+    all, settled by the inventariante on 25 January 1881 (images 00289–00292). (4) The
+    inventariante's account of the Concórdia for 1882–1883 (coffee consigned to Gavinho, Braga &
+    Passos and Araujo Ferraz & C.ia in Rio; doctor, pharmacy and cloth for the enslaved). No new
+    date or place for her.
+  text_pt: >-
+    2026-12-21 — Registro novo PRB-0020, a prestação de contas de 1884 de seus bens (COARPE
+    38406941; 61 imagens guardadas), lido na imagem nos trechos decisivos. (1) O vale dela de 8 de
+    março de 1877, na Concórdia, de 400$000 emprestados por Antonio José da Silva, trasladado pelo
+    escrivão quando o original foi devolvido em 1884: "por não saber ler e nem escrever pedi ao meu
+    filho Francisco Leocadio de Toledo que por mim assignasse … A rogo de minha mãe Mathildes Maria
+    de Jesus. Francisco Leocadio de Toledo" (imagem 00287) — o analfabetismo dela, pela voz dela, e
+    a palavra dela para Francisco Leocádio; com as páginas dos embargos lidas na imagem, isto
+    resolveu o conflito 15 do STATUS como "filho" (F-0027). (2) O filho Cezario José, inventariante,
+    chama Ladisláo e ela "seus finados pais" (imagens 00283, 00307). (3) A conta corrente de
+    Simplício José Ferreira Armond "A D.ª Mathildes Maria de Jesus", de 12 de outubro de 1877 a 29
+    de abril de 1879, com transporte de saldo antigo, 298$860 ao todo, saldada pelo inventariante em
+    25 de janeiro de 1881 (imagens 00289–00292). (4) A conta do inventariante da Concórdia em
+    1882–1883 (café consignado a Gavinho, Braga & Passos e Araujo Ferraz & C.ia no Rio; médico,
+    farmácia e fazendas para os escravizados). Nenhuma data ou lugar novo para ela.
 profile: >-
   ## Interesting facts
 
@@ -338,7 +370,8 @@ profile: >-
   Umbelina, Carolina Leopoldina, Francisco Leocádio (P-0061), Aureliano de Sales, Cezário
   José, António Ladislão (P-0063, "surdo e mudo"), and José Cezário de Toledo Lima (P-0054).
   Two of them are the owner's ancestors: José Cezário, father of Simplício, and Francisco
-  Leocádio, father of Eliza (his parentage strong-evidence, conflict #15 leaning "son"). A
+  Leocádio, father of Eliza (his parentage confirmed 2026-12-21, conflict #15 resolved "son"; in
+  1877 she called him "meu filho", PRB-0020). A
   further daughter, Carolina (bapt. 1821, PAR-0017), is also documented.
 
   - **Death:** 12 March 1879, at the Fazenda da Concórdia (Leopoldina, MG) [PROVEN] — the
@@ -427,7 +460,9 @@ profile: >-
   Ladislao de Tolledo p.r não saberem ler nem escrever", PRB-0018 p.101), at her husband's
   louvação in 1867 ("Por m.a Mãi D. Mathildes Maria de Jezus / Aureliano de Sales Toledo",
   PRB-0009 p5, re-read on the image 2026-12-19), at the 1872 deed ("por não saber escrever",
-  PRB-0017) and in 1877 (PRB-0017); by 1868 she was "muito velha, quaze cega" (PRB-0018
+  PRB-0017) and in 1877 (PRB-0017) — and her own IOU of 8 March 1877 says it in her voice: "por não
+  saber ler e nem escrever pedi ao meu filho Francisco Leocadio de Toledo que por mim assignasse"
+  (PRB-0020, image 00287, the escrivão's traslado, read on the image 2026-12-21); by 1868 she was "muito velha, quaze cega" (PRB-0018
   p.188). **[CONTEXTUAL]** Female literacy in mid-century interior Minas was rare and
   purchased; in this household it was bought only for her granddaughters, three of whom signed
   in 1867 (PRB-0008 fl.4v) [INFERRED]. Until 2026-12-19 this paragraph read the 1867 louvação
@@ -572,7 +607,11 @@ profile: >-
   Simplício and Eliza, the Martinha certidão; the 1885 partilha) · PRB-0003 / PRB-0004
   (1870s–80s deeds citing her as the grandchildren's avó) · PRB-0017 (1876–1877 Retiro divisão
   — the 1872 deed and its extract; her heirs and herself as one condomínio; alive in October
-  1877) · PRB-0018 (1867–1872 Leal & Santos suit — "muito velha, quaze cega", 1868; the 1852
+  1877) · PRB-0020 (1884 prestação de contas of her estate — her IOU of 8 March 1877, signed for
+  her by "meu filho Francisco Leocadio de Toledo" because she could not read or write; Simplício
+  José Ferreira Armond's running account with her household, 1877–1879, settled in 1881; the
+  Concórdia's coffee sales and running costs in 1882–1883; her son Cezario José's "seus finados
+  pais") · PRB-0018 (1867–1872 Leal & Santos suit — "muito velha, quaze cega", 1868; the 1852
   mortgage and the 1865 letter signed for her) · PRB-0019 (1870–1877 execution — her casal's
   titles of debt) · PAR-0143 (1871 dispensation of her grandchildren Simplício and Eliza).
   PRB-0017, PRB-0018 and PRB-0019 were catalogued on 2026-12-19 from the producer's
@@ -681,8 +720,8 @@ profile_pt: >-
   Ignez Umbelina, Carolina Leopoldina, Francisco Leocádio (P-0061), Aureliano de Sales,
   Cezário José, António Ladislão (P-0063, "surdo e mudo") e José Cezário de Toledo Lima
   (P-0054). Dois deles são ancestrais do proprietário: José Cezário, pai de Simplício, e
-  Francisco Leocádio, pai de Eliza (filiação strong-evidence, conflito nº 15 pendendo para
-  "filho"). Uma outra filha, Carolina (bat. 1821, PAR-0017), também está documentada.
+  Francisco Leocádio, pai de Eliza (filiação confirmed em 2026-12-21, conflito nº 15 resolvido como
+  "filho"; em 1877 ela o chamou "meu filho", PRB-0020). Uma outra filha, Carolina (bat. 1821, PAR-0017), também está documentada.
 
   - **Óbito:** 12 de março de 1879, na Fazenda da Concórdia (Leopoldina, MG) [PROVEN] — o
   juramento de abertura de seu próprio inventário de 1879 jura que ela "faleceu em o dia doze
@@ -774,7 +813,9 @@ profile_pt: >-
   Antonio Ladislao de Tolledo p.r não saberem ler nem escrever", PRB-0018 p.101), na louvação
   do marido em 1867 ("Por m.a Mãi D. Mathildes Maria de Jezus / Aureliano de Sales Toledo",
   PRB-0009 p5, relido na imagem em 2026-12-19), na escritura de 1872 ("por não saber
-  escrever", PRB-0017) e em 1877 (PRB-0017); em 1868 era "muito velha, quaze cega" (PRB-0018
+  escrever", PRB-0017) e em 1877 (PRB-0017) — e o próprio vale dela de 8 de março de 1877 o diz pela
+  voz dela: "por não saber ler e nem escrever pedi ao meu filho Francisco Leocadio de Toledo que por
+  mim assignasse" (PRB-0020, imagem 00287, traslado do escrivão, lido na imagem em 2026-12-21); em 1868 era "muito velha, quaze cega" (PRB-0018
   p.188). **[CONTEXTUAL]** O letramento feminino no interior mineiro de meados do século era
   raro e comprado; nesta casa só foi comprado para as netas, três das quais assinaram em 1867
   (PRB-0008 fl.4v) [INFERRED]. Até 2026-12-19 este parágrafo lia a louvação de 1867 como
@@ -924,7 +965,11 @@ profile_pt: >-
   de herdeiros de Simplício e de Eliza, a certidão de Martinha; a partilha de 1885) · PRB-0003
   / PRB-0004 (escrituras das décadas de 1870–80 que a citam como avó dos netos) · PRB-0017
   (divisão do Retiro, 1876–1877 — a escritura de 1872 e seu extrato; seus herdeiros e ela como
-  um condomínio; viva em outubro de 1877) · PRB-0018 (ação de Leal & Santos, 1867–1872 —
+  um condomínio; viva em outubro de 1877) · PRB-0020 (prestação de contas de 1884 de seus
+  bens — o vale dela de 8 de março de 1877, assinado a rogo dela pelo "meu filho Francisco Leocadio de
+  Toledo" porque não sabia ler nem escrever; a conta corrente de Simplício José Ferreira Armond com
+  a casa dela, 1877–1879, saldada em 1881; as vendas de café e o custeio da Concórdia em 1882–1883;
+  os "seus finados pais" do filho Cezario José) · PRB-0018 (ação de Leal & Santos, 1867–1872 —
   "muito velha, quaze cega", 1868; a hipoteca de 1852 e a carta de 1865 assinadas por ela a
   rogo) · PRB-0019 (execução de 1870–1877 — os títulos de dívida de seu casal) · PAR-0143
   (dispensa de 1871 de seus netos Simplício e Eliza). PRB-0017, PRB-0018 e PRB-0019 foram

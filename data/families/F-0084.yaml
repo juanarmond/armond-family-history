@@ -1,0 +1,84 @@
+schema_version: 1
+id: F-0084
+partners:
+- person_id: P-0166
+  role: spouse
+- person_id: P-0167
+  role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+  - PAR-0167
+  - PAR-0168
+  notes:
+  - text: >-
+      Lourenço Garcia Fontoura (P-0166) × Izabel Ribeyra (P-0167), named as a couple ("e de sua
+      mulher") as the maternal grandparents of Manoel, baptised at the Borda do Campo in 1749
+      (PAR-0167), and — as "Lourenço Gracia Frontoura e de sua mulher Izabel Ribeira de Lima" — as the
+      parents of Izabel Francisca de Jesus, married at the Ribeirão chapel of the Borda do Campo in 1745
+      (PAR-0168). Strong-evidence: joining the two records rests on the names (two spellings of the
+      same), the parish, and the fact that Izabel Francisca and her husband were godparents of the 1749
+      child. No marriage record of the couple is located.
+    text_pt: >-
+      Lourenço Garcia Fontoura (P-0166) × Izabel Ribeyra (P-0167), nomeados como casal ("e de sua
+      mulher") como avós maternos de Manoel, batizado na Borda do Campo em 1749 (PAR-0167), e — como
+      "Lourenço Gracia Frontoura e de sua mulher Izabel Ribeira de Lima" — como pais de Izabel Francisca
+      de Jesus, casada na capela do Ribeirão da Borda do Campo em 1745 (PAR-0168). Evidência forte:
+      juntar os dois registos assenta nos nomes (duas grafias do mesmo), na freguesia e no facto de
+      Izabel Francisca e o marido terem sido padrinhos da criança de 1749. Não se localizou o casamento
+      do casal.
+children:
+- person_id: P-0095
+  parent_relationships:
+  - parent_id: P-0166
+    relationship_type: unknown
+    status: strong-evidence
+    source_ids:
+    - PAR-0167
+    notes:
+    - text: >-
+        Named father of Anna Francisca (P-0095) in the grandparent clause of her son Manoel's 1749
+        baptism (PAR-0167): "pela parte Materna neto de Lourenço Garcia Fontoura ... e de sua mulher
+        Izabel Ribeyra". A single grandchild's record: strong-evidence.
+      text_pt: >-
+        Nomeado pai de Anna Francisca (P-0095) na cláusula de avós do batismo do filho dela, Manoel, em
+        1749 (PAR-0167): "pela parte Materna neto de Lourenço Garcia Fontoura ... e de sua mulher Izabel
+        Ribeyra". Um único registo de um neto: evidência forte.
+  - parent_id: P-0167
+    relationship_type: unknown
+    status: strong-evidence
+    source_ids:
+    - PAR-0167
+    notes: []
+  notes: []
+documented_children:
+- name: Izabel Francisca de Jesus
+  source_ids:
+  - PAR-0168
+  lifespan: fl. 1745–1751 (married 7 July 1745)
+  note: >-
+    "Natural e bautizada" in the freguesia of N.S. da Piedade da Borda do Campo; married Joam Marques
+    Vianna, of Monserrate, Viana (Braga), at the Capela de Sam Joze do Ribeiram de Alberto Dias on 7
+    July 1745 as "filha legitima de Lourenço Gracia Frontoura e de sua mulher Izabel Ribeira de Lima"
+    (PAR-0168). With her husband, godparent of her nephew Manoel in 1749 (PAR-0167); godmother again in
+    December 1751. Sister of Anna Francisca (P-0095) on strong-evidence (the identity of her parents
+    with this couple). Long deceased.
+event_ids: []
+notes:
+- text: >-
+    Parents of Anna Francisca (P-0095), and so the maternal grandparents of Izabel Ribeira (P-0079).
+    Modelled 2026-12-21 from the 1749 Borda do Campo baptism (PAR-0167), which names them with their
+    naturalidades — he of a parish (name illegible) in the termo of Barcelos, Arcebispado de Braga; she
+    of the Cidade de São Paulo — and the 1745 marriage of their daughter Izabel Francisca (PAR-0168),
+    which gives the wife's full name "Izabel Ribeira de Lima". That "de Lima" is the grandmother's, not
+    her granddaughter Isabel's (correction C4). Their daughter Anna Francisca was born at São José do
+    Rio das Mortes and Izabel Francisca at the Borda do Campo, so the household moved between the two
+    parishes [INFERRED from the two naturalidades].
+  text_pt: >-
+    Pais de Anna Francisca (P-0095) e, portanto, avós maternos de Izabel Ribeira (P-0079). Modelados em
+    2026-12-21 a partir do batismo de 1749 na Borda do Campo (PAR-0167), que os nomeia com as
+    naturalidades — ele de uma freguesia (nome ilegível) do termo de Barcelos, Arcebispado de Braga; ela
+    da Cidade de São Paulo — e do casamento de 1745 da filha Izabel Francisca (PAR-0168), que dá o nome
+    completo da mulher, "Izabel Ribeira de Lima". Esse "de Lima" é da avó, não da neta Isabel (correção
+    C4). A filha Anna Francisca nasceu em São José do Rio das Mortes e Izabel Francisca na Borda do
+    Campo, pelo que a casa mudou de uma freguesia para a outra [INFERIDO das duas naturalidades].

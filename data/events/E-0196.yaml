@@ -1,0 +1,28 @@
+schema_version: 1
+id: E-0196
+event_type: birth
+date:
+  kind: before
+  text: Before about 1696 (not stated)
+  latest: 1696
+  calculation: >-
+    Married on 9 February 1711 (PAR-0177), so born by about 1696 at the latest [INFERRED]. No age is held.
+place_text: >-
+  Villa de Viana, Arcebispado de Braga — today Viana do Castelo, Portugal ("naturais da villa de Vianna", PAR-0180; "da mesma terra do Pay", PAR-0178)
+participants:
+- person_id: P-0169
+  role: principal
+- person_id: P-0170
+  role: parent
+- person_id: P-0171
+  role: parent
+status: strong-evidence
+source_ids:
+- PAR-0180
+- PAR-0178
+- PAR-0177
+notes:
+- text: >-
+    Created 2026-12-21. Birthplace as for her husband (E-0195), from the 1765 and 1780 Manga baptisms of her grandchildren (PAR-0178, PAR-0180); her parents Amaro Nunes and Anna Frz from her own 1711 marriage (PAR-0177). Her baptism (Viana, before 1696) is not held — next action at ADVCT.
+  text_pt: >-
+    Criado em 2026-12-21. Naturalidade como a do marido (E-0195), pelos batismos dos netos na Manga em 1765 e 1780 (PAR-0178, PAR-0180); os pais, Amaro Nunes e Anna Frz, pelo seu próprio casamento de 1711 (PAR-0177). O batismo dela (Viana, antes de 1696) não está guardado — próxima ação no ADVCT.

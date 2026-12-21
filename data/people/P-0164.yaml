@@ -1,0 +1,267 @@
+schema_version: 1
+id: P-0164
+preferred_name: João Machado Pestana
+privacy: deceased
+sex: male
+nationality: Portuguese
+name_variants:
+- value: Joaõ Machado Pestana
+  type: source
+  source_ids:
+  - PAR-0167
+- value: Joam Machado Pestana
+  type: source
+  source_ids:
+  - PAR-0169
+  note: >-
+    As written in his son Bento's 1739 Rosais marriage ("Joam Machado Pestana ja defunto"); identity
+    with the man of PAR-0167 strong-evidence.
+event_ids:
+- E-0182
+- E-0186
+family_ids:
+- F-0083
+fan_references:
+- fan_id: FAN-0025
+  role: testemunha (witness)
+  note: >-
+    Witness, with a cross mark ("Joam + M.do Pestana"), to a Rosais marriage of 5 August 1731, as "homem
+    cazado" living in the Lugar dos Rosais [probable identification] (FAN context).
+deliberate_omissions:
+- field: parents
+  reason: >-
+    No held record names his parents. His own baptism would be in the pre-1749 Rosais registers, which
+    are not online (Arquivo Regional, Angra).
+  reason_pt: >-
+    Nenhum registo guardado nomeia os seus pais. O seu batismo estaria nos livros dos Rosais anteriores
+    a 1749, que não estão em linha (Arquivo Regional, Angra).
+- field: birth
+  reason: >-
+    No birth or baptism record and no age; only his parish of residence is stated ("da d.a freg.a",
+    PAR-0167), so no birth event is created.
+  reason_pt: >-
+    Sem registo de nascimento ou batismo e sem idade; só se declara a freguesia de residência ("da d.a
+    freg.a", PAR-0167), pelo que não se cria evento de nascimento.
+notes:
+- text: >-
+    Paternal grandfather of Izabel Ribeira (P-0079). Named in his grandson Manoel's 1749 Borda do Campo
+    baptism as the infant's paternal grandfather, with his wife Anna Pereira Maciel, "da d.a freg.a" —
+    the parish of Nossa Senhora do Rosário, Ilha de São Jorge (PAR-0167); father of Manoel Machado
+    Pestana (P-0094), family F-0083, strong-evidence. Dead by 10 May 1739, when his son Bento Machado
+    Pereira married at Rosais as "filho de Joam Machado Pestana ja defunto" (PAR-0169, E-0186;
+    identity strong-evidence).
+  text_pt: >-
+    Avô paterno de Izabel Ribeira (P-0079). Nomeado no batismo do neto Manoel na Borda do Campo em 1749
+    como avô paterno da criança, com a mulher Anna Pereira Maciel, "da d.a freg.a" — a freguesia de
+    Nossa Senhora do Rosário, Ilha de São Jorge (PAR-0167); pai de Manoel Machado Pestana (P-0094),
+    família F-0083, evidência forte. Morto em 10 de maio de 1739, quando o filho Bento Machado Pereira
+    casou nos Rosais como "filho de Joam Machado Pestana ja defunto" (PAR-0169, E-0186; identidade com
+    evidência forte).
+- text: >-
+    Nationality Portuguese from residence only: both records place him in the parish of Nossa Senhora
+    do Rosário dos Rosais, Ilha de São Jorge (Açores); none states his birthplace. Not inferred from the
+    surname.
+  text_pt: >-
+    Nacionalidade portuguesa apenas pela residência: os dois registos situam-no na freguesia de Nossa
+    Senhora do Rosário dos Rosais, Ilha de São Jorge (Açores); nenhum declara o local de nascimento. Não
+    inferida do apelido.
+- text: >-
+    Leads not catalogued: a Rosais marriage of [uncertain: 5] August 1731 has "Joam Machado Pestana" as
+    a witness, a married man resident in Rosais, who signed with a cross ("Joam + M.do Pestana") — a FAN
+    record that would place him alive in 1731. Next action: pre-1749 Rosais baptisms and the Rosais
+    burials before 1739 (Arquivo Regional, Angra).
+  text_pt: >-
+    Pistas não catalogadas: um casamento dos Rosais de [incerto: 5] de agosto de 1731 tem por testemunha
+    "Joam Machado Pestana", homem casado morador nos Rosais, que assinou de cruz ("Joam + M.do
+    Pestana") — registo FAN que o situaria vivo em 1731. Próxima ação: batismos dos Rosais anteriores a
+    1749 e óbitos dos Rosais antes de 1739 (Arquivo Regional, Angra).
+profile: >-
+  ## Interesting facts
+
+
+  - **[PROVEN wording]** He is named in a baptism on the other side of the Atlantic: his grandson Manoel,
+  baptised at the Borda do Campo in Minas Gerais in 1749, was "neto por parte paterna de Joaõ Machado
+  Pestana e de sua mulher Anna Pereira Maciel da d.a freg.a" — the parish of Nossa Senhora do Rosário
+  on the Ilha de São Jorge (PAR-0167).
+
+
+  - **[strong identification]** By May 1739 he was dead: his son Bento married at Rosais that month as
+  "filho de Joam Machado Pestana ja defunto" (PAR-0169).
+
+
+  - **[INFERRED]** A witness of that name signed a Rosais marriage in 1731 with a cross, between "Joam"
+  and "M.do Pestana" — the same "M.do" abbreviation of Machado that a Minas scribe later wrote for his
+  son. If it is he, he could not write his name.
+
+
+  ## Identity
+
+
+  **João Machado Pestana** (also *Joam Machado Pestana*), of the parish of Nossa Senhora do Rosário dos
+  Rosais, Ilha de São Jorge, Açores. Husband of Anna Pereira Maciel (P-0165), family F-0083; father of
+  Manoel Machado Pestana (P-0094) **[strong-evidence]** and, by strong identification, of Bento Machado
+  Pereira (married 1739).
+
+
+  **Position in the tree.** Paternal grandfather of Izabel Ribeira (P-0079); 4th-great-grandfather of
+  Simplício José Ferreira Armond (P-0016) and of Eliza Balbina de Toledo (P-0017); 8×-great-grandfather
+  of Juan Carlos Muniz Armond (P-0001), through Ritta Angélica Rodrigues (P-0058) and Ladisláo Egydio
+  Ferreira de Toledo (P-0056).
+
+
+  - **Birth:** not recorded. [OPEN]
+
+  - **Death:** before 10 May 1739 (PAR-0169; E-0186). [strong-evidence]
+
+
+  ## Standing and profession
+
+
+  - **Nothing is stated.** No rank, office or trade in either record. [OPEN]
+
+  - **Literacy — [INFERRED, not classified]:** the 1731 witness who signed with a cross may be he; that
+  record is not catalogued.
+
+
+  ## Family and social network
+
+
+  - **Wife:** Anna Pereira Maciel (P-0165).
+
+  - **Sons:** Manoel Machado Pestana (P-0094), who emigrated to Minas Gerais **[strong-evidence]**;
+  Bento Machado Pereira, who stayed and married at Rosais in 1739 to Martha do Rozario
+  **[strong identification]**.
+
+
+  ## What we can extrapolate
+
+
+  - **A family of the island's farming parishes, with one son crossing the Atlantic** [INFERRED]. Bento
+  married at home; Manoel was in the Borda do Campo of Minas by the 1730s. The pattern — one son stays,
+  another goes — is the ordinary shape of Azorean emigration to the goldfields in the first half of the
+  eighteenth century. [CONTEXTUAL]
+
+
+  ## Open questions
+
+
+  - His baptism, marriage and burial (Rosais registers before 1749; Arquivo Regional, Angra). [OPEN]
+
+  - Whether the 1731 witness is he (a FAN record, not catalogued). [LEAD]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0167 (1749 Borda do Campo baptism of his grandson Manoel — names him and his wife).
+
+  - PAR-0169 (1739 Rosais marriage of his son Bento — shows him dead by then).
+
+
+  ## Regional and migration context
+
+
+  Rosais, at the western end of the Ilha de São Jorge, in the district of Velas and the diocese of
+  Angra. [CONTEXTUAL] Nothing shows that he left the island; his son Manoel did.
+
+
+  ## Where to go today
+
+
+  - **His parish:** Igreja de Nossa Senhora do Rosário, Rosais, Velas, Ilha de São Jorge, Açores
+  [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20Nossa%20Senhora%20do%20Ros%C3%A1rio%2C%20Rosais%2C%20Velas%2C%20S%C3%A3o%20Jorge%2C%20A%C3%A7ores)
+profile_pt: >-
+  ## Fatos interessantes
+
+
+  - **[PROVEN quanto à redação]** É nomeado num batismo do outro lado do Atlântico: o neto Manoel,
+  batizado na Borda do Campo, em Minas Gerais, em 1749, era "neto por parte paterna de Joaõ Machado
+  Pestana e de sua mulher Anna Pereira Maciel da d.a freg.a" — a freguesia de Nossa Senhora do Rosário
+  da Ilha de São Jorge (PAR-0167).
+
+
+  - **[identificação forte]** Em maio de 1739 já tinha morrido: o filho Bento casou nos Rosais nesse mês
+  como "filho de Joam Machado Pestana ja defunto" (PAR-0169).
+
+
+  - **[INFERRED]** Uma testemunha com esse nome assinou de cruz um casamento dos Rosais em 1731, entre
+  "Joam" e "M.do Pestana" — a mesma abreviatura "M.do" de Machado que um escrivão mineiro escreveria
+  depois para o filho. Se for ele, não sabia escrever o nome.
+
+
+  ## Identidade
+
+
+  **João Machado Pestana** (também *Joam Machado Pestana*), da freguesia de Nossa Senhora do Rosário dos
+  Rosais, Ilha de São Jorge, Açores. Marido de Anna Pereira Maciel (P-0165), família F-0083; pai de
+  Manoel Machado Pestana (P-0094) **[evidência forte]** e, por identificação forte, de Bento Machado
+  Pereira (casado em 1739).
+
+
+  **Posição na árvore.** Avô paterno de Izabel Ribeira (P-0079); pentavô de Simplício José Ferreira
+  Armond (P-0016) e de Eliza Balbina de Toledo (P-0017); eneavô de Juan Carlos Muniz Armond (P-0001),
+  por Ritta Angélica Rodrigues (P-0058) e Ladisláo Egydio Ferreira de Toledo (P-0056).
+
+
+  - **Nascimento:** não registado. [OPEN]
+
+  - **Óbito:** antes de 10 de maio de 1739 (PAR-0169; E-0186). [evidência forte]
+
+
+  ## Posição social e profissão
+
+
+  - **Nada é declarado.** Nenhuma patente, ofício ou ocupação nos dois registos. [OPEN]
+
+  - **Alfabetização — [INFERRED, não classificada]:** a testemunha de 1731 que assinou de cruz pode ser
+  ele; esse registo não está catalogado.
+
+
+  ## Família e rede social
+
+
+  - **Mulher:** Anna Pereira Maciel (P-0165).
+
+  - **Filhos:** Manoel Machado Pestana (P-0094), que emigrou para Minas Gerais **[evidência forte]**;
+  Bento Machado Pereira, que ficou e casou nos Rosais em 1739 com Martha do Rozario **[identificação
+  forte]**.
+
+
+  ## O que podemos extrapolar
+
+
+  - **Uma família das freguesias lavradoras da ilha, com um filho a atravessar o Atlântico** [INFERRED].
+  Bento casou na terra; Manoel estava na Borda do Campo, em Minas, nos anos 1730. O padrão — um filho
+  fica, outro parte — é a forma comum da emigração açoriana para as minas na primeira metade do século
+  XVIII. [CONTEXTUAL]
+
+
+  ## Questões em aberto
+
+
+  - O seu batismo, casamento e óbito (livros dos Rosais anteriores a 1749; Arquivo Regional, Angra).
+  [OPEN]
+
+  - Se a testemunha de 1731 é ele (registo FAN, não catalogado). [LEAD]
+
+
+  ## Fontes disponíveis (neste repositório)
+
+
+  - PAR-0167 (batismo de 1749 na Borda do Campo do neto Manoel — nomeia-o e à mulher).
+
+  - PAR-0169 (casamento de 1739 nos Rosais do filho Bento — mostra-o já morto).
+
+
+  ## Contexto regional e migratório
+
+
+  Rosais, no extremo ocidental da Ilha de São Jorge, no concelho das Velas e na diocese de Angra.
+  [CONTEXTUAL] Nada mostra que tenha saído da ilha; o filho Manoel saiu.
+
+
+  ## Onde ir hoje
+
+
+  - **A sua freguesia:** Igreja de Nossa Senhora do Rosário, Rosais, Velas, Ilha de São Jorge, Açores
+  [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20Nossa%20Senhora%20do%20Ros%C3%A1rio%2C%20Rosais%2C%20Velas%2C%20S%C3%A3o%20Jorge%2C%20A%C3%A7ores)

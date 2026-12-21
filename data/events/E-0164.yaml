@@ -1,0 +1,31 @@
+schema_version: 1
+id: E-0164
+event_type: birth
+date:
+  kind: exact
+  value: "1660-01-30"
+  original_text: "\"Aos trinta de Jan.ro de mil seiscentos e sesenta nasceo\""
+place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal (birthplace
+  not stated apart from the baptising parish; the parents were "de Ruivaes")
+participants:
+- person_id: P-0088
+  role: principal
+- person_id: P-0156
+  role: parent
+- person_id: P-0157
+  role: parent
+status: strong-evidence
+source_ids:
+- PAR-0151
+notes:
+- text: >-
+    Birth of Gonçalo Rodrigues (P-0088) on 30 January 1660, reported by his baptism of the same day
+    (PAR-0151), son of Gonçalo Jorge (P-0156) and Maria Gonçalves (P-0157). Strong-evidence: the
+    identification of the 1660 infant with P-0088 rests on his 1690 marriage naming the same parents
+    (PAR-0152). Supersedes, 2026-12-21, "birth unknown, c.1660–1670".
+  text_pt: >-
+    Nascimento de Gonçalo Rodrigues (P-0088) a 30 de janeiro de 1660, relatado pelo batismo do mesmo
+    dia (PAR-0151), filho de Gonçalo Jorge (P-0156) e de Maria Gonçalves (P-0157). Strong-evidence:
+    a identificação da criança de 1660 com P-0088 assenta no casamento de 1690, que nomeia os mesmos
+    pais (PAR-0152). Supera, 2026-12-21, "nascimento desconhecido, c.1660–1670".

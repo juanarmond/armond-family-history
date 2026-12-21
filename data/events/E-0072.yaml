@@ -4,23 +4,55 @@ event_type: marriage
 date:
   kind: exact
   value: "1716-05-13"
-  original_text: >-
-    "Aos treze dias do mês de Mayo de mil sete centos e dezaseis annos"
-place_text: >-
-  Freguesia de São Martinho de Ruivais, Arcebispado de Braga, Portugal
+  original_text: "\"Aos treze dias do mês de Mayo de mil sete centos e dezaseis annos\""
+place_text: Freguesia de São Martinho de Ruivais, Arcebispado de Braga, Portugal
 participants:
 - person_id: P-0080
   role: spouse
 - person_id: P-0081
   role: spouse
-status: strong-evidence
+- person_id: P-0088
+  role: parent
+  role_detail: "groom's father, \"ia defunto\""
+- person_id: P-0089
+  role: parent
+  role_detail: groom's mother
+- person_id: P-0090
+  role: parent
+  role_detail: "bride's father, \"ia defunto\""
+- person_id: P-0091
+  role: parent
+  role_detail: bride's mother
+status: confirmed
 source_ids:
 - PAR-0036
 notes:
 - text: >-
-    Marriage of João Rodrigues (P-0080) and Joanna Gonçalves (P-0081) on 13 May
-    1716 at São Martinho de Ruivais, Braga, Portugal, per PAR-0036. The record names
-    both spouses' (deceased) fathers and living mothers; officiant Padre Bento
-    [Pereira?] by licence of Reitor Luiz Pirez dos Santos. Status strong-evidence: the
-    marriage is directly recorded, but its identification with our P-0080/P-0081 rests
-    on the name-pair/parish/timeline match to P-0078's 1728 baptism (PAR-0035).
+    Marriage of João Rodrigues (P-0080) and Joanna Gonçalves (P-0081) on 13 May 1716 at São Martinho
+    de Ruivais, Braga, Portugal, per PAR-0036. The record names both spouses' (deceased) fathers and
+    living mothers; officiant Padre Bento [Pereira?] by licence of Reitor Luiz Pirez dos Santos.
+    Status strong-evidence: the marriage is directly recorded, but its identification with our
+    P-0080/P-0081 rests on the name-pair/parish/timeline match to P-0078's 1728 baptism (PAR-0035).
+- text: >-
+    Upgraded strong-evidence → confirmed on 2026-12-21, and the four parents named in the act added
+    as participants (P-0088, P-0089, P-0090, P-0091). The identification of the 1716 couple with
+    P-0078's parents is now carried by a coherent body of primary records: Inácio Rodrigues
+    Guimarães's will names "o defunto meu Irmão João Roiz e … sua molher Joanna Glz" and their son
+    "João Roiz Valle … Cazado nesta freg.a" (PAR-0162); João Valle's own will names "João Roiz [de
+    Euzebia] e … Joanna Glz" (PAR-0163); the groom's 1691 baptism and the bride's 1686 baptism name
+    the same parents as this act (PAR-0153, PAR-0157); Joanna died in 1762 as "viuva que ficou de
+    João Rodriguez desta villa" (PAR-0158). The image, re-read 2026-12-21, gives the groom's mother
+    as "Euzebia Francisca" (not "Elebia") and the officiant as "Padre Bento Pereyra" (his 1722
+    burial, on PAR-0159's image, calls him "o padre Bento Pereyra do lugar de Frades").
+  text_pt: >-
+    Elevado de strong-evidence a confirmed em 2026-12-21, e os quatro pais nomeados no ato
+    acrescentados como participantes (P-0088, P-0089, P-0090, P-0091). A identificação do casal de
+    1716 com os pais de P-0078 assenta agora num conjunto coerente de registos primários: o
+    testamento de Inácio Rodrigues Guimarães nomeia "o defunto meu Irmão João Roiz e … sua molher
+    Joanna Glz" e o filho deles "João Roiz Valle … Cazado nesta freg.a" (PAR-0162); o testamento do
+    próprio João Valle nomeia "João Roiz [de Euzebia] e … Joanna Glz" (PAR-0163); o batismo do noivo
+    de 1691 e o da noiva de 1686 nomeiam os mesmos pais deste ato (PAR-0153, PAR-0157); Joanna
+    morreu em 1762 como "viuva que ficou de João Rodriguez desta villa" (PAR-0158). A imagem, relida
+    em 2026-12-21, dá a mãe do noivo como "Euzebia Francisca" (não "Elebia") e o celebrante como
+    "Padre Bento Pereyra" (o enterro dele em 1722, na imagem de PAR-0159, chama-o "o padre Bento
+    Pereyra do lugar de Frades").

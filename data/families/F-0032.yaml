@@ -9,11 +9,16 @@ partner_relationship:
   status: strong-evidence
   source_ids:
   - PAR-0025
+  - PAR-0178
+  - PAR-0179
+  - PAR-0180
   notes:
   - text: >-
-      Named as the maternal grandparents of Maria (baptised 23 August 1777, Piracatu):
-      "e por parte materna de Joao Rodrigues de Mello... e de Maria Francisca Cordeira"
-      (PAR-0025), establishing them as the parents of Ignez Francisca de Lima (P-0060).
+      Named as the maternal grandparents of Maria (baptised 23 August 1777, Piracatu): "e por parte materna de Joao Rodrigues de Mello... e de Maria Francisca Cordeira" (PAR-0025), establishing them as the parents of Ignez Francisca de Lima (P-0060).
+  - text: >-
+      2026-12-21 — three baptisms of the couple's own children at the Manga (13 Dec 1765, 23 Oct 1775, 15 Jun 1780; PAR-0178–PAR-0180) name them as the parents: "filha legitima de João Rodriguez de Mello natural da Villa de Vianna … e de Maria Francisca Cordeyra natural da Villa de Otû" (1765). With PAR-0025 that is a coherent body of four consistent records, but all four are photographs of the Manga register published without book or folio, so the union stays strong-evidence until the register is identified. The couple's marriage act (Paracatu, reported by the owner) is still not catalogued.
+    text_pt: >-
+      2026-12-21 — três batismos dos próprios filhos do casal na Manga (13 dez. 1765, 23 out. 1775, 15 jun. 1780; PAR-0178–PAR-0180) nomeiam-nos como pais: "filha legitima de João Rodriguez de Mello natural da Villa de Vianna … e de Maria Francisca Cordeyra natural da Villa de Otû" (1765). Com PAR-0025 forma-se um corpo coerente de quatro registos concordantes, mas os quatro são fotografias do livro da Manga publicadas sem livro nem folha, pelo que a união continua strong-evidence até se identificar o livro. O assento de casamento do casal (Paracatu, referido pelo proprietário) continua por catalogar.
 children:
 - person_id: P-0060
   parent_relationships:
@@ -33,14 +38,29 @@ children:
 event_ids: []
 notes:
 - text: >-
-    Parents of Ignez Francisca de Lima (P-0060). Named as maternal grandparents in
-    the 1777 Piracatu baptism of their granddaughter Maria (PAR-0025). João Rodrigues
-    de Mello (P-0066) is from Viana, Portugal (Arcebispado de Braga); Maria Francisca
-    Cordeira (P-0067) is from Villa de Ouro [Ouro?], Bispado de São Paulo. Their own
-    marriage and birth records have not been located; other children not attested.
+    Parents of Ignez Francisca de Lima (P-0060). Named as maternal grandparents in the 1777 Piracatu baptism of their granddaughter Maria (PAR-0025). João Rodrigues de Mello (P-0066) is from Viana, Portugal (Arcebispado de Braga); Maria Francisca Cordeira (P-0067) is from Villa de Ouro [Ouro?], Bispado de São Paulo [corrected: the origin was re-read as Itu on 2026-09-10 (see P-0067), and the Manga baptisms of 1765 and 1775 write it "Villa de Otû"]. Their own marriage and birth records have not been located; other children not attested. [Superseded 2026-12-21: three other children are now attested — see documented_children.]
 - text: >-
-    Tier audit 2026-08-13: parentage edges P-0060←P-0066 and P-0060←P-0067, and
-    the partner_relationship P-0066 × P-0067, all downgraded confirmed →
-    strong-evidence. All three rest solely on PAR-0025 (the 1777 Piracatu
-    baptism of grandchild Maria naming P-0066 × P-0067 as maternal grandparents)
-    — indirect, grandchild-baptism evidence, with no marriage act.
+    Tier audit 2026-08-13: parentage edges P-0060←P-0066 and P-0060←P-0067, and the partner_relationship P-0066 × P-0067, all downgraded confirmed → strong-evidence. All three rest solely on PAR-0025 (the 1777 Piracatu baptism of grandchild Maria naming P-0066 × P-0067 as maternal grandparents) — indirect, grandchild-baptism evidence, with no marriage act.
+- text: >-
+    2026-12-21 — the Manga baptisms (PAR-0178–PAR-0180) do more than add three children: they name both of the couple's parent pairs. João's parents, Domingos Rodrigues Lima × Maria Nunes of Viana, are modelled as F-0085 (with the 1711 Viana marriage, PAR-0177, and João's probable 1715 baptism, PAR-0176); Maria Francisca's parents, Francisco Leme do Prado × Francisca Cordeyra (de Godoy) of Itu, as F-0087. All three entries were made at the Matriz de Santo Antônio da Manga do Paracatu, which places the household there from at least 1765 to 1780. LEAD (blog transcript, not held): a son José Rodrigues de Lima, "o paracatuense", whose 1799 Paracatu marriage reads "filho legítimo de João Roiz de Melo e Maria Francisca Cardosa".
+  text_pt: >-
+    2026-12-21 — os batismos da Manga (PAR-0178–PAR-0180) fazem mais do que juntar três filhos: nomeiam os dois pares de pais do casal. Os pais de João, Domingos Rodrigues Lima × Maria Nunes de Viana, ficam modelados como F-0085 (com o casamento de Viana de 1711, PAR-0177, e o provável batismo de João em 1715, PAR-0176); os pais de Maria Francisca, Francisco Leme do Prado × Francisca Cordeyra (de Godoy) de Itu, como F-0087. Os três assentos foram feitos na Matriz de Santo Antônio da Manga do Paracatu, o que situa a casa ali pelo menos de 1765 a 1780. PISTA (transcrição de blogue, não guardada): um filho José Rodrigues de Lima, "o paracatuense", cujo casamento em Paracatu em 1799 diz "filho legítimo de João Roiz de Melo e Maria Francisca Cardosa".
+documented_children:
+- name: Francisca
+  source_ids:
+  - PAR-0178
+  lifespan: bapt. 1765
+  note: >-
+    Baptised 13 December 1765 at the Matriz de Santo Antônio da Manga do Paracatu, "filha legitima de João Rodriguez de Mello … e de Maria Francisca Cordeyra"; godfather Capitão Pedro Pereyra Diaz [Rayno?] (PAR-0178; published photograph of the register).
+- name: Francisco
+  source_ids:
+  - PAR-0179
+  lifespan: bapt. 1775
+  note: >-
+    Baptised 23 October 1775 at the Manga matriz by Padre Joze Severino da Silveira, "filho legitimo de Joam Rodrigues de Melo … e Maria Francisca Cordera"; godparents the Tenente Comandante Maximiano de Oliveira Leite and Ygnes Francisca de Lima — very probably his sister Ignez (P-0060) [INFERRED] (PAR-0179; published photograph).
+- name: Amatildes
+  source_ids:
+  - PAR-0180
+  lifespan: b. 1780
+  note: >-
+    Born 8 June and baptised 15 June 1780 at the Manga matriz by the Coadjutor Jeronimo Afonso do Rego, "filha legitima de João Rodrigues de Mello e Maria Francisca Cordeyra"; godparents Antonio Teyxeyra de Godoy and Ignes Francisca de Lima (PAR-0180; published photograph). Not to be confused with her niece Mathilde Maria de Jesus (P-0027).

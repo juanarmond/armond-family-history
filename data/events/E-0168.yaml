@@ -1,0 +1,31 @@
+schema_version: 1
+id: E-0168
+event_type: birth
+date:
+  kind: exact
+  value: "1691-05-14"
+  original_text: "\"e naceo aos quatorze do mesmo mes\" [Maio de 1691]"
+place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal (the
+  baptising parish; the parents were "de Ruivais")
+participants:
+- person_id: P-0080
+  role: principal
+- person_id: P-0088
+  role: parent
+- person_id: P-0089
+  role: parent
+status: confirmed
+source_ids:
+- PAR-0153
+notes:
+- text: >-
+    Birth of João Rodrigues (P-0080) on 14 May 1691, reported by his baptism of 22 May (PAR-0153),
+    son of Gonçalo Rodrigues (P-0088) and Eusébia Francisca (P-0089). Confirmed by the coherent body
+    of records identifying him (PAR-0036, PAR-0156, PAR-0158, PAR-0162, PAR-0163). Supersedes,
+    2026-12-21, "no birth or baptism record located".
+  text_pt: >-
+    Nascimento de João Rodrigues (P-0080) a 14 de maio de 1691, relatado pelo batismo de 22 de maio
+    (PAR-0153), filho de Gonçalo Rodrigues (P-0088) e de Eusébia Francisca (P-0089). Confirmado pelo
+    conjunto coerente de registos que o identificam (PAR-0036, PAR-0156, PAR-0158, PAR-0162,
+    PAR-0163). Supera, 2026-12-21, "nenhum registo de nascimento ou batismo localizado".

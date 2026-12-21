@@ -206,7 +206,7 @@ people:
   - record_type: birth
     status: inaccessible
     source_ids: []
-    last_reviewed: "2026-07-29"
+    last_reviewed: "2026-12-21"
     next_action: >-
       Obtain authorised access and manually review image group 004640627 Item
       3 and image group 004640632 Item 4 for the reported 1879 baptism.
@@ -233,6 +233,12 @@ people:
         index 1851-1880 (which shows only his sister Marfiza, 1873), so search
         the baptism books AFTER 1880 or in another parish (Além Paraíba); a
         bounded negative, not proof of absence from the register.
+    - text: >-
+        2026-12-21 (drop dfb7e146): the retrieval side's FamilySearch index checks of 2026-12-20 show no
+        Aristão and no other child of Simplício × Eliza in the Leopoldina São Sebastião baptisms indexed
+        from 1878 (index only — a bounded negative); the Argirita civil births (DGS 8161440, from 1889)
+        post-date his c.1879 birth, so his baptism remains in the unfilmed Argirita / Rio Pardo parish
+        books.
   - record_type: marriage
     status: inaccessible
     source_ids: []
@@ -681,8 +687,18 @@ people:
   - record_type: birth
     status: unsearched
     source_ids: []
-    last_reviewed: "2026-12-19"
+    last_reviewed: "2026-12-21"
     next_action: >-
+      UPDATE 2026-12-21: retrieval-side FamilySearch index checks (2026-12-20) found no Armond and no
+      child of Simplício × Eliza at Argirita (MG civil, surnames Toledo/Tolledo/Tol*/Armond/Arm*,
+      given name Simplicio) and no child of the couple in the Leopoldina São Sebastião baptisms
+      indexed from 1878 — index-only bounds. The Argirita civil registers (FS catalogue koha:522916;
+      DGS 8161440 items 4–13 Nascimentos 1889–1910, unindexed; 8161441; 8161442) are restricted to
+      FamilySearch Centers: the owner's free Center visit could read DGS 8161440 items 4–5 (births
+      1889–c.1892) for any child of Simplício × Eliza registered at Argirita (such a termo would name
+      the paternal grandparents independently of CIV-0060), DGS 8161442 image 01045 (Francisca
+      Leocádia de Toledo, d. 20 March 1895, Eliza's sister [LEAD]) and the Óbitos index (items 4–12)
+      for Toledo deaths 1889–1932. No civil registers are filmed for Leopoldina or Tebas.
       UPDATE 2026-12-19: his parents are now modelled — José Cezário de Toledo Lima × Claudina
       Brandina de Jesus (F-0026, strong-evidence; PRB-0017 divisão of 1876, PRB-0006 1885 partilha,
       PRB-0009, PRB-0018/0019, CIV-0060). Seek his baptism, born c. March–September 1852 (14 on
@@ -913,14 +929,50 @@ people:
   - record_type: death
     status: unsearched
     source_ids: []
-    last_reviewed: "2026-12-19"
+    last_reviewed: "2026-12-21"
     next_action: >-
       Locate an original civil death or parish burial record. He is last held alive on 26 July
       1913 (FAN-0008); search Muriaé / Leopoldina / Argirita civil deaths and the press from 1913
       onward. (2026-12-19: the earlier "c.1919 onward" bound came from PRB-0011, now identified as
-      an extract of the 1885 partilha folha — LOG 2026-12-19.)
+      an extract of the 1885 partilha folha — LOG 2026-12-19.) UPDATE 2026-12-21: alive in December
+      1903 and, by the judge's present tense, in March 1904 (PRB-0021) [INFERENCE]; the latest held
+      date remains 26 July 1913 (FAN-0008).
+    notes: []
+  - record_type: other
+    status: catalogued
+    source_ids:
+    - PRB-0021
+    - PRB-0020
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Records of his later life added 2026-12-21. (a) PRB-0021: his daughter Júlia's late husband's
+      inventário (Muriaé, 1903–1908; 20 of 108 pages held) names him as her father — "seu Pai
+      Sempillcio Ferreira Armo[n]d" (18 December 1903) and "pai da inventariante" (24 March 1904);
+      identity strong, not proven. Next: compare the 1907 a-rogo signature "Simplicio José Ferr.a
+      Armond" (PRB-0021 p.82) with his signatures of 1881 (PRB-0020 img 00292), 1884 (PRB-0002) and
+      1913 (FAN-0008) to decide whether the 1907 signer is he or his son Simplício Filho; Júlia's
+      civil marriage to Francisco José Fernandes (c.1898–1900, Muriaé / Boa Família) or to José de
+      Faria Motta, and her civil death (FamilySearch tree: 1958) — a FamilySearch name-index check
+      first — would name her mother and test Eliza; ask COARPE (next free e-mail) whether fls 37–38 of
+      process 43903072 exist. (b) PRB-0020: the 1884 prestação de contas of Mathilde Maria de Jesus's
+      estate holds his account with her (October 1877 – April 1879), Dr. Arthur [Teixeira] Leite's
+      receipt "e ordem do S.r Simplicio José Ferreira Armond" and his own signed receipt of 25 January
+      1881 at the Serra da Concordia (images 00289–00292); it upgrades the PRB-0006 fl.100 "credor
+      desta" lead. The outcome of the heirs' 1884 challenge to these debts is not in the auto
+      (producer's gap G2): read PRB-0006's 1884–1885 acts between the prestação and the partilha.
     notes: []
   notes:
+  - text: >-
+      2026-12-21 (drop dfb7e146): bounded negative — five FamilySearch-tree records read whole by the
+      retrieval side (2026-12-20) do not name him under any surname or role: the 1907 inventário of
+      Maria Blandina de Toledo Jorge (DGS 108614044 imgs 01082–01185), the 1886 marriage licence of
+      the orphan Josepha Olympia da Paixão (DGS 108696362 imgs 00251–00258), the 1885 tutela accounts
+      of Josepha (DGS 108695880 imgs 00130–00147), the 1877 inventário of Carolina Leopoldina Marques
+      (DGS 108614001 imgs 00003–00176) and the 1924 inventário of Josepha Olympia Montes (DGS
+      113210763 imgs 00003–00036). Not held here. Also: a daughter, Júlia Ferreira Armond, is now
+      documented on F-0006 (PRB-0021; mother not named); the "Júlio Simplício Armond" of a COARPE
+      index is a misreading of her name. STATUS conflict 15 was resolved on 2026-12-21: he and Eliza
+      were first cousins through their fathers, the brothers José Cezário and Francisco Leocádio.
   - text: >-
       Preferred name is now "Simplício José Ferreira Armond" (owner-confirmed; his
       autograph signature in PRB-0002 and the 1881 heir list PRB-0001). The source
@@ -1409,8 +1461,15 @@ people:
   - record_type: birth
     status: unsearched
     source_ids: []
-    last_reviewed: "2026-12-19"
+    last_reviewed: "2026-12-21"
     next_action: >-
+      UPDATE 2026-12-21: her father's parentage is confirmed (STATUS conflict 15 resolved: he was
+      Ladisláo × Mathilde's son). A priest's certidão of 24 August [uncertain: 1880] (PRB-0009 fl.190)
+      swore that the baptisms of her siblings Lindolpho (21 May 1854) and Antonia (26 May 1858) are
+      NOT in the Rio Pardo curato's baptism books of 1850–1870 and copied them from a draft
+      ("rascunho", uncertain) of P.e Francisco Ferreira Monteiro de Barros — so her own c.1857 baptism
+      may likewise survive only in such a draft, or not at all [INFERENCE]: a bound for the search,
+      which should include that priest's drafts and the Tebas / Tabuleiro do Pomba books.
       UPDATE 2026-12-19: parentage now modelled — Francisco Leocádio de Toledo × Maria Joaquina de
       Jesus (F-0030, strong-evidence; PRB-0006 1885 partilha and PRB-0009 fl.129, both held; CIV-0060).
       Seek her baptism (born c.1856–57, "natural de Thebas") as their daughter in the Rio Pardo books
@@ -2247,6 +2306,13 @@ people:
       son-in-law (⚭ Eliza), parents unidentified. See F-0026, P-0016, P-0054. José
       Cesário de Toledo Lima (P-0054) × Claudina Brandina de Jesus (P-0055), family
       F-0026.
+  - text: >-
+      SUPERSEDED 2026-12-19 (STATUS conflict 16, recorded here 2026-12-21): Simplício José Ferreira
+      Armond (P-0016) IS José Cezário's son ("Simplicio José Ferreira de Tolledo", item 6 of 1867) and
+      Eliza is Francisco Leocádio's daughter (F-0030), so José Cezário is a direct ancestor of P-0001
+      through his SON Simplício: JC → Simplício (P-0016) → Aristão (P-0008) → Geraldo (P-0004). The
+      note above ("through his daughter Eliza", "Simplício Armond is JC's son-in-law") is kept as
+      history.
 - person_id: P-0055
   external_profiles: []
   records:
@@ -2282,6 +2348,86 @@ people:
       2026 — Simplício Armond P-0016 is the son-in-law; see P-0054, P-0016.) Full name
       "Claudina Brandina de Jesus" is primary-confirmed by PRB-0008 and PRB-0009
       (both 1867). No birthplace or baptism record known.
+  - text: >-
+      SUPERSEDED 2026-12-19 (STATUS conflict 16, recorded here 2026-12-21): she is Simplício's mother,
+      not Eliza's — Simplício (P-0016) is José Cezário × Claudina's son and Eliza is Francisco
+      Leocádio × Maria Joaquina's daughter (F-0030). She is a direct ancestor of P-0001 through
+      Simplício. The note above is kept as history. Not the "D. Mariana Claudina de Toledo" who died 6
+      December 1882 (PRB-0020).
+- person_id: P-0061
+  external_profiles: []
+  records:
+  - record_type: birth
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Born c.1825: "de quarenta e tres annos de idade … natural do Mello do Desterro" on 15 September
+      1868 (PRB-0018). Search the Desterro do Melo / Barbacena baptism books c.1824–1830 for a
+      Francisco, son of Ladisláo Egídio Ferreira de Toledo × Mathilde Maria de Jesus. The "Francisco"
+      of about ten in Ladisláo's household in the 1839 Bonfim census may be him [INFERENCE; lead
+      only].
+    notes: []
+  - record_type: marriage
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      His marriage to Maria Joaquina de Jesus (P-0062), c.1840s, before Lindolpho's baptism of 21 May
+      1854 — Tabuleiro do Pomba / Rio Pardo / Barbacena books. It would name her parents, still
+      unknown.
+    notes: []
+  - record_type: death
+    status: catalogued
+    source_ids:
+    - PRB-0006
+    - PRB-0020
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Died 6 September 1883 intestate, sworn twice by the inventariante of his mother's estate
+      (PRB-0006 fl.343; PRB-0020 img 00269); event E-0163. Seek his burial (Tebas / Rio Pardo /
+      Leopoldina, September 1883); no inventário of his own is known (he died intestate and his
+      children were already "descriptos" as heirs).
+    notes: []
+  notes:
+  - text: >-
+      Entry added 2026-12-21 (drop dfb7e146): a deceased direct ancestor since 2026-12-19 — father of
+      Eliza Balbina de Toledo (P-0017), family F-0030 — with no coverage entry until now. Parentage:
+      son of Ladisláo × Mathilde (F-0027), parent links CONFIRMED 2026-12-21 when STATUS conflict 15
+      was resolved on the images of the 1880 embargos and the 1882 judgment (PRB-0009 fl.122,
+      191–192), with the 1867 and 1879 títulos (PRB-0009 gen1; PRB-0006 fl.7–7v), the 1885 partilha
+      (PRB-0006 fl.364–365) and Mathilde's "meu filho" of 1877 (PRB-0020 img 00287). The superseded
+      son-in-law reading is kept in F-0027 and P-0061.
+- person_id: P-0062
+  external_profiles: []
+  records:
+  - record_type: marriage
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Her marriage to Francisco Leocádio de Toledo (P-0061), c.1840s (Tabuleiro do Pomba / Rio Pardo /
+      Barbacena), is the record that would name her parents.
+    notes: []
+  - record_type: death
+    status: catalogued
+    source_ids:
+    - PRB-0009
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Died in 1866 on Cezario José de Toledo's declaration of 14 August 1880 (PRB-0009 fl.129), on or
+      before 16 April 1866 by the funeral-mass certidão (fl.130); event E-0162. Seek her burial (Rio
+      Pardo / Fazenda do Socorro area, 1866). Conflict kept open: the 1885 partilha gives her son
+      Adolpho as seventeen (born 1867–68), after this death (see F-0030).
+    notes: []
+  notes:
+  - text: >-
+      Entry added 2026-12-21 (drop dfb7e146): a deceased direct ancestor since 2026-12-19 — mother of
+      Eliza Balbina de Toledo (P-0017), family F-0030. Her parents are deliberately unmodelled
+      (unknown): with STATUS conflict 15 resolved on 2026-12-21 she is Ladisláo × Mathilde's
+      daughter-in-law, not their daughter. Her children Lindolpho (bapt. 21 May 1854) and Antonia
+      (bapt. 26 May 1858) are known from a priest's certidão that copies a draft, the curate swearing
+      they are not in the Rio Pardo books of 1850–1870 (PRB-0009 fl.190).
 - person_id: P-0027
   external_profiles: []
   records:
@@ -2312,6 +2458,22 @@ people:
         at Concórdia). Died 12 March 1879: confirmed from PRB-0006 folio 6 juramento
         (sworn 28 April 1879). Death event E-0059. Earlier estimate "circa 1877 or
         after" (based on PRB-0003) is superseded by this primary judicial record.
+  - record_type: probate
+    status: catalogued
+    source_ids:
+    - PRB-0006
+    - PRB-0020
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Her inventário (PRB-0006, 1879–1885) and, added 2026-12-21, the 1884 prestação de contas of her
+      estate (PRB-0020, COARPE 38406941, 61 of the auto's 62 film images held), which also gives her
+      own IOU of 8 March 1877 — "por não saber ler e nem escrever pedi ao meu filho Francisco Leocadio
+      de Toledo que por mim assignasse" (img 00287) — and the estate's accounts and vouchers of
+      1877–1884. Next: read the pages of her inventário (PRB-0006 process, producer's FOCUSED PDF)
+      between the 1884 prestação (outer fl. 340) and the partilha of 1 August 1885, to learn whether
+      the contested vouchers (Simplício's account among them) were credited; image 00323 of DGS
+      108695880 (gated, HTTP 403) is the alternative.
+    notes: []
   notes:
   - text: >-
       Mathilde Maria de Jesus (P-0027), JC's mother (family F-0027), is therefore the
@@ -2335,6 +2497,13 @@ people:
       2026-10-08: this note first called him her documented son.] An unlinked José Inácio de Toledo (30) × Rita
       Maria (28), Feijão Cru 1838, children Firmino, Delfina and Cassiano, is also reported.
       Leads only; catalogue nothing from a coded dataset without the map itself.
+  - text: >-
+      SUPERSEDED 2026-12-19 / 2026-12-21 (recorded here 2026-12-21): she is the paternal grandmother
+      of BOTH spouses — of Simplício (P-0016) through José Cezário (P-0054) and of Eliza (P-0017)
+      through Francisco Leocádio (P-0061), whose place as her son was confirmed on 2026-12-21 (STATUS
+      conflict 15 resolved; her own "meu filho Francisco Leocadio de Toledo", 1877, PRB-0020). The
+      first note above ("through JC", "Simplício … son-in-law") is kept as history. She could not read
+      or write (PRB-0020 img 00287).
 - person_id: P-0056
   external_profiles: []
   records:
@@ -2394,27 +2563,74 @@ people:
       not the same family. TEST: José Antonio's own baptism or marriage naming his
       parents, searched in the Barbacena books alongside PAR-0019. Do NOT model either
       man as a person, and do NOT attach either to F-0028, until that record is found.
+  - text: >-
+      2026-12-21 (drop dfb7e146): his father's 1837 inventário (PRB-0022) lists him as heir no. 3,
+      "cazado de idade cincoenta annos" — born c.1787, consistent with his 9 September 1787 baptism
+      (PAR-0019); two sisters stand before him, so he may not have been the eldest [OPEN]. His son
+      Cezario José calls him and Mathilde "seus finados pais" in 1884 (PRB-0020). Francisco Leocádio's
+      place as his son was confirmed on 2026-12-21 (STATUS conflict 15), so he is the owner's ancestor
+      twice over (Ahnentafel 64 and 68). The death-window lead (c. April 1855) is unchanged.
 - person_id: P-0057
   external_profiles: []
   records:
   - record_type: birth
     status: unsearched
     source_ids: []
-    last_reviewed: "2026-08-07"
+    last_reviewed: "2026-12-21"
     next_action: >-
-      Capitão Joaquim José Ferreira de Toledo confirmed as Ladisláo's father (PAR-0019,
-      1787 baptism; PAR-0020/0021, daughters' 1812/1816 marriages, which record the "João
-      José" variant). No birth or baptism record located. Ladisláo's 1787 Barbacena
-      baptism (PAR-0019) confirms Joaquim José in Barbacena by 1787; search Barbacena
-      Piedade baptism books for his own record. [Preferred forename re-read to Joaquim
-      José on 11 Aug 2026 — PAR-0018/PAR-0019/PAR-0023 all read Joaquim; the faded
-      1812/1816 daughters' records are the only "João José" reads.]
+      UPDATE 2026-12-21 (correction C5): born and baptised in the parish of the Villa de São João
+      del-Rei — "n.al e batiz.do na freg.a da Villa de S. João del Rey" (PAR-0018, re-read on the
+      image) — not Vila Rica; his son's 1837 declaration adds "natural do Rio Grande da Campanha"
+      (PRB-0022), probably the Rio Grande chapelries of the same parish [INFERRED]. Birth event E-0189
+      (place stated, date window c.1739–1765 inferred). Search the São João del-Rei registers
+      c.1739–1765 — FamilySearch DGS 004644143 (Nazaré chapel, 1738–1753) first, then the other filial
+      chapels (Santo Antônio do Rio das Mortes Pequeno, the Rio Grande chapelries). The AEAM request
+      aimed at a Vila Rica baptism is mis-aimed: re-aim it at São João del-Rei (owner decides; nothing
+      sent). SUPERSEDED next action (2026-08-07, kept as history): "No birth or baptism record located
+      … search Barbacena Piedade baptism books for his own record" — and the 2026-10-08 reading of
+      PAR-0018 as Vila Rica.
+    notes: []
+  - record_type: marriage
+    status: catalogued
+    source_ids:
+    - PAR-0018
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Complete: Barbacena (Borda do Campo), 15 January 1783 (PAR-0018, re-read 2026-12-21); the
+      marriage event E-0190 was created on 2026-12-21.
+    notes: []
+  - record_type: death
+    status: catalogued
+    source_ids:
+    - PRB-0022
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Died 11 May "deste corrente anno" intestate (PRB-0022; event E-0188, strong-evidence — the year
+      1837 is the catalogue's dating, consistent with the heirs' ages). Seek his burial (Rio Pomba /
+      Barbacena, May 1837). Supersedes the bound "after 1 July 1833".
+    notes: []
+  - record_type: probate
+    status: catalogued
+    source_ids:
+    - PRB-0022
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      PARTIAL: one page (FamilySearch DGS 108441674 image 107) — birthplace, parents, death, heirs 1–6
+      with ages. Request images 106 and 108 onward (heading with the inventariante and court, the
+      remaining heirs, the monte-mór) from the retrieval side.
     notes: []
   notes:
   - text: >-
-      Father of Ladisláo Egídio Ferreira de Toledo (P-0056). Title "Capitão"
-      recorded in PAR-0020 and PAR-0021 (daughters' marriages, 1812/1816 at
-      Barbacena). His wife is Ritta Angélica Rodrigues (P-0058), family F-0028.
+      Father of Ladisláo Egídio Ferreira de Toledo (P-0056). Title "Capitão" recorded in PAR-0020 and
+      PAR-0021 (daughters' marriages, 1812/1816 at Barbacena) and PAR-0023 (1810); PRB-0022 (1837)
+      does not style him. His wife is Ritta Angélica Rodrigues (P-0058), family F-0028.
+  - text: >-
+      2026-12-21 (drop dfb7e146): his parents are Gaspar Francisco Ferreira, "natural do Reino", ×
+      Gertrudes Maria de Toledo, "natural da Cid.e de S. Paulo" (PAR-0170, PRB-0022; F-0045 confirmed
+      on PAR-0018 + PAR-0170 + PRB-0022), with four siblings baptised or married in the São João
+      del-Rei parish and Carrancas, 1739–1767 (PAR-0171–PAR-0175). In June 1785 he was named interim
+      tutor of his late father-in-law's orphans (GOV-0015; E-0187). The 1837 heirs' list puts two
+      daughters before Ladisláo, so Ladisláo may not have been the eldest [OPEN; F-0028].
 - person_id: P-0058
   external_profiles: []
   records:
@@ -2422,7 +2638,7 @@ people:
     status: catalogued
     source_ids:
     - PAR-0049
-    last_reviewed: "2026-08-12"
+    last_reviewed: "2026-12-21"
     next_action: >-
       COMPLETE — her own 1764 Barbacena baptism is held (PAR-0049, event E-0076): born
       3 March 1764, baptized 9 March 1764 at the Capela de São José do Ribeirão; names her
@@ -2430,6 +2646,9 @@ people:
       F-0038 and resolving the "José vs João" father-forename doubt (→ João). Optional next:
       a clearer image for the ink-damaged grandparent clauses (maternal a Pestana couple of
       N.S. do Rosário, Ilha de São Jorge, Açores — a new lead on Isabel's paternal side).
+      [Superseded 2026-12-21: the clauses were re-read on the held image and are legible — maternal
+      grandparents Manoel Machado Pestana of São Jorge × Anna Francisca of São José do Rio das Mortes
+      (P-0094 × P-0095, F-0046, confirmed); no clearer image is needed.]
     notes: []
   notes:
   - text: >-
@@ -2447,6 +2666,240 @@ people:
       line now extends to São Martinho de Ruivais, Braga, Portugal (PAR-0035 João
       Rodrigues Valle's 1728 baptism; PAR-0036 his parents' 1716 marriage:
       P-0080 × P-0081, F-0039).
+  - text: >-
+      2026-12-21 (drop dfb7e146): further records name her — the 1792 baptism of her son Francisco
+      (PAR-0170, with both her parents and their origins), her father's 1781 will (PAR-0163, fourth of
+      his twelve children) and her widower's 1837 inventário (PRB-0022). Her 1783 marriage now has its
+      event (E-0190). Her parents' coverage entries (P-0078, P-0079) were added the same day.
+- person_id: P-0092
+  external_profiles: []
+  records:
+  - record_type: birth
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      "Natural do Reino" (PAR-0170; E-0191): Portugal, town and parish not stated. His marriage to
+      Gertrudes Maria de Toledo would name his parents and parish — search it first.
+    notes: []
+  - record_type: marriage
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Before January 1739 (first known child, PAR-0171): São João del-Rei (Pilar and filial chapels)
+      or São Paulo, where his wife was born. The union is confirmed indirectly (PAR-0018, PAR-0170,
+      PRB-0022; F-0045).
+    notes: []
+  - record_type: death
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Alive into the 1760s (children marrying 1764, 1767) [INFERENCE]; not called deceased in 1792
+      (PAR-0170). São João del-Rei / Carrancas burials.
+    notes: []
+  notes:
+  - text: >-
+      Entry added 2026-12-21 (drop dfb7e146): a deceased direct ancestor (Joaquim José P-0057's
+      father) of the generation already tracked here for P-0064–P-0067. Name corrected to Gaspar
+      Francisco Ferreira (C6); household in the São João del-Rei parish from 1739 (PAR-0171–PAR-0175,
+      identity of that couple strong-evidence). The "Vila Rica" placement of him and his son is
+      superseded (C5). The F-0062 parent link stays rejected (STATUS conflict 18). Lead not held:
+      Projeto Compartilhar's Anna "Branca de Toledo" × Antonio Pereira de Carvalho, 1760.
+- person_id: P-0093
+  external_profiles: []
+  records:
+  - record_type: birth
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      "Natural da Cid.e de S. Paulo" (PAR-0170; E-0192): São Paulo (Sé) baptisms, before c.1720.
+    notes: []
+  - record_type: marriage
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      As for P-0092 (before January 1739; São João del-Rei or São Paulo).
+    notes: []
+  - record_type: death
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Lead not held: godmother at Carrancas, 16 October 1770 (Projeto Compartilhar). São João del-Rei
+      / Carrancas burials after 1770.
+    notes: []
+  notes:
+  - text: >-
+      Entry added 2026-12-21 (drop dfb7e146): a deceased direct ancestor (Joaquim José P-0057's
+      mother). "De Toledo" is written in full in seven held records and is no longer an uncertain
+      read; nationality Brazilian on her stated naturalidade (São Paulo), replacing the Vila Rica
+      inference (C5, C6).
+- person_id: P-0078
+  external_profiles: []
+  records:
+  - record_type: birth
+    status: catalogued
+    source_ids:
+    - PAR-0035
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Complete: born 15 April, baptised 16 April 1728 at São Martinho de Ruivães, Braga (PAR-0035;
+      events E-0181 birth, E-0071 baptism).
+    notes: []
+  - record_type: marriage
+    status: catalogued
+    source_ids:
+    - PAR-0164
+    - PAR-0034
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Complete: 22 February 1751, Matriz da Borda do Campo (original PAR-0164; certidão PAR-0034;
+      E-0070). The original carries the later note correcting his origin to Ruivães (correction C8).
+    notes: []
+  - record_type: death
+    status: catalogued
+    source_ids:
+    - PAR-0163
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Complete: buried 22 June 1781 in the Matriz da Borda do Campo, with his will of 18 May 1781
+      copied into the burial book (PAR-0163; events E-0177, E-0178) — formerly "not located".
+    notes: []
+  - record_type: probate
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      His inventário (Juízo dos Órfãos, Vila de São José, c.1781–1785; the 1785 tutela GOV-0015 refers
+      to the "Inventario") — Museu Regional / IPHAN, São João del-Rei; off-line, owner decides. It
+      would give Izabel Ribeira's age and the minors of 1785.
+    notes: []
+  - record_type: other
+    status: catalogued
+    source_ids:
+    - GOV-0014
+    - GOV-0015
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Land and rank: the AHU carta de sesmaria of 22 November 1773 and the petition despachada 11
+      March 1778 (GOV-0014; E-0179) — Tenente; Capitão by 1781 (PAR-0163; GOV-0015, PAR-0170). Check
+      the AHU catalogue number before citing a D. number: the cover slip of GOV-0014 reads "código
+      8996", the drop cites D. 8899. Next: his militia patent (AHU / APM).
+    notes: []
+  notes:
+  - text: >-
+      Entry added 2026-12-21 (drop dfb7e146): a deceased direct ancestor (P-0001 → … → Ladisláo P-0056
+      → Ritta P-0058 → P-0078) of the generation already tracked here for P-0064–P-0067. His ascent,
+      recorded here because the ledger tracks no deeper generation: parents João Rodrigues "de
+      Eusébia" (P-0080; bapt. 1691, d. 1755 — PAR-0153, PAR-0156) × Joanna Gonçalves (P-0081; bapt.
+      1686, d. 1762 — PAR-0157, PAR-0158), F-0039 confirmed; grandparents Gonçalo Rodrigues × Eusébia
+      Francisca (P-0088 × P-0089, F-0043) and Domingos Gonçalves × Maria Fernandes (P-0090 × P-0091,
+      F-0044); great-grandparents Gonçalo Jorge × Maria Gonçalves (P-0156 × P-0157, F-0079) and João
+      Francisco × Madalena Dias (P-0158 × P-0159, F-0080), and above them P-0160–P-0163 (F-0081,
+      F-0082).
+  - text: >-
+      Next actions for that ascent (2026-12-21): ★ ADB Ruivães baptisms 1656–1659 (book 0002) and
+      deaths 1637–1663, to decide which "M.a Glz" (1655 or 1659 candidate marriage, both
+      reviewed-lead) was Gonçalo Rodrigues's mother; ★ ADB Ruivães baptisms c.1661–1672 for Eusébia
+      Francisca (P-0089); the 1714 Braga consanguinity dispensation for Domingos Rodrigues Valle ×
+      Izabel Gonçalves (Câmara Eclesiástica), which would draw the common ancestors; P-0080's 1755 and
+      P-0089's 1746 wills and P-0081's deed of dowry (notarial, Vieira do Minho); P-0090 × P-0091's
+      marriage and baptisms (Ruivães marriages 1637–1727 read: bounded negative; one 22 March 1665
+      candidate names no parents); Ruivães marriages before 1637 are not online (book 0025 starts
+      1637) — likely terminal for generation 12. His uncle Inácio Rodrigues Guimarães's 1760
+      inventário at São João del-Rei (off-line). Baptisms of his twelve children at the Borda do Campo
+      (FamilySearch; Victoria has no indexed baptism).
+- person_id: P-0079
+  external_profiles: []
+  records:
+  - record_type: baptism
+    status: lead_only
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Candidate 19 November 1738 Borda do Campo baptism (FamilySearch DGS 4531674 img 642, "Izabel
+      filha de Manoel", surnames faded; triaged reviewed-lead) — request a reading of the original at
+      the Arquivo Eclesiástico da Arquidiocese de Mariana. Her grandson's 1792 baptism (PAR-0170) says
+      she was baptised at the Capela do Ribeirão de Barbacena: search that chapel's entries. Caution:
+      the 1738 date would make her about twelve at her February 1751 marriage.
+    notes: []
+  - record_type: birth
+    status: catalogued
+    source_ids:
+    - PAR-0164
+    - PAR-0034
+    - PAR-0166
+    - PAR-0049
+    - PAR-0170
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Place only: "natural e baptizada nesta freguezia" (1751) and "natural e baptizada na Capella do
+      Ribeirão de Barbacena" (1792); event E-0112. The date is unknown.
+    notes: []
+  - record_type: marriage
+    status: catalogued
+    source_ids:
+    - PAR-0164
+    - PAR-0034
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Complete (E-0070): the original register is now held (PAR-0164), and it carries the later note
+      that resolves correction C8.
+    notes: []
+  - record_type: other
+    status: catalogued
+    source_ids:
+    - GOV-0015
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Widowhood and tutela, 1785 (E-0187): petition to the Crown, justification at the Arraial da
+      Igreja Nova from 14 June 1785, provisão of 20 December 1785. AHU reference: cover "código 9831",
+      the drop cites D. 9783; only Cx. 123 Doc. 110 is confirmed.
+    notes: []
+  - record_type: death
+    status: lead_only
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Candidate burial of an "Izabel Ribeira", 26 [January] 1823, Borda do Campo matriz (DGS 4531682
+      img 584), no spouse, no age (triaged reviewed-lead). Decide it from João Valle's inventário
+      (P-0078, probate), which would give her age, or from a will or inventário of her own (Barbacena
+      / São José órfãos, c.1823).
+    notes: []
+  - record_type: probate
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Her own inventário or testamento, if any (Barbacena, 1820s).
+    notes: []
+  notes:
+  - text: >-
+      Entry added 2026-12-21 (drop dfb7e146): a deceased direct ancestor (Ritta P-0058's mother) of
+      the generation already tracked here for P-0064–P-0067. Preferred name Izabel Ribeira since
+      2026-12-21 (correction C4; "Isabel Ribeiro" kept as a variant; "Izabel Ribeira de Lima" is her
+      maternal grandmother P-0167). Widowed 22 June 1781; heir of the remainder of her husband's terço
+      (PAR-0163).
+  - text: >-
+      Her ascent, recorded here because the ledger tracks no deeper generation: parents Manoel Machado
+      Pestana (P-0094, of Rosais, São Jorge) × Anna Francisca (P-0095, of São José do Rio das Mortes),
+      F-0046 confirmed 2026-12-21 (correction C3; Anna Francisca's former Azorean origin superseded);
+      grandparents João Machado Pestana × Anna Pereira Maciel (P-0164 × P-0165, F-0083) and Lourenço
+      Garcia Fontoura × Izabel Ribeira de Lima (P-0166 × P-0167, F-0084). Next actions (2026-12-21):
+      Rosais (N.S. do Rosário, São Jorge) baptisms before 1749 and burials before 1747 are not online
+      — Arquivo Regional, Angra (owner decides any request): P-0094's baptism (c.1700–1715), P-0164's
+      burial between August 1731 (alive, FAN-0025) and May 1739 (dead, PAR-0169), and a better image
+      of the 1752 Rosais burial of "Anna Per.a" (P-0165 candidate, reviewed-lead); P-0094 × P-0095's
+      marriage — Borda do Campo marriages before 1737 and São José del-Rei (Santo Antônio) marriages
+      of the 1720s–1730s (FamilySearch coll. 2177275); P-0094's death — Borda do Campo burials
+      1749–1790 (alive before November 1773, GOV-0014); P-0095's baptism — Santo Antônio de São José
+      del-Rei c.1715–1730; P-0166's parish in the termo of Barcelos is illegible on PAR-0167 p2 — a
+      higher-resolution image or the AEAM original, then ADB Braga; P-0166 × P-0167's marriage — São
+      José / São João del-Rei c.1710–1730; P-0167's baptism — São Paulo (Sé) c.1690–1710.
 - person_id: P-0059
   external_profiles: []
   records:
@@ -2470,14 +2923,25 @@ people:
       Amaro da Silva Barreto (P-0064) × Perpétua da Silva (P-0065). Material conflict
       between PAR-0025 (Meia Ponte/Goiás birthplace) and PAR-0023 (Barbacena) — see
       P-0059.yaml notes.
+  - text: >-
+      2026-12-21: PAR-0025 re-read on the image — his parish is N.S. do "Roza-/rio" de Meia Ponte, not
+      "do Rio" (E-0110 corrected): search the Meia Ponte (Pirenópolis) N.S. do Rosário baptisms. His
+      father's rank is "Tenente" (P-0064).
 - person_id: P-0060
   external_profiles: []
   records:
   - record_type: birth
     status: unsearched
     source_ids: []
-    last_reviewed: "2026-08-07"
+    last_reviewed: "2026-12-21"
     next_action: >-
+      UPDATE 2026-12-21: her birthplace word in PAR-0025 reads most naturally "desta [freguezia]" —
+      the Manga / Paracatu parish (still marked uncertain); her mother was of the Villa de Itu, not
+      "Villa de Ouro" (superseded 2026-09-10); her younger siblings were baptised at the Manga in
+      1765, 1775 and 1780 (PAR-0178–PAR-0180), where an "Ygnes / Ignes Francisca de Lima" stood
+      godmother in 1775 and 1780 [INFERRED: she]. Search the Manga (Santo Antônio, Paracatu) baptisms
+      c.1755–1765 once the book is identified. The text that follows is the 2026-08-07 action, kept as
+      history.
       PAR-0025 (1777, primary) confirms her parents as João Rodrigues de Mello (P-0066,
       Viana, Portugal) × Maria Francisca Cordeira (P-0067, Villa de Ouro). Her own
       birthplace is unclear from PAR-0025 ("[d]ora frequesias"). Search: Barbacena
@@ -2495,17 +2959,18 @@ people:
   - record_type: birth
     status: unsearched
     source_ids: []
-    last_reviewed: "2026-08-07"
+    last_reviewed: "2026-12-21"
     next_action: >-
       Portuguese immigrant from Guimarães (Arcebispado de Braga). Search Guimarães
       parish baptism registers; requires Portugal archive access. Military title
       (Sargento / Tenente?) per PAR-0025; confirm exact rank from a higher-resolution
-      read. Next practical step: identify his approximate birth year from Amaro da
+      read. [Resolved 2026-12-21 (correction C9): PAR-0025 re-read — "Tenente", written out.] Next practical step: identify his approximate birth year from Amaro da
       Silva Xavier's birth and work backwards.
     notes: []
   notes:
   - text: >-
-      Paternal grandfather of Alferes Amaro da Silva Xavier (P-0059). Named in PAR-0025
+      Father of Alferes Amaro da Silva Xavier (P-0059) [corrected 2026-12-21 from "paternal
+      grandfather"; he is the paternal grandfather of Amaro's daughter Maria, PAR-0025]. Named in PAR-0025
       as from Guimarães, Arcebispado de Braga, Portugal. Family F-0031. Portuguese
       immigrant ancestor on the da Silva Xavier line.
 - person_id: P-0065
@@ -2516,55 +2981,110 @@ people:
     source_ids: []
     last_reviewed: "2026-08-07"
     next_action: >-
-      Paternal grandmother of Amaro da Silva Xavier (P-0059); from the Cidade de São
+      Mother [corrected 2026-12-21 from "paternal grandmother"] of Amaro da Silva Xavier (P-0059); from the Cidade de São
       Paulo. Search colonial São Paulo baptism records. No further detail available
       from PAR-0025.
     notes: []
   notes:
   - text: >-
-      Paternal grandmother of Alferes Amaro da Silva Xavier (P-0059). Named in PAR-0025
+      Mother of Alferes Amaro da Silva Xavier (P-0059) [corrected 2026-12-21 from "paternal
+      grandmother"]. Named in PAR-0025
       as from the Cidade de São Paulo. Family F-0031.
 - person_id: P-0066
   external_profiles: []
   records:
   - record_type: birth
+    status: catalogued
+    source_ids:
+    - PAR-0176
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Catalogued 2026-12-21 with an identity caveat: baptism of João, son of Domingos Roiz Sapateyro ×
+      Maria Nunes, Rua da Bandeira, Viana, born 1 January, baptised 6 January 1715 (PAR-0176, ADVCT
+      PVCT43/001/00006 fol. 71r; events E-0119, E-0193) — identification strong-evidence, not proven
+      (parents' names, street and town match PAR-0177 and the Manga baptisms). Next: sweep PVCT43 and
+      PVCT31 (1711–1728) for siblings or an infant death of a João, which tests the identification.
+      SUPERSEDED: the 2026-09-10 negative ("register-refuted", correction C7), which read only PVCT31
+      and Monserrate.
+    notes: []
+  - record_type: marriage
     status: unsearched
     source_ids: []
-    last_reviewed: "2026-08-07"
+    last_reviewed: "2026-12-21"
     next_action: >-
-      KEY RECORD (owner-identified): the couple's own marriage act (Paracatu, NOT yet
-      catalogued) states both spouses' birthplaces and corroborates his "Villa de Viana,
-      Arcebispado de Braga" origin (held via PAR-0025, now birth event E-0119). Retrieve
-      and catalogue that marriage act first — it is the key that unlocks his Viana (do
-      Castelo) baptism. Then search Viana do Castelo parish baptism registers (Portugal
-      archive access); estimate his birth year backwards from Ignez Francisca de Lima's.
+      KEY RECORD (owner-identified): the couple's own marriage act at Paracatu, NOT yet catalogued,
+      states both spouses' birthplaces — Paracatu diocesan / municipal archive. (José Rodrigues de
+      Lima's 1799 Paracatu marriage is known from a blog transcript only — lead.)
+    notes: []
+  - record_type: death
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      Alive 15 June 1780 (PAR-0180, as father). Manga / Paracatu burials after 1780.
     notes: []
   notes:
   - text: >-
-      Maternal grandfather of Ignez Francisca de Lima (P-0060). Named in PAR-0025 as
-      from Villa de Vianna, Arcebispado de Braga, Portugal. Family F-0032. Portuguese
+      Father of Ignez Francisca de Lima (P-0060) [corrected 2026-12-21: this note called him her
+      maternal grandfather; he is the maternal grandfather of her daughter Maria, PAR-0025]. Named in
+      PAR-0025 as from Villa de Vianna, Arcebispado de Braga, Portugal. Family F-0032. Portuguese
       immigrant ancestor on the Ignez / Mathilde line.
+  - text: >-
+      2026-12-21 (drop dfb7e146): his parents are modelled — Domingos Rodrigues Lima × Maria Nunes
+      (P-0168 × P-0169, F-0085; their Viana marriage of 9 February 1711, PAR-0177), grandparents Amaro
+      Nunes × Anna Fernandes (P-0170 × P-0171, F-0086) — named in the Manga baptisms of his children
+      Francisca 1765, Francisco 1775 and Amatildes 1780 (PAR-0178–PAR-0180, published photographs;
+      conclusions capped at strong-evidence until the Manga book is identified). Next for that ascent:
+      Maria Nunes's baptism (Viana, before c.1696); Domingos Rodrigues Lima's first marriage (to Maria
+      Mayor Barboza) and baptism (Viana, before c.1690); identify the Manga baptism book (custodian,
+      book, folio) to lift the provenance cap on PAR-0025 and PAR-0178–PAR-0180. The "parents not
+      modelled" omission is withdrawn.
 - person_id: P-0067
   external_profiles: []
   records:
+  - record_type: baptism
+    status: located
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      The 1737 Itu (N.S. da Candelária) baptism of a Maria, daughter of Francisco Leme do Prado ×
+      Francisca Cordeira (producer image ft_sp-batismo-maria-francisca-cordeira-3SGV-L.jpg) now
+      matches the parents named in held records (PAR-0178–PAR-0180), the bridge the 2026-12-17 gate
+      said was missing: re-gated to candidate-for-promotion on 2026-12-21. Next: read it in place,
+      check the date and the parents against the Manga acts, and promote with the owner's
+      authorisation (Channel B).
+    notes: []
   - record_type: birth
     status: unsearched
     source_ids: []
-    last_reviewed: "2026-08-07"
+    last_reviewed: "2026-12-21"
     next_action: >-
-      Maternal grandmother of Ignez Francisca de Lima (P-0060). Her origin is the Villa de
-      ITU, Bispado de São Paulo — held via PAR-0025 (birth event E-0120), whose "Villa de Ytù"
-      read was re-examined 2026-09-10 and corrected from the earlier internally-impossible
-      "Ouru/Ouro" (Ouro Preto is Bispado de Mariana, not S. Paulo; Itu is a São Paulo vila),
-      and independently corroborated by the owner's report of the couple's marriage act. KEY
-      RECORDS to retrieve next: (1) her 1737 baptism at N.S. da Candelária de Itu (names her
-      parents); (2) the couple's Paracatu marriage act (not yet catalogued — states both
+      Place: the Villa de Itu, Bispado de São Paulo (PAR-0025; birth event E-0120; "Villa de Ytù",
+      re-read 2026-09-10). The date would come from the baptism above.
+    notes: []
+  - record_type: marriage
+    status: unsearched
+    source_ids: []
+    last_reviewed: "2026-12-21"
+    next_action: >-
+      As for P-0066: the couple's Paracatu marriage act (not yet catalogued — states both
       birthplaces).
     notes: []
   notes:
   - text: >-
-      Maternal grandmother of Ignez Francisca de Lima (P-0060). Named in PAR-0025 as
-      from Villa de Ouro [Ouro?], Bispado de São Paulo. Family F-0032.
+      Mother of Ignez Francisca de Lima (P-0060) [corrected 2026-12-21 from "maternal grandmother":
+      she is the maternal grandmother of Ignez's daughter Maria, PAR-0025]. Named in PAR-0025 as from
+      the Villa de Itu ("Ytù"), Bispado de São Paulo — the earlier "Villa de Ouro [Ouro?]" of this
+      note is superseded (2026-09-10). Family F-0032.
+  - text: >-
+      2026-12-21 (drop dfb7e146): her parents are modelled — Francisco Leme do Prado × Francisca
+      Cordeira de Godoy (P-0172 × P-0173, F-0087), strong-evidence (the Manga baptisms of 1765, 1775
+      and 1780 are published photographs; PAR-0178–PAR-0180). Next for that ascent: their 1728 Itu
+      marriage (producer image ft_sp-casamento-francisco-leme-x-francisca-godoy-3SZB-R.jpg, re-gated
+      to candidate-for-promotion 2026-12-21) and Francisco's 1706 São Paulo baptism
+      (ft_sp-batismo-francisco-leme-do-prado-F638-R4.jpg, kept reviewed-lead: identity by name only);
+      their deaths (compiled: at Paracatu in 1771 — lead). The compiled paulista ascent above them
+      (Silva Leme) is not imported.
 - person_id: P-0039
   external_profiles: []
   records:

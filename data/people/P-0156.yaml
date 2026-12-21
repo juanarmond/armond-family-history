@@ -1,0 +1,128 @@
+schema_version: 1
+id: P-0156
+preferred_name: Gonçalo Jorge
+privacy: deceased
+sex: male
+nationality: Portuguese
+name_variants:
+- value: G.lo Gorge
+  type: source
+  source_ids:
+  - PAR-0151
+  note: >-
+    "G.lo Gorge de Ruivaes", father in the 1660 baptism of his son Gonçalo.
+- value: G.co Jorge
+  type: source
+  source_ids:
+  - PAR-0152
+  - PAR-0153
+  note: >-
+    "G.co Jorge de Ruivais" in his son Gonçalo's 1690 marriage and as father of the godfather
+    Balthesar in 1691.
+- value: G.co George
+  type: source
+  source_ids:
+  - PAR-0160
+  note: Father of Domingos Rodrigues Valle in the 1714 marriage.
+event_ids:
+- E-0164
+- E-0165
+- E-0166
+family_ids:
+- F-0079
+notes:
+- text: >-
+    Father of Gonçalo Rodrigues (P-0088) and of Domingos Rodrigues Valle, of the villa of Ruivães;
+    named with his wife Maria Gonçalves (P-0157) in the 1660 baptism (PAR-0151), the 1690 marriage
+    (PAR-0152) and the 1714 marriage (PAR-0160); a son Balthesar is named in 1691 (PAR-0153).
+    Modelled 2026-12-21 (drop dfb7e146, generation 11). Juan's 9×-great-grandfather by the modelled
+    chain. His baptism, marriage act and burial are not held: a "G.lo Jorge de Ruivaes" married a
+    "M.a Glz" on 18 July 1655 and on 28 July 1659 (candidates, not promoted; see P-0157).
+  text_pt: >-
+    Pai de Gonçalo Rodrigues (P-0088) e de Domingos Rodrigues Valle, da vila de Ruivães; nomeado com
+    a mulher Maria Gonçalves (P-0157) no batismo de 1660 (PAR-0151), no casamento de 1690 (PAR-0152)
+    e no de 1714 (PAR-0160); um filho Balthesar é nomeado em 1691 (PAR-0153). Modelado em 2026-12-21
+    (entrega dfb7e146, geração 11). Decavô (9×) de Juan pela cadeia modelada. Batismo, ato de
+    casamento e óbito não guardados: um "G.lo Jorge de Ruivaes" casou com uma "M.a Glz" a 18 de
+    julho de 1655 e a 28 de julho de 1659 (candidatos, não promovidos; ver P-0157).
+- text: >-
+    Nationality Portuguese: named as a resident ("de Ruivaes") of the parish of São Martinho de
+    Ruivães (Braga) in its own registers; no foreign origin is stated.
+  text_pt: >-
+    Nacionalidade portuguesa: nomeado como residente ("de Ruivaes") da freguesia de São Martinho de
+    Ruivães (Braga) nos seus próprios registos; nenhuma origem estrangeira é declarada.
+deliberate_omissions:
+- field: parents
+  reason: >-
+    No held record names his parents: neither candidate marriage act (1655, 1659) names the groom's
+    parents, and his baptism is not found. (The candidates bear on his wife's parents, not his.)
+  reason_pt: >-
+    Nenhum registo guardado nomeia os pais dele: nenhum dos atos de casamento candidatos (1655,
+    1659) nomeia os pais do noivo, e o batismo não foi encontrado. (Os candidatos dizem respeito aos
+    pais da mulher, não aos dele.)
+- field: birth
+  reason: No baptism found.
+  reason_pt: Batismo não encontrado.
+- field: death
+  reason: >-
+    No burial found; alive or dead at his sons' marriages (1690, 1714) is not stated.
+  reason_pt: >-
+    Óbito não encontrado; os casamentos dos filhos (1690, 1714) não dizem se estava vivo.
+profile: >-
+  ## Identity
+
+  **Gonçalo Jorge** ("G.lo Gorge", "G.co George") of the villa of Ruivães, São Martinho de Ruivães,
+  Braga. Juan's 9×-great-grandfather by the modelled chain [STRONG].
+
+  ## In the records
+
+  - Father, with his wife Maria Gonçalves, of **Gonçalo** (born and baptised 30 January 1660;
+  PAR-0151), who married Eusébia Francisca in 1690 naming him (PAR-0152) — our line.
+
+  - Father of **Domingos Rodrigues Valle**, who married Izabel Gonçalves of the Quintã in 1714 with
+  a dispensation for fourth-degree kinship (PAR-0160).
+
+  - A **Balthesar**, "f.o de G.co Jorge de Ruivais", stood godfather to his grandson João in 1691
+  (PAR-0153) — probably his son [INFERENCE].
+
+  ## Open questions
+
+  - Which marriage was his: on 18 July 1655 a "G.lo Jorge de Ruivaes" married "M.a Glz", daughter of
+  Silvestre Gonçalves de Valle; on 28 July 1659 a "G.lo Jorge de Ruivaes" married "M.a Glz",
+  daughter of João Gonçalves [Golespa?] and Madalena Gonçalves. One man twice, or two men. His son
+  Gonçalo was born six months after the 1659 wedding. The "Valle" surname borne by his son Domingos
+  would fit descent from Silvestre Gonçalves de Valle, but that is a hint, not evidence. [OPEN /
+  INFERENCE]
+
+  ## Sources held (this repository)
+
+  - PAR-0151 · PAR-0152 · PAR-0153 · PAR-0160.
+profile_pt: >-
+  ## Identidade
+
+  **Gonçalo Jorge** ("G.lo Gorge", "G.co George"), da vila de Ruivães, São Martinho de Ruivães,
+  Braga. Decavô (9×) de Juan pela cadeia modelada [STRONG].
+
+  ## Nos registos
+
+  - Pai, com a mulher Maria Gonçalves, de **Gonçalo** (nascido e batizado a 30 de janeiro de 1660;
+  PAR-0151), que casou com Eusébia Francisca em 1690 nomeando-o (PAR-0152) — a nossa linha.
+
+  - Pai de **Domingos Rodrigues Valle**, que casou com Izabel Gonçalves, da Quintã, em 1714, com
+  dispensa de parentesco em quarto grau (PAR-0160).
+
+  - Um **Balthesar**, "f.o de G.co Jorge de Ruivais", foi padrinho do neto João em 1691 (PAR-0153) —
+  provavelmente seu filho [INFERÊNCIA].
+
+  ## Questões em aberto
+
+  - Qual casamento foi o dele: a 18 de julho de 1655 um "G.lo Jorge de Ruivaes" casou com "M.a Glz",
+  filha de Silvestre Gonçalves de Valle; a 28 de julho de 1659 um "G.lo Jorge de Ruivaes" casou com
+  "M.a Glz", filha de João Gonçalves [Golespa?] e Madalena Gonçalves. Um homem duas vezes, ou dois
+  homens. O filho Gonçalo nasceu seis meses depois do casamento de 1659. O sobrenome "Valle" do
+  filho Domingos encaixaria numa descendência de Silvestre Gonçalves de Valle, mas é indício, não
+  prova. [OPEN / INFERÊNCIA]
+
+  ## Fontes disponíveis (neste repositório)
+
+  - PAR-0151 · PAR-0152 · PAR-0153 · PAR-0160.

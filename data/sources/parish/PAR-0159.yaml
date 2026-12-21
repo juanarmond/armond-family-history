@@ -1,0 +1,121 @@
+schema_version: 1
+id: PAR-0159
+title: >-
+  Burial register entry of Maria Fernandes, widow, of the lugar da Quintã, died 16 July 1722, São
+  Martinho de Ruivães (Braga, Portugal)
+title_pt: >-
+  Assento de óbito de Maria Fernandes, viúva, do lugar da Quintã, falecida em 16 de julho de 1722,
+  São Martinho de Ruivães (Braga, Portugal)
+record_type: Parish burial register entry (óbito, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+reading_reliability: complete
+event_date:
+  kind: exact
+  value: "1722-07-16"
+  original_text: >-
+    "Aos dezaseis dias do mes de Julho de mil e sete centos e vinte e dois annos faleceo"
+event_place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+repository:
+  name: >-
+    Arquivo Distrital de Braga (Universidade do Minho), digitised parish registers
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho), Arquidiocese de Braga; original registers
+    held by the Arquivo Distrital de Braga
+  collection: Registos paroquiais de São Martinho de Ruivães (PT/UM-ADB/PRQ/PVRM14)
+  book: >-
+    Deaths, book 0038 (1699–1753); last entry of the left-hand page, ending at the head of the
+    right-hand page
+  image: Digital frame 00338
+  catalogue_reference: >-
+    PT/UM-ADB/PRQ/PVRM14/003/0038 (ADB description id 1015541), digital frame 00338. Delivered
+    through the research/from-retrieval/ handoff dfb7e146… as
+    rec-rodrigues-valle-maria-fernandes-obito-1722-ruivaes.jpg (producer path
+    evidence/images/rec-rodrigues-valle-maria-fernandes-obito-1722-ruivaes.jpg) and promoted
+    2026-12-21.
+  repository_path: evidence/parish/PAR-0159-maria-fernandes-death-1722-ruivaes.jpg
+access_date: "2026-12-21"
+language: pt-PT
+transcription: >-
+  [São Martinho de Ruivães, livro de óbitos (PVRM14/003/0038); the entry is the last of the
+  left-hand page and ends in two lines at the head of the right-hand page; frame 00338. Read on the
+  image 2026-12-21 with enlarged crops. " / " marks a line break.]
+
+  [Left margin:] "Fes-se-lhe hum 1.o off.o de 9 padres e nove lições / Fes-se-lhe 2.o e 3.o off.os
+  de nove lições e sete padres cada hum" [Right margin:] "Com testam.to / Tem quitação"
+
+  "Aos dezaseis dias do mes de Julho de mil e sete centos e vinte / e dois annos faleceo da vida
+  presente com todos os Sacramentos / Maria Fernandes [uncertain: v.a] veuva do lugar da quintã
+  desta freguesia / de Santo Martinho de Ruivais esta sepultada no [uncertain: adro] / desta Igreja
+  pegado na parede della no esquina da porta / do Sol saindo da porta principal, virando sobre / a
+  mão esquerda a esquina da [uncertain: ponte] da Igreja do Sol / [head of the right-hand page:] fes
+  testamento na scriptura que fes a seu filho e nora em que / dyxou os usos e costumes desta
+  freguesia."
+
+  [The opening also carries other burials of 1721–1722, among them a note on the Capitão-mor Ignacio
+  de Macedo Pereira (October 1721 [uncertain]; a witness of the 1714 marriage, PAR-0160) and, on 5
+  November 1722, "o padre Bento Pereyra do lugar de Frades" — the priest who married João Rodrigues
+  and Joanna Gonçalves in 1716 (PAR-0036); they are not transcribed.]
+abstract: >-
+  Original Ruivães burial entry: on 16 July 1722 Maria Fernandes, widow, of the lugar da Quintã in
+  the parish of São Martinho de Ruivães, died with all the sacraments and was buried by the church
+  wall at the corner of the sun-side door; her will was in the deed she made to her son and
+  daughter-in-law. This is the death of Maria Fernandes (P-0091), widow of Domingos Gonçalves
+  (P-0090) and mother of Joanna Gonçalves (P-0081).
+abstract_pt: >-
+  Assento original de óbito em Ruivães: a 16 de julho de 1722 faleceu com todos os sacramentos Maria
+  Fernandes, viúva, do lugar da Quintã, freguesia de São Martinho de Ruivães, sepultada junto à
+  parede da igreja, na esquina da porta do sol; o testamento estava na escritura que fez ao filho e
+  à nora. É o óbito de Maria Fernandes (P-0091), viúva de Domingos Gonçalves (P-0090) e mãe de
+  Joanna Gonçalves (P-0081).
+reliability:
+  assessment: >-
+    Direct primary evidence of the death, date, place and widowhood. Identity with P-0091 is
+    strong-evidence: name, widowhood and the lugar da Quintã match the 1686, 1714 and 1716 records
+    of Domingos Gonçalves × Maria Fernandes (PAR-0157, PAR-0160, PAR-0036); the husband is not
+    named.
+  informant: Reitor Luís Pires dos Santos, São Martinho de Ruivães (1722).
+  limitations: >-
+    The husband and the son are not named; the burial-place clause is partly uncertain.
+digital_file:
+  path: evidence/parish/PAR-0159-maria-fernandes-death-1722-ruivaes.jpg
+  sha256: "13e2f16a2a2ae9a30b62b716c97996156fd4154c1c954bbe0083d3241d7625c0"
+linked_people:
+- P-0091
+- P-0090
+linked_families:
+- F-0044
+linked_events:
+- E-0175
+- E-0176
+linked_places: []
+private: false
+notes:
+- text: >-
+    The facing page records the burial (5 November 1722) of "o padre Bento Pereyra do lugar de
+    Frades", the officiant of the 1716 marriage (PAR-0036, where the transcript had "Bento
+    [Pereira?]"). That the "de Frades" earlier attached to Gonçalo Rodrigues came from the officiant
+    of the same act is a possible explanation of the misreading [INFERENCE].
+  text_pt: >-
+    A página fronteira regista o enterro (5 de novembro de 1722) de "o padre Bento Pereyra do lugar
+    de Frades", o celebrante do casamento de 1716 (PAR-0036, onde a transcrição tinha "Bento
+    [Pereira?]"). Que o "de Frades" antes atribuído a Gonçalo Rodrigues viesse do celebrante do
+    mesmo ato é uma explicação possível do erro de leitura [INFERÊNCIA].
+- text: >-
+    Provenance. Read and filed by the retrieval agent in its 2026-12-20 colonial-ancestors research
+    (findings/armond-toledo.md §"★★ 2026-12-20 (d)") as
+    rec-rodrigues-valle-maria-fernandes-obito-1722-ruivaes.jpg; synced in handoff dfb7e146…; read on
+    the image here and promoted 2026-12-21 on the owner's instruction (owner 2026-12-21: 'please do
+    your work' (drop dfb7e146)). The held file is byte-identical to the producer file (SHA-256
+    checked).
+  text_pt: >-
+    Proveniência. Lido e arquivado pelo agente de recolha na sua pesquisa dos antepassados coloniais
+    de 2026-12-20 (findings/armond-toledo.md §"★★ 2026-12-20 (d)") como
+    rec-rodrigues-valle-maria-fernandes-obito-1722-ruivaes.jpg; sincronizado na entrega dfb7e146…;
+    lido na imagem aqui e promovido a 2026-12-21 por instrução do proprietário (owner 2026-12-21:
+    'please do your work' (drop dfb7e146)). O ficheiro guardado é idêntico byte a byte ao do
+    produtor (SHA-256 verificado).

@@ -1,0 +1,119 @@
+schema_version: 1
+id: PAR-0161
+title: >-
+  Marriage register entry of João Francisco and Madalena Dias, 21 June 1650, São Martinho de Ruivães
+  (Braga, Portugal), naming both spouses' parents
+title_pt: >-
+  Assento de casamento de João Francisco e Madalena Dias, 21 de junho de 1650, São Martinho de
+  Ruivães (Braga, Portugal), que nomeia os pais de ambos
+record_type: Parish marriage register entry (casamento, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+reading_reliability: complete
+event_date:
+  kind: exact
+  value: "1650-06-21"
+  original_text: "\"Aos vinte e hum dias do mes de Junho de mil e seiscentos e cincoenta\""
+event_place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+repository:
+  name: >-
+    Arquivo Distrital de Braga (Universidade do Minho), digitised parish registers
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho), Arquidiocese de Braga; original registers
+    held by the Arquivo Distrital de Braga
+  collection: Registos paroquiais de São Martinho de Ruivães (PT/UM-ADB/PRQ/PVRM14)
+  book: "Marriages, book 0025 (1637–1664); second entry of the left-hand page"
+  image: Digital frame 01164
+  catalogue_reference: >-
+    PT/UM-ADB/PRQ/PVRM14/002/0025 (ADB description id 1015528), digital frame 01164. Delivered
+    through the research/from-retrieval/ handoff dfb7e146… as
+    rec-rodrigues-valle-joao-francisco-madalena-marriage-1650-ruivaes.jpg (producer path
+    evidence/images/rec-rodrigues-valle-joao-francisco-madalena-marriage-1650-ruivaes.jpg) and
+    promoted 2026-12-21.
+  repository_path: >-
+    evidence/parish/PAR-0161-joao-francisco-madalena-dias-marriage-1650-ruivaes.jpg
+access_date: "2026-12-21"
+language: pt-PT
+transcription: >-
+  [São Martinho de Ruivães, livro de casamentos (PVRM14/002/0025), segunda entrada da página da
+  esquerda; frame 01164. The whole entry, including the bride's parents, is on this page; read on
+  the image 2026-12-21 with enlarged crops. " / " marks a line break.]
+
+  [Margin:] "João Fr.co"
+
+  "Aos vinte e hum dias do mes de Junho / de mil e seiscentos e cincoenta (dadas as ba-/nhos na
+  forma do Sag. Conc. Trid. e não / avendo impedimento) recebi em face da / Igreja a João Fr.co f.o
+  de P.o Fr.co de S.ta / Locaja e de sua m.er Fr.ca Glz t.as Do-/mingos Dias de Santa Locaja Fr.co
+  Dias e / Jorge Dias de Ruivaes o qual recebi / co' Madallena Dias f.a de Vicente Fer-/reira da
+  Botica e de sua m.er Cn.a [uncertain: Catarina] Dias / t.as as sobreditas / Amaro Dias"
+
+  [Expansions: Fr.co = Francisco; P.o = Pedro; Fr.ca Glz = Francisca Gonçalves; S.ta Locaja = Santa
+  Leocádia, a lugar of the parish; da Botica = of the lugar da Botica (Botica also appears as a
+  lugar of the parish in the 1716 register, PAR-0036's image); Cn.a = an abbreviated forename, most
+  likely Catarina [uncertain]. The other entries of the opening (João Afonso, 21 June 1650; João
+  Dias of Salamonde, 16 July 1650; Sebastião Gonçalves of Lamalonga, 1651; and one of November 1650)
+  are of other families and are not transcribed.]
+abstract: >-
+  Original Ruivães marriage entry of 21 June 1650 (officiant Amaro Dias): João Francisco, son of
+  Pedro Francisco of Santa Leocádia and his wife Francisca Gonçalves, married Madalena Dias,
+  daughter of Vicente Ferreira da Botica and his wife Cn.a [Catarina?] Dias; witnesses Domingos Dias
+  of Santa Leocádia, Francisco Dias and Jorge Dias of Ruivães. The couple are João Francisco
+  (P-0158) and Madalena Dias (P-0159), the parents of Eusébia Francisca (P-0089) named in her 1690
+  marriage as "João Fr.co de S.ta Locaya, e … Magda[lena]" (PAR-0152).
+abstract_pt: >-
+  Assento original de casamento em Ruivães, 21 de junho de 1650 (celebrante Amaro Dias): João
+  Francisco, filho de Pedro Francisco, de Santa Leocádia, e de sua mulher Francisca Gonçalves, casou
+  com Madalena Dias, filha de Vicente Ferreira da Botica e de sua mulher Cn.a [Catarina?] Dias;
+  testemunhas Domingos Dias, de Santa Leocádia, Francisco Dias e Jorge Dias, de Ruivães. O casal são
+  João Francisco (P-0158) e Madalena Dias (P-0159), pais de Eusébia Francisca (P-0089) nomeados no
+  casamento dela de 1690 como "João Fr.co de S.ta Locaya, e … Magda[lena]" (PAR-0152).
+reliability:
+  assessment: >-
+    Direct primary evidence of the marriage and of both spouses' parents. That this couple are
+    Eusébia's parents is strong-evidence: same forenames, João Francisco "de Santa Leocádia" in both
+    acts, same parish, and a 40-year gap consistent with a daughter marrying in 1690; the 1690 act
+    abbreviates the mother's surname ("F[r.a?]" — possibly Ferreira, her father's surname) where
+    1650 has "Dias".
+  informant: Amaro Dias, priest of São Martinho de Ruivães (1650).
+  limitations: >-
+    The bride's mother's forename is abbreviated "Cn.a" and read Catarina with some uncertainty. No
+    other João Francisco of Santa Leocádia marrying a Madalena is reported in the 1637–1706
+    marriages, but the identification rests on names, not on an explicit link.
+digital_file:
+  path: >-
+    evidence/parish/PAR-0161-joao-francisco-madalena-dias-marriage-1650-ruivaes.jpg
+  sha256: "39628d2d1e2d180382c943018f544f40dc5bcc70a34a92c1d8d7338da7c50815"
+linked_people:
+- P-0158
+- P-0159
+- P-0160
+- P-0161
+- P-0162
+- P-0163
+linked_families:
+- F-0080
+- F-0081
+- F-0082
+linked_events:
+- E-0180
+linked_places: []
+private: false
+notes:
+- text: >-
+    Provenance. Read and filed by the retrieval agent in its 2026-12-20 colonial-ancestors research
+    (findings/armond-toledo.md §"★★ 2026-12-20 (d)") as
+    rec-rodrigues-valle-joao-francisco-madalena-marriage-1650-ruivaes.jpg; synced in handoff
+    dfb7e146…; read on the image here and promoted 2026-12-21 on the owner's instruction (owner
+    2026-12-21: 'please do your work' (drop dfb7e146)). The held file is byte-identical to the
+    producer file (SHA-256 checked).
+  text_pt: >-
+    Proveniência. Lido e arquivado pelo agente de recolha na sua pesquisa dos antepassados coloniais
+    de 2026-12-20 (findings/armond-toledo.md §"★★ 2026-12-20 (d)") como
+    rec-rodrigues-valle-joao-francisco-madalena-marriage-1650-ruivaes.jpg; sincronizado na entrega
+    dfb7e146…; lido na imagem aqui e promovido a 2026-12-21 por instrução do proprietário (owner
+    2026-12-21: 'please do your work' (drop dfb7e146)). O ficheiro guardado é idêntico byte a byte
+    ao do produtor (SHA-256 verificado).

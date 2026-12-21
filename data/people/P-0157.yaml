@@ -1,0 +1,115 @@
+schema_version: 1
+id: P-0157
+preferred_name: Maria Gonçalves
+privacy: deceased
+sex: female
+nationality: Portuguese
+name_variants:
+- value: M.a Glz
+  type: source
+  source_ids:
+  - PAR-0151
+  - PAR-0152
+  note: >-
+    "M.a Glz" (Maria Gonçalves), mother in the 1660 baptism and the 1690 marriage of her son
+    Gonçalo.
+- value: Maria Gonçalves
+  type: source
+  source_ids:
+  - PAR-0160
+  note: Mother of Domingos Rodrigues Valle in the 1714 marriage.
+event_ids:
+- E-0164
+- E-0165
+- E-0166
+family_ids:
+- F-0079
+notes:
+- text: >-
+    Wife of Gonçalo Jorge (P-0156) and mother of Gonçalo Rodrigues (P-0088) and Domingos Rodrigues
+    Valle; named in PAR-0151, PAR-0152 and PAR-0160. Modelled 2026-12-21 (drop dfb7e146, generation
+    11). Juan's 9×-great-grandmother by the modelled chain. Which Maria Gonçalves she was is open
+    between two held candidate marriages, both read on the images and kept as reviewed leads: 18
+    July 1655, "M.a Glz f.a de Silvestre Glz de Valle e de sua m.er M.a Glz", and 28 July 1659, "M.a
+    Glz f.a de João Glz [Golespa?] e de sua m.er Madallena Glz". [INFERENCE] Her son Gonçalo was
+    born on 30 January 1660, six months after the 1659 wedding: if one man made both marriages, the
+    1660 child can only be the second wife's; if she was the 1655 bride, the 1659 groom was another
+    man of the same name.
+  text_pt: >-
+    Mulher de Gonçalo Jorge (P-0156) e mãe de Gonçalo Rodrigues (P-0088) e de Domingos Rodrigues
+    Valle; nomeada em PAR-0151, PAR-0152 e PAR-0160. Modelada em 2026-12-21 (entrega dfb7e146,
+    geração 11). Decavó (9×) de Juan pela cadeia modelada. Qual Maria Gonçalves era está em aberto
+    entre dois casamentos candidatos guardados, ambos lidos nas imagens e mantidos como pistas
+    revistas: 18 de julho de 1655, "M.a Glz f.a de Silvestre Glz de Valle e de sua m.er M.a Glz", e
+    28 de julho de 1659, "M.a Glz f.a de João Glz [Golespa?] e de sua m.er Madallena Glz".
+    [INFERÊNCIA] O filho Gonçalo nasceu a 30 de janeiro de 1660, seis meses depois do casamento de
+    1659: se um só homem fez os dois casamentos, o filho de 1660 só pode ser da segunda mulher; se
+    ela foi a noiva de 1655, o noivo de 1659 foi outro homem do mesmo nome.
+- text: >-
+    Nationality Portuguese: named as the wife of a resident of the villa of the parish of São
+    Martinho de Ruivães (Braga) in its own registers; no foreign origin is stated.
+  text_pt: >-
+    Nacionalidade portuguesa: nomeada como mulher de um residente da vila da freguesia de São
+    Martinho de Ruivães (Braga) nos seus próprios registos; nenhuma origem estrangeira é declarada.
+deliberate_omissions:
+- field: parents
+  reason: >-
+    Open between the 1655 candidate (daughter of Silvestre Gonçalves de Valle × Maria Gonçalves) and
+    the 1659 candidate (daughter of João Gonçalves [Golespa?] × Madalena Gonçalves); neither
+    marriage is promoted, so no parents are modelled. Deciding records: Ruivães baptisms 1656–59 and
+    deaths 1637–63.
+  reason_pt: >-
+    Em aberto entre a candidata de 1655 (filha de Silvestre Gonçalves de Valle × Maria Gonçalves) e
+    a de 1659 (filha de João Gonçalves [Golespa?] × Madalena Gonçalves); nenhum casamento é
+    promovido, pelo que não se modelam pais. Registos decisivos: batismos de Ruivães de 1656–59 e
+    óbitos de 1637–63.
+- field: birth
+  reason: Not found.
+  reason_pt: Não encontrado.
+- field: death
+  reason: Not found.
+  reason_pt: Não encontrado.
+profile: >-
+  ## Identity
+
+  **Maria Gonçalves** ("M.a Glz"), wife of Gonçalo Jorge of the villa of Ruivães. Juan's
+  9×-great-grandmother by the modelled chain [STRONG].
+
+  ## In the records
+
+  - Mother of **Gonçalo** (b. 1660; PAR-0151, PAR-0152) and of **Domingos Rodrigues Valle** (m.
+  1714; PAR-0160).
+
+  ## Open questions
+
+  - Her own parents: two "G.lo Jorge × M.a Glz" marriages are held as candidates — 1655 (bride
+  daughter of Silvestre Gonçalves de Valle × Maria Gonçalves) and 1659 (bride daughter of João
+  Gonçalves [Golespa?] × Madalena Gonçalves). Her son was born six months after the 1659 wedding.
+  The Ruivães baptisms of 1656–59 (a child of the first couple, or none) and the deaths of 1637–63
+  (a burial of the first wife) would decide it. [OPEN]
+
+  ## Sources held (this repository)
+
+  - PAR-0151 · PAR-0152 · PAR-0160.
+profile_pt: >-
+  ## Identidade
+
+  **Maria Gonçalves** ("M.a Glz"), mulher de Gonçalo Jorge, da vila de Ruivães. Decavó (9×) de Juan
+  pela cadeia modelada [STRONG].
+
+  ## Nos registos
+
+  - Mãe de **Gonçalo** (n. 1660; PAR-0151, PAR-0152) e de **Domingos Rodrigues Valle** (c. 1714;
+  PAR-0160).
+
+  ## Questões em aberto
+
+  - Os pais dela: dois casamentos "G.lo Jorge × M.a Glz" estão guardados como candidatos — 1655
+  (noiva filha de Silvestre Gonçalves de Valle × Maria Gonçalves) e 1659 (noiva filha de João
+  Gonçalves [Golespa?] × Madalena Gonçalves). O filho nasceu seis meses depois do casamento de 1659.
+  Os batismos de Ruivães de 1656–59 (um filho do primeiro casal, ou nenhum) e os óbitos de 1637–63
+  (o enterro da primeira mulher) decidiriam. [OPEN]
+
+  ## Fontes disponíveis (neste repositório)
+
+  - PAR-0151 · PAR-0152 · PAR-0160.

@@ -1,0 +1,76 @@
+schema_version: 1
+id: F-0080
+partners:
+- person_id: P-0158
+  role: spouse
+- person_id: P-0159
+  role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+  - PAR-0161
+  - PAR-0152
+  notes:
+  - text: >-
+      João Francisco of Santa Leocádia (P-0158) married Madalena Dias (P-0159) on 21 June 1650 at
+      São Martinho de Ruivães (PAR-0161; event E-0180). Their daughter Eusébia's 1690 marriage names
+      her parents "João Fr.co de S.ta Locaya, e … sua m.er Magda[lena] [Fr.a?]" (PAR-0152).
+      Strong-evidence: the 1650 act is direct, but its identification with Eusébia's parents rests
+      on names, place and dates; the 1690 act abbreviates the mother's surname differently (possibly
+      Ferreira, her father's surname).
+    text_pt: >-
+      João Francisco, de Santa Leocádia (P-0158), casou com Madalena Dias (P-0159) a 21 de junho de
+      1650 em São Martinho de Ruivães (PAR-0161; evento E-0180). O casamento da filha Eusébia em
+      1690 nomeia os pais "João Fr.co de S.ta Locaya, e … sua m.er Magda[lena] [Fr.a?]" (PAR-0152).
+      Strong-evidence: o ato de 1650 é direto, mas a identificação com os pais de Eusébia assenta em
+      nomes, lugar e datas; o ato de 1690 abrevia o sobrenome da mãe de outro modo (possivelmente
+      Ferreira, o do pai dela).
+children:
+- person_id: P-0089
+  parent_relationships:
+  - parent_id: P-0158
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0152
+    notes:
+    - text: >-
+        Eusébia Francisca (P-0089) is named "f.a de João Fr.co de S.ta Locaya, e de sua m.er
+        Magda[lena]" in her own 1690 marriage (PAR-0152). Strong-evidence (modelled 2026-12-21): a
+        single direct statement, with the parents' own 1650 marriage matched to it by name and
+        place.
+      text_pt: >-
+        Eusébia Francisca (P-0089) é dita "f.a de João Fr.co de S.ta Locaya, e de sua m.er
+        Magda[lena]" no seu próprio casamento de 1690 (PAR-0152). Strong-evidence (modelado em
+        2026-12-21): uma só declaração direta, com o casamento dos pais de 1650 ligado a ela por
+        nome e lugar.
+  - parent_id: P-0159
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0152
+    notes:
+    - text: >-
+        Mother named "Magda[lena] [Fr.a?]" in the same record; identified with Madalena Dias of the
+        1650 marriage (PAR-0161).
+      text_pt: >-
+        Mãe nomeada "Magda[lena] [Fr.a?]" no mesmo registo; identificada com Madalena Dias do
+        casamento de 1650 (PAR-0161).
+  notes: []
+event_ids:
+- E-0180
+notes:
+- text: >-
+    João Francisco (P-0158) × Madalena Dias (P-0159) of Santa Leocádia and the Botica, lugares of
+    São Martinho de Ruivães, Braga, Portugal; parents of Eusébia Francisca (P-0089). Modelled
+    2026-12-21 (drop dfb7e146, generation 11). Juan's 9×-great-grandparents by the modelled chain.
+    [LEAD, not held] Their son Pedro Francisco married Gonçalo Rodrigues's sister Anna on 8 October
+    1690 (the entry after PAR-0152, reported by the retrieval side). Eusébia's own baptism (c.
+    1661–1672) is not yet found.
+  text_pt: >-
+    João Francisco (P-0158) × Madalena Dias (P-0159), de Santa Leocádia e da Botica, lugares de São
+    Martinho de Ruivães, Braga, Portugal; pais de Eusébia Francisca (P-0089). Modelado em 2026-12-21
+    (entrega dfb7e146, geração 11). Decavós (9×) de Juan pela cadeia modelada. [PISTA, não guardada]
+    O filho Pedro Francisco casou com Anna, irmã de Gonçalo Rodrigues, a 8 de outubro de 1690 (o
+    assento seguinte a PAR-0152, relatado pelo lado da recolha). O batismo da própria Eusébia (c.
+    1661–1672) ainda não foi encontrado.

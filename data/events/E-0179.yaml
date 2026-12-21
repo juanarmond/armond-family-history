@@ -1,0 +1,33 @@
+schema_version: 1
+id: E-0179
+event_type: other
+date:
+  kind: exact
+  value: "1773-11-22"
+  original_text: >-
+    "Dada em Villa Rica … a vinte e dous de Novembro … de mil Setecentos Setenta e tres"
+place_text: >-
+  Fazenda at the paragem of São Miguel, Rio Alberto Dias, Freguesia da Borda do Campo, Termo da Vila
+  de São José, Comarca do Rio das Mortes, Minas Gerais, Brazil (carta issued at Vila Rica)
+participants:
+- person_id: P-0078
+  role: principal
+- person_id: P-0094
+  role: other
+  role_detail: "father-in-law (\"seu Sogro\"), who with his wife sold him the fazenda"
+status: confirmed
+source_ids:
+- GOV-0014
+notes:
+- text: >-
+    Carta de sesmaria (land grant) to Tenente João Rodrigues Valle (P-0078) of half a league of land
+    in square at his fazenda on the Rio Alberto Dias, paragem of São Miguel, Borda do Campo, granted
+    at Vila Rica on 22 November 1773 and registered the same day; the fazenda had been bought from
+    "seu Sogro Manoel Machado Pestana" (P-0094) and his wife; confirmation petitioned in Lisbon,
+    despacho of 11 March 1778 (GOV-0014).
+  text_pt: >-
+    Carta de sesmaria ao Tenente João Rodrigues Valle (P-0078) de meia légua de terra em quadra na
+    sua fazenda do Rio Alberto Dias, paragem de São Miguel, Borda do Campo, passada em Vila Rica a
+    22 de novembro de 1773 e registada no mesmo dia; a fazenda fora comprada "a seu Sogro Manoel
+    Machado Pestana" (P-0094) e à mulher; confirmação pedida em Lisboa, despacho de 11 de março de
+    1778 (GOV-0014).

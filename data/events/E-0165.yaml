@@ -1,0 +1,28 @@
+schema_version: 1
+id: E-0165
+event_type: baptism
+date:
+  kind: exact
+  value: "1660-01-30"
+  original_text: "\"o qual baptizei no mesmo dia\""
+place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+participants:
+- person_id: P-0088
+  role: principal
+- person_id: P-0156
+  role: parent
+- person_id: P-0157
+  role: parent
+status: strong-evidence
+source_ids:
+- PAR-0151
+notes:
+- text: >-
+    Baptism of Gonçalo (P-0088) on the day of his birth, 30 January 1660, at São Martinho de
+    Ruivães, by Amaro Dias; godparents João de Sampayo and Isabel de Penna, the farrier's wife
+    (PAR-0151). Strong-evidence for the same reason as the birth (E-0164).
+  text_pt: >-
+    Batismo de Gonçalo (P-0088) no dia do nascimento, 30 de janeiro de 1660, em São Martinho de
+    Ruivães, por Amaro Dias; padrinhos João de Sampayo e Isabel de Penna, mulher do ferrador
+    (PAR-0151). Strong-evidence pela mesma razão do nascimento (E-0164).

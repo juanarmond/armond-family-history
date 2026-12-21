@@ -1,0 +1,28 @@
+schema_version: 1
+id: E-0189
+event_type: birth
+date:
+  kind: inferred
+  text: Between about 1739 and 1765 (not stated in any held record)
+  earliest: 1739
+  latest: 1765
+  calculation: >-
+    His parents' earliest held child was baptised in January 1739 (PAR-0171), so he was born no earlier than about 1739 [INFERRED]; he married in January 1783 (PAR-0018) and his son Ladisláo was baptised in 1787, so he was born by about 1765 at the latest [INFERRED]. No age is given in any held record.
+place_text: >-
+  Freguesia de Nossa Senhora do Pilar da Villa de São João del-Rei, Minas Gerais, Brazil — "n.al e batiz.do na freg.a da Villa de S. João del Rey" (PAR-0018); "natural do Rio Grande da Campanha" (PRB-0022)
+participants:
+- person_id: P-0057
+  role: principal
+- person_id: P-0092
+  role: parent
+- person_id: P-0093
+  role: parent
+status: strong-evidence
+source_ids:
+- PAR-0018
+- PRB-0022
+notes:
+- text: >-
+    Created 2026-12-21. Birthplace from his own 1783 marriage, re-read on the image on 2026-12-21: the groom is "n.al e batiz.do na freg.a da Villa de S. João del Rey" (PAR-0018). CORRECTION C5: the clause was read "na freg.a de Villa Rica" on 2026-10-08 and earlier as "morador na Villa Rica"; the image has "da Villa de S. João del Rey", so Vila Rica (Ouro Preto) is superseded as his birthplace. His son's 1837 declaration gives "natural do Rio Grande da Campanha" (PRB-0022); the São João del-Rei parish then included chapelries on the Rio Grande (PAR-0173 names one), so the two statements are probably the same place at different scales [INFERRED]; both are kept. The date is an inferred window only.
+  text_pt: >-
+    Criado em 2026-12-21. Naturalidade pelo seu próprio casamento de 1783, relido na imagem em 2026-12-21: o noivo é "n.al e batiz.do na freg.a da Villa de S. João del Rey" (PAR-0018). CORREÇÃO C5: a cláusula foi lida "na freg.a de Villa Rica" em 2026-10-08 e antes como "morador na Villa Rica"; a imagem tem "da Villa de S. João del Rey", pelo que Vila Rica (Ouro Preto) fica superada como naturalidade. A declaração do filho em 1837 dá "natural do Rio Grande da Campanha" (PRB-0022); a freguesia de São João del-Rei incluía então capelas no Rio Grande (PAR-0173 nomeia uma), pelo que as duas declarações são provavelmente o mesmo lugar a escalas diferentes [INFERRED]; ficam ambas. A data é só uma janela inferida.

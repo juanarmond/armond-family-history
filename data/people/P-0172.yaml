@@ -1,0 +1,109 @@
+schema_version: 1
+id: P-0172
+preferred_name: Francisco Leme do Prado
+privacy: deceased
+sex: male
+nationality: Brazilian
+name_variants:
+- value: Francisco Leme do Prado
+  type: source
+  source_ids:
+  - PAR-0178
+- value: Francisco Lemes do Prado
+  type: source
+  source_ids:
+  - PAR-0179
+  - PAR-0180
+occupations:
+- value: Capitão
+  source_ids:
+  - PAR-0179
+  note: >-
+    Styled "Capitam Francisco Lemes do Prado" in the 1775 Manga baptism of his grandson Francisco; the 1765 and 1780 entries give no title. A militia (ordenanças) rank.
+event_ids:
+- E-0120
+- E-0197
+family_ids:
+- F-0087
+deliberate_omissions:
+- field: parents
+  reason: >-
+    Not named in any held record. A 1706 São Paulo baptism of a Francisco, son of João de Prado Leme × Maria [Mécia] Nunes de Siqueira, was reviewed as a lead on 2026-12-17 and is not promoted; the compiled paulista ascent (Silva Leme) is a lead only.
+  reason_pt: >-
+    Não nomeados em nenhum registo guardado. Um batismo em São Paulo de 1706 de um Francisco, filho de João de Prado Leme × Maria [Mécia] Nunes de Siqueira, foi avaliado como pista em 2026-12-17 e não é promovido; a ascendência paulista compilada (Silva Leme) é só pista.
+- field: death
+  reason: No death record or bound is held.
+  reason_pt: Não se guarda registo nem limite de morte.
+notes:
+- text: >-
+    Created 2026-12-21. Father of Maria Francisca Cordeira (P-0067), named as the maternal grandfather in three Manga baptisms of her children: "pella materna de Francisco Leme do Prado e de sua mulher Francisca Cordeyra da mesma terra da May" (1765, PAR-0178); "do Capitam Francisco Lemes do Prado, e Francisca Cordeira" (1775, PAR-0179); "Francisco Lemes do Prado e sua molher Francisca Cordeyra de Godoy naturais de São Paulo" (1780, PAR-0180). The three are published photographs without book or folio, so the parentage is strong-evidence. Nationality Brazilian from the stated naturalidade (Itu / São Paulo). This settles the "Cordeira join" lead of 2026-08-13 at the level of a named parent pair; the paulista ascent above him stays a lead.
+  text_pt: >-
+    Criado em 2026-12-21. Pai de Maria Francisca Cordeira (P-0067), nomeado como avô materno em três batismos da Manga dos filhos dela: "pella materna de Francisco Leme do Prado e de sua mulher Francisca Cordeyra da mesma terra da May" (1765, PAR-0178); "do Capitam Francisco Lemes do Prado, e Francisca Cordeira" (1775, PAR-0179); "Francisco Lemes do Prado e sua molher Francisca Cordeyra de Godoy naturais de São Paulo" (1780, PAR-0180). Os três são fotografias publicadas sem livro nem folha, pelo que a filiação é strong-evidence. Nacionalidade brasileira pela naturalidade declarada (Itu / São Paulo). Isto resolve a pista da "ligação Cordeira" de 2026-08-13 ao nível de um par de pais nomeado; a ascendência paulista acima dele continua pista.
+profile: >-
+  ## Identity
+
+  **Francisco Leme do Prado** — "Francisco Leme do Prado" (1765), "Capitam Francisco Lemes do Prado" (1775), "Francisco Lemes do Prado" (1780), always as the maternal grandfather in the Manga baptisms of Maria Francisca Cordeira's children (PAR-0178–PAR-0180). [PROVEN record — published photographs; STRONG]
+
+  - **Relationship:** father of Maria Francisca Cordeira (P-0067), hence Juan's 7×-great-grandfather twice over — through her daughter Ignez Francisca de Lima (P-0060), Mathilde Maria de Jesus (P-0027) and Mathilde's sons José Cezário (P-0054) and Francisco Leocádio (P-0061). [derived from families F-0087, F-0032, F-0029, F-0027 and onward]
+
+  - **Origin:** Itu, São Paulo — "da mesma terra da May" (1765), the mother being "natural da Villa de Otû"; "naturais de São Paulo" (1780). Brazilian. [PROVEN as stated; STRONG]
+
+  - **Wife:** Francisca Cordeyra (de Godoy) (P-0173), family F-0087. [PROVEN as named]
+
+  - **Life:** born by about 1730 [INFERRED]; no death record is held.
+
+  ## Standing and profession
+
+  - **Capitão** in 1775 (PAR-0179) — a militia rank, the same kind of local standing as the "Tenente Comendante" who stood godfather in the same entry. [PROVEN for the style]
+
+  ## Family and social network
+
+  - Daughter (our line): Maria Francisca Cordeira (P-0067), wife of João Rodrigues de Mello (P-0066), at the Manga do Paracatu by 1765. In 1780 a godfather of his granddaughter was Antonio Teyxeyra de Godoy, who shares his wife's "de Godoy" — a kin link not stated [INFERRED possibility].
+
+  ## What we can extrapolate
+
+  - **Paulistas on the Goiás–Paracatu frontier** [CONTEXTUAL]. A São Paulo family at the Paracatu goldfields in the 1760s–70s fits the westward drift of paulista families after the gold strikes of Goiás and Paracatu in the 1730s–40s. A compiled genealogy (Genealogia Paulistana, Tit. Lemes) says he "mudou-se para Goiás" and was at Paracatu in 1771 [LEAD — compiled, not a held record].
+
+  ## Open questions
+
+  - His baptism and parents; his marriage to Francisca Cordeira (an Itu marriage image of 1728 and a São Paulo baptism of 1706 were reviewed as leads on 2026-12-17 and could now be re-gated against these records). [OPEN]
+
+  - His daughter Maria Francisca's 1737 Itu baptism, which would name him as a father directly. [OPEN — candidate for promotion]
+
+  ## Sources held (this repository)
+
+  - PAR-0178, PAR-0179, PAR-0180 (the 1765, 1775 and 1780 Manga baptisms of his grandchildren; published photographs).
+profile_pt: >-
+  ## Identidade
+
+  **Francisco Leme do Prado** — "Francisco Leme do Prado" (1765), "Capitam Francisco Lemes do Prado" (1775), "Francisco Lemes do Prado" (1780), sempre como avô materno nos batismos da Manga dos filhos de Maria Francisca Cordeira (PAR-0178–PAR-0180). [PROVEN record — fotografias publicadas; STRONG]
+
+  - **Parentesco:** pai de Maria Francisca Cordeira (P-0067), portanto heptavô de Juan por dois caminhos — pela filha dela, Ignez Francisca de Lima (P-0060), por Mathilde Maria de Jesus (P-0027) e pelos filhos de Mathilde, José Cezário (P-0054) e Francisco Leocádio (P-0061). [derivado das famílias F-0087, F-0032, F-0029, F-0027 e seguintes]
+
+  - **Origem:** Itu, São Paulo — "da mesma terra da May" (1765), sendo a mãe "natural da Villa de Otû"; "naturais de São Paulo" (1780). Brasileiro. [PROVEN como declarado; STRONG]
+
+  - **Mulher:** Francisca Cordeyra (de Godoy) (P-0173), família F-0087. [PROVEN as named]
+
+  - **Vida:** nascido até cerca de 1730 [INFERRED]; não se guarda registo de óbito.
+
+  ## Posição social e profissão
+
+  - **Capitão** em 1775 (PAR-0179) — patente de ordenanças, o mesmo tipo de posição local do "Tenente Comendante" que foi padrinho no mesmo assento. [PROVEN para o título]
+
+  ## Família e rede social
+
+  - Filha (a nossa linha): Maria Francisca Cordeira (P-0067), mulher de João Rodrigues de Mello (P-0066), na Manga do Paracatu em 1765. Em 1780 um padrinho da neta foi Antonio Teyxeyra de Godoy, que partilha o "de Godoy" da mulher dele — parentesco não declarado [possibilidade INFERRED].
+
+  ## O que podemos extrapolar
+
+  - **Paulistas na fronteira Goiás–Paracatu** [CONTEXTUAL]. Uma família paulista nas lavras de Paracatu nas décadas de 1760–70 encaixa na deslocação para oeste das famílias paulistas depois das descobertas de ouro de Goiás e Paracatu nas décadas de 1730–40. Uma genealogia compilada (Genealogia Paulistana, Tít. Lemes) diz que "mudou-se para Goiás" e estava em Paracatu em 1771 [LEAD — compilado, não é registo guardado].
+
+  ## Questões em aberto
+
+  - O batismo e os pais; o casamento com Francisca Cordeira (uma imagem de casamento em Itu, 1728, e um batismo em São Paulo, 1706, foram avaliados como pistas em 2026-12-17 e podem agora ser reavaliados à luz destes registos). [OPEN]
+
+  - O batismo da filha Maria Francisca em Itu, 1737, que o nomearia diretamente como pai. [OPEN — candidato a promoção]
+
+  ## Fontes guardadas (neste repositório)
+
+  - PAR-0178, PAR-0179, PAR-0180 (batismos dos netos na Manga em 1765, 1775 e 1780; fotografias publicadas).

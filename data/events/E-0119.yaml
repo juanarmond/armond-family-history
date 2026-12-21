@@ -2,17 +2,29 @@ schema_version: 1
 id: E-0119
 event_type: birth
 date:
-  kind: unknown
-  text: >-
-    No age or birth date is stated in PAR-0025; only the birthplace.
+  kind: exact
+  value: "1715-01-01"
+  original_text: >-
+    naceo o primeyro deste mes de Janeyro [de mil e sete sentos e quinze]
 place_text: >-
-  Villa de Viana (Viana do Castelo), Arcebispado de Braga, Portugal
+  Rua da Bandeira, parish of the Colegiada of Viana (Santa Maria Maior), Arcebispado de Braga — today Viana do Castelo, Portugal
 participants:
 - person_id: P-0066
   role: principal
+- person_id: P-0168
+  role: parent
+- person_id: P-0169
+  role: parent
 status: strong-evidence
 source_ids:
+- PAR-0176
 - PAR-0025
+- PAR-0178
+- PAR-0179
 notes:
 - text: >-
     Birthplace from his granddaughter's 1777 Piracatu baptism (PAR-0025): "João Rodrigues de Mello, natural da Villa de Vianna, Arcebispado de Braga" (almost certainly Viana do Castelo, Minho). OWNER LEAD: the owner reports the couple's own marriage act (Paracatu, not yet catalogued) corroborates his Viana/Braga origin; once catalogued that record would unlock his Viana baptism.
+- text: >-
+    Updated 2026-12-21. The Viana origin is restated by his children's Manga baptisms of 1765 ("natural da Villa de Vianna Arcebispado de Braga", PAR-0178) and 1775 ("natural da vila de Viana", PAR-0179), which also name his parents, Domingos Rodrigues Lima and Maria Nunes. The date 1 January 1715 and the street come from the baptism of a João, son of "Domingos Roiz Sapateyro" and Maria Nunes of the Rua da Bandeira, on 6 January 1715 (PAR-0176; event E-0193). That this João is P-0066 is strong-evidence, not proven (see PAR-0176): if the identification fails, the date reverts to unknown and only the Viana birthplace stands. SUPERSEDED: the "No age or birth date is stated" date text of the 2026-08 version, and the 2026-09-10 "register-refuted" negative recorded on P-0066 (correction C7: the entry is in the Cónego Cura's register PVCT43, which that check did not read).
+  text_pt: >-
+    Atualizado em 2026-12-21. A origem em Viana é repetida pelos batismos dos filhos na Manga em 1765 ("natural da Villa de Vianna Arcebispado de Braga", PAR-0178) e 1775 ("natural da vila de Viana", PAR-0179), que nomeiam também os seus pais, Domingos Rodrigues Lima e Maria Nunes. A data de 1 de janeiro de 1715 e a rua vêm do batismo de um João, filho de "Domingos Roiz Sapateyro" e Maria Nunes da Rua da Bandeira, a 6 de janeiro de 1715 (PAR-0176; evento E-0193). Que este João seja P-0066 é strong-evidence, não provado (ver PAR-0176): se a identificação falhar, a data volta a desconhecida e fica só a naturalidade de Viana. SUPERADO: o texto de data "No age or birth date is stated" da versão de 2026-08, e a negativa "refutado pelo livro" de 2026-09-10 registada em P-0066 (correção C7: o assento está no livro do Cónego Cura, PVCT43, que essa verificação não leu).

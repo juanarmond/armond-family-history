@@ -1,0 +1,95 @@
+schema_version: 1
+id: P-0159
+preferred_name: Madalena Dias
+privacy: deceased
+sex: female
+nationality: Portuguese
+name_variants:
+- value: Madallena Dias
+  type: source
+  source_ids:
+  - PAR-0161
+  note: Bride in her own 1650 marriage.
+- value: "Magda[lena] [Fr.a?]"
+  type: source
+  source_ids:
+  - PAR-0152
+  note: >-
+    Mother of the bride in her daughter Eusébia's 1690 marriage; the surname is abbreviated and
+    uncertain ("Fr.a" or "Fer.a" — possibly Ferreira, her father's surname).
+event_ids:
+- E-0166
+- E-0180
+family_ids:
+- F-0080
+- F-0082
+notes:
+- text: >-
+    Daughter of Vicente Ferreira da Botica × Cn.a [Catarina?] Dias (P-0162 × P-0163); married João
+    Francisco of Santa Leocádia (P-0158) on 21 June 1650 (PAR-0161); mother of Eusébia Francisca
+    (P-0089), named in 1690 as "Magda[lena] [Fr.a?]" (PAR-0152). Modelled 2026-12-21 (drop dfb7e146,
+    generation 11). Juan's 9×-great-grandmother by the modelled chain. The surname difference
+    between 1650 ("Dias") and 1690 ("F[r.a?]") is preserved; both are compatible with a woman using
+    either her mother's or her father's surname [INFERENCE].
+  text_pt: >-
+    Filha de Vicente Ferreira da Botica × Cn.a [Catarina?] Dias (P-0162 × P-0163); casou com João
+    Francisco, de Santa Leocádia (P-0158), a 21 de junho de 1650 (PAR-0161); mãe de Eusébia
+    Francisca (P-0089), nomeada em 1690 como "Magda[lena] [Fr.a?]" (PAR-0152). Modelada em
+    2026-12-21 (entrega dfb7e146, geração 11). Decavó (9×) de Juan pela cadeia modelada. A diferença
+    de sobrenome entre 1650 ("Dias") e 1690 ("F[r.a?]") fica preservada; ambos são compatíveis com
+    uma mulher que usasse o sobrenome da mãe ou o do pai [INFERÊNCIA].
+- text: >-
+    Nationality Portuguese: of the lugar da Botica of the parish of São Martinho de Ruivães (Braga)
+    in its own registers; no foreign origin is stated.
+  text_pt: >-
+    Nacionalidade portuguesa: do lugar da Botica da freguesia de São Martinho de Ruivães (Braga) nos
+    seus próprios registos; nenhuma origem estrangeira é declarada.
+deliberate_omissions:
+- field: birth
+  reason: Not found.
+  reason_pt: Não encontrado.
+- field: death
+  reason: Not found.
+  reason_pt: Não encontrado.
+profile: >-
+  ## Identity
+
+  **Madalena Dias** ("Madallena Dias"; "Magda[lena] [Fr.a?]" in 1690), of the lugar da Botica, São
+  Martinho de Ruivães. Juan's 9×-great-grandmother by the modelled chain [STRONG].
+
+  ## In the records
+
+  - **Marriage:** 21 June 1650 at Ruivães, to João Francisco of Santa Leocádia; she was the daughter
+  of Vicente Ferreira da Botica and Cn.a [Catarina?] Dias (PAR-0161; E-0180).
+
+  - **Daughter:** Eusébia Francisca (P-0089), married 1690 (PAR-0152).
+
+  ## Open questions
+
+  - Her surname in 1690 ("F[r.a?]") — the abbreviation needs a better image or another record of
+  her. [OPEN]
+
+  ## Sources held (this repository)
+
+  - PAR-0161 · PAR-0152.
+profile_pt: >-
+  ## Identidade
+
+  **Madalena Dias** ("Madallena Dias"; "Magda[lena] [Fr.a?]" em 1690), do lugar da Botica, São
+  Martinho de Ruivães. Decavó (9×) de Juan pela cadeia modelada [STRONG].
+
+  ## Nos registos
+
+  - **Casamento:** 21 de junho de 1650 em Ruivães, com João Francisco, de Santa Leocádia; era filha
+  de Vicente Ferreira da Botica e de Cn.a [Catarina?] Dias (PAR-0161; E-0180).
+
+  - **Filha:** Eusébia Francisca (P-0089), casada em 1690 (PAR-0152).
+
+  ## Questões em aberto
+
+  - O sobrenome dela em 1690 ("F[r.a?]") — a abreviatura pede imagem melhor ou outro registo dela.
+  [OPEN]
+
+  ## Fontes disponíveis (neste repositório)
+
+  - PAR-0161 · PAR-0152.

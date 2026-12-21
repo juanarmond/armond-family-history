@@ -66,8 +66,9 @@ abstract: >-
   22 February 1751 marriage at the Matriz de Nossa Senhora da Piedade da Borda do
   Campo (Barbacena) of João Rodrigues Valle (P-0078) and Isabel Ribeiro (P-0079).
   Names the groom's parents João Rodrigues and Joanna Gonçalves (P-0080, P-0081)
-  and the bride's parents Manoel Nado Pestana and Anna Francisca (now modelled as
-  P-0094 × P-0095, family F-0046, on strong-evidence). The closing correction states that João Roiz Valle was not native to
+  and the bride's parents Manoel Nado Pestana and Anna Francisca — Manoel Machado Pestana × Anna
+  Francisca (P-0094 × P-0095, F-0046, confirmed 2026-12-21; "Nado" is this certidão's misreading of
+  the original's "M.do", Machado — see PAR-0164) [formerly: "now modelled … on strong-evidence"]. The closing correction states that João Roiz Valle was not native to
   Borda do Campo but "de Ruvans [Ruivais] do Arcebispado de Braga" (Portugal),
   consistent with his 1728 Ruivais baptism (PAR-0035). This couple are the parents
   of Ritta Angélica Rodrigues (P-0058), extending the maternal Toledo line.
@@ -76,8 +77,9 @@ abstract_pt: >-
   em 22 de fevereiro de 1751 na Matriz de Nossa Senhora da Piedade da Borda do Campo
   (Barbacena) de João Rodrigues Valle (P-0078) e Isabel Ribeiro (P-0079). Nomeia os
   pais do noivo, João Rodrigues e Joanna Gonçalves (P-0080, P-0081), e os pais da
-  noiva, Manoel Nado Pestana e Anna Francisca (agora modelados como P-0094 × P-0095,
-  família F-0046, com base em evidência forte). A correção final declara que João Roiz Valle não era natural da Borda do Campo, mas
+  noiva, Manoel Nado Pestana e Anna Francisca — Manoel Machado Pestana × Anna Francisca (P-0094 ×
+  P-0095, F-0046, confirmados em 2026-12-21; "Nado" é leitura errada desta certidão do "M.do",
+  Machado, do original — ver PAR-0164) [antes: "agora modelados … com base em evidência forte"]. A correção final declara que João Roiz Valle não era natural da Borda do Campo, mas
   "de Ruvans [Ruivais] do Arcebispado de Braga" (Portugal), consistente com seu
   batismo em Ruivais em 1728 (PAR-0035). Este casal é o dos pais de Ritta Angélica
   Rodrigues (P-0058), estendendo a linha materna Toledo.
@@ -94,7 +96,10 @@ reliability:
   limitations: >-
     A modern transcript, not the original register scan; spellings follow the
     certidão. Isabel Ribeiro's parents (Manoel Nado Pestana × Anna Francisca) are
-    named but not otherwise documented.
+    named but not otherwise documented. [Superseded 2026-12-21: the original register entry is now
+    held (PAR-0164), and the couple — Manoel Machado Pestana × Anna Francisca (P-0094 × P-0095,
+    F-0046) — is confirmed by it, by three of their grandchildren's baptisms (PAR-0165, PAR-0166,
+    PAR-0049) and by their own son's (PAR-0167). Where the two differ, the original prevails.]
 digital_file:
   path: evidence/parish/PAR-0034-joao-rodrigues-valle-izabel-ribeiro-marriage-1751-bordadocampo.jpg
   sha256: fc8b58b2544fdd22fb05e95f8a4331e4edf84dc65f4eea1aae9dbd0f800d8870
@@ -125,3 +130,19 @@ notes:
     Valle's origin as Ruivais (São Martinho de Ruivais), Archbishopric of Braga,
     Portugal — corroborated by his 1728 Ruivais baptism (PAR-0035) and his parents'
     1716 Ruivais marriage (PAR-0036).
+- text: >-
+    2026-12-21 (drop dfb7e146) — Same act as PAR-0164, the original register entry (FamilySearch DGS
+    4000733 images 107–108; fl. 234 visible), kept as a separate source because it is the original and
+    because the two differ on the decisive reading: this certidão's "Manoel Nado Pestana" is the
+    original's "Manoel M.do Pestana" — Machado (correction C3). The closing "Foi equivocação do R.do
+    Vigar.o …" transcribes a later note in fainter ink on fl. 234v of the original. Correction C8: the
+    groom's "natural e baptizado nesta mesma freguezia" is a scribe's slip corrected in the act itself;
+    his 1781 will (PAR-0163) restates "natural da freguezia de S. Martinho de Ruivaens".
+  text_pt: >-
+    2026-12-21 (entrega dfb7e146) — Mesmo assento que PAR-0164, o registo original (FamilySearch DGS
+    4000733 imagens 107–108; fl. 234 visível), mantido como fonte separada por ser o original e porque
+    os dois divergem na leitura decisiva: o "Manoel Nado Pestana" desta certidão é o "Manoel M.do
+    Pestana" do original — Machado (correção C3). O fecho "Foi equivocação do R.do Vigar.o …" transcreve
+    uma nota posterior, em tinta mais clara, no fl. 234v do original. Correção C8: o "natural e
+    baptizado nesta mesma freguezia" do noivo é lapso do escrivão corrigido no próprio assento; o seu
+    testamento de 1781 (PAR-0163) repete "natural da freguezia de S. Martinho de Ruivaens".

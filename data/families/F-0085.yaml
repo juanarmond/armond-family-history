@@ -1,0 +1,53 @@
+schema_version: 1
+id: F-0085
+partners:
+- person_id: P-0168
+  role: spouse
+- person_id: P-0169
+  role: spouse
+partner_relationship:
+  status: confirmed
+  source_ids:
+  - PAR-0177
+  notes:
+  - text: >-
+      Domingos Roiz Lima (P-0168), widower of Maria Mayor Barboza, married Maria Nunes (P-0169) at the Igreja Matriz of Viana's Colegiada on 9 February 1711 (PAR-0177), both of the Rua da Bandeira. The marriage itself is directly recorded.
+    text_pt: >-
+      Domingos Roiz Lima (P-0168), viúvo de Maria Mayor Barboza, casou com Maria Nunes (P-0169) na Igreja Matriz da Colegiada de Viana a 9 de fevereiro de 1711 (PAR-0177), ambos da Rua da Bandeira. O casamento em si está registado diretamente.
+children:
+- person_id: P-0066
+  parent_relationships:
+  - parent_id: P-0168
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0178
+    - PAR-0179
+    - PAR-0180
+    - PAR-0176
+    notes:
+    - text: >-
+        Strong-evidence, not confirmed. Three baptisms of João Rodrigues de Mello's children at the Manga (1765, 1775, 1780) name his parents as Domingos Rodrigues (or [Pires?]) Lima and Maria Nunes of Viana (PAR-0178–PAR-0180) — direct statements, but informant-reported and known only from published photographs without book or folio (provenance cap). The identification of that couple with the 1711 Viana couple rests on both names and the town; the 1715 baptism of a João to them (PAR-0176) is consistent but does not say "de Mello".
+      text_pt: >-
+        Strong-evidence, não confirmed. Três batismos dos filhos de João Rodrigues de Mello na Manga (1765, 1775, 1780) nomeiam os seus pais como Domingos Rodrigues (ou [Pires?]) Lima e Maria Nunes de Viana (PAR-0178–PAR-0180) — declarações diretas, mas dadas por informante e conhecidas só por fotografias publicadas sem livro nem folha (limite de proveniência). A identificação desse casal com o casal de Viana de 1711 assenta nos dois nomes e na vila; o batismo de 1715 de um João filho deles (PAR-0176) é coerente mas não diz "de Mello".
+  - parent_id: P-0169
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0178
+    - PAR-0179
+    - PAR-0180
+    - PAR-0176
+    notes:
+    - text: >-
+        Strong-evidence on the same records and reasoning as the paternal link.
+      text_pt: >-
+        Strong-evidence com os mesmos registos e raciocínio do vínculo paterno.
+  notes: []
+event_ids:
+- E-0194
+notes:
+- text: >-
+    Created 2026-12-21. Parents of João Rodrigues de Mello (P-0066), the Viana emigrant of the Silva Xavier / Lima line. The 1711 act gives the bride's parents (F-0086); the groom's parents are not named. Domingos had an earlier wife, Maria Mayor Barboza (dead by 1711; not modelled). Next: sweep PVCT43 and PVCT31 (1711–1728) for João's siblings or an infant death of a João, which would test the 1715 identification.
+  text_pt: >-
+    Criado em 2026-12-21. Pais de João Rodrigues de Mello (P-0066), o emigrante de Viana da linha Silva Xavier / Lima. O assento de 1711 dá os pais da noiva (F-0086); os pais do noivo não são nomeados. Domingos tinha tido uma mulher anterior, Maria Mayor Barboza (falecida antes de 1711; não modelada). Próximo: pesquisar os livros PVCT43 e PVCT31 (1711–1728) por irmãos de João ou pela morte em criança de um João, o que testaria a identificação de 1715.

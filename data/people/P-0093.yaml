@@ -9,343 +9,188 @@ name_variants:
   type: source
   source_ids:
   - PAR-0018
-event_ids: []
+  - PAR-0170
+  - PAR-0172
+  - PAR-0174
+  note: >-
+    Written "Gertrudes M.a de Tole-/do" in PAR-0018 (re-read 2026-12-21).
+- value: Gertrudes Maria de Tolledo
+  type: source
+  source_ids:
+  - PRB-0022
+- value: Getrudes Maria de Toledo
+  type: source
+  source_ids:
+  - PAR-0171
+- value: Getrudes Maria de Tolledo
+  type: source
+  source_ids:
+  - PAR-0175
+- value: Gertrudes Maria
+  type: source
+  source_ids:
+  - PAR-0173
+event_ids:
+- E-0189
+- E-0190
+- E-0192
 family_ids:
 - F-0045
+deliberate_omissions:
+- field: parents
+  reason: >-
+    Not named in any held record: her grandson's baptism (PAR-0170) gives only "natural da Cid.e de S. Paulo".
+  reason_pt: >-
+    Não nomeados em nenhum registo guardado: o batismo do neto (PAR-0170) dá apenas "natural da Cid.e de S. Paulo".
+- field: death
+  reason: No death record or bound is held.
+  reason_pt: Não se guarda registo nem limite de morte.
 notes:
 - text: >-
-    Named as the mother of Joaquim José Ferreira de Toledo (P-0057) in the groom's
-    1783 Barbacena marriage act (PAR-0018): "filho leg.[itimo] de Gaspar Fer[reira]
-    e de Gertrudes M[aria] [de Toledo], de [Villa] Rica" [misread — corrected 2026-10-08: the act gives the groom as "n.al e batiz.do na freg.a de Villa Rica", his birthplace, not the parents' residence]. Her husband is Gaspar
-    Ferreira (P-0092, family F-0045). No record of her own is located. The parentage
-    rests on the informant-reported filiation in her son's marriage, not a
-    birth/baptism, hence strong-evidence.
+    Named as the mother of Joaquim José Ferreira de Toledo (P-0057) in the groom's 1783 Barbacena marriage act (PAR-0018): "filho leg.[itimo] de Gaspar Fer[reira] e de Gertrudes M[aria] [de Toledo], de [Villa] Rica" [misread — corrected 2026-10-08: the act gives the groom as "n.al e batiz.do na freg.a de Villa Rica", his birthplace, not the parents' residence]. Her husband is Gaspar Ferreira (P-0092, family F-0045). No record of her own is located. The parentage rests on the informant-reported filiation in her son's marriage, not a birth/baptism, hence strong-evidence. [Superseded 2026-12-21: records of her own family are now held (PAR-0170–PAR-0175, PRB-0022); the son's birthplace reads "da Villa de S. João del Rey" (C5); the parentage of P-0057 is confirmed (F-0045).]
   text_pt: >-
-    Nomeada como mãe de Joaquim José Ferreira de Toledo (P-0057) no assento de
-    casamento do noivo, em Barbacena em 1783 (PAR-0018): "filho leg.[itimo]
-    de Gaspar Fer[reira] e de Gertrudes M[aria] [de Toledo], de [Villa] Rica" [leitura errada — corrigido em 2026-10-08: o ato dá o noivo como "n.al e batiz.do na freg.a de Villa Rica", local de nascimento dele, não residência dos pais]. Seu
-    marido é Gaspar Ferreira (P-0092, família F-0045). Nenhum registro próprio
-    localizado. A filiação assenta na declaração informada no casamento do filho, não
-    em um registro de nascimento/batismo, portanto evidência forte.
+    Nomeada como mãe de Joaquim José Ferreira de Toledo (P-0057) no assento de casamento do noivo, em Barbacena em 1783 (PAR-0018): "filho leg.[itimo] de Gaspar Fer[reira] e de Gertrudes M[aria] [de Toledo], de [Villa] Rica" [leitura errada — corrigido em 2026-10-08: o ato dá o noivo como "n.al e batiz.do na freg.a de Villa Rica", local de nascimento dele, não residência dos pais]. Seu marido é Gaspar Ferreira (P-0092, família F-0045). Nenhum registro próprio localizado. A filiação assenta na declaração informada no casamento do filho, não em um registro de nascimento/batismo, portanto evidência forte. [Superado em 2026-12-21: há agora registos da própria família (PAR-0170–PAR-0175, PRB-0022); a naturalidade do filho lê-se "da Villa de S. João del Rey" (C5); a filiação de P-0057 está confirmada (F-0045).]
 - text: >-
-    The surname "de Toledo" is a bracketed/uncertain read on the ink-bled PAR-0018
-    folio, preserved here as the recorded form (it is the apparent origin of the
-    family's "Ferreira" + "de Toledo" surname). Nationality Brazilian [INFERRED]:
-    PAR-0018 records her son Joaquim José as "n.al e batiz.do na freg.a de Villa Rica"
-    (born and baptised in the parish of Villa Rica / Ouro Preto, Minas Gerais), which
-    places her there around his birth by inference; no residence, nacionalidade or
-    birthplace of her own is stated. [Corrected 2026-10-08 on a direct image re-read:
-    the clause was earlier transcribed "de [Villa] Rica" and read as placing the
-    family there.]
+    The surname "de Toledo" is a bracketed/uncertain read on the ink-bled PAR-0018 folio, preserved here as the recorded form (it is the apparent origin of the family's "Ferreira" + "de Toledo" surname). Nationality Brazilian [INFERRED]: PAR-0018 records her son Joaquim José as "n.al e batiz.do na freg.a de Villa Rica" (born and baptised in the parish of Villa Rica / Ouro Preto, Minas Gerais), which places her there around his birth by inference; no residence, nacionalidade or birthplace of her own is stated. [Corrected 2026-10-08 on a direct image re-read: the clause was earlier transcribed "de [Villa] Rica" and read as placing the family there.] [Superseded 2026-12-21: "de Toledo" is no longer an uncertain read — it is written in full in PAR-0170, PAR-0171, PAR-0172, PAR-0174, PAR-0175 and PRB-0022, and legibly as "de Tole-/do" in PAR-0018 at the 2026-12-21 re-read. Her nationality is now Brazilian on a stated naturalidade, "natural da Cid.e de S. Paulo" (PAR-0170, E-0192), replacing the Villa Rica inference (C5, C6).]
   text_pt: >-
-    O sobrenome "de Toledo" é uma leitura entre colchetes/incerta no fólio borrado por
-    tinta de PAR-0018, preservado aqui como a forma registrada (é a aparente origem do
-    sobrenome "Ferreira" + "de Toledo" da família). Nacionalidade brasileira [INFERRED]:
-    PAR-0018 registra seu filho Joaquim José como "n.al e batiz.do na freg.a de Villa
-    Rica" (nascido e batizado na freguesia de Villa Rica / Ouro Preto, Minas Gerais), o
-    que a situa ali por volta do nascimento dele, por inferência; nenhuma residência,
-    nacionalidade ou local de nascimento próprio é declarado. [Corrigido em 2026-10-08
-    após releitura direta da imagem: a cláusula fora transcrita "de [Villa] Rica" e
-    lida como situando a família ali.]
+    O sobrenome "de Toledo" é uma leitura entre colchetes/incerta no fólio borrado por tinta de PAR-0018, preservado aqui como a forma registrada (é a aparente origem do sobrenome "Ferreira" + "de Toledo" da família). Nacionalidade brasileira [INFERRED]: PAR-0018 registra seu filho Joaquim José como "n.al e batiz.do na freg.a de Villa Rica" (nascido e batizado na freguesia de Villa Rica / Ouro Preto, Minas Gerais), o que a situa ali por volta do nascimento dele, por inferência; nenhuma residência, nacionalidade ou local de nascimento próprio é declarado. [Corrigido em 2026-10-08 após releitura direta da imagem: a cláusula fora transcrita "de [Villa] Rica" e lida como situando a família ali.] [Superado em 2026-12-21: "de Toledo" deixou de ser leitura incerta — está escrito por extenso em PAR-0170, PAR-0171, PAR-0172, PAR-0174, PAR-0175 e PRB-0022, e legível como "de Tole-/do" em PAR-0018 na releitura de 2026-12-21. A nacionalidade é agora brasileira por naturalidade declarada, "natural da Cid.e de S. Paulo" (PAR-0170, E-0192), substituindo a inferência de Villa Rica (C5, C6).]
+- text: >-
+    2026-12-21 — DROP dfb7e146 (correction C6). Her grandson's 1792 baptism gives "Gertrudes Maria de Toledo natural da Cid.e de S. Paulo" (PAR-0170); her son's 1837 inventário names her "Gertrudes Maria de Tolledo" (PRB-0022). As the wife of Gaspar Francisco Ferreira she is the mother of children baptised in the São João del-Rei parish in 1739, 1745 and 1748 and married there or at Carrancas in 1764 and 1767 (PAR-0171–PAR-0175; identification of the couple strong-evidence). Her parents are not named in any held record; nothing is inferred from the surname.
+  text_pt: >-
+    2026-12-21 — DROP dfb7e146 (correção C6). O batismo do neto em 1792 dá "Gertrudes Maria de Toledo natural da Cid.e de S. Paulo" (PAR-0170); o inventário do filho em 1837 nomeia-a "Gertrudes Maria de Tolledo" (PRB-0022). Como mulher de Gaspar Francisco Ferreira, é mãe de filhos batizados na freguesia de São João del-Rei em 1739, 1745 e 1748 e casados ali ou em Carrancas em 1764 e 1767 (PAR-0171–PAR-0175; identificação do casal strong-evidence). Os pais dela não são nomeados em nenhum registo guardado; nada se infere do apelido.
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** Her name survives only in one clause of her son's 1783 Barbacena marriage
-  act (PAR-0018), and the surname portion sits at the legibility floor of an ink-bled
-  folio — "Gertrudes M[aria] [de Toledo]". She is among the most thinly documented
-  ancestors in the entire tree, and she gave the whole branch its name.
+  - **[PROVEN]** She was "natural da Cid.e de S. Paulo" (PAR-0170): the Toledo of this branch came from a São Paulo-born woman, not from Minas or from Portugal.
 
-  - **[INFERRED]** She is the structural origin of the "de Toledo" family name: her
-  husband Gaspar was "Ferreira" only; their son became "Ferreira de Toledo". The Toledo
-  branch of this family therefore carries a matrilineal surname — structurally parallel to
-  the Armond line's Ermonde handoff through Margarida.
+  - **[PROVEN]** Her "de Toledo", once a bracketed read at the legibility floor of one ink-bled folio, is now written in full in seven records from 1739 to 1837 — and legibly in that folio too, "Gertrudes M.a de Tole-/do", at the 2026-12-21 re-read.
 
-  - **[LEAD]** An independent FamilySearch index transcription of that same 1783 marriage
-  reads the groom's mother verbatim as "Gertrudes Ma de Toledo", with the matching father
-  "Gaspar Ferreira" and spouse "Ritta Angelica Roiz". It corroborates the reading — but it
-  is an index of the same folio, not a second physical source.
+  - **[PROVEN]** She passed the surname on quickly: by 1767 her son Manoel Francisco was "de Tolledo" (PAR-0175), and by 1783 Joaquim José was "Ferreira de Toledo". The branch's name is a maternal inheritance at its apex — now documented rather than inferred.
 
-  - **[INFERRED]** Her son's Villa Rica baptism of about 1750–1762, held by the Arquivo
-  Eclesiástico da Arquidiocese de Mariana, would spell out her full parentage and settle
-  the "de Toledo" read permanently. It is the single most decisive off-tool document for
-  the entire Toledo maternal line.
+  - **[PROVEN]** Of the four grandparents in the 1792 baptism (PAR-0170), two were born in Portugal (Gaspar and João Rodrigues Vale) and two in Brazil — she in São Paulo, Izabel Ribeira at the Capela do Ribeirão de Barbacena.
 
   ## Identity
 
-  **Gertrudes Maria de Toledo** [PROVEN given name via PAR-0018] — recovered only as the
-  mother of Joaquim José Ferreira de Toledo (P-0057), named in her son's 1783 Barbacena
-  marriage act: "filho legítimo de Gaspar Ferreira e de Gertrudes Maria [de Toledo], de
-  [Villa] Rica" [misread — corrected 2026-10-08: the act gives the groom as "n.al e batiz.do na freg.a de Villa Rica", his birthplace, not the parents' residence]. She stands six generations above the present day and three above Eliza
-  Balbina de Toledo (P-0017). Her husband was Gaspar Ferreira (P-0092, family F-0045).
+  **Gertrudes Maria de Toledo** [PROVEN — PAR-0018, PAR-0170, PAR-0171, PAR-0172, PAR-0174, PAR-0175, PRB-0022; also "Getrudes", "Tolledo"].
 
-  - **Surname:** on the PAR-0018 folio the surname is abbreviated and at the legibility
-  floor, so "de Toledo" is a bracketed and uncertain read, preserved here as the recorded
-  form. An independent FamilySearch index transcription of the same marriage renders it
-  "Gertrudes Maria de Toledo" — corroborating, but as an index reading of the same
-  hard-to-read folio it is a navigation lead, not a second physical source. [recorded form
-  uncertain; index corroboration LEAD]
+  - **Relationship:** mother of Capitão Joaquim José Ferreira de Toledo (P-0057), hence Eliza Balbina de Toledo's (P-0017) 2×-great-grandmother and Juan's 6×-great-grandmother twice over, by the same chain as her husband (P-0092). [derived from families F-0045, F-0028, F-0027 and onward]
 
-  - **Residence / nationality:** the record gives no residence for her; it records her son
-  as born and baptised in the parish of Villa Rica (Ouro Preto), Minas Gerais ("n.al e
-  batiz.do na freg.a de Villa Rica"), which places her there around that birth by
-  inference and is the basis for the Brazilian nationality assigned here; no explicit
-  *nacionalidade* or birthplace of her own is stated. [INFERRED from the son's birthplace;
-  Corrected 2026-10-08 — earlier read as the family being seated at Villa Rica when her
-  son married]
+  - **Origin:** "natural da Cid.e de S. Paulo" (PAR-0170, E-0192). Brazilian. [PROVEN as stated in her grandson's baptism; STRONG as informant-reported]
 
-  - **Birth / death / parents:** unknown — no record of her own is held. Born in the first
-  third of the 18th century, inferred softly from her son's 1783 marriage. [OPEN; birth
-  window INFERRED, soft]
+  - **Marriage:** Gaspar Francisco Ferreira (P-0092), "natural do Reino", family F-0045 — confirmed by PAR-0018, PAR-0170 and PRB-0022. Their marriage (before January 1739) is not located. [PROVEN — confirmed]
+
+  - **Residence:** the São João del-Rei parish, where her children were baptised in 1739, 1745 and 1748 and her son Joaquim José was "n.al e batiz.do" (PAR-0018). [PROVEN; identity of the 1739–1767 couple STRONG]
+
+  - **Birth / death / parents:** born by about 1725 [INFERRED — a mother in 1739]; no death record; parents not named in any held record. [OPEN]
 
   ## Standing and profession
 
-  - Nothing is documented for her directly — which is the expected condition of a married
-  woman of mid-18th-century Minas recorded only as a groom's mother, not a statement about
-  her life. [OPEN]
-
-  - **Literacy [UNCLASSIFIABLE].** No signable record of hers is held.
+  Nothing is documented for her directly; she appears as wife, mother and grandmother. Literacy [UNCLASSIFIABLE].
 
   ## Family and social network
 
-  - Husband: Gaspar Ferreira (P-0092), family F-0045 (no residence stated; placed at Villa
-  Rica only by their son's birthplace [INFERRED]; "morador" was a misreading, corrected
-  2026-10-08).
+  - Husband: Gaspar Francisco Ferreira (P-0092).
 
-  - Son (the direct line): Capitão Joaquim José Ferreira de Toledo (P-0057), who married
-  Ritta Angélica Rodrigues at Barbacena in 1783 and fathered the thirteen-child Barbacena
-  Toledo generation. No other children are known. [PROVEN the son; siblings OPEN]
+  - Children: Joaquim José (P-0057, the direct line) [confirmed]; and, as documented children of F-0045, Anna (bapt. 1739), Brízida Angélica (bapt. 1745, m. 1764), a son of 1748 and Manoel Francisco de Tolledo (m. 1767) [STRONG].
+
+  - LEAD (not held): Projeto Compartilhar has "Gertrudes Maria de Tolledo mulher de Gaspar Ferreira" as a godmother at Carrancas on 16 October 1770.
 
   ## What we can extrapolate
 
-  - **She is the origin of the "de Toledo" surname** [INFERRED, well-supported]. Her son
-  is "Ferreira **de Toledo**" while her husband is only "**Ferreira**", so the "de Toledo"
-  element descends through her family. The whole line's "Toledo" label is a maternal
-  inheritance at this apex — structurally the same handoff as the Armond line's Ermonde
-  name, which also reached the family through a woman.
+  - **A paulista woman in the Rio das Mortes** [INFERRED]. São Paulo families were among the first settlers of the Rio das Mortes gold district; a São Paulo-born woman married to a reinol there in the 1730s is the standard founding couple of the comarca. Who her own people were — and whether her Toledo was an old paulista name or a devotional one — no held record says.
 
-  - **A name outlasted every material thing this family owned** [INFERRED]. Trace what
-  actually survived six generations. The Villa Rica connection ended with her son's move.
-  The Fazenda Cascalhaes passed into thirteen shares in 1833. The militia captaincy died
-  with its holder. The Fazenda da Concórdia was held under twenty years and sold in
-  probate. The enslaved people who made up most of the family's appraised wealth were
-  emancipated without compensation in 1888. Her surname is still attached to the branch.
-  In a family whose every asset proved divisible, abolishable or non-transferable, the
-  durable inheritance was the one carried by women and costing nothing.
+  - **A name outlasted everything material** [INFERRED]. Land was divided thirteen ways in 1833, offices died with their holders, enslaved property was abolished without compensation in 1888; her surname still labels the branch. The one durable inheritance of this line came through her.
 
-  - **Her invisibility is systematic, not incidental** [CONTEXTUAL]. A woman of her time
-  and place entered the written record at four moments: baptism, marriage, the baptisms of
-  her children, and death — and in the last three she is usually named without a surname
-  of her own, or with a devotional one. That she is legible at all is an accident of her
-  son marrying in a parish whose register preserved the mother's surname. Two generations
-  later the same pattern recurs in this family with Claudina Brandina de Jesus, whose
-  paternal surname is genuinely unrecoverable.
-
-  - **Nothing about her origins can be read from the surname itself** [INFERRED — a
-  caution]. "de Toledo" is a toponymic surname long naturalised in Portugal and Brazil;
-  its presence carries no reliable information about Spanish, hidalgo or Old-Christian
-  descent, and any such reading would be an inference from a name rather than from a
-  record. The only documented facts are the name as written, her son, and his birth and
-  baptism in the parish of Villa Rica.
-
-  - **The gap above her is one identifiable act** [INFERRED]. Her son's Villa Rica
-  baptism, of about 1750–1762, would name her own parents and confirm the surname in a
-  second hand. Every online index is exhausted; the record, if it survives, is at the
-  Arquivo Eclesiástico da Arquidiocese de Mariana. Failing that, parish books were often
-  kept in duplicate, and a second physical copy of the 1783 marriage would turn the
-  uncertain "de Toledo" read into an independent proven one.
+  - **No origin may be read from the surname itself** [caution]. "de Toledo" is long naturalised in Portugal and Brazil; the records say "São Paulo", and nothing more.
 
   ## Open questions
 
-  - Her own baptism, marriage and parents — the generation above her, and presumably an
-  earlier "de Toledo" family at Villa Rica or in Portugal. Online indexes are exhausted
-  (bounded-negative across FamilySearch full-text OCR, FamilySearch personas, the
-  Nilza/COARPE inventário index and the LAMPEH Mariana catalogue). The decisive off-tool
-  record is her son's Villa Rica baptism (~1750–1762), held by the Arquivo Eclesiástico da
-  Arquidiocese de Mariana (AEAM). [OPEN]
+  - Her baptism and parents (São Paulo, before about 1725) — her own marriage act would name them. [OPEN]
 
-  - A second physical copy of the 1783 marriage register, which would turn the uncertain
-  "de Toledo" read into an independent proven one. [OPEN]
+  - Her son Joaquim José's baptism (São João del-Rei parish, about 1739–1765). [OPEN — next record]
 
-  - Any other children of Gaspar × Gertrudes. [OPEN]
+  - Her death. [OPEN]
 
   ## Sources held (this repository)
 
-  - PAR-0018 (her son Joaquim José's 1783 Barbacena marriage — the sole record naming her,
-  giving her given name, the uncertain surname and her husband's name, and recording the
-  son as born and baptised in the parish of Villa Rica).
+  - PAR-0018 (her son's 1783 marriage) · PAR-0170 (her grandson's 1792 baptism — "natural da Cid.e de S. Paulo") · PRB-0022 (her son's 1837 inventário) · PAR-0171, PAR-0172, PAR-0173 (baptisms of her children 1739, 1745, 1748) · PAR-0174, PAR-0175 (marriages of her children 1764, 1767).
 
   ## Regional and migration context
 
-  Placed at Villa Rica (Ouro Preto), Minas Gerais, by inference from her son's recorded
-  birth and baptism there [INFERRED] — the administrative and mining
-  heart of the 18th-century captaincy, at a point when its gold economy was past its peak
-  of about 1750. No move of her own is documented; the family's Villa Rica → Barbacena
-  migration appears only in her son's generation, as the mining district's families
-  relocated toward the farming Campo das Vertentes. [CONTEXTUAL]
+  Born in the city of São Paulo; married and raising children in the São João del-Rei parish of the comarca do Rio das Mortes by 1739 — part of the paulista presence in southern Minas that preceded and accompanied the Portuguese influx of the gold rush. [PROVEN for the places; CONTEXTUAL for the pattern]
 
   ## Where to go today
 
-  - **Her son's birth and baptism parish (Villa Rica):** Basílica de N.S. do Pilar / Igreja de N.S. da
-  Conceição de Antônio Dias, Ouro Preto, MG [RESOLVED] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=Praca%20Monsenhor%20Castilho%20Barbosa%2017%2C%20Ouro%20Preto%2C%20MG)
+  - **Her children's baptisms (1745, 1748):** Capela de Nossa Senhora de Nazaré, São João del-Rei district, MG [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Capela%20Nossa%20Senhora%20de%20Nazar%C3%A9%2C%20S%C3%A3o%20Jo%C3%A3o%20del%20Rei%2C%20MG)
 
-  - **The record that would name her parents (her son's ~1750s–60s Villa Rica baptism):**
-  Arquivo Eclesiástico da Arquidiocese de Mariana (AEAM), Mariana, MG [RESOLVED] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20de%20Sao%20Pedro%20dos%20Clerigos%2C%20Mariana%2C%20MG)
+  - **Her parish:** Catedral Basílica de Nossa Senhora do Pilar, São João del-Rei, MG [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20do%20Pilar%2C%20S%C3%A3o%20Jo%C3%A3o%20del%20Rei%2C%20MG)
 
-  - **The act that names her (1783):** Capela de N.S. da Glória, Barbacena, MG [APPROX] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=Capela%20Nossa%20Senhora%20da%20Gloria%2C%20Barbacena%2C%20MG)
+  - **Her birthplace:** São Paulo, SP (city; parish not stated) [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=S%C3%A9%20de%20S%C3%A3o%20Paulo%2C%20SP)
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** Seu nome sobrevive apenas numa cláusula do assento de casamento de 1783,
-  em Barbacena, de seu filho (PAR-0018), e a porção do sobrenome está no limite de
-  legibilidade de um fólio borrado de tinta — "Gertrudes M[aria] [de Toledo]". Está entre
-  os ancestrais mais tenuemente documentados de toda a árvore, e foi ela que deu o nome ao
-  ramo inteiro.
+  - **[PROVEN]** Era "natural da Cid.e de S. Paulo" (PAR-0170): o Toledo deste ramo veio de uma mulher nascida em São Paulo, não de Minas nem de Portugal.
 
-  - **[INFERRED]** É a origem estrutural do nome de família "de Toledo": seu marido Gaspar
-  era apenas "Ferreira"; o filho de ambos tornou-se "Ferreira de Toledo". O ramo Toledo
-  desta família carrega, portanto, um sobrenome matrilinear — estruturalmente paralelo à
-  passagem do nome Ermonde na linha Armond, por Margarida.
+  - **[PROVEN]** O seu "de Toledo", antes uma leitura entre colchetes no limite da legibilidade de um fólio borrado, está agora escrito por extenso em sete registos de 1739 a 1837 — e legível também nesse fólio, "Gertrudes M.a de Tole-/do", na releitura de 2026-12-21.
 
-  - **[LEAD]** Uma transcrição de índice independente do FamilySearch, do mesmo casamento
-  de 1783, lê a mãe do noivo, verbatim, como "Gertrudes Ma de Toledo", com o pai
-  correspondente "Gaspar Ferreira" e a cônjuge "Ritta Angelica Roiz". Corrobora a leitura
-  — mas é um índice do mesmo fólio, não uma segunda fonte física.
+  - **[PROVEN]** Transmitiu o apelido depressa: em 1767 o filho Manoel Francisco já era "de Tolledo" (PAR-0175), e em 1783 Joaquim José era "Ferreira de Toledo". O nome do ramo é uma herança materna no seu ápice — agora documentada, não inferida.
 
-  - **[INFERRED]** O batismo de seu filho em Villa Rica, de cerca de 1750–1762, sob guarda
-  do Arquivo Eclesiástico da Arquidiocese de Mariana, explicitaria sua filiação completa e
-  resolveria de vez a leitura "de Toledo". É o documento fora das ferramentas mais
-  decisivo para toda a linha materna Toledo.
+  - **[PROVEN]** Dos quatro avós do batismo de 1792 (PAR-0170), dois nasceram em Portugal (Gaspar e João Rodrigues Vale) e dois no Brasil — ela em São Paulo, Izabel Ribeira na Capela do Ribeirão de Barbacena.
 
   ## Identidade
 
-  **Gertrudes Maria de Toledo** [PROVEN o prenome, via PAR-0018] — recuperada apenas como
-  mãe de Joaquim José Ferreira de Toledo (P-0057), nomeada no assento de casamento de 1783
-  do filho, em Barbacena: "filho legítimo de Gaspar Ferreira e de Gertrudes Maria [de
-  Toledo], de [Villa] Rica" [leitura errada — corrigido em 2026-10-08: o ato dá o noivo como "n.al e batiz.do na freg.a de Villa Rica", local de nascimento dele, não residência dos pais]. Está seis gerações acima do presente e três acima de Eliza
-  Balbina de Toledo (P-0017). Seu marido era Gaspar Ferreira (P-0092, família F-0045).
+  **Gertrudes Maria de Toledo** [PROVEN — PAR-0018, PAR-0170, PAR-0171, PAR-0172, PAR-0174, PAR-0175, PRB-0022; também "Getrudes", "Tolledo"].
 
-  - **Sobrenome:** no fólio de PAR-0018 o sobrenome está abreviado e no limite de
-  legibilidade, de modo que "de Toledo" é leitura entre colchetes e incerta, aqui
-  preservada como a forma registrada. Uma transcrição de índice independente do
-  FamilySearch, do mesmo casamento, o dá como "Gertrudes Maria de Toledo" — o que
-  corrobora, mas, sendo leitura de índice do mesmo fólio de difícil leitura, é pista de
-  navegação e não segunda fonte física. [forma registrada incerta; corroboração de índice
-  LEAD]
+  - **Parentesco:** mãe do Capitão Joaquim José Ferreira de Toledo (P-0057), portanto trisavó de Eliza Balbina de Toledo (P-0017) e hexavó de Juan por dois caminhos, pela mesma cadeia do marido (P-0092). [derivado das famílias F-0045, F-0028, F-0027 e seguintes]
 
-  - **Residência / nacionalidade:** o registro não lhe dá residência; registra o filho como
-  nascido e batizado na freguesia de Villa Rica (Ouro Preto), Minas Gerais ("n.al e
-  batiz.do na freg.a de Villa Rica"), o que a situa ali por volta desse nascimento, por
-  inferência, e é a base da nacionalidade brasileira aqui atribuída; nenhuma
-  *nacionalidade* ou local de nascimento próprio é declarado. [INFERRED a partir do local
-  de nascimento do filho; Corrigido em 2026-10-08 — antes lido como a família situada em
-  Villa Rica à época do casamento do filho]
+  - **Origem:** "natural da Cid.e de S. Paulo" (PAR-0170, E-0192). Brasileira. [PROVEN como declarado no batismo do neto; STRONG por ser informação de declarante]
 
-  - **Nascimento / óbito / pais:** desconhecidos — nenhum registro próprio está
-  disponível. Nascida no primeiro terço do século XVIII, inferência aproximada a partir do
-  casamento de 1783 do filho. [OPEN; janela de nascimento INFERRED, aproximada]
+  - **Casamento:** Gaspar Francisco Ferreira (P-0092), "natural do Reino", família F-0045 — confirmado por PAR-0018, PAR-0170 e PRB-0022. O casamento (antes de janeiro de 1739) não está localizado. [PROVEN — confirmado]
+
+  - **Morada:** a freguesia de São João del-Rei, onde os filhos foram batizados em 1739, 1745 e 1748 e o filho Joaquim José foi "n.al e batiz.do" (PAR-0018). [PROVEN; identidade do casal de 1739–1767 STRONG]
+
+  - **Nascimento / óbito / pais:** nascida até cerca de 1725 [INFERRED — mãe em 1739]; sem registo de óbito; pais não nomeados em nenhum registo guardado. [OPEN]
 
   ## Posição social e profissão
 
-  - Nada está documentado diretamente sobre ela — o que é a condição esperada de uma
-  mulher casada das Minas de meados do século XVIII, registrada apenas como mãe de um
-  noivo, e não uma afirmação sobre sua vida. [OPEN]
-
-  - **Letramento [UNCLASSIFIABLE].** Nenhum registro assinável dela está disponível.
+  Nada é documentado diretamente sobre ela; aparece como mulher, mãe e avó. Letramento [UNCLASSIFIABLE].
 
   ## Família e rede social
 
-  - Marido: Gaspar Ferreira (P-0092), família F-0045 (nenhuma residência declarada;
-  situado em Villa Rica apenas pelo local de nascimento do filho [INFERRED]; "morador" era
-  leitura equivocada, corrigida em 2026-10-08).
+  - Marido: Gaspar Francisco Ferreira (P-0092).
 
-  - Filho (a linha direta): Capitão Joaquim José Ferreira de Toledo (P-0057), que se casou
-  com Ritta Angélica Rodrigues em Barbacena em 1783 e foi pai da geração Toledo de treze
-  filhos de Barbacena. Não se conhecem outros filhos. [PROVEN o filho; irmãos OPEN]
+  - Filhos: Joaquim José (P-0057, a linha direta) [confirmado]; e, como filhos documentados de F-0045, Anna (bat. 1739), Brízida Angélica (bat. 1745, c. 1764), um filho de 1748 e Manoel Francisco de Tolledo (c. 1767) [STRONG].
+
+  - PISTA (não guardada): o Projeto Compartilhar tem "Gertrudes Maria de Tolledo mulher de Gaspar Ferreira" como madrinha em Carrancas a 16 de outubro de 1770.
 
   ## O que podemos extrapolar
 
-  - **É a origem do sobrenome "de Toledo"** [INFERRED, bem apoiado]. Seu filho é "Ferreira
-  **de Toledo**", enquanto seu marido é apenas "**Ferreira**", de modo que o elemento "de
-  Toledo" desce pela família dela. O rótulo "Toledo" de toda a linha é herança materna
-  neste ápice — estruturalmente a mesma passagem do nome Ermonde na linha Armond, que
-  também chegou à família por uma mulher.
+  - **Uma paulista no Rio das Mortes** [INFERRED]. As famílias paulistas estiveram entre os primeiros povoadores do distrito aurífero do Rio das Mortes; uma mulher nascida em São Paulo casada ali com um reinol na década de 1730 é o casal fundador típico da comarca. Quem era a sua gente — e se o seu Toledo era velho nome paulista ou devocional — nenhum registo guardado diz.
 
-  - **Um nome sobreviveu a tudo o que esta família possuiu materialmente** [INFERRED].
-  Vale rastrear o que de fato atravessou seis gerações. O vínculo com Villa Rica terminou
-  com a mudança do filho. A Fazenda Cascalhaes passou a treze quotas em 1833. A capitania
-  de milícia morreu com seu titular. A Fazenda da Concórdia foi detida por menos de vinte
-  anos e vendida em inventário. As pessoas escravizadas, que compunham a maior parte da
-  riqueza avaliada da família, foram emancipadas sem indenização em 1888. O sobrenome dela
-  continua ligado ao ramo. Numa família cujos bens todos se mostraram divisíveis,
-  aboliveis ou intransferíveis, a herança durável foi a carregada por mulheres e que nada
-  custava.
+  - **Um nome durou mais do que tudo o que era material** [INFERRED]. A terra dividiu-se em treze partes em 1833, os cargos morreram com os titulares, a propriedade escrava foi abolida sem indemnização em 1888; o apelido dela ainda dá nome ao ramo. A única herança durável desta linha veio por ela.
 
-  - **Sua invisibilidade é sistemática, não acidental** [CONTEXTUAL]. Uma mulher de seu
-  tempo e lugar entrava no registro escrito em quatro momentos: batismo, casamento, os
-  batismos dos filhos e a morte — e, nos três últimos, costuma ser nomeada sem sobrenome
-  próprio, ou com um devocional. Que ela seja legível se deve ao acaso de o filho ter
-  casado numa freguesia cujo registro preservava o sobrenome da mãe. Duas gerações depois,
-  o mesmo padrão reaparece nesta família com Claudina Brandina de Jesus, cujo sobrenome
-  paterno é genuinamente irrecuperável.
-
-  - **Nada sobre suas origens pode ser lido no próprio sobrenome** [INFERRED — uma
-  cautela]. "de Toledo" é sobrenome toponímico havia muito naturalizado em Portugal e no
-  Brasil; sua presença não carrega informação confiável sobre ascendência espanhola,
-  fidalga ou cristã-velha, e qualquer leitura nesse sentido seria inferência a partir de
-  um nome, e não de um registro. Os únicos fatos documentados são o nome tal como escrito,
-  seu filho e o nascimento e batismo dele na freguesia de Villa Rica.
-
-  - **A lacuna acima dela é um único assento identificável** [INFERRED]. O batismo de seu
-  filho em Villa Rica, de cerca de 1750–1762, nomearia seus próprios pais e confirmaria o
-  sobrenome por outra mão. Todos os índices on-line estão esgotados; o registro, se
-  sobreviveu, está no Arquivo Eclesiástico da Arquidiocese de Mariana. Na falta dele, os
-  livros paroquiais eram muitas vezes mantidos em duplicata, e uma segunda cópia física do
-  casamento de 1783 transformaria a leitura incerta "de Toledo" em leitura provada e
-  independente.
+  - **Não se pode ler origem no apelido** [cautela]. "de Toledo" está há muito naturalizado em Portugal e no Brasil; os registos dizem "São Paulo", e nada mais.
 
   ## Questões em aberto
 
-  - Seu próprio batismo, casamento e pais — a geração acima dela e, presumivelmente, uma
-  família "de Toledo" anterior em Villa Rica ou em Portugal. Os índices on-line estão
-  esgotados (negativa delimitada em OCR de texto integral do FamilySearch, personas do
-  FamilySearch, índice de inventários Nilza/COARPE e catálogo LAMPEH de Mariana). O
-  registro decisivo, fora das ferramentas, é o batismo de seu filho em Villa Rica
-  (~1750–1762), sob guarda do Arquivo Eclesiástico da Arquidiocese de Mariana (AEAM).
-  [OPEN]
+  - O batismo e os pais (São Paulo, antes de cerca de 1725) — o assento de casamento dela os nomearia. [OPEN]
 
-  - Uma segunda cópia física do registro de casamento de 1783, que transformaria a leitura
-  incerta "de Toledo" em leitura provada e independente. [OPEN]
+  - O batismo do filho Joaquim José (freguesia de São João del-Rei, c.1739–1765). [OPEN — próximo registo]
 
-  - Quaisquer outros filhos de Gaspar × Gertrudes. [OPEN]
+  - A morte. [OPEN]
 
-  ## Fontes disponíveis (neste repositório)
+  ## Fontes guardadas (neste repositório)
 
-  - PAR-0018 (casamento de 1783, em Barbacena, de seu filho Joaquim José — o único
-  registro que a nomeia, dando seu prenome, o sobrenome incerto e o nome do marido, e
-  registrando o filho como nascido e batizado na freguesia de Villa Rica).
+  - PAR-0018 (casamento do filho em 1783) · PAR-0170 (batismo do neto em 1792 — "natural da Cid.e de S. Paulo") · PRB-0022 (inventário do filho em 1837) · PAR-0171, PAR-0172, PAR-0173 (batismos dos filhos em 1739, 1745, 1748) · PAR-0174, PAR-0175 (casamentos dos filhos em 1764, 1767).
 
   ## Contexto regional e migratório
 
-  Situada em Villa Rica (Ouro Preto), Minas Gerais, por inferência a partir do nascimento e
-  batismo do filho ali registrados [INFERRED] — o coração administrativo e
-  minerador da capitania setecentista, num momento em que sua economia aurífera já passara
-  do auge de cerca de 1750. Nenhum deslocamento próprio está documentado; a migração Villa
-  Rica → Barbacena da família aparece apenas na geração de seu filho, quando as famílias
-  do distrito minerador se deslocaram rumo ao Campo das Vertentes agrícola. [CONTEXTUAL]
+  Nascida na cidade de São Paulo; casada e a criar filhos na freguesia de São João del-Rei, comarca do Rio das Mortes, por volta de 1739 — parte da presença paulista no sul de Minas que precedeu e acompanhou a vaga portuguesa da corrida do ouro. [PROVEN para os lugares; CONTEXTUAL para o padrão]
 
   ## Onde ir hoje
 
-  - **Freguesia de nascimento e batismo do filho (Villa Rica):** Basílica de N.S. do Pilar / Igreja de N.S. da
-  Conceição de Antônio Dias, Ouro Preto, MG [RESOLVED] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=Praca%20Monsenhor%20Castilho%20Barbosa%2017%2C%20Ouro%20Preto%2C%20MG)
+  - **Batismos dos filhos (1745, 1748):** Capela de Nossa Senhora de Nazaré, distrito de São João del-Rei, MG [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Capela%20Nossa%20Senhora%20de%20Nazar%C3%A9%2C%20S%C3%A3o%20Jo%C3%A3o%20del%20Rei%2C%20MG)
 
-  - **O registro que nomearia seus pais (o batismo de seu filho em Villa Rica,
-  ~1750–60):** Arquivo Eclesiástico da Arquidiocese de Mariana (AEAM), Mariana, MG
-  [RESOLVED] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20de%20Sao%20Pedro%20dos%20Clerigos%2C%20Mariana%2C%20MG)
+  - **A freguesia dela:** Catedral Basílica de Nossa Senhora do Pilar, São João del-Rei, MG [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20do%20Pilar%2C%20S%C3%A3o%20Jo%C3%A3o%20del%20Rei%2C%20MG)
 
-  - **O assento que a nomeia (1783):** Capela de N.S. da Glória, Barbacena, MG [APPROX] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=Capela%20Nossa%20Senhora%20da%20Gloria%2C%20Barbacena%2C%20MG)
+  - **Naturalidade:** São Paulo, SP (cidade; freguesia não declarada) [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=S%C3%A9%20de%20S%C3%A3o%20Paulo%2C%20SP)

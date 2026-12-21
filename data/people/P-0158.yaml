@@ -1,0 +1,95 @@
+schema_version: 1
+id: P-0158
+preferred_name: João Francisco
+privacy: deceased
+sex: male
+nationality: Portuguese
+name_variants:
+- value: João Fr.co
+  type: source
+  source_ids:
+  - PAR-0161
+  - PAR-0152
+  note: >-
+    Groom in his own 1650 marriage; "João Fr.co de S.ta Locaya", father of the bride, in his
+    daughter Eusébia's 1690 marriage.
+event_ids:
+- E-0166
+- E-0180
+family_ids:
+- F-0080
+- F-0081
+notes:
+- text: >-
+    Of Santa Leocádia, a lugar of São Martinho de Ruivães. Married Madalena Dias (P-0159) on 21 June
+    1650 (PAR-0161), son of Pedro Francisco × Francisca Gonçalves (P-0160 × P-0161); father of
+    Eusébia Francisca (P-0089), whose 1690 marriage names him (PAR-0152). Modelled 2026-12-21 (drop
+    dfb7e146, generation 11). Juan's 9×-great-grandfather by the modelled chain. That the 1650 groom
+    is Eusébia's father is strong-evidence (names, lugar, dates). [LEAD, not held] A son Pedro
+    Francisco married Gonçalo Rodrigues's sister Anna on 8 October 1690.
+  text_pt: >-
+    De Santa Leocádia, lugar de São Martinho de Ruivães. Casou com Madalena Dias (P-0159) a 21 de
+    junho de 1650 (PAR-0161), filho de Pedro Francisco × Francisca Gonçalves (P-0160 × P-0161); pai
+    de Eusébia Francisca (P-0089), cujo casamento de 1690 o nomeia (PAR-0152). Modelado em
+    2026-12-21 (entrega dfb7e146, geração 11). Decavô (9×) de Juan pela cadeia modelada. Que o noivo
+    de 1650 seja o pai de Eusébia é strong-evidence (nomes, lugar, datas). [PISTA, não guardada] Um
+    filho Pedro Francisco casou com Anna, irmã de Gonçalo Rodrigues, a 8 de outubro de 1690.
+- text: >-
+    Nationality Portuguese: of Santa Leocádia, a lugar of the parish of São Martinho de Ruivães
+    (Braga) in its own registers; no foreign origin is stated.
+  text_pt: >-
+    Nacionalidade portuguesa: de Santa Leocádia, lugar da freguesia de São Martinho de Ruivães
+    (Braga) nos seus próprios registos; nenhuma origem estrangeira é declarada.
+deliberate_omissions:
+- field: birth
+  reason: Not found.
+  reason_pt: Não encontrado.
+- field: death
+  reason: "Not found; not stated whether alive in 1690."
+  reason_pt: "Não encontrado; não se diz se estava vivo em 1690."
+profile: >-
+  ## Identity
+
+  **João Francisco** of Santa Leocádia, São Martinho de Ruivães. Juan's 9×-great-grandfather by the
+  modelled chain [STRONG].
+
+  ## In the records
+
+  - **Marriage:** 21 June 1650 at Ruivães, to Madalena Dias, daughter of Vicente Ferreira da Botica;
+  he was the son of Pedro Francisco of Santa Leocádia and Francisca Gonçalves (PAR-0161; E-0180).
+
+  - **Daughter:** Eusébia Francisca (P-0089), married 1690 to Gonçalo Rodrigues as "f.a de João
+  Fr.co de S.ta Locaya" (PAR-0152).
+
+  ## What we can extrapolate
+
+  - Santa Leocádia is a lugar of the same parish, so the Francisco family of Santa Leocádia, the
+  Rodrigues of the villa and the Gonçalves of the Quintã were neighbours within one freguesia.
+  [INFERRED]
+
+  ## Sources held (this repository)
+
+  - PAR-0161 · PAR-0152.
+profile_pt: >-
+  ## Identidade
+
+  **João Francisco**, de Santa Leocádia, São Martinho de Ruivães. Decavô (9×) de Juan pela cadeia
+  modelada [STRONG].
+
+  ## Nos registos
+
+  - **Casamento:** 21 de junho de 1650 em Ruivães, com Madalena Dias, filha de Vicente Ferreira da
+  Botica; era filho de Pedro Francisco, de Santa Leocádia, e de Francisca Gonçalves (PAR-0161;
+  E-0180).
+
+  - **Filha:** Eusébia Francisca (P-0089), casada em 1690 com Gonçalo Rodrigues como "f.a de João
+  Fr.co de S.ta Locaya" (PAR-0152).
+
+  ## O que podemos extrapolar
+
+  - Santa Leocádia é lugar da mesma freguesia, de modo que os Francisco de Santa Leocádia, os
+  Rodrigues da vila e os Gonçalves da Quintã eram vizinhos dentro de uma só freguesia. [INFERRED]
+
+  ## Fontes disponíveis (neste repositório)
+
+  - PAR-0161 · PAR-0152.

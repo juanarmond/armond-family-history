@@ -31,11 +31,16 @@ deliberate_omissions:
   reason: >-
     Parents not named in any held record. Her death event (E-0162) rests on the 1880 declaration
     and the 1866 funeral-mass certidão in Ladisláo's inventário (PRB-0009), which name her husband
-    but not her parents; her baptism and marriage act are not held.
+    but not her parents; her baptism and marriage act are not held. Since 2026-12-21 (STATUS
+    conflict 15 resolved) she is known to be Ladisláo × Mathilde's daughter-in-law, not their
+    daughter: the embargos of 1880 describe her only as her husband's wife and her children's
+    mother.
   reason_pt: >-
     Pais não nomeados em nenhum registo guardado. O evento de óbito (E-0162) assenta na declaração
     de 1880 e na certidão da missa de 1866 do inventário de Ladisláo (PRB-0009), que nomeiam o
-    marido mas não os pais; o batismo e o casamento dela não estão guardados.
+    marido mas não os pais; o batismo e o casamento dela não estão guardados. Desde 2026-12-21
+    (conflito 15 do STATUS resolvido) sabe-se que é nora de Ladisláo × Mathilde, não filha: os
+    embargos de 1880 descrevem-na só como mulher do marido e mãe dos filhos.
 notes:
 - text: >-
     Wife of Francisco Leocádio de Toledo (P-0061), family F-0030. [SUPERSEDED 2026-12-19 — see
@@ -129,6 +134,32 @@ notes:
     1880, com a certidão junta de uma missa de corpo presente na Fazenda do Socorro em 16 de abril de
     1866, fl.130, ambas guardadas e lidas). Isto supera a parte "evento de óbito" da cláusula
     "deliberadamente não preenchido" da nota de 2026-12-19 acima.
+- text: >-
+    2026-12-21 — STATUS conflict 15 resolved: she was Ladisláo × Mathilde's daughter-in-law, not
+    their daughter; her husband Francisco Leocádio (P-0061) was their son (F-0027 parent links
+    confirmed). Read on the producer's page images of Ladisláo's inventário: the embargos of 1880
+    (fl.122–122v) call her "D. Maria Joaquina de Jesus, m.er de Fran.co Leocadio de Toledo e mãe dos
+    emb.tes Lindolpho, D. Antonia, Adolpho e outros menores", who died "em 1866, 11 annos depois do
+    inventariado", and claim for "os herdeiros necessarios e menores da sobredita D. Maria"; the
+    1882 judgment's "sobreviveu ao seu pai Ladislau" refers to her husband's father (see F-0027, the
+    note of this date). Her parents stay unknown (deliberate_omissions). The same autos hold a
+    priest's certidão (fl.190) of the baptisms of her children Lindolpho (21 May 1854) and Antonia
+    (26 May 1858) at the Curato do Senhor Bom Jesus do Rio Pardo, each the legitimate child "de
+    Fran.co Leocadio de Toledo, e sua mulher Maria Joaquina de Jesus" — not held. PRB-0020 (1884)
+    does not name her.
+  text_pt: >-
+    2026-12-21 — Conflito 15 do STATUS resolvido: era nora de Ladisláo × Mathilde, não filha; o
+    marido, Francisco Leocádio (P-0061), era filho deles (vínculos de filiação em F-0027 confirmed).
+    Lido nas imagens das páginas do inventário de Ladisláo, do produtor: os embargos de 1880
+    (fl.122–122v) chamam-na "D. Maria Joaquina de Jesus, m.er de Fran.co Leocadio de Toledo e mãe
+    dos emb.tes Lindolpho, D. Antonia, Adolpho e outros menores", que morreu "em 1866, 11 annos
+    depois do inventariado", e reclamam por "os herdeiros necessarios e menores da sobredita D.
+    Maria"; o "sobreviveu ao seu pai Ladislau" da sentença de 1882 refere-se ao pai do marido (ver
+    F-0027, nota desta data). Os pais dela continuam desconhecidos (deliberate_omissions). Os mesmos
+    autos têm uma certidão de padre (fl.190) dos batismos dos filhos Lindolpho (21 de maio de 1854)
+    e Antonia (26 de maio de 1858) no Curato do Senhor Bom Jesus do Rio Pardo, cada um filho
+    legítimo "de Fran.co Leocadio de Toledo, e sua mulher Maria Joaquina de Jesus" — não guardada. O
+    PRB-0020 (1884) não a nomeia.
 profile: >-
   ## Interesting facts
 
@@ -183,18 +214,25 @@ profile: >-
   - **Death:** 1866, on or shortly before 16 April [PROVEN year — PRB-0009 fl.129; day
   INFERRED from the corpo-presente mass]. Ladisláo's 1867 título calls her "fallecida antes da
   morte do Inventariado" (PRB-0009, re-read on the image), but her children's petition of 1880
-  puts her death eleven years after their grandfather's, the 1882 judgment on the embargos is
-  transcribed as finding that she survived him [LEAD — image not verified], and the 1885
+  puts her death eleven years after their grandfather's, the 1882 judgment on the embargos finds
+  that she survived him (PRB-0009 process, fl.191, read on the image 2026-12-21), and the 1885
   partilha enters Francisco Leocádio and her as "finados, depois do inventariado esta e
   aquelle depois dos inventariados" (PRB-0006). The later, contested and adjudicated reading
-  is preferred: she died after Ladisláo and before her husband [INFERENCE]. No death event has
-  been created (see the 2026-12-19 note).
+  is preferred: she died after Ladisláo and before her husband [INFERENCE]. Death event: E-0162
+  (created 2026-12-19, later the same day).
 
-  - The same 1882 embargos transcript reads her as Ladisláo's own daughter ("sobreviveu ao seu
-  pai"), the basis of conflict #15 on P-0061. Every other record now reads her husband as
-  Ladisláo and Mathilde's son, and her children's own 1880 petition calls Ladisláo "seu avô" —
-  their grandfather — which suggests the transcript's "seu pai" is a misreading or a loose
-  reference [INFERENCE]. [OPEN until the p.383 image is read]
+  - **Daughter-in-law, not daughter** [record read on the image; conflict #15 resolved
+  2026-12-21]. From 2026-08-08 a transcript of that judgment — "D. Maria Joaquina de Jesus,
+  mulher de Francisco Leocadio de Toledo, sobreviveu ao seu pai Ladislau Egydio Ferreira de
+  Toledo" — was read as making her Ladisláo's daughter and her husband his son-in-law. On the
+  image the phrase stands, but "seu pai" can refer to her husband, and the embargos the judge
+  was answering (fl.122–122v, brought by her children Lindolpho, Antonia Augusta and Adolpho
+  with their aunt Ignez Umbelina) call her only "D. Maria Joaquina de Jesus, m.er de Fran.co
+  Leocadio de Toledo e mãe dos emb.tes", claiming for "os herdeiros necessarios e menores da
+  sobredita D. Maria" — her heirs, to her meação in her husband's share. The 1885 partilha that
+  executed the judgment does exactly that: "Quinto filho. Francisco Leocadio de Toledo, Viuvo de
+  Dona Maria Joaquina de Jezus", and "a meação de Dona Maria Joaquina" to her six children (PRB-0006; the meação phrase per the producer's reading of p.562). She married into the Toledo family; her own parents are unknown. The superseded
+  reading is kept on F-0027 and P-0061.
 
   ## What we can extrapolate
 
@@ -231,9 +269,6 @@ profile: >-
   - Her burial at or near the Fazenda do Socorro in April 1866, and where that fazenda lay.
   [OPEN]
 
-  - Whether the 1882 embargos transcript's "sobreviveu ao seu pai" reads so on the image
-  (conflict #15 on P-0061). [OPEN]
-
   ## Sources held (this repository)
 
   - PRB-0009 (1867 Ladisláo inventário — the título naming her as Francisco Leocádio's late
@@ -242,8 +277,10 @@ profile: >-
   husband "viuvo que é da finada D. Maria Joaquina de Jezus"; the 1885 partilha passing her
   meação to her six children) · CIV-0060 (1892 birth of her granddaughter Aurora — maternal
   grandmother) · PRB-0018 (1867–1870 Leal & Santos suit — her husband a widower in 1868; the
-  1865 signature for "minha m.er"), catalogued on 2026-12-19 from the producer's
-  transcription.
+  1865 signature for "minha m.er"), catalogued on 2026-12-19 from the producer's transcription. The
+  embargos of 1880 (fl.122–122v), the baptism certidão of her children Lindolpho (1854) and Antonia
+  (1858) (fl.190) and the 1882 judgment (fl.191–192) of the same autos were read on the producer's
+  page images on 2026-12-21 and are not yet held.
 
   ## Regional and migration context
 
@@ -318,19 +355,25 @@ profile_pt: >-
   - **Óbito:** 1866, em 16 de abril ou pouco antes [PROVEN o ano — PRB-0009 fl.129; o dia
   INFERRED pela missa de corpo presente]. O título de 1867 de Ladisláo chama-a "fallecida
   antes da morte do Inventariado" (PRB-0009, relido na imagem), mas a petição dos filhos de
-  1880 põe sua morte onze anos depois da do avô deles, a sentença de 1882 sobre os embargos é
-  transcrita como concluindo que ela lhe sobreviveu [LEAD — imagem não verificada], e a
+  1880 põe sua morte onze anos depois da do avô deles, a sentença de 1882 sobre os embargos conclui
+  que ela lhe sobreviveu (processo do PRB-0009, fl.191, lido na imagem em 2026-12-21), e a
   partilha de 1885 lança Francisco Leocádio e ela como "finados, depois do inventariado esta e
   aquelle depois dos inventariados" (PRB-0006). Prefere-se a leitura posterior, contestada e
-  julgada: morreu depois de Ladisláo e antes do marido [INFERENCE]. Nenhum evento de óbito foi
-  criado (ver a nota de 2026-12-19).
+  julgada: morreu depois de Ladisláo e antes do marido [INFERENCE]. Evento de óbito: E-0162
+  (criado em 2026-12-19, mais tarde no mesmo dia).
 
-  - A mesma transcrição dos embargos de 1882 lê-a como filha do próprio Ladisláo ("sobreviveu
-  ao seu pai"), base do conflito nº 15 em P-0061. Todos os outros registros leem agora o
-  marido dela como filho de Ladisláo e Mathilde, e a própria petição dos filhos dela, de 1880,
-  chama Ladisláo "seu avô" — o avô deles —, o que sugere que o "seu pai" da transcrição seja
-  leitura equivocada ou referência frouxa [INFERENCE]. [OPEN até que a imagem da p.383 seja
-  lida]
+  - **Nora, não filha** [registro lido na imagem; conflito nº 15 resolvido em 2026-12-21]. Desde
+  2026-08-08 uma transcrição dessa sentença — "D. Maria Joaquina de Jesus, mulher de Francisco
+  Leocadio de Toledo, sobreviveu ao seu pai Ladislau Egydio Ferreira de Toledo" — era lida como
+  fazendo dela filha de Ladisláo e do marido seu genro. Na imagem a frase lá está, mas "seu pai"
+  pode referir-se ao marido, e os embargos a que o juiz respondia (fl.122–122v, movidos pelos
+  filhos dela Lindolpho, Antonia Augusta e Adolpho com a tia Ignez Umbelina) chamam-na só "D.
+  Maria Joaquina de Jesus, m.er de Fran.co Leocadio de Toledo e mãe dos emb.tes", reclamando por
+  "os herdeiros necessarios e menores da sobredita D. Maria" — os herdeiros dela, quanto à
+  meação dela no quinhão do marido. A partilha de 1885, que executou a sentença, faz exatamente
+  isso: "Quinto filho. Francisco Leocadio de Toledo, Viuvo de Dona Maria Joaquina de Jezus", e "a meação de Dona Maria Joaquina" aos seis filhos (PRB-0006; a frase da meação segundo a leitura do produtor da p.562). Entrou na família Toledo pelo
+  casamento; os pais dela são desconhecidos. A leitura superada fica registrada em F-0027 e
+  P-0061.
 
   ## O que podemos extrapolar
 
@@ -368,9 +411,6 @@ profile_pt: >-
   - Seu sepultamento na Fazenda do Socorro ou perto dela, em abril de 1866, e onde ficava essa
   fazenda. [OPEN]
 
-  - Se o "sobreviveu ao seu pai" da transcrição dos embargos de 1882 se lê assim na imagem
-  (conflito nº 15 em P-0061). [OPEN]
-
   ## Fontes disponíveis (neste repositório)
 
   - PRB-0009 (inventário de Ladisláo de 1867 — o título que a nomeia como falecida esposa de
@@ -380,7 +420,9 @@ profile_pt: >-
   de 1885, que passa sua meação aos seis filhos) · CIV-0060 (nascimento da neta Aurora, 1892 —
   avó materna) · PRB-0018 (ação de Leal & Santos, 1867–1870 — o marido viúvo em 1868; a
   assinatura de 1865 por "minha m.er"), catalogado em 2026-12-19 a partir da transcrição do
-  produtor.
+  produtor. Os embargos de 1880 (fl.122–122v), a certidão de batismo dos filhos Lindolpho (1854) e
+  Antonia (1858) (fl.190) e a sentença de 1882 (fl.191–192) dos mesmos autos foram lidos nas imagens
+  das páginas do produtor em 2026-12-21 e ainda não estão guardados.
 
   ## Contexto regional e migratório
 

@@ -9,174 +9,294 @@ name_variants:
   type: source
   source_ids:
   - PAR-0036
+  - PAR-0162
   note: >-
-    Recorded "Gonçallo Roiz [Rodrigues]" as the groom's father in the 13 May 1716
-    Ruivais marriage (PAR-0036).
-event_ids: []
+    Recorded "Gonçallo Roiz [Rodrigues]" as the groom's father in the 13 May 1716 Ruivais marriage
+    (PAR-0036); "Gonçallo Roiz" / "Gon.lo Roiz" in his son Inácio's 1758 will (PAR-0162).
+- value: G.lo
+  type: source
+  source_ids:
+  - PAR-0151
+  note: "The infant \"G.lo\" (Gonçalo) in his 1660 baptism."
+- value: Gonçalo Roiz
+  type: source
+  source_ids:
+  - PAR-0152
+- value: G.co Roiz
+  type: source
+  source_ids:
+  - PAR-0153
+  note: As the father in his son João's 1691 baptism.
+- value: Gonçallo Rodrigues
+  type: source
+  source_ids:
+  - PAR-0154
+  note: >-
+    His own 1708 burial: "Gonçallo Rodrigues homem de Euzebia Francisca desta villa de Ruivais".
+event_ids:
+- E-0164
+- E-0165
+- E-0166
+- E-0167
+- E-0168
+- E-0169
+- E-0072
 family_ids:
 - F-0043
+- F-0079
 notes:
 - text: >-
-    Father of João Rodrigues (P-0080). Named with his wife Elebia Francisca (P-0089) in
-    their son's 13 May 1716 Ruivais marriage (PAR-0036), of the Freguesia de São Martinho
-    de Ruivais, Arcebispado de Braga, Portugal. Modelled 2026-08-13 (previously recorded
-    as an unmodelled lead on P-0080). Juan's 8×-great-grandfather on the maternal Toledo
-    line.
+    Father of João Rodrigues (P-0080). Named with his wife Elebia Francisca (P-0089) in their son's
+    13 May 1716 Ruivais marriage (PAR-0036), of the Freguesia de São Martinho de Ruivais,
+    Arcebispado de Braga, Portugal. Modelled 2026-08-13 (previously recorded as an unmodelled lead
+    on P-0080). Juan's 8×-great-grandfather on the maternal Toledo line. Superseded 2026-12-21: his
+    wife's name is Eusébia (Euzebia) Francisca, not "Elebia" (PAR-0036 re-read; PAR-0152, PAR-0153,
+    PAR-0154); his own records are now held — baptism 30 January 1660 (PAR-0151), marriage 8 October
+    1690 (PAR-0152), burial 13 October 1708 (PAR-0154) — and his parents Gonçalo Jorge × Maria
+    Gonçalves are modelled (P-0156 × P-0157, F-0079).
   text_pt: >-
-    Pai de João Rodrigues (P-0080). Nomeado com sua mulher Elebia Francisca (P-0089) no
-    casamento de seu filho em 13 de maio de 1716 em Ruivais (PAR-0036), da Freguesia de
-    São Martinho de Ruivais, Arcebispado de Braga, Portugal. Modelado em 2026-08-13 (antes
-    registrado como pista não modelada em P-0080). Nonavô (8×) de Juan pela linha materna
-    Toledo.
+    Pai de João Rodrigues (P-0080). Nomeado com sua mulher Elebia Francisca (P-0089) no casamento de
+    seu filho em 13 de maio de 1716 em Ruivais (PAR-0036), da Freguesia de São Martinho de Ruivais,
+    Arcebispado de Braga, Portugal. Modelado em 2026-08-13 (antes registrado como pista não modelada
+    em P-0080). Nonavô (8×) de Juan pela linha materna Toledo. Superado em 2026-12-21: o nome da
+    mulher é Eusébia (Euzebia) Francisca, não "Elebia" (PAR-0036 relido; PAR-0152, PAR-0153,
+    PAR-0154); os registos dele estão agora guardados — batismo a 30 de janeiro de 1660 (PAR-0151),
+    casamento a 8 de outubro de 1690 (PAR-0152), óbito a 13 de outubro de 1708 (PAR-0154) — e os
+    pais Gonçalo Jorge × Maria Gonçalves estão modelados (P-0156 × P-0157, F-0079).
 - text: >-
-    Reading conflict, preserved: PAR-0036 transcribes him "Gonçallo Roiz já defunto"
-    (deceased by 1716) — the preferred reading, parallel to the bride's father "Domingos
-    Gonçalves já defunto". The retrieval synthesis alternatively read the same clause
-    "Gonçalo Rodrigues de Frades" (of the lugar de Frades in Ruivais), from a
-    lower-resolution copy; kept as a less-certain alternative. His death, whereabouts and
-    own parents are otherwise unrecorded.
+    Reading conflict, preserved: PAR-0036 transcribes him "Gonçallo Roiz já defunto" (deceased by
+    1716) — the preferred reading, parallel to the bride's father "Domingos Gonçalves já defunto".
+    The retrieval synthesis alternatively read the same clause "Gonçalo Rodrigues de Frades" (of the
+    lugar de Frades in Ruivais), from a lower-resolution copy; kept as a less-certain alternative.
+    His death, whereabouts and own parents are otherwise unrecorded. Resolved 2026-12-21 (correction
+    C2): the image of PAR-0036 reads "ia defunto"; "de Frades" is rejected. His burial calls him
+    "desta villa de Ruivais" (PAR-0154), and the 1714 act calls his parents "desta villa de Ruivais"
+    (PAR-0160). The Gonçalo Rodrigues × Angela Pereira of Frades (a son João c. 1727) is another
+    man. A likely source of the "Frades" reading is the officiant of the same 1716 act, "Padre Bento
+    Pereyra do lugar de Frades" (his 1722 burial on PAR-0159's image) [INFERENCE].
   text_pt: >-
-    Conflito de leitura, preservado: PAR-0036 transcreve "Gonçallo Roiz já defunto"
-    (falecido até 1716) — a leitura preferida, paralela à do pai da noiva "Domingos
-    Gonçalves já defunto". A síntese de recuperação leu alternativamente a mesma cláusula
-    como "Gonçalo Rodrigues de Frades" (do lugar de Frades em Ruivais), a partir de uma
-    cópia de menor resolução; mantida como alternativa menos certa. Seu óbito, paradeiro e
-    pais próprios sem outro registro.
+    Conflito de leitura, preservado: PAR-0036 transcreve "Gonçallo Roiz já defunto" (falecido até
+    1716) — a leitura preferida, paralela à do pai da noiva "Domingos Gonçalves já defunto". A
+    síntese de recuperação leu alternativamente a mesma cláusula como "Gonçalo Rodrigues de Frades"
+    (do lugar de Frades em Ruivais), a partir de uma cópia de menor resolução; mantida como
+    alternativa menos certa. Seu óbito, paradeiro e pais próprios sem outro registro. Resolvido em
+    2026-12-21 (correção C2): a imagem de PAR-0036 lê "ia defunto"; "de Frades" é rejeitado. O óbito
+    chama-o "desta villa de Ruivais" (PAR-0154), e o ato de 1714 chama os pais dele "desta villa de
+    Ruivais" (PAR-0160). O Gonçalo Rodrigues × Angela Pereira, de Frades (um filho João c. 1727), é
+    outro homem. Fonte provável da leitura "Frades" é o celebrante do mesmo ato de 1716, "Padre
+    Bento Pereyra do lugar de Frades" (enterro de 1722 na imagem de PAR-0159) [INFERÊNCIA].
 - text: >-
-    Nationality Portuguese: named in the São Martinho de Ruivais register (PAR-0036). No
-    record of his own located.
+    Nationality Portuguese: named in the São Martinho de Ruivais register (PAR-0036). No record of
+    his own located. Superseded 2026-12-21: his baptism (PAR-0151) places his birth in Ruivães, the
+    basis for the nationality.
   text_pt: >-
-    Nacionalidade portuguesa: nomeado no registro de São Martinho de Ruivais (PAR-0036).
-    Nenhum registro próprio localizado.
+    Nacionalidade portuguesa: nomeado no registro de São Martinho de Ruivais (PAR-0036). Nenhum
+    registro próprio localizado. Superado em 2026-12-21: o batismo (PAR-0151) situa o nascimento em
+    Ruivães, base da nacionalidade.
+- text: >-
+    Relationship: Juan's 8×-great-grandfather by the modelled chain (P-0088 → P-0080 → P-0078 →
+    Ritta P-0058 → Ladisláo P-0056 → José Cezário P-0054 → … → P-0001). Children held: João
+    (P-0080), Inácio Rodrigues Guimarães, Antonio and Izabel (F-0043 documented_children). Brother:
+    Domingos Rodrigues Valle (F-0079, PAR-0160). The two candidate marriages of a "G.lo Jorge" to a
+    "M.a Glz" (1655, 1659) are not promoted: which was his mother's is open (see P-0157).
+  text_pt: >-
+    Parentesco: nonavô (8×) de Juan pela cadeia modelada (P-0088 → P-0080 → P-0078 → Ritta P-0058 →
+    Ladisláo P-0056 → José Cezário P-0054 → … → P-0001). Filhos guardados: João (P-0080), Inácio
+    Rodrigues Guimarães, Antonio e Izabel (documented_children de F-0043). Irmão: Domingos Rodrigues
+    Valle (F-0079, PAR-0160). Os dois casamentos candidatos de um "G.lo Jorge" com uma "M.a Glz"
+    (1655, 1659) não são promovidos: qual foi o da mãe dele está em aberto (ver P-0157).
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** Named "Gonçallo Roiz já defunto" — already deceased — in his son's 1716 Ruivais marriage (PAR-0036). That single clause is the only document attesting him: it places him in São Martinho de Ruivais and fixes his death before May 1716, and it is all there is.
+  - **[PROVEN]** His whole life is now in the Ruivães registers: baptised on the day he was born, 30
+  January 1660 (PAR-0151); married 8 October 1690 (PAR-0152); buried 13 October 1708, aged about 48,
+  "homem de Euzebia Francisca desta villa de Ruivais" (PAR-0154).
 
-  - **[INFERRED]** A page-by-page reading of the Ruivais marriage register for 1664–1706 found neither his marriage to Elebia Francisca nor her distinctive forename anywhere in the run. Under the ordinary Catholic rule that a couple marries in the bride's parish, that bounded negative points to an out-of-parish wife — and it is why the generation above him cannot be reached from the Ruivais books.
+  - **[PROVEN]** One of his sons crossed the Atlantic ahead of the grandson: Alferes Inácio
+  Rodrigues Guimarães died at the Borda do Campo in 1760 declaring himself "filho legitimo de Gon.lo
+  Roiz e de s.a molher Eurebia Fran.ca" of Ruivães, and left his house and slaves to Gonçalo's
+  grandson João Rodrigues Valle (PAR-0162).
 
-  - **[INFERRED]** One reading of the same worn clause makes him "de Frades", a named sub-locality of Ruivais. If that is right, the family held a defined smallholding rather than being landless — a position recognised enough to be used as an address, and small enough that it could not keep all its descendants.
-
-  - **[CONTEXTUAL]** He stands two generations above the Atlantic crossing: his son João married at Ruivais in 1716 and stayed; his grandson João Rodrigues Valle emigrated to Minas Gerais around 1748–1751. The same land pressure shaped both lives, but only one of them had to leave.
+  - **[INFERRED]** Two corrections meet in him. The 2026-08 research placed him in the lugar de
+  Frades and his wife outside the parish; both were misreadings. He was of the villa itself, and his
+  wife's family was of Santa Leocádia, a lugar of the same parish (PAR-0152).
 
   ## Identity
 
-  **Gonçalo Rodrigues** (recorded *Gonçallo Roiz* in the 1716 Ruivais marriage). Of the Freguesia de São Martinho de Ruivais, Arcebispado de Braga, Portugal. Portuguese. Father of João Rodrigues (P-0080) and so 4th-great-grandfather of Eliza Balbina de Toledo (P-0017) on the maternal Toledo line.
+  **Gonçalo Rodrigues** (Gonçallo Roiz, G.co Roiz), of the villa of Ruivães, São Martinho de
+  Ruivães, Arcebispado de Braga. Juan's 8×-great-grandfather by the modelled chain.
 
-  - **Role:** named with his wife Elebia Francisca (P-0089) in their son's 13 May 1716 Ruivais marriage (PAR-0036; family F-0043). [strong-evidence — identifying that 1716 groom with P-0080 rests on the name-pair, parish and timeline match to P-0078's 1728 Ruivais baptism]
+  - **Birth and baptism:** born and baptised 30 January 1660 at São Martinho de Ruivães, son of
+  Gonçalo Jorge (P-0156) and Maria Gonçalves (P-0157); godparents João de Sampayo and Isabel de
+  Penna, the farrier's wife (PAR-0151; E-0164, E-0165) [PROVEN record; that the infant is he: STRONG
+  — his marriage names the same parents].
 
-  - **Reading conflict, preserved:** PAR-0036 transcribes him "Gonçallo Roiz já defunto", the preferred reading, parallel to the bride's father "Domingos Gonçalves já defunto". The retrieval synthesis alternatively read the same clause "Gonçalo Rodrigues **de Frades**" (of the lugar de Frades in Ruivais), from a lower-resolution copy; that is kept as a less-certain alternative. [uncertain]
+  - **Marriage:** 8 October 1690 at Ruivães, to Eusébia Francisca (P-0089), daughter of João
+  Francisco of Santa Leocádia and Madalena (PAR-0152; E-0166) [PROVEN].
 
-  - **Birth, death, own parents:** unrecorded. [OPEN]
+  - **Death:** 13 October 1708 at Ruivães, intestate; his wife was charged with his soul's
+  suffrages; two offices were sung for him (PAR-0154; E-0167) [PROVEN].
 
   ## Standing and profession
 
-  - **Nothing is recorded.** No occupation, no rank, no property, no act of his own. He exists as four words in his son's marriage entry. [OPEN]
+  - **No occupation is recorded.** He was a householder of the villa ("desta villa"), and his burial
+  carried two offices of seven to ten priests — the ordinary standard of the parish's established
+  households, not a poor burial. [INFERRED]
 
-  - **Literacy — [UNCLASSIFIABLE]:** he was dead before the only document that names him was written. Nothing signable can exist.
-
-  - **The one possible status marker is the alternative reading "de Frades":** a lugar-name used as an identifier implies a household with a recognised place, not a floating labourer. It rests on the weaker of the two readings. [uncertain / INFERRED]
+  - **Literacy — [UNCLASSIFIABLE]:** no signature of his survives in a held record.
 
   ## Family and social network
 
-  - **Wife:** Elebia Francisca (P-0089), also read *Estêbia Francisca* — the forename is worn and both are preserved.
+  - **Parents:** Gonçalo Jorge × Maria Gonçalves of Ruivães (F-0079) [STRONG]. A brother, **Domingos
+  Rodrigues Valle**, married in 1714 Izabel Gonçalves, the sister of his own son's future wife
+  (PAR-0160).
 
-  - **Son:** João Rodrigues (P-0080), who married Joanna Gonçalves at Ruivais in 1716 and fathered the emigrant João Rodrigues Valle (P-0078).
+  - **Wife:** Eusébia Francisca (P-0089), widow from 1708 to 1746.
 
-  - **No other relation, witness or associate of his is recorded anywhere.** The FAN network that would place him socially does not survive; the witnesses at his son's wedding (Duarte Dias, Domingos Afonso, Gregorio do Rego Macedo) are all of the same parish and cannot be tied to him personally. [OPEN]
+  - **Children held in records:** **João** (P-0080, b. 1691), our line; **Inácio Rodrigues
+  Guimarães** (Alferes, d. Borda do Campo 1760); **Antonio** (living in Portugal in 1758);
+  **Izabel** (a widow by 1758) (PAR-0153, PAR-0162). [LEADS, not held] Joseph (1693) and Manoel
+  (1696), and a sister Anna married in 1690 to Eusébia's brother Pedro Francisco.
+
+  - **His son João's godfather** in 1691 was a Balthesar "f.o de G.co Jorge de Ruivais" — most
+  likely Gonçalo's own brother [INFERENCE] (PAR-0153).
 
   ## What we can extrapolate
 
-  - **His household was already broken open before 1716, and that is the one economic fact we have** [PROVEN / CONTEXTUAL]. He was dead when his son married. In a partible-inheritance jurisdiction that means the holding had already been settled — a widow's portion and the children's shares — so his son entered marriage with a fraction rather than a farm. Two generations later the family's answer to that arithmetic was an ocean crossing.
+  - **A dense web of intermarriage inside one parish.** His son João married the daughter of
+  Domingos Gonçalves da Quintã; his brother Domingos had married her sister two years earlier, under
+  a papal dispensation for kinship in the fourth degree (PAR-0160). The households of the villa, the
+  Quintã and Santa Leocádia were already related before these marriages. [INFERRED]
 
-  - **A wife from outside the parish is a structural clue, not a curiosity** [INFERRED]. The absence of his marriage from forty-two years of the Ruivais register points to a bride from a neighbouring freguesia, since a couple normally married in hers. Mountain parishes of this size could not sustain endogamy; households routinely drew wives across the ridge. The practical consequence for us is that his own parents lie in an unidentified register on the other side of that line.
-
-  - **He is the floor of the documented line, and the floor is very low** [INFERRED]. There is no rank, no office, no trade and no land title anywhere in this branch until it reaches Brazil. What the Ruivais generations transmitted was a parish, a lugar-name and legitimacy. Those are worth nothing in Portugal and, as his grandson's Brazilian marriage shows, worth a great deal to an immigrant.
-
-  - **Education never enters the picture** [CONTEXTUAL]. There was no public schooling in rural Portugal in his lifetime; letters were a purchased, class-linked good bought for office or commerce, neither of which existed for this household. The family's literacy question first becomes answerable in Brazil, several generations later, when a militia commission finally makes letters useful.
+  - **The emigrant road opened in his children's generation, not his grandson's.** Inácio was in
+  Minas by the 1750s with land, slaves and a rank; the grandson João Valle followed into an uncle's
+  patronage. [INFERRED from PAR-0162]
 
   ## Open questions
 
-  - **His origin parish and his own parents** [OPEN]. The page-by-page read of the Ruivais marriage register 1664–1706 found neither his marriage nor his wife's forename — a bounded negative suggesting the couple married in her home parish, so the generation above him is not reachable from the Ruivais registers. A further retrieval sweep (September 2026) of the Ruivães baptisms (1650–1674) and of the neighbouring Vieira do Minho parishes' marriages (Campos, Salamonde/São Gens, Ventosa, Cantelães) was also bounded-negative, so both Ruivães paths are exhausted; the highest-value unread lever is now the Montalegre/Barroso parishes across the Rabagão (Vila Real district, at the ADVR). A same-period "João, son of Gonçalo Rodrigues × Angela Pereira" in that register is flagged only to avoid conflation — a possible remarriage or a namesake, not our line. [LEAD]
+  - Which of the two "G.lo Jorge × M.a Glz" marriages (1655, 1659) produced him — the 1656–59
+  baptisms and the 1637–63 deaths of Ruivães would decide it. [OPEN]
 
-  - His death date and his own Ruivães óbito entry. [OPEN]
-
-  - Which of the two readings of the 1716 clause is correct. A higher-resolution image would settle "já defunto" against "de Frades". [OPEN]
+  - The 1714 Braga dispensation papers would draw the common ancestors of the two families. [OPEN]
 
   ## Sources held (this repository)
 
-  - PAR-0036 (1716 Ruivais marriage of his son — names him as the groom's father, deceased).
+  - PAR-0151 (baptism 1660) · PAR-0152 (marriage 1690) · PAR-0153 (son João's baptism 1691) ·
+  PAR-0154 (burial 1708) · PAR-0036 (son João's marriage 1716) · PAR-0160 (brother Domingos's
+  marriage 1714) · PAR-0162 (son Inácio's will 1758/1760).
 
   ## Regional and migration context
 
-  Of São Martinho de Ruivais in the Minho highlands (Arcebispado de Braga), the origin parish of this branch; his grandson João Rodrigues Valle (P-0078) emigrated to Minas Gerais. He himself is not documented as leaving Portugal. [CONTEXTUAL] He is the non-emigrating Ruivães generation at the origin-end of that move: the Minho was Portugal's densest, most land-fragmented region — a smallholding minifúndio at ~96 inhabitants per km² by 1801 — whose surplus non-inheriting sons made it the single greatest source of 18th-century Portuguese emigration to Brazil, his grandson's crossing falling under the Provisão de 20 de março de 1720 passport regime. [CONTEXTUAL]
+  Of São Martinho de Ruivais in the Minho highlands (Arcebispado de Braga), the origin parish of
+  this branch; his grandson João Rodrigues Valle (P-0078) emigrated to Minas Gerais. He himself is
+  not documented as leaving Portugal. [CONTEXTUAL] He is the non-emigrating Ruivães generation at
+  the origin-end of that move: the Minho was Portugal's densest, most land-fragmented region — a
+  smallholding minifúndio at ~96 inhabitants per km² by 1801 — whose surplus non-inheriting sons
+  made it the single greatest source of 18th-century Portuguese emigration to Brazil, his grandson's
+  crossing falling under the Provisão de 20 de março de 1720 passport regime. [CONTEXTUAL]
 
   ## Where to go today
 
-  - **His parish (named in his son's 1716 marriage; possibly of the lugar de Frades):** Igreja de São Martinho de Ruivães, Av. de São Martinho 3896, 4850-341 Ruivães, Vieira do Minho, Braga PT [DOCUMENTED-addr / RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20de%20S%C3%A3o%20Martinho%2C%20Ruiv%C3%A3es%2C%20Vieira%20do%20Minho%2C%20Portugal)
+  - **His parish — baptised 1660, married 1690, buried 1708:** Igreja de São Martinho de Ruivães,
+  Av. de São Martinho 3896, 4850-341 Ruivães, Vieira do Minho, Braga PT [DOCUMENTED-addr / RESOLVED]
+  ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20de%20S%C3%A3o%20Martinho%2C%20Ruiv%C3%A3es%2C%20Vieira%20do%20Minho%2C%20Portugal)
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** Nomeado "Gonçallo Roiz já defunto" — já falecido — no casamento de seu filho em Ruivais, em 1716 (PAR-0036). Essa única cláusula é o único documento que o atesta: situa-o em São Martinho de Ruivais e fixa sua morte antes de maio de 1716, e é tudo o que existe.
+  - **[PROVEN]** Toda a sua vida está agora nos registos de Ruivães: batizado no dia em que nasceu,
+  30 de janeiro de 1660 (PAR-0151); casado a 8 de outubro de 1690 (PAR-0152); sepultado a 13 de
+  outubro de 1708, com cerca de 48 anos, "homem de Euzebia Francisca desta villa de Ruivais"
+  (PAR-0154).
 
-  - **[INFERRED]** Uma leitura página a página do registro de casamentos de Ruivais de 1664–1706 não encontrou nem seu casamento com Elebia Francisca nem o prenome distintivo dela em toda a série. Pela regra católica comum de que o casal se casa na paróquia da noiva, esse negativo delimitado aponta para uma esposa de fora da freguesia — e é por isso que a geração acima dele não pode ser alcançada pelos livros de Ruivais.
+  - **[PROVEN]** Um dos filhos atravessou o Atlântico antes do neto: o Alferes Inácio Rodrigues
+  Guimarães morreu na Borda do Campo em 1760 declarando-se "filho legitimo de Gon.lo Roiz e de s.a
+  molher Eurebia Fran.ca", de Ruivães, e deixou casa e escravos ao neto de Gonçalo, João Rodrigues
+  Valle (PAR-0162).
 
-  - **[INFERRED]** Uma das leituras da mesma cláusula gasta o faz "de Frades", sub-localidade nomeada de Ruivais. Se estiver certa, a família detinha uma pequena propriedade definida, em vez de ser sem terra — posição reconhecida o bastante para servir de endereço, e pequena o bastante para não reter todos os seus descendentes.
-
-  - **[CONTEXTUAL]** Ele está duas gerações acima da travessia atlântica: seu filho João casou-se em Ruivais em 1716 e ficou; seu neto João Rodrigues Valle emigrou para Minas Gerais por volta de 1748–1751. A mesma pressão fundiária moldou as duas vidas, mas só uma delas teve de partir.
+  - **[INFERRED]** Duas correções encontram-se nele. A pesquisa de 2026-08 punha-o no lugar de
+  Frades e a mulher fora da freguesia; ambas eram erros de leitura. Era da própria vila, e a família
+  da mulher era de Santa Leocádia, lugar da mesma freguesia (PAR-0152).
 
   ## Identidade
 
-  **Gonçalo Rodrigues** (registrado *Gonçallo Roiz* no casamento de 1716 em Ruivais). Da Freguesia de São Martinho de Ruivais, Arcebispado de Braga, Portugal. Português. Pai de João Rodrigues (P-0080) e, portanto, pentavô de Eliza Balbina de Toledo (P-0017) na linha materna Toledo.
+  **Gonçalo Rodrigues** (Gonçallo Roiz, G.co Roiz), da vila de Ruivães, São Martinho de Ruivães,
+  Arcebispado de Braga. Nonavô (8×) de Juan pela cadeia modelada.
 
-  - **Papel:** nomeado com sua mulher Elebia Francisca (P-0089) no casamento de seu filho, em 13 de maio de 1716, em Ruivais (PAR-0036; família F-0043). [evidência forte — identificar aquele noivo de 1716 com P-0080 apoia-se na correspondência do par de nomes, da freguesia e da cronologia com o batismo de 1728 de P-0078 em Ruivais]
+  - **Nascimento e batismo:** nascido e batizado a 30 de janeiro de 1660 em São Martinho de Ruivães,
+  filho de Gonçalo Jorge (P-0156) e de Maria Gonçalves (P-0157); padrinhos João de Sampayo e Isabel
+  de Penna, mulher do ferrador (PAR-0151; E-0164, E-0165) [PROVEN quanto ao registo; que a criança
+  seja ele: STRONG — o casamento nomeia os mesmos pais].
 
-  - **Conflito de leitura, preservado:** PAR-0036 o transcreve "Gonçallo Roiz já defunto", leitura preferida, paralela à do pai da noiva, "Domingos Gonçalves já defunto". A síntese de recuperação leu alternativamente a mesma cláusula como "Gonçalo Rodrigues **de Frades**" (do lugar de Frades, em Ruivais), a partir de cópia de resolução mais baixa; fica preservada como alternativa menos certa. [uncertain]
+  - **Casamento:** 8 de outubro de 1690 em Ruivães, com Eusébia Francisca (P-0089), filha de João
+  Francisco, de Santa Leocádia, e de Madalena (PAR-0152; E-0166) [PROVEN].
 
-  - **Nascimento, óbito, pais próprios:** sem registro. [OPEN]
+  - **Óbito:** 13 de outubro de 1708 em Ruivães, sem testamento; a mulher ficou encarregada dos
+  sufrágios; cantaram-se-lhe dois ofícios (PAR-0154; E-0167) [PROVEN].
 
   ## Posição social e profissão
 
-  - **Nada está registrado.** Nenhuma ocupação, patente, propriedade ou ato próprio. Ele existe como quatro palavras no assento de casamento do filho. [OPEN]
+  - **Nenhuma ocupação registada.** Era chefe de casa da vila ("desta villa"), e o enterro teve dois
+  ofícios de sete a dez padres — o padrão corrente das casas estabelecidas da freguesia, não um
+  enterro de pobre. [INFERRED]
 
-  - **Alfabetização — [UNCLASSIFIABLE]:** ele já estava morto quando se escreveu o único documento que o nomeia. Nada assinável pode existir.
-
-  - **O único marcador possível de condição é a leitura alternativa "de Frades":** um nome de lugar usado como identificador implica uma casa com lugar reconhecido, não um jornaleiro à deriva. Apoia-se na mais frágil das duas leituras. [uncertain / INFERRED]
+  - **Alfabetização — [UNCLASSIFIABLE]:** nenhuma assinatura dele sobrevive em registo guardado.
 
   ## Família e rede social
 
-  - **Esposa:** Elebia Francisca (P-0089), também lida *Estêbia Francisca* — o prenome está gasto e ambas as formas ficam preservadas.
+  - **Pais:** Gonçalo Jorge × Maria Gonçalves, de Ruivães (F-0079) [STRONG]. Um irmão, **Domingos
+  Rodrigues Valle**, casou em 1714 com Izabel Gonçalves, irmã da futura mulher do seu próprio filho
+  (PAR-0160).
 
-  - **Filho:** João Rodrigues (P-0080), casado com Joanna Gonçalves em Ruivais em 1716 e pai do emigrante João Rodrigues Valle (P-0078).
+  - **Mulher:** Eusébia Francisca (P-0089), viúva de 1708 a 1746.
 
-  - **Nenhuma outra relação, testemunha ou associado seu está registrado em parte alguma.** A rede FAN que o situaria socialmente não sobreviveu; as testemunhas do casamento do filho (Duarte Dias, Domingos Afonso, Gregorio do Rego Macedo) são todas da mesma freguesia e não podem ser ligadas a ele pessoalmente. [OPEN]
+  - **Filhos registados:** **João** (P-0080, n. 1691), a nossa linha; **Inácio Rodrigues Guimarães**
+  (Alferes, m. Borda do Campo 1760); **Antonio** (vivo em Portugal em 1758); **Izabel** (viúva em
+  1758) (PAR-0153, PAR-0162). [PISTAS, não guardadas] Joseph (1693) e Manoel (1696), e uma irmã Anna
+  casada em 1690 com Pedro Francisco, irmão de Eusébia.
+
+  - **O padrinho do filho João** em 1691 foi um Balthesar "f.o de G.co Jorge de Ruivais" — muito
+  provavelmente irmão do próprio Gonçalo [INFERÊNCIA] (PAR-0153).
 
   ## O que podemos extrapolar
 
-  - **Sua casa já havia sido aberta antes de 1716, e esse é o único fato econômico de que dispomos** [PROVEN / CONTEXTUAL]. Ele estava morto quando o filho se casou. Numa jurisdição de herança partível, isso significa que a posse já havia sido acertada — a parte da viúva e as cotas dos filhos —, de modo que o filho entrou no casamento com uma fração, não com uma lavoura. Duas gerações depois, a resposta da família a essa aritmética foi uma travessia oceânica.
+  - **Uma teia densa de casamentos dentro de uma só freguesia.** O filho João casou com a filha de
+  Domingos Gonçalves da Quintã; o irmão Domingos casara com a irmã dela dois anos antes, com
+  dispensa papal de parentesco em quarto grau (PAR-0160). As casas da vila, da Quintã e de Santa
+  Leocádia já eram aparentadas antes destes casamentos. [INFERRED]
 
-  - **Uma esposa de fora da freguesia é pista estrutural, não curiosidade** [INFERRED]. A ausência de seu casamento em quarenta e dois anos do registro de Ruivais aponta para uma noiva de freguesia vizinha, já que o casal normalmente se casava na dela. Paróquias serranas desse tamanho não sustentavam endogamia; as casas buscavam esposas do outro lado da serra rotineiramente. A consequência prática para nós é que seus próprios pais estão num registro não identificado, do outro lado dessa linha.
-
-  - **Ele é o piso da linha documentada, e o piso é muito baixo** [INFERRED]. Não há patente, ofício, ocupação nem título de terra em parte alguma deste ramo até que ele chegue ao Brasil. O que as gerações de Ruivais transmitiram foi uma freguesia, um nome de lugar e legitimidade. Isso não vale nada em Portugal e, como mostra o casamento brasileiro de seu neto, vale muito para um imigrante.
-
-  - **A educação nunca entra em cena** [CONTEXTUAL]. Não havia escolarização pública no Portugal rural em seu tempo; as letras eram bem comprado e ligado à classe, adquirido para ofício ou comércio, e nenhum dos dois existia para esta casa. A questão da alfabetização da família só se torna respondível no Brasil, várias gerações depois, quando uma provisão miliciana finalmente torna as letras úteis.
+  - **O caminho da emigração abriu-se na geração dos filhos, não na do neto.** Inácio estava em
+  Minas nos anos 1750 com terra, escravos e patente; o neto João Valle seguiu para a proteção de um
+  tio. [INFERRED de PAR-0162]
 
   ## Questões em aberto
 
-  - **Sua paróquia de origem e seus próprios pais** [OPEN]. A leitura página a página do registro de casamentos de Ruivais de 1664–1706 não encontrou nem seu casamento nem o prenome da esposa — negativo delimitado que sugere que o casal se casou na paróquia natal dela, de modo que a geração acima dele não é alcançável pelos registros de Ruivais. Uma nova varredura de recuperação (setembro de 2026) dos batismos de Ruivães (1650–1674) e dos casamentos das freguesias vizinhas de Vieira do Minho (Campos, Salamonde/São Gens, Ventosa, Cantelães) também foi negativa e delimitada, de modo que ambos os caminhos por Ruivães estão esgotados; a alavanca não lida de maior valor são agora as freguesias de Montalegre/Barroso, do outro lado do Rabagão (distrito de Vila Real, no ADVR). Um "João, filho de Gonçalo Rodrigues × Angela Pereira" do mesmo período naquele registro é sinalizado apenas para evitar confusão — possível segundo casamento ou homônimo, não a nossa linha. [LEAD]
+  - Qual dos dois casamentos "G.lo Jorge × M.a Glz" (1655, 1659) o gerou — os batismos de 1656–59 e
+  os óbitos de 1637–63 de Ruivães decidiriam. [OPEN]
 
-  - Sua data de óbito e seu próprio assento de óbito em Ruivães. [OPEN]
-
-  - Qual das duas leituras da cláusula de 1716 está correta. Uma imagem de maior resolução decidiria entre "já defunto" e "de Frades". [OPEN]
+  - Os papéis da dispensa de 1714 em Braga desenhariam os antepassados comuns das duas famílias.
+  [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
-  - PAR-0036 (casamento de 1716 em Ruivais de seu filho — nomeia-o como pai do noivo, falecido).
+  - PAR-0151 (batismo 1660) · PAR-0152 (casamento 1690) · PAR-0153 (batismo do filho João 1691) ·
+  PAR-0154 (óbito 1708) · PAR-0036 (casamento do filho João 1716) · PAR-0160 (casamento do irmão
+  Domingos 1714) · PAR-0162 (testamento do filho Inácio 1758/1760).
 
   ## Contexto regional e migratório
 
-  De São Martinho de Ruivais, nas terras altas do Minho (Arcebispado de Braga), a paróquia de origem deste ramo; seu neto João Rodrigues Valle (P-0078) emigrou para Minas Gerais. Ele próprio não está documentado como tendo deixado Portugal. [CONTEXTUAL] É a geração não emigrante de Ruivães, na origem desse movimento: o Minho era a região mais densa e mais fragmentada em terra de Portugal — minifúndio de pequenas propriedades a ~96 habitantes por km² em 1801 —, cujos filhos excedentes não herdeiros fizeram dele a maior fonte isolada da emigração portuguesa setecentista para o Brasil, caindo a travessia de seu neto sob o regime de passaportes da Provisão de 20 de março de 1720. [CONTEXTUAL]
+  De São Martinho de Ruivais, nas terras altas do Minho (Arcebispado de Braga), a paróquia de origem
+  deste ramo; seu neto João Rodrigues Valle (P-0078) emigrou para Minas Gerais. Ele próprio não está
+  documentado como tendo deixado Portugal. [CONTEXTUAL] É a geração não emigrante de Ruivães, na
+  origem desse movimento: o Minho era a região mais densa e mais fragmentada em terra de Portugal —
+  minifúndio de pequenas propriedades a ~96 habitantes por km² em 1801 —, cujos filhos excedentes
+  não herdeiros fizeram dele a maior fonte isolada da emigração portuguesa setecentista para o
+  Brasil, caindo a travessia de seu neto sob o regime de passaportes da Provisão de 20 de março de
+  1720. [CONTEXTUAL]
 
   ## Onde ir hoje
 
-  - **Sua paróquia (nomeada no casamento de seu filho, em 1716; possivelmente do lugar de Frades):** Igreja de São Martinho de Ruivães, Av. de São Martinho 3896, 4850-341 Ruivães, Vieira do Minho, Braga PT [DOCUMENTED-addr / RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20de%20S%C3%A3o%20Martinho%2C%20Ruiv%C3%A3es%2C%20Vieira%20do%20Minho%2C%20Portugal)
+  - **Sua paróquia — batizado em 1660, casado em 1690, sepultado em 1708:** Igreja de São Martinho
+  de Ruivães, Av. de São Martinho 3896, 4850-341 Ruivães, Vieira do Minho, Braga PT [DOCUMENTED-addr
+  / RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20de%20S%C3%A3o%20Martinho%2C%20Ruiv%C3%A3es%2C%20Vieira%20do%20Minho%2C%20Portugal)

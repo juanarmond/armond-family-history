@@ -1,0 +1,102 @@
+schema_version: 1
+id: PAR-0154
+title: >-
+  Burial register entry of Gonçalo Rodrigues, husband of Eusébia Francisca, died 13 October 1708,
+  São Martinho de Ruivães (Braga, Portugal)
+title_pt: >-
+  Assento de óbito de Gonçalo Rodrigues, marido de Eusébia Francisca, falecido em 13 de outubro de
+  1708, São Martinho de Ruivães (Braga, Portugal)
+record_type: Parish burial register entry (óbito, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+reading_reliability: complete
+event_date:
+  kind: exact
+  value: "1708-10-13"
+  original_text: >-
+    "Aos treze dias do mes de Outubro de mil e sete centos e oito annos faleceo"
+event_place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+repository:
+  name: >-
+    Arquivo Distrital de Braga (Universidade do Minho), digitised parish registers
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho), Arquidiocese de Braga; original registers
+    held by the Arquivo Distrital de Braga
+  collection: Registos paroquiais de São Martinho de Ruivães (PT/UM-ADB/PRQ/PVRM14)
+  book: "Deaths, book 0038 (1699–1753); first entry of the right-hand page"
+  image: Digital frame 00308
+  catalogue_reference: >-
+    PT/UM-ADB/PRQ/PVRM14/003/0038 (ADB description id 1015541), digital frame 00308. Delivered
+    through the research/from-retrieval/ handoff dfb7e146… as
+    rec-rodrigues-valle-goncalo-obito-1708-ruivaes.jpg (producer path
+    evidence/images/rec-rodrigues-valle-goncalo-obito-1708-ruivaes.jpg) and promoted 2026-12-21.
+  repository_path: evidence/parish/PAR-0154-goncalo-rodrigues-death-1708-ruivaes.jpg
+access_date: "2026-12-21"
+language: pt-PT
+transcription: >-
+  [São Martinho de Ruivães, livro de óbitos (PVRM14/003/0038), primeira entrada da página da
+  direita; frame 00308. Read on the image 2026-12-21 with an enlarged crop. " / " marks a line
+  break.]
+
+  [Right margin:] "Fes-se-lhe hu' off.o de des padres e nove lições / fes-se-lhe hu' off.o de sete
+  padres e nove lições mais" [Above the entry:] "Tem quitação"
+
+  "Aos treze dias do mes de Outubro de mil e sete centos e oito annos / faleceo com todos os
+  Sacramentos Gonçallo Rodrigues homem / de Euzebia Francisca desta villa de Ruivais não fes
+  testa-/mento [uncertain: e encarregou a] sua molher os bens de alma confor-/me o [illegible] dia
+  era ut supra. Tem quitação / R.dor Luis Pires dos S[antos]"
+
+  [Expansions: homem de = husband of; off.o = officio (office for the dead). The left-hand page and
+  the rest of the right-hand page carry other burials of 1708–1709 (Domingos Andre, Francisco son of
+  Isabel Vieira, Diogo Dias's son, Alexandre, João Gonçalves, Antonio Fernandes and others), not
+  transcribed.]
+abstract: >-
+  Original Ruivães burial entry: on 13 October 1708 Gonçalo Rodrigues, husband of Eusébia Francisca,
+  of the villa of Ruivães, died with all the sacraments; he made no will, and his soul's suffrages
+  were left to his wife; two offices were said for him. This is the death of Gonçalo Rodrigues
+  (P-0088), already called deceased at his son João's 1716 marriage (PAR-0036), and it places him in
+  the villa of Ruivães, not the lugar de Frades.
+abstract_pt: >-
+  Assento original de óbito em Ruivães: a 13 de outubro de 1708 faleceu com todos os sacramentos
+  Gonçalo Rodrigues, marido de Eusébia Francisca, da vila de Ruivães; não fez testamento, e os
+  sufrágios da alma ficaram a cargo da mulher; disseram-se-lhe dois ofícios. É o óbito de Gonçalo
+  Rodrigues (P-0088), já dado por defunto no casamento do filho João em 1716 (PAR-0036), e situa-o
+  na vila de Ruivães, não no lugar de Frades.
+reliability:
+  assessment: >-
+    Direct primary evidence of the death, its date and place, and of the marriage to Eusébia
+    Francisca. Identity with P-0088 is confirmed: the wife's name, the villa and the 1716 "ia
+    defunto" all agree.
+  informant: Reitor Luís Pires dos Santos, São Martinho de Ruivães (1708).
+  limitations: >-
+    The clause on the soul's suffrages is partly uncertain; no age is given.
+digital_file:
+  path: evidence/parish/PAR-0154-goncalo-rodrigues-death-1708-ruivaes.jpg
+  sha256: "411f89c4d6032ef91cb31aee9d63c6c5db492d275a80b5bf23f74bc7b4056424"
+linked_people:
+- P-0088
+- P-0089
+linked_families:
+- F-0043
+linked_events:
+- E-0167
+linked_places: []
+private: false
+notes:
+- text: >-
+    Provenance. Read and filed by the retrieval agent in its 2026-12-20 colonial-ancestors research
+    (findings/armond-toledo.md §"★★ 2026-12-20 (d)") as
+    rec-rodrigues-valle-goncalo-obito-1708-ruivaes.jpg; synced in handoff dfb7e146…; read on the
+    image here and promoted 2026-12-21 on the owner's instruction (owner 2026-12-21: 'please do your
+    work' (drop dfb7e146)). The held file is byte-identical to the producer file (SHA-256 checked).
+  text_pt: >-
+    Proveniência. Lido e arquivado pelo agente de recolha na sua pesquisa dos antepassados coloniais
+    de 2026-12-20 (findings/armond-toledo.md §"★★ 2026-12-20 (d)") como
+    rec-rodrigues-valle-goncalo-obito-1708-ruivaes.jpg; sincronizado na entrega dfb7e146…; lido na
+    imagem aqui e promovido a 2026-12-21 por instrução do proprietário (owner 2026-12-21: 'please do
+    your work' (drop dfb7e146)). O ficheiro guardado é idêntico byte a byte ao do produtor (SHA-256
+    verificado).

@@ -1,0 +1,24 @@
+schema_version: 1
+id: E-0195
+event_type: birth
+date:
+  kind: before
+  text: Before about 1690 (not stated)
+  latest: 1690
+  calculation: >-
+    Already a widower when he remarried on 9 February 1711 (PAR-0177), so born by about 1690 at the latest [INFERRED]. No age is held.
+place_text: >-
+  Villa de Viana, Arcebispado de Braga — today Viana do Castelo, Portugal ("naturais da villa de Vianna", PAR-0180; "da mesma terra do Pay", PAR-0178)
+participants:
+- person_id: P-0168
+  role: principal
+status: strong-evidence
+source_ids:
+- PAR-0180
+- PAR-0178
+- PAR-0177
+notes:
+- text: >-
+    Created 2026-12-21. Birthplace from his grandchildren's Manga baptisms: "Domingos Rodriguez Lima, e de sua mulher Maria Nunes da mesma terra do Pay" (1765, PAR-0178) and "Domingos [Pires?] Lima e Maria Nunes naturais da villa de Vianna" (1780, PAR-0180) — informant-reported, from published photographs (provenance cap), hence strong-evidence. The date window rests on his 1711 widowhood (PAR-0177).
+  text_pt: >-
+    Criado em 2026-12-21. Naturalidade pelos batismos dos netos na Manga: "Domingos Rodriguez Lima, e de sua mulher Maria Nunes da mesma terra do Pay" (1765, PAR-0178) e "Domingos [Pires?] Lima e Maria Nunes naturais da villa de Vianna" (1780, PAR-0180) — informação indireta, de fotografias publicadas (limite de proveniência), por isso strong-evidence. A janela de data assenta na viuvez de 1711 (PAR-0177).

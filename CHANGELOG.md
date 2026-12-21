@@ -5,6 +5,32 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — The colonial ancestors above Ladisláo × Mathilde; Júlia's 1903 inventário; conflict 15 resolved (2026-12-21)
+
+- Retrieval drop `dfb7e146…` value-gated (110 producer scans: 105 promoted, 4 reviewed-lead, 1 FAN); evidence transfer
+  authorised by the owner ("please do your work"), every copy SHA-256-checked against the producer file.
+- New sources: PRB-0020 (the 1884 accounts of Mathilde's estate, 61 pages), PRB-0021 (the 1903–1908 inventário of Júlia
+  Ferreira Armond's husband, Muriaé; 20 of 108 pages extracted losslessly), PRB-0022 (Joaquim José Ferreira de Toledo's
+  inventário, one page); PAR-0151–PAR-0180 (Ruivães, Borda do Campo, Rosais, São João del-Rei, Carrancas, Viana do
+  Castelo and Manga registers, 1650–1792); GOV-0014 and GOV-0015 (AHU sesmaria of 1773 and tutela of 1785, held as PDFs).
+- New people P-0156–P-0173 (eighteen ancestors: the Rodrigues Valle of Ruivães two generations further up, the Machado
+  Pestana and Garcia Fontoura grandparents of Izabel Ribeira, the Viana parents and grandparents of João Rodrigues de
+  Mello, and Francisco Leme do Prado × Francisca Cordeira de Godoy of Itu), families F-0079–F-0087, events E-0164–E-0198.
+- Raised to confirmed: Francisco Leocádio's parent links in F-0027 (STATUS conflict 15 resolved: son, not son-in-law),
+  F-0039, F-0043, F-0044, F-0045, F-0046 and E-0072.
+- Corrected, old readings kept as superseded: Joaquim José born at São João del-Rei, not Vila Rica, and dead on 11 May
+  1837; P-0092 Gaspar Francisco Ferreira ("natural do Reino"); P-0094 Manoel Machado Pestana (not "Nado"), of Rosais;
+  P-0095 born in Minas, not the Azores; P-0079 Izabel Ribeira; P-0089 Eusébia Francisca (not "Elebia"); P-0088 of
+  Ruivães (not "de Frades"); P-0064 "Tenente"; P-0066's 1715 Viana baptism found.
+- Júlia Ferreira Armond added to F-0006 as a documented child of Simplício (her mother is not named).
+- PRB-0009 gains seven Ladisláo-inventário pages (the 1880 embargos and the 1882 judgment), extracted losslessly from the
+  producer's PDF; FAN-0025 (a 1731 Rosais marriage witnessed by João Machado Pestana, context only); record-coverage
+  entries for P-0061, P-0062, P-0078, P-0079, P-0092 and P-0093 and refreshed next actions for the drop's people.
+- Profiles and notes (EN/PT) of the affected people, families and events; the document inventory and triage index;
+  STATUS (conflict 15, next steps); LOG; the family story (EN/PT: the Toledo apex at São João del-Rei, Gaspar's and
+  Gertrudes's origins, the colonial lines, Simplício's 1881 receipt, Júlia; the "Estou sciente" quote removed — it is not
+  on PRB-0002); four What's-new entries.
+
 ### Fixed — The desktop toolbar keeps one row down to 1280px (2026-12-20)
 
 - At 1280px "Family Story" wrapped onto a row of its own (and at 1366px in Portuguese). Below

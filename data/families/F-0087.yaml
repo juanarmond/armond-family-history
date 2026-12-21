@@ -1,0 +1,50 @@
+schema_version: 1
+id: F-0087
+partners:
+- person_id: P-0172
+  role: spouse
+- person_id: P-0173
+  role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+  - PAR-0178
+  - PAR-0179
+  - PAR-0180
+  notes:
+  - text: >-
+      Francisco Leme do Prado (P-0172) and his wife Francisca Cordeyra (de Godoy) (P-0173) are named together as the maternal grandparents in three Manga baptisms of 1765, 1775 and 1780 (PAR-0178–PAR-0180; published photographs, provenance cap). Their own marriage is not held here (a 1728 Itu marriage image was reviewed as a lead on 2026-12-17: ft_sp-casamento-francisco-leme-x-francisca-godoy-3SZB-R).
+    text_pt: >-
+      Francisco Leme do Prado (P-0172) e a mulher Francisca Cordeyra (de Godoy) (P-0173) são nomeados juntos como avós maternos em três batismos da Manga de 1765, 1775 e 1780 (PAR-0178–PAR-0180; fotografias publicadas, limite de proveniência). O casamento deles não está guardado aqui (uma imagem de casamento em Itu, 1728, foi avaliada como pista em 2026-12-17: ft_sp-casamento-francisco-leme-x-francisca-godoy-3SZB-R).
+children:
+- person_id: P-0067
+  parent_relationships:
+  - parent_id: P-0172
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0178
+    - PAR-0179
+    - PAR-0180
+    notes:
+    - text: >-
+        Three consistent grandchild baptisms state it directly ("pella materna de Francisco Leme do Prado e de sua mulher Francisca Cordeyra da mesma terra da May", 1765), which would amount to a coherent body of primary evidence, but all three are published photographs without book or folio: capped at strong-evidence until the Manga register is identified or Maria Francisca's 1737 Itu baptism is catalogued.
+      text_pt: >-
+        Três batismos de netos coerentes declaram-no diretamente ("pella materna de Francisco Leme do Prado e de sua mulher Francisca Cordeyra da mesma terra da May", 1765), o que formaria um corpo coerente de evidência primária, mas os três são fotografias publicadas sem livro nem folha: limitado a strong-evidence até se identificar o livro da Manga ou se catalogar o batismo de Maria Francisca em Itu, 1737.
+  - parent_id: P-0173
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0178
+    - PAR-0179
+    - PAR-0180
+    notes:
+    - text: As for the paternal link.
+      text_pt: Como para o vínculo paterno.
+  notes: []
+event_ids: []
+notes:
+- text: >-
+    Created 2026-12-21. Parents of Maria Francisca Cordeira (P-0067) — the "Cordeira join" that the 2026-08-13 lead proposed and the records now state. Both were of Itu ("da mesma terra da May", 1765; "naturais de São Paulo", 1780). The deep compiled paulista ascent above them (Genealogia Paulistana, Silva Leme: Prado Leme, Godoy, Pimentel) stays a lead and is not modelled.
+  text_pt: >-
+    Criado em 2026-12-21. Pais de Maria Francisca Cordeira (P-0067) — a "ligação Cordeira" que a pista de 2026-08-13 propunha e que os registos agora declaram. Ambos de Itu ("da mesma terra da May", 1765; "naturais de São Paulo", 1780). A ascendência paulista compilada acima deles (Genealogia Paulistana, Silva Leme: Prado Leme, Godoy, Pimentel) continua pista e não é modelada.

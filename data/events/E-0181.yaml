@@ -1,0 +1,34 @@
+schema_version: 1
+id: E-0181
+event_type: birth
+date:
+  kind: exact
+  value: "1728-04-15"
+  original_text: >-
+    "nasceo aos quinze dias [do mês] de Abril de mil sete centos, e vinte e oito annos"
+place_text: >-
+  Freguesia de São Martinho de Ruivais (Vila de Ruivães), Arcebispado de Braga, Portugal (the
+  baptising parish; "desta Villa de Ruiuais"; his 1781 will states "natural da freguezia de S.
+  Martinho de Ruivaens")
+participants:
+- person_id: P-0078
+  role: principal
+- person_id: P-0080
+  role: parent
+- person_id: P-0081
+  role: parent
+status: confirmed
+source_ids:
+- PAR-0035
+- PAR-0163
+notes:
+- text: >-
+    Birth of João Rodrigues Valle (P-0078) on 15 April 1728, reported by his baptism of 16 April
+    (PAR-0035; baptism event E-0071); his 1781 will states his birthplace, São Martinho de Ruivães
+    (PAR-0163). Created 2026-12-21: the person had a baptism event but no birth event (checklist
+    item 6).
+  text_pt: >-
+    Nascimento de João Rodrigues Valle (P-0078) a 15 de abril de 1728, relatado pelo batismo de 16
+    de abril (PAR-0035; evento de batismo E-0071); o testamento de 1781 declara a naturalidade, São
+    Martinho de Ruivães (PAR-0163). Criado em 2026-12-21: a pessoa tinha evento de batismo mas não
+    de nascimento (item 6 da lista).

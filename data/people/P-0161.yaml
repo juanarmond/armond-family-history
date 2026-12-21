@@ -1,0 +1,74 @@
+schema_version: 1
+id: P-0161
+preferred_name: Francisca Gonçalves
+privacy: deceased
+sex: female
+nationality: Portuguese
+name_variants:
+- value: Fr.ca Glz
+  type: source
+  source_ids:
+  - PAR-0161
+  note: Mother of the groom João Francisco.
+event_ids:
+- E-0180
+family_ids:
+- F-0081
+notes:
+- text: >-
+    Francisca Gonçalves, wife of Pedro Francisco of Santa Leocádia (P-0160). Named only in the 1650
+    Ruivães marriage of her son João Francisco (P-0158) (PAR-0161; event E-0180). Modelled
+    2026-12-21 (drop dfb7e146, generation 12). Juan's 10×-great-grandmother by the modelled chain;
+    strong-evidence, resting on the identification of the 1650 couple with Eusébia Francisca's
+    parents.
+  text_pt: >-
+    Francisca Gonçalves, mulher de Pedro Francisco, de Santa Leocádia (P-0160). Nomeado só no
+    casamento de 1650 em Ruivães de her son João Francisco (P-0158) (PAR-0161; evento E-0180).
+    Modelado em 2026-12-21 (entrega dfb7e146, geração 12). Undecavó (10×) de Juan pela cadeia
+    modelada; strong-evidence, assente na identificação do casal de 1650 com os pais de Eusébia
+    Francisca.
+- text: >-
+    Nationality Portuguese: named in the 1650 marriage as of a lugar of the parish of São Martinho
+    de Ruivães (Braga) in its own registers; no foreign origin is stated.
+  text_pt: >-
+    Nacionalidade portuguesa: nomeado no casamento de 1650 como de um lugar da freguesia de São
+    Martinho de Ruivães (Braga) nos seus próprios registos; nenhuma origem estrangeira é declarada.
+deliberate_omissions:
+- field: parents
+  reason: Not named in any held record.
+  reason_pt: Não nomeados em nenhum registo guardado.
+- field: birth
+  reason: Not found.
+  reason_pt: Não encontrado.
+- field: death
+  reason: "Not found; not stated whether alive in 1650."
+  reason_pt: "Não encontrado; não se diz se estava vivo em 1650."
+profile: >-
+  ## Identity
+
+  **Francisca Gonçalves** — Francisca Gonçalves, wife of Pedro Francisco of Santa Leocádia (P-0160).
+
+  ## In the records
+
+  - Named once, as a parent of her son João Francisco (P-0158), in the 21 June 1650 marriage at São
+  Martinho de Ruivães (PAR-0161; E-0180). Juan's 10×-great-grandmother by the modelled chain [STRONG
+  — through Eusébia Francisca, P-0089].
+
+  ## Sources held (this repository)
+
+  - PAR-0161.
+profile_pt: >-
+  ## Identidade
+
+  **Francisca Gonçalves** — Francisca Gonçalves, mulher de Pedro Francisco, de Santa Leocádia
+  (P-0160).
+
+  ## Nos registos
+
+  - Nomeado uma vez, como pai/mãe de her son João Francisco (P-0158), no casamento de 21 de junho de
+  1650 em São Martinho de Ruivães (PAR-0161; E-0180). Undecavó (10×) de Juan pela cadeia modelada
+  [STRONG — por Eusébia Francisca, P-0089].
+
+  ## Fontes disponíveis (neste repositório)
+
+  - PAR-0161.

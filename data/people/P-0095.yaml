@@ -3,184 +3,276 @@ id: P-0095
 preferred_name: Anna Francisca
 privacy: deceased
 sex: female
-nationality: Portuguese
+nationality: Brazilian
 name_variants:
 - value: Anna Francisca
   type: source
   source_ids:
   - PAR-0034
-event_ids: []
+  - PAR-0164
+  - PAR-0167
+  - PAR-0165
+  - PAR-0166
+  - PAR-0049
+event_ids:
+- E-0183
+- E-0112
+- E-0070
 family_ids:
 - F-0046
+- F-0084
+deliberate_omissions:
+- field: death
+  reason: No death record located; alive in 1749 and, on the usual reading of the 1773 sesmaria, at the sale of the Alberto Dias fazenda before 1773 (GOV-0014).
+  reason_pt: Nenhum óbito localizado; viva em 1749 e, na leitura habitual da sesmaria de 1773, na venda da fazenda do Alberto Dias antes de 1773 (GOV-0014).
 notes:
 - text: >-
-    Named as the mother of Isabel Ribeiro (P-0079) in her 22 February 1751 Borda do
-    Campo (Barbacena) marriage act (PAR-0034): "Isabel Ribeyro ... filha legitima de
-    Manoel Nado Pestana e de Anna Francisca". Her husband is Manoel Nado Pestana
-    (P-0094, family F-0046). No record of her own is located. The parentage rests on
-    the informant-reported filiation in her daughter's marriage, not a birth/baptism,
-    hence strong-evidence.
+    Mother of Izabel Ribeira (P-0079): "filha legitima de Manoel M.do Pestana e de Anna Francisca" in
+    Izabel's 1751 marriage (original PAR-0164; certidão PAR-0034), and maternal grandmother in Izabel's
+    children's baptisms of 1751, 1754 and 1764 (PAR-0165, PAR-0166, PAR-0049). Wife of Manoel Machado
+    Pestana (P-0094), family F-0046, confirmed; mother of the Manoel baptised 29 September 1749
+    (PAR-0167). Daughter of Lourenço Garcia Fontoura × Izabel Ribeyra (PAR-0167; F-0084,
+    strong-evidence); Izabel Francisca de Jesus, married 1745, is her sister on strong-evidence
+    (PAR-0168).
   text_pt: >-
-    Nomeada como mãe de Isabel Ribeiro (P-0079) no assento de casamento dela, na Borda
-    do Campo (Barbacena) em 22 de fevereiro de 1751 (PAR-0034): "Isabel Ribeyro ...
-    filha legitima de Manoel Nado Pestana e de Anna Francisca". Seu marido é Manoel
-    Nado Pestana (P-0094, família F-0046). Nenhum registro próprio localizado. A
-    filiação assenta na declaração informada no casamento da filha, não em um registro
-    de nascimento/batismo, portanto evidência forte.
+    Mãe de Izabel Ribeira (P-0079): "filha legitima de Manoel M.do Pestana e de Anna Francisca" no
+    casamento de Izabel em 1751 (original PAR-0164; certidão PAR-0034), e avó materna nos batismos dos
+    filhos de Izabel de 1751, 1754 e 1764 (PAR-0165, PAR-0166, PAR-0049). Mulher de Manoel Machado
+    Pestana (P-0094), família F-0046, confirmado; mãe do Manoel batizado em 29 de setembro de 1749
+    (PAR-0167). Filha de Lourenço Garcia Fontoura × Izabel Ribeyra (PAR-0167; F-0084, evidência forte);
+    Izabel Francisca de Jesus, casada em 1745, é sua irmã com evidência forte (PAR-0168).
 - text: >-
-    Nationality Portuguese (Azorean): her granddaughter Ritta Angélica's 1764 baptism
-    (PAR-0049) reads her "natural [da freguesia de São Jorge]" (Açores), alongside her
-    husband of Nossa Senhora do Rosário, Ilha de São Jorge. That grandparent clause is
-    ink-damaged and read only tentatively — her name itself is marked [uncertain] and
-    the couple is recorded in PAR-0049 and on P-0079 as a LEAD — so the Azorean origin,
-    and the Portuguese nationality resting on it, carry that read-uncertainty; a
-    clearer image or corroborating record would confirm it.
+    Nationality Brazilian from her stated birthplace: "natural da freguezia e Villa de S. Joze do R.o
+    das mortes" (PAR-0167), "de Santo Antonio da Villa de São Joseph do Rio das mortes" (PAR-0165),
+    "natural e baptizada na freguezia de São Joze desta Comarca" (PAR-0166), and "natural da freguezia
+    de S. Joze desta Comarca" (PAR-0049, re-read 2026-12-21) — E-0183. SUPERSEDED 2026-12-21: this
+    person was recorded as Portuguese (Azorean), on a tentative, ink-damaged reading of PAR-0049 as
+    "natural [da freguesia de São Jorge]"; the image reads "S. Joze", and three other records agree.
   text_pt: >-
-    Nacionalidade portuguesa (açoriana): o batismo de 1764 de sua neta Ritta Angélica
-    (PAR-0049) a lê "natural [da freguesia de São Jorge]" (Açores), ao lado do marido,
-    de Nossa Senhora do Rosário, Ilha de São Jorge. Essa cláusula dos avós está
-    danificada por tinta e é lida apenas tentativamente — o próprio nome dela está
-    marcado como [uncertain] e o casal é registrado em PAR-0049 e em P-0079 como PISTA
-    — de modo que a origem açoriana, e a nacionalidade portuguesa que nela se assenta,
-    carregam essa incerteza de leitura; uma imagem mais nítida ou registro corroborante
-    a confirmaria.
+    Nacionalidade brasileira pelo local de nascimento declarado: "natural da freguezia e Villa de S.
+    Joze do R.o das mortes" (PAR-0167), "de Santo Antonio da Villa de São Joseph do Rio das mortes"
+    (PAR-0165), "natural e baptizada na freguezia de São Joze desta Comarca" (PAR-0166) e "natural da
+    freguezia de S. Joze desta Comarca" (PAR-0049, relido em 2026-12-21) — E-0183. SUPERADO em
+    2026-12-21: esta pessoa estava registada como portuguesa (açoriana), por uma leitura tentativa,
+    danificada por tinta, de PAR-0049 como "natural [da freguesia de São Jorge]"; a imagem lê "S. Joze",
+    e três outros registos concordam.
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** She is named only "Anna Francisca" — with no surname — in her daughter Isabel Ribeiro's 1751 Borda do Campo marriage act (PAR-0034). That single entry attests her; no independent record has been located.
 
-  - **[CONTEXTUAL]** Her tentative identification in her granddaughter Ritta's ink-damaged 1764 baptism (PAR-0049) as "natural [da freguesia de São Jorge]" would place both her and her husband as Azorean migrants in colonial Minas Gerais — a double-island couple in the Borda do Campo district by about 1720–1730. Her name itself is marked uncertain in that clause, so the reading is a lead and nothing here rests on the surname of her husband.
+  - **[PROVEN]** She was not Azorean after all. An ink-damaged line of her granddaughter's 1764 baptism had
+  been read as making her "natural [da freguesia de São Jorge]"; four records — including that same line,
+  re-read — say she was born in the parish of Santo Antônio of the Vila de São José do Rio das Mortes
+  (today Tiradentes, Minas Gerais). Corrected 2026-12-21.
 
-  - **[INFERRED]** Being recorded with a given name and no surname was routine for women of modest standing in colonial Brazil, where the husband's name was taken to identify the household. The omission is a class signal as much as a scribal habit: elite women in the same registers are styled "Dona" and given a full name.
 
-  - **[PROVEN by contrast]** Her daughter's own act, in the same document, names her as "natural e baptizada nesta freguesia". The generation that mattered for standing was her daughter's, not hers — which is why the daughter's birthplace is recorded and the mother's is not.
+  - **[PROVEN wording]** Her parents were a Minhoto and a paulista: Lourenço Garcia Fontoura, of the termo
+  of Barcelos, and Izabel Ribeyra, of the city of São Paulo (PAR-0167). Her daughter Izabel Ribeira was
+  named after that grandmother.
+
+
+  - **[strong-evidence]** Her sister Izabel Francisca de Jesus and her husband João Marques Vianna stood
+  godparents to her son Manoel in 1749 — the clue that ties the 1745 marriage, and the grandmother's
+  full name "Izabel Ribeira de Lima", to this family (PAR-0167, PAR-0168).
+
 
   ## Identity
 
-  **Anna Francisca** — a stub ancestor, named only as the mother of Isabel Ribeiro (P-0079) in her 1751 Borda do Campo (Barbacena) marriage act (PAR-0034): "filha legitima de Manoel Nado Pestana e de Anna Francisca". [PROVEN name via PAR-0034] Grandmother of Ritta Angélica Rodrigues (P-0058) and so 3rd-great-grandmother of Eliza Balbina de Toledo (P-0017) on the maternal Toledo line.
 
-  - **Husband:** Manoel Nado Pestana (P-0094), family F-0046.
+  **Anna Francisca** — recorded with no further surname in every record. Brazilian, born at Santo Antônio,
+  Vila de São José do Rio das Mortes (E-0183). Wife of the Azorean Manoel Machado Pestana (P-0094),
+  family F-0046 [confirmed].
 
-  - **Origin:** Portuguese (Azorean) — her granddaughter Ritta's 1764 baptism (PAR-0049) reads her "natural [da freguesia de São Jorge]" (Açores), alongside her husband of Nossa Senhora do Rosário, Ilha de São Jorge. That grandparent clause is ink-damaged, her name within it is marked [uncertain], and the couple is recorded as a LEAD — so the Azorean origin, and the Portuguese nationality resting on it, carry that read-uncertainty.
 
-  - **Birth, marriage and death:** no record of her own is located. [OPEN] The parentage of Isabel rests on the informant-reported filiation in her daughter's marriage act, not on a birth or baptism, hence strong-evidence rather than primary.
+  **Position in the tree.** Mother of Izabel Ribeira (P-0079); 3rd-great-grandmother of Simplício José
+  Ferreira Armond (P-0016) and of Eliza Balbina de Toledo (P-0017); 7×-great-grandmother of Juan Carlos
+  Muniz Armond (P-0001), through Ritta Angélica Rodrigues (P-0058) and Ladisláo Egydio Ferreira de
+  Toledo (P-0056).
+
+
+  - **Parents:** Lourenço Garcia Fontoura (P-0166) × Izabel Ribeyra / Ribeira de Lima (P-0167), F-0084
+  [strong-evidence — named once, in PAR-0167].
+
+  - **Birth:** São José do Rio das Mortes; date unknown. [strong-evidence for the place]
+
+  - **Death:** not located. [OPEN]
+
 
   ## Standing and profession
 
-  - **Nothing is recorded** — no occupation, no property, no surname, no act in which she is a party. [OPEN]
 
-  - **Literacy — [UNCLASSIFIABLE]:** no signable held record exists, and none could.
+  - **Nothing is recorded in her own right**, but the 1773 sesmaria has her husband "e a sua mulher"
+  selling a fazenda on the Rio Alberto Dias to their son-in-law — on the usual reading, she was a party
+  to the sale (GOV-0014; AHU Cx. 112 D. 8899). [INFERRED from the wording]
 
-  - **The absence of a surname and of the honorific "Dona" is the only status information the record carries**, and it points downward rather than up. [INFERRED]
+  - **Literacy — [UNCLASSIFIABLE]:** no signable record.
+
 
   ## Family and social network
 
-  - **Husband:** Manoel Nado Pestana (P-0094), named in the same clause and equally undescribed.
 
-  - **Daughter:** Isabel Ribeiro (P-0079), born and baptised in the Borda do Campo parish, who married the Portuguese immigrant João Rodrigues Valle (P-0078) there on 22 February 1751 (PAR-0034).
+  - **Husband:** Manoel Machado Pestana (P-0094), of Rosais, São Jorge.
 
-  - **No other child, kinswoman or associate is documented.** [OPEN]
+  - **Children:** Izabel Ribeira (P-0079), born and baptised in the Borda do Campo parish; Manoel,
+  baptised 29 September 1749 (documented child of F-0046).
+
+  - **Sister:** Izabel Francisca de Jesus, wife of João Marques Vianna of Viana (married 1745)
+  [strong-evidence].
+
 
   ## What we can extrapolate
 
-  - **She is the point at which this line becomes, on the record, a Brazilian family** [INFERRED]. Her daughter is the first person in the branch stated to be "natural e baptizada nesta freguesia". Whatever she and her husband were before — and the 1764 lead says islanders — the household's standing from 1751 onward is built on a Brazilian-born daughter. Migration converted into belonging in exactly one generation.
 
-  - **A woman with no surname in the register is a woman with nothing to convey by name** [INFERRED / CONTEXTUAL]. Colonial scribes wrote out the names that carried property, office or honour; a bare "Anna Francisca" indicates a household where neither the woman's lineage nor her family's standing needed recording. Compare her own granddaughter Ritta, styled "D. Rita Angélica Rodrigues" in the 1810 São João del Rei act (PAR-0023) — two generations of accumulation visible purely in how the clerks wrote the names.
+  - **She is the Minas-born link of this line** [INFERRED]. Her daughter's "natural desta freguezia" —
+  the local standing that the 1751 groom married into — came from a mother born in the comarca and a
+  family settled there for a generation, not only from an Azorean father.
 
-  - **What she transmitted was not property but placement** [INFERRED]. There is no dowry, holding or inheritance anywhere in the record for her. Her daughter's value in the 1751 marriage market was local birth and legitimate parentage, and those are the only two things this couple can be shown to have provided. In a partible-inheritance society they are also the two things that cannot be divided among children — every child of hers had them in full.
+  - **A bare "Anna Francisca"** [CONTEXTUAL]. Every record gives her only these two names, with no
+  honorific; her daughter is "Dona Izabel Ribeira" by 1785. Two generations of accumulation show in how
+  the clerks wrote the women's names.
 
-  - **Education is not a question that the archive allows to be asked** [CONTEXTUAL]. There was no schooling for women of her standing in the colonial interior, and nothing ever required her to write. Her verdict is unclassifiable, and the same silence covers every woman in this branch until Brazilian probate records force the question three generations later.
 
   ## Open questions
 
-  - Any record of her own — a baptism, a marriage, a death, a surname. None is located. [OPEN]
 
-  - Whether the Ilha de São Jorge origin is real for her. A clearer image of the 1764 grandparent clause in PAR-0049, or an Azorean or Borda do Campo record naming her, would settle it; until then the Azorean origin and the Portuguese nationality resting on it stay a lead. [LEAD]
+  - Her baptism at Santo Antônio de São José del-Rei, her marriage to Manoel Machado Pestana, her death.
+  [OPEN]
 
-  - Her surname, which would be the key to her own parentage and is simply absent from the only act that names her. [OPEN]
 
   ## Sources held (this repository)
 
-  - PAR-0034 (1751 Borda do Campo marriage of her daughter Isabel — names her as the mother; the only record that attests her).
 
-  - PAR-0049 (1764 Barbacena baptism of her granddaughter Ritta — the ink-damaged grandparent clause that proposes her São Jorge origin, with her name itself marked uncertain). [LEAD]
+  - PAR-0167 (1749 baptism of her son Manoel — her birthplace and her parents).
+
+  - PAR-0164, PAR-0034 (her daughter Izabel's 1751 marriage, original and certidão) · PAR-0165, PAR-0166,
+  PAR-0049 (her grandchildren's baptisms of 1751, 1754, 1764).
+
+  - PAR-0168 (1745 marriage of her sister Izabel Francisca).
+
 
   ## Regional and migration context
 
-  Placed, by the only act that names her, in the orbit of the Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena), in the Campo das Vertentes of Minas Gerais — a colonial district of recent free-colonist settlement on the road between the mining heartland and the coast. [CONTEXTUAL] If the tentative 1764 read holds, she and her husband were both from the Ilha de São Jorge in the Azores, making this couple an Atlantic-island root quite distinct from the Braga-Minho crossing their son-in-law made a generation later. Azorean movement to Brazil in this period ran both as individual migration toward the goldfields and, from 1748, as crown-organised *casal* settlement of the southern coast; the timing places this household in the earlier individual current. [LEAD for the origin; CONTEXTUAL for the currents]
+
+  Born in the parish of Santo Antônio of the Vila de São José del-Rei, one of the first settlements of
+  the Comarca do Rio das Mortes; married and lived in the Borda do Campo, on the road south to the coast.
+  [CONTEXTUAL]
+
 
   ## Where to go today
 
-  - **Where her daughter was born, baptised and married:** Catedral N.S. da Piedade, Barbacena, MG [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)
 
-  - **Her proposed origin island (a lead, not confirmed):** Ilha de São Jorge, Açores, Portugal [APPROX / LEAD] · [Maps](https://www.google.com/maps/search/?api=1&query=Ilha%20de%20S%C3%A3o%20Jorge%2C%20A%C3%A7ores%2C%20Portugal)
+  - **Her birthplace:** Matriz de Santo Antônio, Tiradentes, MG [APPROX] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Matriz%20de%20Santo%20Ant%C3%B4nio%2C%20Tiradentes%2C%20MG)
+
+  - **Where her children were baptised and married:** Catedral Basílica de Nossa Senhora da Piedade,
+  Barbacena, MG [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** Ela é nomeada apenas "Anna Francisca" — sem sobrenome — no ato de casamento de sua filha Isabel Ribeiro, na Borda do Campo, em 1751 (PAR-0034). Essa única entrada a atesta; nenhum registro independente foi localizado.
 
-  - **[CONTEXTUAL]** Sua identificação tentativa no batismo danificado por tinta de sua neta Ritta, em 1764 (PAR-0049), como "natural [da freguesia de São Jorge]", situaria tanto ela quanto o marido como migrantes açorianos nas Minas Gerais coloniais — um casal duplamente insular no distrito da Borda do Campo por volta de 1720–1730. Seu próprio nome está marcado como incerto naquela cláusula, de modo que a leitura é pista, e nada aqui se apoia no sobrenome do marido.
+  - **[PROVEN]** Afinal não era açoriana. Uma linha danificada por tinta do batismo da neta em 1764 fora
+  lida como fazendo-a "natural [da freguesia de São Jorge]"; quatro registos — incluindo essa mesma linha,
+  relida — dizem que nasceu na freguesia de Santo Antônio da Vila de São José do Rio das Mortes (hoje
+  Tiradentes, Minas Gerais). Corrigido em 2026-12-21.
 
-  - **[INFERRED]** Ser registrada com prenome e sem sobrenome era rotineiro para mulheres de posição modesta no Brasil colonial, em que o nome do marido bastava para identificar a casa. A omissão é tanto sinal de classe quanto hábito de escrivão: mulheres de elite, nos mesmos registros, recebem o tratamento "Dona" e nome completo.
 
-  - **[PROVEN por contraste]** O ato da própria filha, no mesmo documento, a declara "natural e baptizada nesta freguesia". A geração que importava para a posição social era a da filha, não a dela — razão pela qual o local de nascimento da filha é registrado e o da mãe não.
+  - **[PROVEN quanto à redação]** Os pais eram um minhoto e uma paulista: Lourenço Garcia Fontoura, do
+  termo de Barcelos, e Izabel Ribeyra, da cidade de São Paulo (PAR-0167). A filha Izabel Ribeira recebeu
+  o nome dessa avó.
+
+
+  - **[evidência forte]** A irmã Izabel Francisca de Jesus e o marido João Marques Vianna foram padrinhos
+  do filho Manoel em 1749 — a pista que liga o casamento de 1745, e o nome completo da avó, "Izabel
+  Ribeira de Lima", a esta família (PAR-0167, PAR-0168).
+
 
   ## Identidade
 
-  **Anna Francisca** — ancestral de registro mínimo, nomeada apenas como mãe de Isabel Ribeiro (P-0079) no ato de casamento dela na Borda do Campo (Barbacena), em 1751 (PAR-0034): "filha legitima de Manoel Nado Pestana e de Anna Francisca". [nome PROVEN via PAR-0034] Avó de Ritta Angélica Rodrigues (P-0058) e, portanto, tetravó de Eliza Balbina de Toledo (P-0017) na linha materna Toledo.
 
-  - **Marido:** Manoel Nado Pestana (P-0094), família F-0046.
+  **Anna Francisca** — registada sem outro apelido em todos os registos. Brasileira, nascida em Santo
+  Antônio, Vila de São José do Rio das Mortes (E-0183). Mulher do açoriano Manoel Machado Pestana
+  (P-0094), família F-0046 [confirmado].
 
-  - **Origem:** portuguesa (açoriana) — o batismo de sua neta Ritta, em 1764 (PAR-0049), a lê "natural [da freguesia de São Jorge]" (Açores), ao lado do marido, de Nossa Senhora do Rosário, Ilha de São Jorge. Essa cláusula de avós está danificada por tinta, o nome dela nela está marcado [uncertain] e o casal é registrado como LEAD — de modo que a origem açoriana, e a nacionalidade portuguesa que nela se apoia, carregam essa incerteza de leitura.
 
-  - **Nascimento, casamento e óbito:** nenhum registro seu foi localizado. [OPEN] A filiação de Isabel apoia-se na declaração de informante no ato de casamento da filha, e não num nascimento ou batismo, sendo portanto evidência forte, e não primária.
+  **Posição na árvore.** Mãe de Izabel Ribeira (P-0079); tetravó de Simplício José Ferreira Armond
+  (P-0016) e de Eliza Balbina de Toledo (P-0017); octavó de Juan Carlos Muniz Armond (P-0001), por Ritta
+  Angélica Rodrigues (P-0058) e Ladisláo Egydio Ferreira de Toledo (P-0056).
+
+
+  - **Pais:** Lourenço Garcia Fontoura (P-0166) × Izabel Ribeyra / Ribeira de Lima (P-0167), F-0084
+  [evidência forte — nomeados uma vez, em PAR-0167].
+
+  - **Nascimento:** São José do Rio das Mortes; data desconhecida. [evidência forte quanto ao lugar]
+
+  - **Óbito:** não localizado. [OPEN]
+
 
   ## Posição social e profissão
 
-  - **Nada está registrado** — nenhuma ocupação, propriedade, sobrenome ou ato em que seja parte. [OPEN]
 
-  - **Alfabetização — [UNCLASSIFIABLE]:** não existe registro assinável disponível, nem poderia existir.
+  - **Nada está registado em nome próprio**, mas a sesmaria de 1773 tem o marido "e a sua mulher" a
+  vender ao genro uma fazenda no Rio Alberto Dias — na leitura habitual, ela foi parte na venda (AHU
+  Cx. 112 D. 8899). [INFERRED da redação]
 
-  - **A ausência de sobrenome e do tratamento "Dona" é a única informação de condição que o registro carrega**, e aponta para baixo, não para cima. [INFERRED]
+  - **Alfabetização — [UNCLASSIFIABLE]:** nenhum registo assinável.
+
 
   ## Família e rede social
 
-  - **Marido:** Manoel Nado Pestana (P-0094), nomeado na mesma cláusula e igualmente sem descrição.
 
-  - **Filha:** Isabel Ribeiro (P-0079), nascida e batizada na freguesia da Borda do Campo, que ali se casou com o imigrante português João Rodrigues Valle (P-0078) em 22 de fevereiro de 1751 (PAR-0034).
+  - **Marido:** Manoel Machado Pestana (P-0094), dos Rosais, São Jorge.
 
-  - **Nenhum outro filho, parente ou associado está documentado.** [OPEN]
+  - **Filhos:** Izabel Ribeira (P-0079), nascida e batizada na freguesia da Borda do Campo; Manoel,
+  batizado em 29 de setembro de 1749 (filho documentado de F-0046).
+
+  - **Irmã:** Izabel Francisca de Jesus, mulher de João Marques Vianna, de Viana (casada em 1745)
+  [evidência forte].
+
 
   ## O que podemos extrapolar
 
-  - **Ela é o ponto em que esta linha se torna, no registro, uma família brasileira** [INFERRED]. Sua filha é a primeira pessoa do ramo declarada "natural e baptizada nesta freguesia". Fosse o que fossem ela e o marido antes — e a pista de 1764 diz insulares —, a posição da casa a partir de 1751 se constrói sobre uma filha nascida no Brasil. Migração convertida em pertencimento em exatamente uma geração.
 
-  - **Uma mulher sem sobrenome no registro é uma mulher sem nada a transmitir pelo nome** [INFERRED / CONTEXTUAL]. Os escrivães coloniais escreviam por extenso os nomes que carregavam propriedade, ofício ou honra; uma "Anna Francisca" seca indica uma casa em que nem a linhagem da mulher nem a posição de sua família precisavam ser registradas. Compare-se com sua própria neta Ritta, tratada por "D. Rita Angélica Rodrigues" no ato de 1810 em São João del Rei (PAR-0023) — duas gerações de acumulação visíveis apenas no modo como os escrivães escreveram os nomes.
+  - **É o elo mineiro desta linha** [INFERRED]. O "natural desta freguezia" da filha — a posição local
+  com que o noivo de 1751 casou — vinha de uma mãe nascida na comarca e de uma família ali assente havia
+  uma geração, e não só de um pai açoriano.
 
-  - **O que ela transmitiu não foi propriedade, mas colocação** [INFERRED]. Não há dote, posse ou herança em nenhum ponto do registro em seu nome. O valor de sua filha no mercado matrimonial de 1751 era nascimento local e filiação legítima, e essas são as duas únicas coisas que este casal comprovadamente forneceu. Numa sociedade de herança partível, são também as duas coisas que não se dividem entre filhos — cada filho seu as tinha por inteiro.
+  - **Uma "Anna Francisca" seca** [CONTEXTUAL]. Todos os registos lhe dão só estes dois nomes, sem
+  tratamento; a filha é "Dona Izabel Ribeira" em 1785. Duas gerações de acumulação veem-se no modo como
+  os escrivães escreviam os nomes das mulheres.
 
-  - **A educação é pergunta que o arquivo não permite fazer** [CONTEXTUAL]. Não havia escolarização para mulheres de sua condição no interior colonial, e nada jamais exigiu que escrevesse. Seu veredito é inclassificável, e o mesmo silêncio cobre todas as mulheres deste ramo até que os inventários brasileiros imponham a pergunta três gerações depois.
 
   ## Questões em aberto
 
-  - Qualquer registro próprio — batismo, casamento, óbito, sobrenome. Nenhum foi localizado. [OPEN]
 
-  - Se a origem na Ilha de São Jorge vale para ela. Uma imagem mais nítida da cláusula de avós de 1764 em PAR-0049, ou um registro açoriano ou da Borda do Campo que a nomeie, resolveria; até lá, a origem açoriana e a nacionalidade portuguesa que nela se apoia permanecem pista. [LEAD]
+  - O seu batismo em Santo Antônio de São José del-Rei, o casamento com Manoel Machado Pestana, o óbito.
+  [OPEN]
 
-  - Seu sobrenome, que seria a chave de sua própria filiação e está simplesmente ausente do único ato que a nomeia. [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
-  - PAR-0034 (casamento de 1751 na Borda do Campo de sua filha Isabel — nomeia-a como mãe; o único registro que a atesta).
 
-  - PAR-0049 (batismo de 1764 em Barbacena de sua neta Ritta — a cláusula de avós, danificada por tinta, que propõe sua origem em São Jorge, com o próprio nome dela marcado como incerto). [LEAD]
+  - PAR-0167 (batismo de 1749 do filho Manoel — o seu local de nascimento e os seus pais).
+
+  - PAR-0164, PAR-0034 (casamento da filha Izabel em 1751, original e certidão) · PAR-0165, PAR-0166,
+  PAR-0049 (batismos dos netos de 1751, 1754, 1764).
+
+  - PAR-0168 (casamento de 1745 da irmã Izabel Francisca).
+
 
   ## Contexto regional e migratório
 
-  Situada, pelo único ato que a nomeia, na órbita da Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena), no Campo das Vertentes de Minas Gerais — distrito colonial de povoamento recente por colonos livres, na estrada entre o coração minerador e o litoral. [CONTEXTUAL] Se a leitura tentativa de 1764 se sustentar, ela e o marido eram ambos da Ilha de São Jorge, nos Açores, fazendo deste casal uma raiz atlântica insular bem distinta da travessia Braga-Minho feita por seu genro uma geração depois. O movimento açoriano para o Brasil nesse período correu tanto como migração individual rumo às lavras quanto, a partir de 1748, como povoamento régio de *casais* no litoral sul; a cronologia situa esta casa na corrente individual anterior. [LEAD quanto à origem; CONTEXTUAL quanto às correntes]
+
+  Nascida na freguesia de Santo Antônio da Vila de São José del-Rei, um dos primeiros povoados da comarca
+  do Rio das Mortes; casou e viveu na Borda do Campo, na estrada para o litoral. [CONTEXTUAL]
+
 
   ## Onde ir hoje
 
-  - **Onde sua filha nasceu, foi batizada e se casou:** Catedral N.S. da Piedade, Barbacena, MG [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)
 
-  - **Sua ilha de origem proposta (pista, não confirmada):** Ilha de São Jorge, Açores, Portugal [APPROX / LEAD] · [Maps](https://www.google.com/maps/search/?api=1&query=Ilha%20de%20S%C3%A3o%20Jorge%2C%20A%C3%A7ores%2C%20Portugal)
+  - **O seu local de nascimento:** Matriz de Santo Antônio, Tiradentes, MG [APPROX] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Matriz%20de%20Santo%20Ant%C3%B4nio%2C%20Tiradentes%2C%20MG)
+
+  - **Onde os filhos foram batizados e casaram:** Catedral Basílica de Nossa Senhora da Piedade,
+  Barbacena, MG [RESOLVED] ·
+  [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20da%20Piedade%2C%20Barbacena%2C%20MG)

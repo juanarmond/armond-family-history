@@ -6,47 +6,85 @@ partners:
 - person_id: P-0093
   role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
   - PAR-0018
+  - PAR-0170
+  - PRB-0022
+  - PAR-0171
+  - PAR-0172
+  - PAR-0173
+  - PAR-0174
+  - PAR-0175
   notes:
   - text: >-
-      Gaspar Ferreira (P-0092) × Gertrudes Maria de Toledo (P-0093), named together as
-      the parents of the groom Joaquim José Ferreira de Toledo (P-0057) in his 1783
-      Barbacena marriage act (PAR-0018): "filho leg.[itimo] de Gaspar Fer[reira] e de
-      Gertrudes M[aria] [de Toledo], de [Villa] Rica" [misread — corrected 2026-10-08: the act gives the groom as "n.al e batiz.do na freg.a de Villa Rica", his birthplace, not the parents' residence]. No marriage record of their own
-      is located; the union rests on the informant-reported filiation in the son's
-      marriage, so strong-evidence rather than a confirmed marriage.
+      Gaspar Ferreira (P-0092) × Gertrudes Maria de Toledo (P-0093), named together as the parents of the groom Joaquim José Ferreira de Toledo (P-0057) in his 1783 Barbacena marriage act (PAR-0018): "filho leg.[itimo] de Gaspar Fer[reira] e de Gertrudes M[aria] [de Toledo], de [Villa] Rica" [misread — corrected 2026-10-08: the act gives the groom as "n.al e batiz.do na freg.a de Villa Rica", his birthplace, not the parents' residence]. No marriage record of their own is located; the union rests on the informant-reported filiation in the son's marriage, so strong-evidence rather than a confirmed marriage. [Superseded 2026-12-21: see the next note.]
+  - text: >-
+      2026-12-21 — raised from strong-evidence to confirmed. The couple is now named together in three independent primary records about their own family: their son Joaquim José's 1783 marriage (PAR-0018), their grandson Francisco's 1792 baptism ("neto pella paterna de Gaspar Francisco Ferreira natural do Reino, e de Gertrudes Maria de Toledo natural da Cid.e de S. Paulo", PAR-0170) and Joaquim José's 1837 inventário ("filho legitimo de Gaspar Francisco Ferreira, e Gertrudes Maria de Tolledo", PRB-0022) — a child's marriage plus a grandchild's baptism plus an inventory, the "coherent body" the evidence policy names. Five São João del-Rei/Carrancas records of 1739–1767 name a couple "Gaspar Francisco [Ferreira] × Gertrudes Maria [de Toledo]" as the parents of other children (PAR-0171–PAR-0175); their identification with this couple is strong-evidence (names and parish), so they corroborate the union but are not needed for the confirmation. Their own marriage (before January 1739) is not located.
+    text_pt: >-
+      2026-12-21 — elevado de strong-evidence a confirmed. O casal é agora nomeado junto em três registos primários independentes sobre a própria família: o casamento do filho Joaquim José em 1783 (PAR-0018), o batismo do neto Francisco em 1792 ("neto pella paterna de Gaspar Francisco Ferreira natural do Reino, e de Gertrudes Maria de Toledo natural da Cid.e de S. Paulo", PAR-0170) e o inventário de Joaquim José de 1837 ("filho legitimo de Gaspar Francisco Ferreira, e Gertrudes Maria de Tolledo", PRB-0022) — o casamento de um filho mais o batismo de um neto mais um inventário, o "corpo coerente" que a política de evidência nomeia. Cinco registos de São João del-Rei/Carrancas de 1739–1767 nomeiam um casal "Gaspar Francisco [Ferreira] × Gertrudes Maria [de Toledo]" como pais de outros filhos (PAR-0171–PAR-0175); a identificação com este casal é strong-evidence (nomes e freguesia), pelo que corroboram a união mas não são necessários para a confirmação. O casamento deles (antes de janeiro de 1739) não está localizado.
 children:
 - person_id: P-0057
   parent_relationships:
   - parent_id: P-0092
-    relationship_type: unknown
-    status: strong-evidence
+    relationship_type: biological
+    status: confirmed
     source_ids:
     - PAR-0018
-    notes: []
+    - PAR-0170
+    - PRB-0022
+    notes:
+    - text: >-
+        2026-12-21 — raised from strong-evidence to confirmed, and relationship_type from "unknown" to biological ("filho legitimo" in PAR-0018 and PRB-0022). Three independent records state it: Joaquim José's own 1783 marriage (PAR-0018), the 1792 baptism of his son Francisco naming Gaspar Francisco Ferreira and Gertrudes Maria de Toledo as paternal grandparents (PAR-0170), and his 1837 inventário, in which a child of his declared him "filho legitimo de Gaspar Francisco Ferreira, e Gertrudes Maria de Tolledo" (PRB-0022). Each is informant-reported, but they come from three different occasions and agree; no conflict.
+      text_pt: >-
+        2026-12-21 — elevado de strong-evidence a confirmed, e relationship_type de "unknown" para biológico ("filho legitimo" em PAR-0018 e PRB-0022). Três registos independentes o declaram: o próprio casamento de Joaquim José em 1783 (PAR-0018), o batismo do filho Francisco em 1792, que nomeia Gaspar Francisco Ferreira e Gertrudes Maria de Toledo como avós paternos (PAR-0170), e o inventário de 1837, em que um filho dele o declarou "filho legitimo de Gaspar Francisco Ferreira, e Gertrudes Maria de Tolledo" (PRB-0022). Cada um é informação de declarante, mas vêm de três ocasiões diferentes e concordam; sem conflito.
   - parent_id: P-0093
-    relationship_type: unknown
-    status: strong-evidence
+    relationship_type: biological
+    status: confirmed
     source_ids:
     - PAR-0018
-    notes: []
+    - PAR-0170
+    - PRB-0022
+    notes:
+    - text: >-
+        Confirmed on the same three records as the paternal link (PAR-0018, PAR-0170, PRB-0022), 2026-12-21.
+      text_pt: >-
+        Confirmado pelos mesmos três registos do vínculo paterno (PAR-0018, PAR-0170, PRB-0022), 2026-12-21.
   notes: []
 event_ids: []
 notes:
 - text: >-
-    Parents of Joaquim José Ferreira de Toledo (P-0057), named in his own 1783
-    Barbacena marriage (PAR-0018) as "Gaspar Ferreira e de Gertrudes Maria [de
-    Toledo]", the groom being "n.al e batiz.do na freg.a de Villa Rica". Extends Eliza's maternal Toledo line one generation
-    above P-0057. The parentage rests on the son's marriage filiation
-    (informant-reported), not a birth/baptism, hence strong-evidence.
+    Parents of Joaquim José Ferreira de Toledo (P-0057), named in his own 1783 Barbacena marriage (PAR-0018) as "Gaspar Ferreira e de Gertrudes Maria [de Toledo]", the groom being "n.al e batiz.do na freg.a de Villa Rica" [corrected 2026-12-21: the clause reads "n.al e batiz.do na freg.a da Villa de S. João del Rey" (correction C5); the parentage is now confirmed — see the partner and parent notes]. Extends Eliza's maternal Toledo line one generation above P-0057. The parentage rests on the son's marriage filiation (informant-reported), not a birth/baptism, hence strong-evidence.
 - text: >-
-    PAR-0018 records their son Joaquim José as born and baptised in the parish of
-    Villa Rica (Vila Rica / Ouro Preto, Minas Gerais), which places the couple there
-    around his birth by inference [INFERRED]; the act gives no residence for them.
-    Gertrudes's "de Toledo" surname (the apparent origin of the "Ferreira" + "de
-    Toledo" surname) is a bracketed/uncertain read on the ink-bled PAR-0018 folio.
-    [Corrected 2026-10-08 on a direct image re-read: the clause earlier transcribed
-    "de [Villa] Rica" reads "n.al e batiz.do na freg.a de Villa Rica".] No records of their own are located; a direct record for the
-    parentage would be Joaquim José's own ~1750s–60s Villa Rica baptism.
+    PAR-0018 records their son Joaquim José as born and baptised in the parish of Villa Rica (Vila Rica / Ouro Preto, Minas Gerais), which places the couple there around his birth by inference [INFERRED]; the act gives no residence for them. Gertrudes's "de Toledo" surname (the apparent origin of the "Ferreira" + "de Toledo" surname) is a bracketed/uncertain read on the ink-bled PAR-0018 folio. [Corrected 2026-10-08 on a direct image re-read: the clause earlier transcribed "de [Villa] Rica" reads "n.al e batiz.do na freg.a de Villa Rica".] No records of their own are located; a direct record for the parentage would be Joaquim José's own ~1750s–60s Villa Rica baptism. [Superseded 2026-12-21: the son was born and baptised in the parish of São João del-Rei, not Villa Rica (C5); the couple is recorded in São João del-Rei chapels from January 1739 (PAR-0171); Gertrudes's "de Toledo" is no longer an uncertain read — it is written in full in seven held records (PAR-0170, PAR-0171, PAR-0172, PAR-0174, PAR-0175, PRB-0022, and legibly on PAR-0018 at the 2026-12-21 re-read). The Villa Rica searches and the AEAM request aimed at Villa Rica target the wrong parish.]
+- text: >-
+    2026-12-21 — the couple in São João del-Rei. Gaspar Francisco Ferreira, "natural do Reino" (Portugal), and Gertrudes Maria de Toledo, "natural da Cid.e de S. Paulo" (PAR-0170, events E-0191/E-0192), are found having children baptised in the filial chapels of the São João del-Rei matriz: Anna, 1739, at Santo Antônio do Rio das Mortes Pequeno; Brízida, 1745, and a son, 1748, at N.S. de Nazareth (Ribeiro Fundo); Brízida married at Nazaré in 1764 and Manoel Francisco de Tolledo, "natural" of the Pilar parish, at Carrancas in 1767 (documented_children). Joaquim José (P-0057), "n.al e batiz.do na freg.a da Villa de S. João del Rey", belongs to this family; his own baptism (c.1739–65) is the next record (FamilySearch DGS 004644143 covers Nazaré, 1738–53). The F-0062 parent link for P-0092 stays rejected (owner decision 2026-10-10, STATUS conflict 18); "natural do Reino" names no island.
+  text_pt: >-
+    2026-12-21 — o casal em São João del-Rei. Gaspar Francisco Ferreira, "natural do Reino" (Portugal), e Gertrudes Maria de Toledo, "natural da Cid.e de S. Paulo" (PAR-0170, eventos E-0191/E-0192), aparecem a batizar filhos nas capelas filiais da matriz de São João del-Rei: Anna, 1739, em Santo Antônio do Rio das Mortes Pequeno; Brízida, 1745, e um filho, 1748, em N.S. de Nazareth (Ribeiro Fundo); Brízida casou em Nazaré em 1764 e Manoel Francisco de Tolledo, "natural" da freguesia do Pilar, em Carrancas em 1767 (documented_children). Joaquim José (P-0057), "n.al e batiz.do na freg.a da Villa de S. João del Rey", pertence a esta família; o seu próprio batismo (c.1739–65) é o próximo registo (o DGS 004644143 do FamilySearch cobre Nazaré, 1738–53). O vínculo de filiação F-0062 de P-0092 continua rejeitado (decisão do proprietário de 2026-10-10, conflito 18 do STATUS); "natural do Reino" não nomeia ilha.
+documented_children:
+- name: Anna
+  source_ids:
+  - PAR-0171
+  lifespan: bapt. 1739
+  note: >-
+    Baptised 7 January 1739 at the Capela de Santo Antônio do Rio das Mortes Pequeno, filial of the São João del-Rei matriz, "filha legitima de Gaspar Francisco [e] Getrudes Maria de Toledo" (PAR-0171) — the earliest held child of the couple. The parents are written as Gaspar Francisco [Ferreira] × Gertrudes Maria [de Toledo]; their identification with P-0092 × P-0093 is strong-evidence (full names and the São João del-Rei parish where Joaquim José was born), so this sibling of Joaquim José is attested, not proven. LEAD (not held): "Ana Branca de Toledo", m. 24 May 1760 Antonio Pereira de Carvalho (Projeto Compartilhar).
+- name: Brízida Angélica
+  source_ids:
+  - PAR-0172
+  - PAR-0174
+  lifespan: >-
+    bapt. 1745; m. 1764
+  note: >-
+    Baptised 8 December 1745 at the Capela de N.S. de Nazareth do Ribeiro Fundo, "Brezida filha legitima de Gaspar Ferreira e de sua mulher Gertrudes Maria de Toledo" (PAR-0172); married 13 February 1764 at the same chapel Manoel Pereira de Carvalho, son of the late João Pereira de Carvalho and Anna Maria do Nascimento, as "Brizida [An]gelica filha legitima de Gaspar Francisco Ferreira e de Gertrudes Maria de Toledo, natural e Bautizada na Capella de Nazare" (PAR-0174). The parents are written as Gaspar Francisco [Ferreira] × Gertrudes Maria [de Toledo]; their identification with P-0092 × P-0093 is strong-evidence (full names and the São João del-Rei parish where Joaquim José was born), so this sibling of Joaquim José is attested, not proven.
+- name: A son (forename blotted, probably Francisco)
+  source_ids:
+  - PAR-0173
+  lifespan: bapt. 1748
+  note: >-
+    Baptised 19 March 1748 at the Capela de N.S. de Nazareth, "f.o legitimo de Gaspar Francisco Ferr.a e de Gertrudes Maria"; godfather Francisco Vieyra de Menezes, widower (PAR-0173). The forename is blotted: read here as [uncertain: Francisco]; the producer read [uncertain: Felipe]. The parents are written as Gaspar Francisco [Ferreira] × Gertrudes Maria [de Toledo]; their identification with P-0092 × P-0093 is strong-evidence (full names and the São João del-Rei parish where Joaquim José was born), so this sibling of Joaquim José is attested, not proven.
+- name: Manoel Francisco de Tolledo
+  source_ids:
+  - PAR-0175
+  lifespan: m. 1767
+  note: >-
+    Married 10 November 1767 at the Capela do Rosário (Carrancas parish, per the film) Dona Anna Felicia da Fonceca of Prados, daughter of Capitão Manoel [José?] Vieyra and Dona Vicencia [Jacinta?] da Fonceca; he is "natural da freguezia de Nossa Senhora do Pillar da villa de Sam João del Rey e filho legitimo de Gaspar Francisco Ferreira e de Getrudes Maria de Tolledo" (PAR-0175). The record states his parentage, so he is listed here (the drop rated "Gaspar's son" STRONG; the remaining doubt is only the couple's identity). The parents are written as Gaspar Francisco [Ferreira] × Gertrudes Maria [de Toledo]; their identification with P-0092 × P-0093 is strong-evidence (full names and the São João del-Rei parish where Joaquim José was born), so this sibling of Joaquim José is attested, not proven.

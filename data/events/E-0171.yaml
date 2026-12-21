@@ -1,0 +1,29 @@
+schema_version: 1
+id: E-0171
+event_type: birth
+date:
+  kind: exact
+  value: "1686-02-28"
+  original_text: "\"q' naceo aos vinte e oito de Fev.ro proximo passado\" [1686]"
+place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal (the
+  baptising parish; the parents were of the lugar da Quintã)
+participants:
+- person_id: P-0081
+  role: principal
+- person_id: P-0090
+  role: parent
+- person_id: P-0091
+  role: parent
+status: confirmed
+source_ids:
+- PAR-0157
+notes:
+- text: >-
+    Birth of Joanna Gonçalves (P-0081) on 28 February 1686, reported by her baptism of 4 March
+    (PAR-0157), daughter of Domingos Gonçalves da Quintã (P-0090) and Maria Fernandes (P-0091).
+    Supersedes, 2026-12-21, "no birth or baptism record located".
+  text_pt: >-
+    Nascimento de Joanna Gonçalves (P-0081) a 28 de fevereiro de 1686, relatado pelo batismo de 4 de
+    março (PAR-0157), filha de Domingos Gonçalves da Quintã (P-0090) e de Maria Fernandes (P-0091).
+    Supera, 2026-12-21, "nenhum registo de nascimento ou batismo localizado".

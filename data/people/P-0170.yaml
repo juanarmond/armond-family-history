@@ -1,0 +1,83 @@
+schema_version: 1
+id: P-0170
+preferred_name: Amaro Nunes
+privacy: deceased
+sex: male
+name_variants:
+- value: Amaro Nunes
+  type: source
+  source_ids:
+  - PAR-0177
+event_ids:
+- E-0194
+- E-0196
+family_ids:
+- F-0086
+deliberate_omissions:
+- field: nationality
+  reason: >-
+    No nationality is asserted: the only record naming him (PAR-0177, 1711) gives residence in the Rua da Bandeira, Viana, but no birthplace or naturalidade.
+  reason_pt: >-
+    Não se atribui nacionalidade: o único registo que o nomeia (PAR-0177, 1711) dá a morada na Rua da Bandeira, Viana, mas não a naturalidade.
+- field: parents
+  reason: Not named in any held record.
+  reason_pt: Não nomeados em nenhum registo guardado.
+- field: birth
+  reason: >-
+    No birth date or place is held; he was the father of a bride of 1711 (born by about 1680 [INFERRED]).
+  reason_pt: >-
+    Não se guarda data nem lugar de nascimento; era pai de uma noiva de 1711 (nascido até cerca de 1680 [INFERRED]).
+- field: death
+  reason: >-
+    No death record or bound is held; "todos moradores" in 1711 suggests he was then living, but it is not stated.
+  reason_pt: >-
+    Não se guarda registo nem limite de morte; "todos moradores" em 1711 sugere que vivia, mas não é declarado.
+notes:
+- text: >-
+    Created 2026-12-21. Father of Maria Nunes (P-0169), named in her 9 February 1711 Viana marriage: "Maria Nunes filha de Amaro Nunes, e de sua mulher Anna Frz todos moradores na Rua da Bandeira fregueses desta Colegiada" (PAR-0177). Hence great-grandfather of Ignez Francisca de Lima (P-0060) and Juan's 8×-great-grandfather (twice over, through Mathilde Maria de Jesus, P-0027). Nationality deliberately unset (see deliberate_omissions); nothing is inferred from the surname.
+  text_pt: >-
+    Criado em 2026-12-21. Pai de Maria Nunes (P-0169), nomeado no casamento dela em Viana a 9 de fevereiro de 1711: "Maria Nunes filha de Amaro Nunes, e de sua mulher Anna Frz todos moradores na Rua da Bandeira fregueses desta Colegiada" (PAR-0177). Portanto bisavô de Ignez Francisca de Lima (P-0060) e octavô de Juan (por dois caminhos, através de Mathilde Maria de Jesus, P-0027). Nacionalidade deixada em branco de propósito (ver deliberate_omissions); nada se infere do apelido.
+profile: >-
+  ## Identity
+
+  **Amaro Nunes** — named once, as the father of the bride Maria Nunes in her 1711 Viana marriage (PAR-0177). [PROVEN record]
+
+  - **Relationship:** father of Maria Nunes (P-0169) and so maternal grandfather of João Rodrigues de Mello (P-0066); Juan's 8×-great-grandfather twice over, through Ignez Francisca de Lima (P-0060) and Mathilde Maria de Jesus (P-0027). [derived from families F-0086, F-0085, F-0032, F-0029, F-0027 and onward]
+
+  - **Wife:** Anna Frz (Fernandes) (P-0171), family F-0086. [PROVEN as named]
+
+  - **Residence:** the Rua da Bandeira, Viana, parish of the Colegiada, in 1711 ("todos moradores na Rua da Bandeira"). No birthplace or age is stated, so no nationality is asserted. [PROVEN for residence]
+
+  ## Standing and profession
+
+  Nothing is stated. Literacy [UNCLASSIFIABLE].
+
+  ## Open questions
+
+  - His own baptism, marriage and death; his daughter Maria's baptism (Viana, before 1696), which would name him and his wife again. [OPEN]
+
+  ## Sources held (this repository)
+
+  - PAR-0177 (the 1711 marriage of his daughter Maria Nunes — the only record naming him).
+profile_pt: >-
+  ## Identidade
+
+  **Amaro Nunes** — nomeado uma vez, como pai da noiva Maria Nunes no casamento dela em Viana em 1711 (PAR-0177). [PROVEN record]
+
+  - **Parentesco:** pai de Maria Nunes (P-0169) e portanto avô materno de João Rodrigues de Mello (P-0066); octavô de Juan por dois caminhos, através de Ignez Francisca de Lima (P-0060) e de Mathilde Maria de Jesus (P-0027). [derivado das famílias F-0086, F-0085, F-0032, F-0029, F-0027 e seguintes]
+
+  - **Mulher:** Anna Frz (Fernandes) (P-0171), família F-0086. [PROVEN as named]
+
+  - **Morada:** a Rua da Bandeira, Viana, freguesia da Colegiada, em 1711 ("todos moradores na Rua da Bandeira"). Não se declara naturalidade nem idade, pelo que não se atribui nacionalidade. [PROVEN para a morada]
+
+  ## Posição social e profissão
+
+  Nada é declarado. Letramento [UNCLASSIFIABLE].
+
+  ## Questões em aberto
+
+  - O batismo, o casamento e a morte dele; o batismo da filha Maria (Viana, antes de 1696), que o nomearia de novo com a mulher. [OPEN]
+
+  ## Fontes guardadas (neste repositório)
+
+  - PAR-0177 (o casamento da filha Maria Nunes em 1711 — o único registo que o nomeia).

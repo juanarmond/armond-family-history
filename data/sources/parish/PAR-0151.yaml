@@ -1,0 +1,121 @@
+schema_version: 1
+id: PAR-0151
+title: >-
+  Baptism register entry of Gonçalo, born and baptised 30 January 1660, São Martinho de Ruivães
+  (Braga, Portugal), son of Gonçalo Jorge and Maria Gonçalves
+title_pt: >-
+  Assento de batismo de Gonçalo, nascido e batizado em 30 de janeiro de 1660, São Martinho de
+  Ruivães (Braga, Portugal), filho de Gonçalo Jorge e de Maria Gonçalves
+record_type: Parish baptism register entry (batismo, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: exact
+  value: "1660-01-30"
+  original_text: >-
+    "Aos trinta de Jan.ro de mil seiscentos e sesenta nasceo … o qual baptizei no mesmo dia"
+event_place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+repository:
+  name: >-
+    Arquivo Distrital de Braga (Universidade do Minho), digitised parish registers
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho), Arquidiocese de Braga; original registers
+    held by the Arquivo Distrital de Braga
+  collection: Registos paroquiais de São Martinho de Ruivães (PT/UM-ADB/PRQ/PVRM14)
+  book: >-
+    Baptisms, book 0002 of the Ruivães series; first entry of the left-hand page of the opening
+    whose right-hand page is numbered 73
+  image: Digital frame 01150
+  catalogue_reference: >-
+    PT/UM-ADB/PRQ/PVRM14/001/0002 (ADB description id 1015505), digital frame 01150. Delivered
+    through the research/from-retrieval/ handoff dfb7e146… as
+    rec-rodrigues-valle-goncalo-baptism-1660-ruivaes.jpg (producer path
+    evidence/images/rec-rodrigues-valle-goncalo-baptism-1660-ruivaes.jpg) and promoted 2026-12-21.
+  repository_path: evidence/parish/PAR-0151-goncalo-rodrigues-baptism-1660-ruivaes.jpg
+access_date: "2026-12-21"
+language: pt-PT
+transcription: >-
+  [São Martinho de Ruivães, livro de batismos (PVRM14/001/0002), primeira entrada da página da
+  esquerda; frame 01150. Read on the image 2026-12-21 with an enlarged crop. " / " marks a line
+  break; spelling and abbreviations as written.]
+
+  [Margin:] G.lo
+
+  "Aos trinta de Jan.ro de mil seiscentos e sesenta nasceo / G.lo f.o de G.lo Gorge de Ruivaes e de
+  sua m.er M.a Glz / o qual baptizei no mesmo dia forão padrinhos João / de Sampayo e Isabel de
+  Penna m.er do ferrador / Amaro Dias"
+
+  [Expansions: G.lo = Gonçalo; f.o = filho; m.er = molher; M.a Glz = Maria Gonçalves; Gorge = Jorge.
+  Amaro Dias signs as the officiating priest. The other entries of the opening (Maria, Domingos,
+  Gaspar, Graciano, Marcos and others, February–May 1660) concern other families and are not
+  transcribed.]
+abstract: >-
+  Original Ruivães baptism entry: on 30 January 1660 was born Gonçalo, son of Gonçalo Jorge "de
+  Ruivaes" and his wife Maria Gonçalves, baptised the same day by Amaro Dias; godparents João de
+  Sampayo and Isabel de Penna, the farrier's wife. This is the baptism of Gonçalo Rodrigues
+  (P-0088): his own 1690 marriage (PAR-0152) names the same parents, "Gonçalo Roiz f.o de G.co Jorge
+  de Ruivais e de sua m.er M.a G[lz]".
+abstract_pt: >-
+  Assento original de batismo em Ruivães: a 30 de janeiro de 1660 nasceu Gonçalo, filho de Gonçalo
+  Jorge "de Ruivaes" e de sua mulher Maria Gonçalves, batizado no mesmo dia por Amaro Dias;
+  padrinhos João de Sampayo e Isabel de Penna, mulher do ferrador. É o batismo de Gonçalo Rodrigues
+  (P-0088): o seu próprio casamento de 1690 (PAR-0152) nomeia os mesmos pais, "Gonçalo Roiz f.o de
+  G.co Jorge de Ruivais e de sua m.er M.a G[lz]".
+reliability:
+  assessment: >-
+    Direct primary evidence of the birth and baptism and of the parents' names; every word of the
+    entry is legible. That this infant is our Gonçalo Rodrigues (P-0088) is strong-evidence: his
+    1690 marriage gives the groom the same father and mother and the same villa, and the age fits
+    (30 at marriage, 48 at death in 1708).
+  informant: Amaro Dias, priest of São Martinho de Ruivães (1660).
+  limitations: >-
+    A baptism of 1660 cannot itself link the infant to the adult; the identification rests on the
+    1690 marriage. Gonçalo Jorge married a "M.a Glz" twice or two men of that name married a "M.a
+    Glz" (1655 and 1659, held as candidates, not promoted), so which Maria Gonçalves bore him is
+    open.
+digital_file:
+  path: evidence/parish/PAR-0151-goncalo-rodrigues-baptism-1660-ruivaes.jpg
+  sha256: "4ae0030e22f52f39ff1c6e7028eac0d868cefd9fa754b79b56a26c065b524f7e"
+linked_people:
+- P-0088
+- P-0156
+- P-0157
+linked_families:
+- F-0079
+linked_events:
+- E-0164
+- E-0165
+linked_places: []
+private: false
+notes:
+- text: >-
+    Chronology, for the open question of which Maria Gonçalves was his mother [INFERENCE]: he was
+    born six months after the 28 July 1659 marriage of a "G.lo Jorge de Ruivaes" to a "M.a Glz"
+    daughter of João Gonçalves × Madalena Gonçalves. If one man made both the 1655 and the 1659
+    marriages, the 1660 child can only be the second wife's (conceived before the wedding or born
+    early); if the 1655 wife was his mother, the 1659 groom must be another man of the same name.
+    The register does not decide it.
+  text_pt: >-
+    Cronologia, para a questão em aberto de qual Maria Gonçalves foi a mãe [INFERÊNCIA]: nasceu seis
+    meses depois do casamento de 28 de julho de 1659 de um "G.lo Jorge de Ruivaes" com uma "M.a Glz"
+    filha de João Gonçalves × Madalena Gonçalves. Se um só homem fez os casamentos de 1655 e de
+    1659, o filho de 1660 só pode ser da segunda mulher (concebido antes do casamento ou nascido
+    antes do tempo); se a mulher de 1655 foi a mãe, o noivo de 1659 tem de ser outro homem do mesmo
+    nome. O registo não decide.
+- text: >-
+    Provenance. Read and filed by the retrieval agent in its 2026-12-20 colonial-ancestors research
+    (findings/armond-toledo.md §"★★ 2026-12-20 (d)") as
+    rec-rodrigues-valle-goncalo-baptism-1660-ruivaes.jpg; synced in handoff dfb7e146…; read on the
+    image here and promoted 2026-12-21 on the owner's instruction (owner 2026-12-21: 'please do your
+    work' (drop dfb7e146)). The held file is byte-identical to the producer file (SHA-256 checked).
+  text_pt: >-
+    Proveniência. Lido e arquivado pelo agente de recolha na sua pesquisa dos antepassados coloniais
+    de 2026-12-20 (findings/armond-toledo.md §"★★ 2026-12-20 (d)") como
+    rec-rodrigues-valle-goncalo-baptism-1660-ruivaes.jpg; sincronizado na entrega dfb7e146…; lido na
+    imagem aqui e promovido a 2026-12-21 por instrução do proprietário (owner 2026-12-21: 'please do
+    your work' (drop dfb7e146)). O ficheiro guardado é idêntico byte a byte ao do produtor (SHA-256
+    verificado).

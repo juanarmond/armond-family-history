@@ -64,21 +64,71 @@ children:
   parent_relationships:
   - parent_id: P-0027
     relationship_type: biological
-    status: strong-evidence
+    status: confirmed
     source_ids:
     - PRB-0009
-    notes: []
-  - parent_id: P-0056
-    relationship_type: biological
-    status: strong-evidence
-    source_ids:
-    - PRB-0009
+    - PRB-0006
+    - PRB-0020
+    - PRB-0017
     notes:
     - text: >-
-        PRB-0009-gen1 lists Francisco Leocádio de Toledo as child #4 of Ladisláo
-        × Mathilde; his wife Maria Joaquina de Jesus predeceased Ladisláo, but
-        Francisco himself was alive as herdeiro #2 in Matilde's 1879 inventário
-        (PRB-0006, Film 2 triage). His own death date is unknown but post-1879.
+        2026-12-21 — Raised strong-evidence → confirmed (STATUS conflict 15 resolved "son"; see the
+        family note of this date). Mathilde herself calls him "meu filho Francisco Leocadio de Toledo"
+        in her IOU of 8 March 1877, which he signed "A rogo de minha mãe" (PRB-0020, image 00287, an
+        escrivão's traslado of the IOU); he signs "Por minha Mãy Matildes Maria de Jezus" in 1873 and
+        1876 (PRB-0009 fl.75v; PRB-0017 img 00285); the 1877 divisão writes "Francisco Leocadio de
+        Toledo (filho de Dona Mathilde Maria" (PRB-0017 img 00324); her inventariante and son Cezario
+        José lists him in her título of April 1879 as heir no. 2 in his own right, "Francisco Leocadio
+        de Tolledo, viuvo que é da finada D. Maria Joaquina de Jezus", whereas a deceased daughter's
+        line is entered through her representatives (PRB-0006 fl.7–7v, read on the image).
+      text_pt: >-
+        2026-12-21 — Elevado de strong-evidence para confirmed (conflito 15 do STATUS resolvido como
+        "filho"; ver a nota da família desta data). A própria Mathilde chama-o "meu filho Francisco
+        Leocadio de Toledo" no vale de 8 de março de 1877, que ele assinou "A rogo de minha mãe"
+        (PRB-0020, imagem 00287, traslado do vale pelo escrivão); ele assina "Por minha Mãy Matildes
+        Maria de Jezus" em 1873 e 1876 (PRB-0009 fl.75v; PRB-0017 img 00285); a divisão de 1877 escreve
+        "Francisco Leocadio de Toledo (filho de Dona Mathilde Maria" (PRB-0017 img 00324); o
+        inventariante e filho dela, Cezario José, arrola-o no título de abril de 1879 como herdeiro n.º
+        2 por direito próprio, "Francisco Leocadio de Tolledo, viuvo que é da finada D. Maria Joaquina
+        de Jezus", ao passo que a linha de uma filha falecida entra pelos seus representantes (PRB-0006
+        fl.7–7v, lido na imagem).
+  - parent_id: P-0056
+    relationship_type: biological
+    status: confirmed
+    source_ids:
+    - PRB-0009
+    - PRB-0006
+    - PRB-0008
+    notes:
+    - text: >-
+        [SUPERSEDED 2026-12-21 — see the next note] PRB-0009-gen1 lists Francisco Leocádio de Toledo
+        as child #4 of Ladisláo × Mathilde; his wife Maria Joaquina de Jesus predeceased Ladisláo, but
+        Francisco himself was alive as herdeiro #2 in Matilde's 1879 inventário (PRB-0006, Film 2
+        triage). His own death date is unknown but post-1879.
+    - text: >-
+        2026-12-21 — Raised strong-evidence → confirmed (STATUS conflict 15 resolved "son"; see the
+        family note of this date). Ladisláo's título de herdeiros of 1867 lists him under "Filhos" as
+        no. 4, "Francisco Leocadio de Tolledo viuvo casado que foi com Maria Joaquina de Jesus fallecida
+        antes da morte do inventariado" — the pattern of the sons (name, then "casado com" the wife),
+        while the daughters are entered under their own names (PRB-0009 gen1, re-read on the image
+        2026-12-21); he calls José Cezário "meu Irmão" (1859, PRB-0008 fl.46); the 1885 partilha enters
+        him as "Quinto filho. Francisco Leocadio de Toledo, Viuvo de Dona Maria Joaquina de Jezus" in
+        Ladisláo's half, in the same form as "Terceiro Filho. Dona Ignez Umbelina de Toledo, viuva de
+        José Pedro da Silva" (PRB-0006 fl.364–365, read on the image). The earlier note here (that his
+        wife predeceased Ladisláo and that his death date was unknown) is superseded: she died in 1866,
+        after Ladisláo (E-0162), and he died on 6 September 1883 (E-0163).
+      text_pt: >-
+        2026-12-21 — Elevado de strong-evidence para confirmed (conflito 15 do STATUS resolvido como
+        "filho"; ver a nota da família desta data). O título de herdeiros de Ladisláo, de 1867, arrola-o
+        sob "Filhos" como n.º 4, "Francisco Leocadio de Tolledo viuvo casado que foi com Maria Joaquina
+        de Jesus fallecida antes da morte do inventariado" — o padrão dos filhos (o nome, depois "casado
+        com" a mulher), enquanto as filhas entram com o próprio nome (PRB-0009 gen1, relido na imagem em
+        2026-12-21); ele chama José Cezário de "meu Irmão" (1859, PRB-0008 fl.46); a partilha de 1885
+        lança-o como "Quinto filho. Francisco Leocadio de Toledo, Viuvo de Dona Maria Joaquina de Jezus"
+        na metade de Ladisláo, na mesma forma de "Terceiro Filho. Dona Ignez Umbelina de Toledo, viuva
+        de José Pedro da Silva" (PRB-0006 fl.364–365, lido na imagem). A nota anterior aqui (que a
+        mulher morreu antes de Ladisláo e que a data de óbito dele era desconhecida) fica superada: ela
+        morreu em 1866, depois de Ladisláo (E-0162), e ele em 6 de setembro de 1883 (E-0163).
   notes: []
 - person_id: P-0063
   parent_relationships:
@@ -131,11 +181,17 @@ documented_children:
   source_ids:
   - PRB-0006
   - PRB-0009
+  - PRB-0020
   note: >-
     Child #6 of Ladisláo × Mathilde per PRB-0009-gen1 ("Cesario [José?] de Tolledo,
     casado com Maria [José?/Joze?] de Jesus"); also appears as the inventariante of
     Mathilde's 1879 estate (PRB-0006). A DISTINCT person from his brother José Cezário
-    de Toledo Lima (P-0054) — the near-identical names are a documented trap.
+    de Toledo Lima (P-0054) — the near-identical names are a documented trap. 2026-12-21:
+    in the 1884 prestação de contas of that estate he calls Ladisláo and Mathilde "seus
+    finados pais Ladislao Egydio Ferr.a de Toledo e D. Mathilde Maria de Jesus" and calls
+    Lindolpho José de Toledo (Francisco Leocádio's son, F-0030) "seu genro" (PRB-0020, images
+    00283 and 00307, read on the image) — so Lindolpho's wife, Carlota (Baldoina) de Toledo,
+    was his daughter [INFERENCE from the word "genro"].
 - name: Maria Perpétua da Silva
   source_ids:
   - PRB-0009
@@ -182,7 +238,8 @@ notes:
     item 1's husband (Antonio Zeferino de Toledo) as the child; corrected 7 August 2026
     when PRB-0009-gen1 was read directly — Maria Perpétua da Silva is the child.
 - text: >-
-    MATERIAL CONFLICT (2026-08-08, conflict #15): the 1882 embargos judgment transcript
+    [SUPERSEDED 2026-12-21 — conflict #15 resolved, see the note of that date] MATERIAL
+    CONFLICT (2026-08-08, conflict #15): the 1882 embargos judgment transcript
     (ladislao-1867-part05-pp309-387.md, p.383) reads "D. Maria Joaquina de Jesus,
     mulher de Francisco Leocadio de Toledo, sobreviveu ao seu pai Ladislão Eygidio
     Ferreira de Toledo." This places Maria Joaquina as Ladisláo's DAUGHTER and Francisco
@@ -195,7 +252,16 @@ notes:
     Ladisláo × Mathilde found in partilha precatórias: "Marianna Claudina × Francisco
     Mendes Ferreira" and "Francisca Amelia × José Mendes Pereira Junior" — would bring
     the total to 10 children; not yet added as documented_children pending image
-    verification. (b) Aureliano de Sales Toledo appears to have had a second wife: "D.
+    verification. [(a) UPDATED 2026-12-21: not children. The 1881 certidão dos herdeiros
+    (PRB-0009 fl.180v, held) lists "D. Marianna Claudina de Tolledo casada que foi com
+    Francisco Mendes Pereira (fallecido)" and "Dona Francisca Emilia de Toledo casada com José
+    Mendes Pereira Junior" among the "descendentes dos herdeiros fallecidos" of Mathilde — in
+    the run that follows Maria Perpétua da Silva × Antonio Zeferino de Toledo's line, so
+    probably their children, i.e. grandchildren of this couple [INFERENCE from the order of the
+    list]. The 1884 prestação de contas (PRB-0020, image 00269) adds that "D. Mariana Claudina
+    de Toledo" died intestate on 6 December 1882, one of the "co-herdeiros" whose heirs were
+    already described. She is NOT Claudina Brandina de Jesus (P-0055), José Cezário's widow.
+    Neither is modelled.] (b) Aureliano de Sales Toledo appears to have had a second wife: "D.
     Francisca de Paula Candida" — identified in the transcript; this may explain the
     conflict between PRB-0009 ("Marciana/Marianna") and PRB-0006 p5b ("Marianna
     Euphragia, já fallecida") if Marianna Euphragia was the first wife (dead by 1879)
@@ -204,9 +270,86 @@ notes:
     died c. 15 October 1880, Fazenda da Concórdia — from the transcript; image needed.
     (d) Partition of the Matilde estate was formally closed 3 November 1885.
 - text: >-
-    Parentage tier of P-0061 (Francisco Leocádio) downgraded confirmed →
+    [SUPERSEDED 2026-12-21 — the tier is confirmed again now that conflict #15 is resolved; see
+    the note of that date] Parentage tier of P-0061 (Francisco Leocádio) downgraded confirmed →
     strong-evidence on 2026-08-13 (confidence-tier audit): PRB-0009 lists him as
     Ladisláo's child, but material conflict #15 (the 1882 embargos transcript
     reading him as son-in-law, not son) is unresolved, so 'confirmed' — which
     requires no material unresolved conflict — is not warranted. See STATUS.md
     conflict #15.
+- text: >-
+    2026-12-21 — STATUS CONFLICT 15 RESOLVED: Francisco Leocádio de Toledo (P-0061) was Ladisláo ×
+    Mathilde's SON; his wife Maria Joaquina de Jesus (P-0062) was their daughter-in-law. The
+    son-in-law reading rested on one phrase of the 1882 judgment, read as "her father". Read on the
+    page images of Ladisláo's inventário (producer's FOCUSED PDF, 2026-12-21), the judgment
+    (p.382–384, fl.191–192, Leopoldina 29 April 1882, Joaquim Canuto de Figueiredo) says: "Recebo os
+    embargos de f. 122, porquanto, como se vê do ventre dos autos, prova-se que D. Maria Joaquina de
+    Jesus, mulher de Francisco Leocadio de Toledo, sobreviveu ao seu pai Ladislau Egydio Ferreira de
+    Toledo, contra o que declarou a inventariante á f.3, descrevendo-a como fallecida antes de seu
+    pai. Deste engano resultou ser ella excluida das partilhas, e seus filhos, como representantes,
+    segundo consta de f.s a f.s. Deste modo estão nullas as partilhas por não serem nellas
+    contemplados herdeiros necessarios e legitimos." "Seu pai" is a Portuguese possessive that can
+    refer to her or to her husband, the last person named. The embargos the judge received
+    (p.242–243, fl.122–122v, filed by D. Ignez Umbelina de Toledo, the minor Eudoxia, and "Lindolpho
+    J.e de Toledo e sua m.er D. Carlota, Antonia Augusta de Toledo e Adolpho Benevides de Toledo,
+    f.os de Fran.co Leocadio de Toledo e da finada D. Maria Joaquina de Jesus") settle the referent:
+    they describe her only as "D. Maria Joaquina de Jesus, m.er de Fran.co Leocadio de Toledo e mãe
+    dos emb.tes", who did not die "antes do inventariado" but "em 1866, 11 annos depois do
+    inventariado", and they claim for "os herdeiros necessarios e menores da sobredita D. Maria" —
+    her own heirs, to her meação in her husband's share. Nowhere is she called the inventariado's
+    daughter. The f.3 the judge cites is, by its wording, the 1867 título (PRB-0009 gen1, re-read on the image),
+    which lists under "Filhos" no. 4 "Francisco Leocadio de Tolledo viuvo casado que foi com Maria
+    Joaquina de Jesus fallecida antes da morte do inventariado", in the sons' pattern. The court's
+    own execution of the judgment, the 1885 partilha of both halves, enters "Quinto filho. Francisco
+    Leocadio de Toledo, Viuvo de Dona Maria Joaquina de Jezus, finados, depois do inventariado esta
+    e aquelle depois dos inventariados", in the form of "Terceiro Filho. Dona Ignez Umbelina de
+    Toledo, viuva de José Pedro da Silva" (PRB-0006 fl.364–365, read on the image), and passes "a meação de Dona Maria Joaquina" to her six children (per the producer's reading of p.562, not held). Mathilde's 1879 título, written by her son
+    Cezario José, lists "Francisco Leocadio de Tolledo, viuvo que é da finada D. Maria Joaquina de
+    Jezus" as heir no. 2 in his own right (PRB-0006 fl.7–7v, read on the image). With these, the
+    family's own words become literal: "meu Irmão" (1859, PRB-0008 fl.46), "Por minha Mãy" (1873,
+    PRB-0009 fl.75v; 1876, PRB-0017 img 00285), "filho de Dona Mathilde" (1877, PRB-0017 img 00324)
+    and Mathilde's "meu filho Francisco Leocadio de Toledo" (1877, PRB-0020 img 00287). Implemented:
+    the P-0061 parent links stay and return to confirmed; P-0062 keeps her deliberate omission
+    (parents unknown). The superseded reading — Maria Joaquina as Ladisláo's daughter, Francisco
+    Leocádio as son-in-law — is kept above and in the producer's findings (armond-toledo.md l.1639,
+    l.2098); the argument there that the 1839 census "Francisco" (aged about 10) could not be him
+    falls with it [INFERENCE]. Eliza Balbina de Toledo (P-0017) and Simplício (P-0016) remain first
+    cousins, now through their fathers, as the 1871 dispensation states (PAR-0143).
+  text_pt: >-
+    2026-12-21 — CONFLITO 15 DO STATUS RESOLVIDO: Francisco Leocádio de Toledo (P-0061) era FILHO de
+    Ladisláo × Mathilde; a mulher dele, Maria Joaquina de Jesus (P-0062), era nora deles. A leitura
+    "genro" assentava numa frase da sentença de 1882 lida como "o pai dela". Lida nas imagens das
+    páginas do inventário de Ladisláo (PDF FOCUSED do produtor, 2026-12-21), a sentença (p.382–384,
+    fl.191–192, Leopoldina, 29 de abril de 1882, Joaquim Canuto de Figueiredo) diz: "Recebo os
+    embargos de f. 122, porquanto, como se vê do ventre dos autos, prova-se que D. Maria Joaquina de
+    Jesus, mulher de Francisco Leocadio de Toledo, sobreviveu ao seu pai Ladislau Egydio Ferreira de
+    Toledo, contra o que declarou a inventariante á f.3, descrevendo-a como fallecida antes de seu
+    pai. Deste engano resultou ser ella excluida das partilhas, e seus filhos, como representantes,
+    segundo consta de f.s a f.s. Deste modo estão nullas as partilhas por não serem nellas
+    contemplados herdeiros necessarios e legitimos." "Seu pai" é um possessivo que pode referir-se a
+    ela ou ao marido, a última pessoa nomeada. Os embargos recebidos pelo juiz (p.242–243,
+    fl.122–122v, de D. Ignez Umbelina de Toledo, da menor Eudoxia e de "Lindolpho J.e de Toledo e
+    sua m.er D. Carlota, Antonia Augusta de Toledo e Adolpho Benevides de Toledo, f.os de Fran.co
+    Leocadio de Toledo e da finada D. Maria Joaquina de Jesus") resolvem o referente: descrevem-na
+    só como "D. Maria Joaquina de Jesus, m.er de Fran.co Leocadio de Toledo e mãe dos emb.tes", que
+    não morreu "antes do inventariado" mas "em 1866, 11 annos depois do inventariado", e reclamam
+    por "os herdeiros necessarios e menores da sobredita D. Maria" — os herdeiros dela, quanto à
+    meação dela no quinhão do marido. Em parte alguma é chamada filha do inventariado. A f.3 citada
+    pelo juiz é, pela redação, o título de 1867 (PRB-0009 gen1, relido na imagem), que arrola sob "Filhos", n.º 4,
+    "Francisco Leocadio de Tolledo viuvo casado que foi com Maria Joaquina de Jesus fallecida antes
+    da morte do inventariado", no padrão dos filhos. A execução da sentença pelo próprio juízo, a
+    partilha de 1885 das duas metades, lança "Quinto filho. Francisco Leocadio de Toledo, Viuvo de
+    Dona Maria Joaquina de Jezus, finados, depois do inventariado esta e aquelle depois dos
+    inventariados", na forma de "Terceiro Filho. Dona Ignez Umbelina de Toledo, viuva de José Pedro
+    da Silva" (PRB-0006 fl.364–365, lido na imagem), e passa "a meação de Dona Maria Joaquina" aos seis filhos dela (segundo a leitura do produtor da p.562, não guardada). O título de Mathilde de 1879, feito pelo filho Cezario José, arrola "Francisco
+    Leocadio de Tolledo, viuvo que é da finada D. Maria Joaquina de Jezus" como herdeiro n.º 2 por
+    direito próprio (PRB-0006 fl.7–7v, lido na imagem). Com isto, as palavras da própria família
+    passam a ser literais: "meu Irmão" (1859, PRB-0008 fl.46), "Por minha Mãy" (1873, PRB-0009
+    fl.75v; 1876, PRB-0017 img 00285), "filho de Dona Mathilde" (1877, PRB-0017 img 00324) e o "meu
+    filho Francisco Leocadio de Toledo" de Mathilde (1877, PRB-0020 img 00287). Aplicado: os
+    vínculos de filiação de P-0061 ficam e voltam a confirmed; P-0062 mantém a omissão deliberada
+    (pais desconhecidos). A leitura superada — Maria Joaquina filha de Ladisláo, Francisco Leocádio
+    genro — fica registrada acima e nas conclusões do produtor (armond-toledo.md l.1639, l.2098);
+    cai com ela o argumento de que o "Francisco" de cerca de 10 anos do censo de 1839 não podia ser
+    ele [INFERÊNCIA]. Eliza Balbina de Toledo (P-0017) e Simplício (P-0016) continuam primos-irmãos,
+    agora pelos pais, como diz a dispensa de 1871 (PAR-0143).

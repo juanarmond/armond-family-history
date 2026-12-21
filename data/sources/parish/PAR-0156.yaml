@@ -1,0 +1,105 @@
+schema_version: 1
+id: PAR-0156
+title: >-
+  Burial register entry of João Rodrigues "de Eusébia", died 19 January 1755, São Martinho de
+  Ruivães (Braga, Portugal)
+title_pt: >-
+  Assento de óbito de João Rodrigues "de Eusébia", falecido em 19 de janeiro de 1755, São Martinho
+  de Ruivães (Braga, Portugal)
+record_type: Parish burial register entry (óbito, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+reading_reliability: complete
+event_date:
+  kind: exact
+  value: "1755-01-19"
+  original_text: >-
+    "Aos dezanove dias do mes de Janeiro de mil e sete centos e sincoenta e sinco annos, faleceo"
+event_place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+repository:
+  name: >-
+    Arquivo Distrital de Braga (Universidade do Minho), digitised parish registers
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho), Arquidiocese de Braga; original registers
+    held by the Arquivo Distrital de Braga
+  collection: Registos paroquiais de São Martinho de Ruivães (PT/UM-ADB/PRQ/PVRM14)
+  book: "Deaths, book 0039 (1753–1800); second entry of the left-hand page"
+  image: Digital frame 00551
+  catalogue_reference: >-
+    PT/UM-ADB/PRQ/PVRM14/003/0039 (ADB description id 1015542), digital frame 00551. Delivered
+    through the research/from-retrieval/ handoff dfb7e146… as
+    rec-rodrigues-valle-joao-pai-obito-1755-ruivaes.jpg (producer path
+    evidence/images/rec-rodrigues-valle-joao-pai-obito-1755-ruivaes.jpg) and promoted 2026-12-21.
+  repository_path: evidence/parish/PAR-0156-joao-rodrigues-death-1755-ruivaes.jpg
+access_date: "2026-12-21"
+language: pt-PT
+transcription: >-
+  [São Martinho de Ruivães, livro de óbitos (PVRM14/003/0039), segunda entrada da página da
+  esquerda; frame 00551. Read on the image 2026-12-21 with enlarged crops. " / " marks a line
+  break.]
+
+  [Margin:] "Teve 1.o, 2.o e 3.o off.o de 7 padres cada hu' e 9 lições"
+
+  "Aos dezanove dias do mes de Janeiro de mil e sete centos / e sincoenta e sinco annos, faleceo da
+  vida presente com / os Sacramentos da Penitencia, Eucharistia, e extrema un-/ção, João Rodriguez
+  de [uncertain: Eusevia] desta villa e freguezia / de São Martinho de Ruivaes, e foi sepultado
+  dentro / da Igreja Matriz desta freguezia: fes testamento, no / qual, alem dos usos e costumes,
+  dispos o que delle cons-/ta quanto ao pio: dia, mes, e era ut supra. / O R.dor Fran.co X.er Fr.a
+  de Az.do"
+
+  [The byname after "Rodriguez de" sits under the archive's watermark; it reads "Eusevia" (Eusébia),
+  matching "João Roiz de Euzebia" in his son's 1781 will (PAR-0163). The other entries of the
+  opening (the end of a will, Gabriel …, Maria Gonçalves widow of Fernando Gonçalves, Anna de Penna,
+  Maria Rodrigues, 1755) are of other people and are not transcribed.]
+abstract: >-
+  Original Ruivães burial entry: on 19 January 1755 João Rodrigues "de Eusébia", of the villa and
+  parish of São Martinho de Ruivães, died with the sacraments and was buried inside the Matriz; he
+  made a will. This is the death of João Rodrigues (P-0080), father of João Rodrigues Valle
+  (P-0078); "de Eusébia" is the byname from his mother, Eusébia Francisca (P-0089).
+abstract_pt: >-
+  Assento original de óbito em Ruivães: a 19 de janeiro de 1755 faleceu com os sacramentos João
+  Rodrigues "de Eusébia", da vila e freguesia de São Martinho de Ruivães, sepultado dentro da
+  Matriz; fez testamento. É o óbito de João Rodrigues (P-0080), pai de João Rodrigues Valle
+  (P-0078); "de Eusébia" é o apelido tomado da mãe, Eusébia Francisca (P-0089).
+reliability:
+  assessment: >-
+    Direct primary evidence of the death, date and place. Identity with P-0080 is strong-evidence:
+    the byname "de Eusébia" (used for him in his son's 1781 will, PAR-0163, and reported in his
+    grandson's 1751 Borda do Campo baptism), "desta villa", the date (before his brother Inácio's
+    will of 9 March 1758, which calls him "o defunto meu Irmão João Roiz", PAR-0162) and Joanna
+    Gonçalves's widowhood of "João Rodriguez desta villa" in 1762 (PAR-0158) all fit; no wife is
+    named. The retrieval side reports reading the whole 1663–1800 death run and finding no other
+    burial of him.
+  informant: >-
+    Reitor Francisco Xavier Ferreira de Azevedo, São Martinho de Ruivães (1755).
+  limitations: >-
+    No age or wife is named; the byname is read under a watermark. His will was a separate (notarial
+    or private) document and is not held.
+digital_file:
+  path: evidence/parish/PAR-0156-joao-rodrigues-death-1755-ruivaes.jpg
+  sha256: "0852d5828f27b81a0416b984671055ff59442a0ec987ae200108ae356d182b1a"
+linked_people:
+- P-0080
+linked_families: []
+linked_events:
+- E-0170
+linked_places: []
+private: false
+notes:
+- text: >-
+    Provenance. Read and filed by the retrieval agent in its 2026-12-20 colonial-ancestors research
+    (findings/armond-toledo.md §"★★ 2026-12-20 (d)") as
+    rec-rodrigues-valle-joao-pai-obito-1755-ruivaes.jpg; synced in handoff dfb7e146…; read on the
+    image here and promoted 2026-12-21 on the owner's instruction (owner 2026-12-21: 'please do your
+    work' (drop dfb7e146)). The held file is byte-identical to the producer file (SHA-256 checked).
+  text_pt: >-
+    Proveniência. Lido e arquivado pelo agente de recolha na sua pesquisa dos antepassados coloniais
+    de 2026-12-20 (findings/armond-toledo.md §"★★ 2026-12-20 (d)") como
+    rec-rodrigues-valle-joao-pai-obito-1755-ruivaes.jpg; sincronizado na entrega dfb7e146…; lido na
+    imagem aqui e promovido a 2026-12-21 por instrução do proprietário (owner 2026-12-21: 'please do
+    your work' (drop dfb7e146)). O ficheiro guardado é idêntico byte a byte ao do produtor (SHA-256
+    verificado).

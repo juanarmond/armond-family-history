@@ -4,22 +4,24 @@ event_type: birth
 date:
   kind: unknown
   text: >-
-    No age or birth date is stated in PAR-0025; only the birthplace.
-place_text: >-
-  Villa de Itu, Bispado de São Paulo, Brazil
+    No age or birth date is stated in PAR-0025, PAR-0178 or PAR-0179; only the birthplace.
+place_text: Villa de Itu, Bispado de São Paulo, Brazil
 participants:
 - person_id: P-0067
   role: principal
+- person_id: P-0172
+  role: parent
+- person_id: P-0173
+  role: parent
 status: strong-evidence
 source_ids:
 - PAR-0025
+- PAR-0178
+- PAR-0179
 notes:
 - text: >-
-    Birthplace: the Villa de ITU, Bispado de São Paulo, stated in her granddaughter's 1777
-    Piracatu baptism (PAR-0025): "Maria Francisca Cordeira, natural da Villa de Ytù [Itu],
-    Bispado de S. Paulo". Corrected read (2026-09-10, re-examination of the image): the earlier
-    "Ouru/Ouro" reading is superseded and was internally impossible — Ouro Preto is in the
-    Bispado de Mariana, not the "Bispado de S. Paulo" the entry names, whereas Itu is a São
-    Paulo vila. Independently corroborated by the owner: the couple's marriage act (Paracatu,
-    not yet catalogued) also gives her origin as Itu and points to her baptism at N.S. da
-    Candelária de Itu, 1737 — the next record to retrieve (it would name her parents).
+    Birthplace: the Villa de ITU, Bispado de São Paulo, stated in her granddaughter's 1777 Piracatu baptism (PAR-0025): "Maria Francisca Cordeira, natural da Villa de Ytù [Itu], Bispado de S. Paulo". Corrected read (2026-09-10, re-examination of the image): the earlier "Ouru/Ouro" reading is superseded and was internally impossible — Ouro Preto is in the Bispado de Mariana, not the "Bispado de S. Paulo" the entry names, whereas Itu is a São Paulo vila. Independently corroborated by the owner: the couple's marriage act (Paracatu, not yet catalogued) also gives her origin as Itu and points to her baptism at N.S. da Candelária de Itu, 1737 — the next record to retrieve (it would name her parents).
+- text: >-
+    Updated 2026-12-21. Her children's Manga baptisms repeat the origin — "natural da Villa de Otû Bispado de São Paulo" (1765, PAR-0178), "natural da Vila de Otû" (1775, PAR-0179) — and name her parents, Francisco Leme do Prado and Francisca Cordeyra (de Godoy), "da mesma terra da May" (P-0172 × P-0173, now on this event as parents). The parents are no longer the open question; her own 1737 Itu baptism (FamilySearch image ft_sp-batismo-maria-francisca-cordeira-3SGV-L, reviewed-lead 2026-12-17: "Maria, daughter of Francisco Leme do Prado × Francisca Cordeira") is now a candidate for promotion, since its parents and town match these records — it would give the date. Not done here (not in this task's files).
+  text_pt: >-
+    Atualizado em 2026-12-21. Os batismos dos filhos na Manga repetem a origem — "natural da Villa de Otû Bispado de São Paulo" (1765, PAR-0178), "natural da Vila de Otû" (1775, PAR-0179) — e nomeiam os pais dela, Francisco Leme do Prado e Francisca Cordeyra (de Godoy), "da mesma terra da May" (P-0172 × P-0173, agora neste evento como pais). Os pais deixam de ser a questão em aberto; o seu próprio batismo em Itu de 1737 (imagem do FamilySearch ft_sp-batismo-maria-francisca-cordeira-3SGV-L, reviewed-lead em 2026-12-17: "Maria, filha de Francisco Leme do Prado × Francisca Cordeira") passa a candidato a promoção, porque os pais e a vila coincidem com estes registos — daria a data. Não feito aqui (fora dos ficheiros desta tarefa).

@@ -1,0 +1,83 @@
+schema_version: 1
+id: F-0083
+partners:
+- person_id: P-0164
+  role: spouse
+- person_id: P-0165
+  role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+  - PAR-0167
+  - PAR-0169
+  notes:
+  - text: >-
+      João Machado Pestana (P-0164) × Anna Pereira Maciel (P-0165), of the parish of Nossa Senhora do
+      Rosário, Rosais, Ilha de São Jorge. Named as a couple ("e de sua mulher") as the paternal
+      grandparents of Manoel, baptised at the Borda do Campo in 1749 (PAR-0167: "Joaõ Machado Pestana e
+      de sua mulher Anna Pereira Maciel da d.a freg.a"), and as the parents of Bento Machado Pereira,
+      married at Rosais in 1739 (PAR-0169: "Joam Machado Pestana ja defunto e de sua m.er Anna Pereira
+      Maciel"). Two independent primary records; strong-evidence rather than confirmed because joining
+      them rests on the identity of names and parish. No marriage record of the couple is located
+      (Rosais marriages 1691–1711 searched by the retrieval agent, negative).
+    text_pt: >-
+      João Machado Pestana (P-0164) × Anna Pereira Maciel (P-0165), da freguesia de Nossa Senhora do
+      Rosário, Rosais, Ilha de São Jorge. Nomeados como casal ("e de sua mulher") como avós paternos de
+      Manoel, batizado na Borda do Campo em 1749 (PAR-0167: "Joaõ Machado Pestana e de sua mulher Anna
+      Pereira Maciel da d.a freg.a"), e como pais de Bento Machado Pereira, casado nos Rosais em 1739
+      (PAR-0169: "Joam Machado Pestana ja defunto e de sua m.er Anna Pereira Maciel"). Dois registos
+      primários independentes; evidência forte e não confirmada porque juntá-los assenta na identidade
+      de nomes e freguesia. Não se localizou o casamento do casal (casamentos dos Rosais 1691–1711
+      pesquisados pelo agente de recolha, negativo).
+children:
+- person_id: P-0094
+  parent_relationships:
+  - parent_id: P-0164
+    relationship_type: unknown
+    status: strong-evidence
+    source_ids:
+    - PAR-0167
+    notes:
+    - text: >-
+        Named father of Manoel Machado Pestana (P-0094) in the grandparent clause of P-0094's son
+        Manoel's 1749 baptism (PAR-0167): "neto por parte paterna de Joaõ Machado Pestana e de sua
+        mulher Anna Pereira Maciel". A single grandchild's record: strong-evidence.
+      text_pt: >-
+        Nomeado pai de Manoel Machado Pestana (P-0094) na cláusula de avós do batismo do filho deste,
+        Manoel, em 1749 (PAR-0167): "neto por parte paterna de Joaõ Machado Pestana e de sua mulher Anna
+        Pereira Maciel". Um único registo de um neto: evidência forte.
+  - parent_id: P-0165
+    relationship_type: unknown
+    status: strong-evidence
+    source_ids:
+    - PAR-0167
+    notes: []
+  notes: []
+documented_children:
+- name: Bento Machado Pereira
+  source_ids:
+  - PAR-0169
+  lifespan: fl. 1739 (married at Rosais 10 May 1739)
+  note: >-
+    Married Martha do Rozario at Nossa Senhora do Rosário, Rosais, on 10 May 1739 as "filho de Joam
+    Machado Pestana ja defunto e de sua m.er Anna Pereira Maciel" (PAR-0169); a native of Rosais.
+    Brother of Manoel Machado Pestana (P-0094) on strong-evidence: the identity of his parents with
+    this couple rests on the exact match of both names in the same parish. Long deceased.
+event_ids: []
+notes:
+- text: >-
+    Parents of Manoel Machado Pestana (P-0094), and so the paternal grandparents of Izabel Ribeira
+    (P-0079). Modelled 2026-12-21 from the 1749
+    Borda do Campo baptism (PAR-0167), which names them, and the 1739 Rosais marriage of their son
+    Bento (PAR-0169), which shows João dead by May 1739 (E-0186). Both described as of the parish of
+    Nossa Senhora do Rosário dos Rosais, São Jorge. A Rosais burial of 12 February 1752 of "Anna Per.a",
+    aged about eighty, widow of "Joaõ M[...] [surname illegible]", is a candidate for Anna Pereira
+    Maciel but is not promoted (the husband's surname cannot be read; triaged reviewed-lead).
+  text_pt: >-
+    Pais de Manoel Machado Pestana (P-0094) e, portanto, avós paternos Pestana de Izabel Ribeira
+    (P-0079). Modelados em 2026-12-21 a partir do batismo de 1749 na Borda do Campo (PAR-0167), que os
+    nomeia, e do casamento de 1739 nos Rosais do filho Bento (PAR-0169), que mostra João morto em maio
+    de 1739 (E-0186). Ambos descritos como da freguesia de Nossa Senhora do Rosário dos Rosais, São
+    Jorge. Um óbito dos Rosais de 12 de fevereiro de 1752 de "Anna Per.a", de cerca de oitenta anos,
+    viúva de "Joaõ M[...] [apelido ilegível]", é candidato para Anna Pereira Maciel mas não é promovido
+    (o apelido do marido não se lê; triado como reviewed-lead).

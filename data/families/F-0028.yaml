@@ -11,9 +11,7 @@ partner_relationship:
   - PAR-0018
   notes:
   - text: >-
-      Joaquim José Ferreira de Toledo and Ritta Angélica Rodrigues married 1783 at
-      Barbacena (Piedade da Borda do Campo), per their own marriage register
-      (PAR-0018), which also names both of their parent couples.
+      Joaquim José Ferreira de Toledo and Ritta Angélica Rodrigues married 1783 at Barbacena (Piedade da Borda do Campo), per their own marriage register (PAR-0018), which also names both of their parent couples.
 children:
 - person_id: P-0056
   parent_relationships:
@@ -25,19 +23,14 @@ children:
     - PAR-0018
     - PAR-0017
     - PRB-0010
+    - PRB-0022
     notes:
     - text: >-
-        Confirmed (1 August 2026) by Ladisláo's own 9 September 1787 Barbacena baptism
-        (PAR-0019): "baptizou … a Ladisláo, filho legitimo de [Joaquim] José Ferreira
-        de Toledo e de Dona Ritta Angelica Rodriguez". The base scan was ink-bled and
-        illegible; the filiation was recovered by image processing (the …-alt scan,
-        the retrieval "Target A"). The parents and the 9-Sep-1787 date are clearly
-        legible on the recovery; the child's own forename is faded, so the
-        identification of that child as our Ladisláo also rested on the index and the
-        1821 corroboration (PAR-0017). Now independently and directly confirmed by the
-        1833 Barbacena inventory of Rita Angélica's estate (PRB-0010), which lists
-        "Ladisláo Egídio Ferreira" as child #1 of the couple among their thirteen
-        children.
+        Confirmed (1 August 2026) by Ladisláo's own 9 September 1787 Barbacena baptism (PAR-0019): "baptizou … a Ladisláo, filho legitimo de [Joaquim] José Ferreira de Toledo e de Dona Ritta Angelica Rodriguez". The base scan was ink-bled and illegible; the filiation was recovered by image processing (the …-alt scan, the retrieval "Target A"). The parents and the 9-Sep-1787 date are clearly legible on the recovery; the child's own forename is faded, so the identification of that child as our Ladisláo also rested on the index and the 1821 corroboration (PAR-0017). Now independently and directly confirmed by the 1833 Barbacena inventory of Rita Angélica's estate (PRB-0010), which lists "Ladisláo Egídio Ferreira" as child #1 of the couple among their thirteen children.
+    - text: >-
+        Added 2026-12-21: the 1837 inventário of Joaquim José (PRB-0022) lists "Ladisláu Egidio Ferreira d'Toledo, cazado, de idade cincoenta annos" as heir no. 3 among "os filhos que ficarão do Consorcio contrahido com Dona Ritta Angelica Rodrigues" — a third independent statement of this parentage.
+      text_pt: >-
+        Acrescentado em 2026-12-21: o inventário de Joaquim José de 1837 (PRB-0022) arrola "Ladisláu Egidio Ferreira d'Toledo, cazado, de idade cincoenta annos" como herdeiro n.º 3 entre "os filhos que ficarão do Consorcio contrahido com Dona Ritta Angelica Rodrigues" — terceira declaração independente desta filiação.
   - parent_id: P-0058
     relationship_type: biological
     status: confirmed
@@ -46,6 +39,7 @@ children:
     - PAR-0018
     - PAR-0017
     - PRB-0010
+    - PRB-0022
     notes: []
   notes: []
 documented_children:
@@ -54,119 +48,83 @@ documented_children:
   - PAR-0020
   - PRB-0010
   note: >-
-    Sister of Ladisláo (P-0056); married Antonio Dias (of Prados) at Barbacena in 1812
-    (PAR-0020), which names her parents João José Ferreira de Toledo × Ritta Angélica
-    Rodrigues. She is child #5 of the 1833 inventory (PRB-0010): "Anna, casada com
-    Antonio Dias Ladeira".
+    Sister of Ladisláo (P-0056); married Antonio Dias (of Prados) at Barbacena in 1812 (PAR-0020), which names her parents João José Ferreira de Toledo × Ritta Angélica Rodrigues. She is child #5 of the 1833 inventory (PRB-0010): "Anna, casada com Antonio Dias Ladeira".
 - name: Carolina Francelina de Toledo
   source_ids:
   - PAR-0021
   note: >-
-    Sister of Ladisláo (P-0056); married Vicente José da Cunha (of Ouro Branco) at
-    Barbacena on 22 October 1816 (PAR-0021), which names her parents "Capitão João José
-    Ferreira de Toledo" × Ritta Angélica Rodrigues. Distinct from her niece Carolina
-    Ferreira de Toledo (b.1821, Ladisláo × Matilde's daughter, PAR-0017). She may be the
-    deceased daughter "Candida ⚭ Vicente José de Ab[reu?]" of the 1833 inventory
-    (matching first husband-name, but surname and forename differ) — left uncertain.
-- name: Maria Ferreira de Toledo
+    Sister of Ladisláo (P-0056); married Vicente José da Cunha (of Ouro Branco) at Barbacena on 22 October 1816 (PAR-0021), which names her parents "Capitão João José Ferreira de Toledo" × Ritta Angélica Rodrigues. Distinct from her niece Carolina Ferreira de Toledo (b.1821, Ladisláo × Matilde's daughter, PAR-0017). She may be the deceased daughter "Candida ⚭ Vicente José de Ab[reu?]" of the 1833 inventory (matching first husband-name, but surname and forename differ) — left uncertain.
+- name: Maria Ritta de Jesus
   source_ids:
   - PRB-0010
+  - PRB-0022
   note: >-
-    Sister of Ladisláo; child #2 in the 1833 inventory (PRB-0010), recorded by forename,
-    "casada com M.el Per.a de A[ndrade?]".
-- name: Joaquim Ferreira de Toledo
+    Sister of Ladisláo; child #2 in the 1833 inventory (PRB-0010), recorded by forename, "casada com M.el Per.a de A[ndrade?]"; heir no. 1 in the 1837 inventário of her father (PRB-0022): "Maria Ritta de Jesus cazada com Manoel Pereira de Azevedo". [Corrected 2026-12-21: the husband's surname, read "A[ndrade?]" on the worn 1833 page, is "Azevedo" on the clear 1837 page; her full name is from 1837. Formerly listed here as "Maria Ferreira de Toledo", a constructed form.]
+- name: Joaquim Neuterio de Tolledo
   source_ids:
   - PRB-0010
+  - PRB-0022
   note: >-
-    Sister/brother of Ladisláo; child #3 in the 1833 inventory (PRB-0010): "Joaquim
-    [Neuterio?], casado" (second forename worn/uncertain).
-- name: Lauriana Ferreira de Toledo
+    Brother of Ladisláo; child #3 in the 1833 inventory (PRB-0010): "Joaquim [Neuterio?], casado"; heir no. 4 in the 1837 inventário (PRB-0022): "Joaquim Neuterio d'Tolledo, cazado de idade quarenta e oito annos", hence born about 1788–89 [INFERRED from the age]. [Corrected 2026-12-21: the second forename is clear in 1837; the "Sister/brother" wording and the constructed "Joaquim Ferreira de Toledo" of the earlier entry are superseded.]
+- name: Laurianna Joaquina de Tolledo
   source_ids:
   - PRB-0010
+  - PRB-0022
   note: >-
-    Sister of Ladisláo; child #4 in the 1833 inventory (PRB-0010): "Lauriana, casada com
-    Fran.co Per.a do Vale".
+    Sister of Ladisláo; child #4 in the 1833 inventory (PRB-0010): "Lauriana, casada com Fran.co Per.a do Vale"; heir no. 2 in the 1837 inventário (PRB-0022): "Laurianna Joaquina d'Tolledo cazada com Francisco Pereira do Valle". [Full name from 1837, added 2026-12-21; formerly the constructed "Lauriana Ferreira de Toledo".]
 - name: Candida Ferreira de Toledo
   source_ids:
   - PRB-0010
   note: >-
-    Sister of Ladisláo; child #6 in the 1833 inventory (PRB-0010), already deceased by
-    1833: "Candida, falecida, casada que foi com Vicente José de Ab[reu?]", leaving seven
-    children (ages 3–13) named as representantes. Possibly = Carolina Francelina (above).
+    Sister of Ladisláo; child #6 in the 1833 inventory (PRB-0010), already deceased by 1833: "Candida, falecida, casada que foi com Vicente José de Ab[reu?]", leaving seven children (ages 3–13) named as representantes. Possibly = Carolina Francelina (above).
 - name: Rita Ferreira de Toledo
   source_ids:
   - PRB-0010
   note: >-
-    Sister of Ladisláo; child #7 in the 1833 inventory (PRB-0010): "Rita, casada com
-    Patricio Barroso".
-- name: Francisco Ferreira de Toledo
+    Sister of Ladisláo; child #7 in the 1833 inventory (PRB-0010): "Rita, casada com Patricio Barroso".
+- name: Francisco Januario de Tolledo
   source_ids:
+  - PAR-0170
   - PRB-0010
+  - PRB-0022
   note: >-
-    Brother of Ladisláo; child #8 in the 1833 inventory (PRB-0010): "Francisco, casado".
+    Brother of Ladisláo; child #8 in the 1833 inventory (PRB-0010): "Francisco, casado"; heir no. 5 in the 1837 inventário (PRB-0022): "Francisco Januario d'Tolledo cazado de idade quarenta e cinco annos". Very probably the Francisco baptised at the Capela da Ressaca on 22 July 1792, "filho legitimo de Joaquim José Ferreira de Toledo, e de Ritta Angelica Rodriguez" (PAR-0170) [INFERRED: the age of 45 in 1837 fits a July 1792 birth, and the thirteen children of 1833 include only one Francisco]. [Updated 2026-12-21; formerly the constructed "Francisco Ferreira de Toledo".]
 - name: José Anastácio Ferreira de Toledo
   source_ids:
   - PRB-0010
+  - PRB-0022
   note: >-
-    Brother of Ladisláo; child #9 in the 1833 inventory (PRB-0010): "José [An]astácio,
-    casado". A collateral the retrieval FINDINGS specifically flagged.
+    Brother of Ladisláo; child #9 in the 1833 inventory (PRB-0010): "José [An]astácio, casado"; heir no. 6 in the 1837 inventário (PRB-0022): "José Anastacio Ferreira de Tolledo cazado, de idade quarenta e quatro annos", hence born about 1792–93 [INFERRED from the age]. A collateral the retrieval FINDINGS specifically flagged.
 - name: Antonio Zeferino de Toledo
   source_ids:
   - PRB-0010
   note: >-
-    Brother of Ladisláo; child #10 in the 1833 inventory (PRB-0010): "Antonio Zeferino,
-    casado". Likely the "Antonio Zeferino de Toledo" named as a parent-in-law couple in
-    the Concórdia/São Bento deed (PRB-0004) — a collateral cross-reference, not modelled.
+    Brother of Ladisláo; child #10 in the 1833 inventory (PRB-0010): "Antonio Zeferino, casado". Likely the "Antonio Zeferino de Toledo" named as a parent-in-law couple in the Concórdia/São Bento deed (PRB-0004) — a collateral cross-reference, not modelled.
 - name: João Rodrigues Ferreira de Toledo
   source_ids:
   - PRB-0010
   note: >-
-    Brother of Ladisláo; child #11 in the 1833 inventory (PRB-0010): "João Rodrigues,
-    casado" (bearing his maternal grandfather's name, João Rodrigues Valle).
+    Brother of Ladisláo; child #11 in the 1833 inventory (PRB-0010): "João Rodrigues, casado" (bearing his maternal grandfather's name, João Rodrigues Valle).
 - name: Venancio do Nascimento
   source_ids:
   - PRB-0010
   note: >-
-    Brother of Ladisláo; child #12 in the 1833 inventory (PRB-0010): "Venancio do
-    Nascimento, casado".
+    Brother of Ladisláo; child #12 in the 1833 inventory (PRB-0010): "Venancio do Nascimento, casado".
 - name: Manoel Joaquim Ferreira de Toledo
   source_ids:
   - PRB-0010
   note: >-
-    Brother of Ladisláo; child #13 in the 1833 inventory (PRB-0010): "Manoel Joaquim,
-    casado".
-event_ids: []
+    Brother of Ladisláo; child #13 in the 1833 inventory (PRB-0010): "Manoel Joaquim, casado".
+event_ids:
+- E-0190
 notes:
 - text: >-
-    Parents of Ladisláo Egídio Ferreira de Toledo (P-0056), confirmed by his 1787
-    baptism (PAR-0019) — extending Eliza's maternal Toledo line up to the Barbacena
-    Ferreira de Toledo family. The couple is further corroborated by two daughters'
-    marriages (PAR-0020 Anna Belizaria 1812; PAR-0021 Carolina Francelina 1816), which
-    record the father in the "João José" variant; his preferred form is "Joaquim José
-    Ferreira de Toledo", per his own 1786 marriage (PAR-0018), Ladisláo's 1787 baptism
-    (PAR-0019) and the legible 1810 marriage (PAR-0023). His own parents were Gaspar
-    Ferreira × Gertrudes Maria [de Toledo] (Vila Rica), now modelled as family F-0045
-    (P-0092 × P-0093); Ritta's were João Rodrigues [do Valle] × Izabel Ribeira (Borda do
-    Campo), modelled as family F-0038 (P-0078 × P-0079). Both couples are named in Joaquim
-    José and Ritta's own 1783 marriage register (PAR-0018) — informant-reported
-    parentage, held as strong-evidence; the F-0038 couple is additionally confirmed by
-    Ritta's own 1764 baptism (PAR-0049).
+    Parents of Ladisláo Egídio Ferreira de Toledo (P-0056), confirmed by his 1787 baptism (PAR-0019) — extending Eliza's maternal Toledo line up to the Barbacena Ferreira de Toledo family. The couple is further corroborated by two daughters' marriages (PAR-0020 Anna Belizaria 1812; PAR-0021 Carolina Francelina 1816), which record the father in the "João José" variant; his preferred form is "Joaquim José Ferreira de Toledo", per his own 1783 marriage (PAR-0018) [corrected 2026-12-21: this note had "1786"; the year was re-read as 1783 on 2026-09-03], Ladisláo's 1787 baptism (PAR-0019) and the legible 1810 marriage (PAR-0023). His own parents were Gaspar Ferreira × Gertrudes Maria [de Toledo] (Vila Rica) [corrected 2026-12-21: "Vila Rica" was the misread birthplace of Joaquim José; PAR-0018 reads "n.al e batiz.do na freg.a da Villa de S. João del Rey", and the parents appear in full as Gaspar Francisco Ferreira × Gertrudes Maria de Toledo in PAR-0170 and PRB-0022], now modelled as family F-0045 (P-0092 × P-0093); Ritta's were João Rodrigues [do Valle] × Izabel Ribeira (Borda do Campo), modelled as family F-0038 (P-0078 × P-0079). Both couples are named in Joaquim José and Ritta's own 1783 marriage register (PAR-0018) — informant-reported parentage, held as strong-evidence; the F-0038 couple is additionally confirmed by Ritta's own 1764 baptism (PAR-0049).
 - text: >-
-    The 1833 Barbacena inventory of Rita Angélica's estate (PRB-0010) directly names
-    the couple's thirteen children — headed by "Ladisláo Egídio Ferreira" (child #1),
-    directly confirming Ladisláo's parentage — and records that Rita died 9 February
-    1832, intestate, her widower Capitão Joaquim José being the inventariante. The other
-    twelve children are recorded as documented_children above; the seven children of the
-    deceased daughter Candida appear there as representantes (ages 3–13).
+    The 1833 Barbacena inventory of Rita Angélica's estate (PRB-0010) directly names the couple's thirteen children — headed by "Ladisláo Egídio Ferreira" (child #1), directly confirming Ladisláo's parentage — and records that Rita died 9 February 1832, intestate, her widower Capitão Joaquim José being the inventariante. The other twelve children are recorded as documented_children above; the seven children of the deceased daughter Candida appear there as representantes (ages 3–13).
 - text: >-
-    Officiant check (2026-08-12), testing the retrieval FINDINGS' claim that Ferreira
-    Armond priests officiated the family's Barbacena sacraments 1780s–1821: NOT confirmed
-    on our four held records. Legible officiants — PAR-0018 (1786 marriage): provision
-    from Dr. José Batista das Flores, celebrant Pe. Antonio Teles, signed Vig. José
-    Feliciano; PAR-0019 (1787 baptism): Vig. Dom Agostinho [Pinto] de Castro; PAR-0021
-    (1816 marriage): signed Vig. Manoel Sousa de Oliveira. The mid-entry celebrant names
-    on PAR-0020 (1812) and PAR-0021 (1816) read "Rev. Pe. José Jorge/João Ferreira
-    [surname worn]" — POSSIBLY the "José João Ferreira Armonde de Lima" the FINDINGS cite,
-    but not legible on these ink-bled scans. Bounded negative; no Armond FAN entity
-    created. A higher-resolution read of the PAR-0020/PAR-0021 celebrant lines would
-    resolve it.
+    Officiant check (2026-08-12), testing the retrieval FINDINGS' claim that Ferreira Armond priests officiated the family's Barbacena sacraments 1780s–1821: NOT confirmed on our four held records. Legible officiants — PAR-0018 (1786 marriage): provision from Dr. José Batista das Flores, celebrant Pe. Antonio Teles, signed Vig. José Feliciano; PAR-0019 (1787 baptism): Vig. Dom Agostinho [Pinto] de Castro; PAR-0021 (1816 marriage): signed Vig. Manoel Sousa de Oliveira. The mid-entry celebrant names on PAR-0020 (1812) and PAR-0021 (1816) read "Rev. Pe. José Jorge/João Ferreira [surname worn]" — POSSIBLY the "José João Ferreira Armonde de Lima" the FINDINGS cite, but not legible on these ink-bled scans. Bounded negative; no Armond FAN entity created. A higher-resolution read of the PAR-0020/PAR-0021 celebrant lines would resolve it.
+- text: >-
+    2026-12-21 — two new records of the couple. (1) The baptism of their son Francisco at the Capela da Ressaca, 22 July 1792 (PAR-0170), names all four grandparents with their origins: Gaspar Francisco Ferreira "natural do Reino" × Gertrudes Maria de Toledo "natural da Cid.e de S. Paulo"; Capitão João Rodrigues Vale of Ruivães × Dona Izabel Ribeira "natural e baptizada na Capella do Ribeirão de Barbacena". (2) One page of Joaquim José's inventário (PRB-0022, catalogued Rio Pomba, 1837): he died 11 May 1837 intestate (E-0188); his heirs begin Maria Ritta de Jesus, Laurianna Joaquina de Tolledo, Ladisláu (50), Joaquim Neuterio (48), Francisco Januario (45), José Anastacio (44) — the rest of the list is on pages not held. The documented_children above are updated from it. In 1837 two daughters are listed before Ladisláo, who was first in 1833; whether either list is in birth order is not stated [OPEN]. The marriage event (E-0190) was created on 2026-12-21.
+  text_pt: >-
+    2026-12-21 — dois novos registos do casal. (1) O batismo do filho Francisco na Capela da Ressaca, 22 de julho de 1792 (PAR-0170), nomeia os quatro avós com as naturalidades: Gaspar Francisco Ferreira "natural do Reino" × Gertrudes Maria de Toledo "natural da Cid.e de S. Paulo"; o Capitão João Rodrigues Vale de Ruivães × Dona Izabel Ribeira "natural e baptizada na Capella do Ribeirão de Barbacena". (2) Uma página do inventário de Joaquim José (PRB-0022, catalogado em Rio Pomba, 1837): faleceu a 11 de maio de 1837 sem testamento (E-0188); os herdeiros começam por Maria Ritta de Jesus, Laurianna Joaquina de Tolledo, Ladisláu (50), Joaquim Neuterio (48), Francisco Januario (45), José Anastacio (44) — o resto da lista está em páginas não guardadas. Os documented_children acima foram atualizados a partir dela. Em 1837 duas filhas vêm antes de Ladisláo, que era o primeiro em 1833; se alguma das listas segue a ordem de nascimento não é declarado [OPEN]. O evento de casamento (E-0190) foi criado em 2026-12-21.

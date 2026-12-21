@@ -9,68 +9,150 @@ partner_relationship:
   status: confirmed
   source_ids:
   - PAR-0036
+  - PAR-0158
+  - PAR-0162
+  - PAR-0163
   notes:
   - text: >-
-      João Rodrigues (P-0080) and Joanna Gonçalves (P-0081) married 13 May 1716 at
-      the Freguesia de São Martinho de Ruivais (Braga, Portugal), per PAR-0036
-      (event E-0072).
+      João Rodrigues (P-0080) and Joanna Gonçalves (P-0081) married 13 May 1716 at the Freguesia de
+      São Martinho de Ruivais (Braga, Portugal), per PAR-0036 (event E-0072).
+  - text: >-
+      2026-12-21: the union is further attested by Joanna's burial as "viuva que ficou de João
+      Rodriguez desta villa" (1762, PAR-0158), by João's brother Inácio's will ("o defunto meu Irmão
+      João Roiz e … sua molher Joanna Glz", 1758, PAR-0162) and by their son's will ("filho legitimo
+      de João Roiz [de Euzebia] e de Joanna Glz", 1781, PAR-0163).
+    text_pt: >-
+      2026-12-21: a união é ainda atestada pelo enterro de Joanna como "viuva que ficou de João
+      Rodriguez desta villa" (1762, PAR-0158), pelo testamento do irmão de João, Inácio ("o defunto
+      meu Irmão João Roiz e … sua molher Joanna Glz", 1758, PAR-0162) e pelo testamento do filho
+      ("filho legitimo de João Roiz [de Euzebia] e de Joanna Glz", 1781, PAR-0163).
 children:
 - person_id: P-0078
   parent_relationships:
   - parent_id: P-0080
     relationship_type: biological
-    status: strong-evidence
+    status: confirmed
     source_ids:
     - PAR-0035
     - PAR-0034
+    - PAR-0162
+    - PAR-0163
     notes:
     - text: >-
-        João Rodrigues Valle (P-0078) is named in his 1728 Ruivais baptism (PAR-0035)
-        as "filho legitimo de Joam Rodrigues [Valle] e sua molher Joana Gonçalues
-        desta Villa de Ruiuais". Identifying those parents with the 1716 Ruivais
-        marriage couple (PAR-0036) — same names, same parish, consistent timeline —
-        is strong-evidence.
+        João Rodrigues Valle (P-0078) is named in his 1728 Ruivais baptism (PAR-0035) as "filho
+        legitimo de Joam Rodrigues [Valle] e sua molher Joana Gonçalues desta Villa de Ruiuais".
+        Identifying those parents with the 1716 Ruivais marriage couple (PAR-0036) — same names,
+        same parish, consistent timeline — is strong-evidence.
     - text: >-
-        Citation added 2026-09-24 (under-citation audit): PAR-0034, the certified
-        Arquidiocese de Mariana transcript of his 1751 Borda do Campo marriage, states
-        the same parentage directly — "João Rodrigues Valle natural e baptizado nesta
-        mesma freguezia filho legitimo de João Rodrigues, e Joanna Gonçalves" — and its
-        closing correction fixes him as "h.[om]em de Ruvans do Arceb.o de Braga".
-        The tier is deliberately left at strong-evidence: both records give only the
-        bare names "João Rodrigues" and "Joanna Gonçalves", so the second citation
-        corroborates the parents' names but adds nothing that discriminates them from
-        any other couple of those names in Ruivais. The limiting question is the
-        identification of those parents with the 1716 Ruivais marriage couple
-        (PAR-0036) who are modelled as P-0080 × P-0081, and that identification still
-        rests on name, parish and timeline alone.
+        Citation added 2026-09-24 (under-citation audit): PAR-0034, the certified Arquidiocese de
+        Mariana transcript of his 1751 Borda do Campo marriage, states the same parentage directly —
+        "João Rodrigues Valle natural e baptizado nesta mesma freguezia filho legitimo de João
+        Rodrigues, e Joanna Gonçalves" — and its closing correction fixes him as "h.[om]em de Ruvans
+        do Arceb.o de Braga". The tier is deliberately left at strong-evidence: both records give
+        only the bare names "João Rodrigues" and "Joanna Gonçalves", so the second citation
+        corroborates the parents' names but adds nothing that discriminates them from any other
+        couple of those names in Ruivais. The limiting question is the identification of those
+        parents with the 1716 Ruivais marriage couple (PAR-0036) who are modelled as P-0080 ×
+        P-0081, and that identification still rests on name, parish and timeline alone.
+    - text: >-
+        Upgraded strong-evidence → confirmed on 2026-12-21. The limiting question named above is now
+        answered by two records that state the relationship as family: his great-uncle Inácio
+        Rodrigues Guimarães, himself "filho legitimo de Gon.lo Roiz e de s.a molher Eurebia Fran.ca"
+        of Ruivães (the parents of the 1716 groom), leaves "a meo Sobrinho João Roiz Valle filho de
+        meu Irmão João Roiz, o qual meo Sobrinho he Cazado nesta freg.a" (1758, PAR-0162); and João
+        Valle's own will declares "sou natural da freguezia de S. Martinho de Ruivaens … filho
+        legitimo de João Roiz [de Euzebia] e de Joanna Glz" (1781, PAR-0163). Superseded: the
+        strong-evidence tier of 2026-08-10 and 2026-09-24.
+      text_pt: >-
+        Elevado de strong-evidence a confirmed em 2026-12-21. A questão limitante acima tem agora
+        resposta em dois registos que declaram a relação como de família: o tio-avô Inácio Rodrigues
+        Guimarães, ele mesmo "filho legitimo de Gon.lo Roiz e de s.a molher Eurebia Fran.ca" de
+        Ruivães (os pais do noivo de 1716), deixa "a meo Sobrinho João Roiz Valle filho de meu Irmão
+        João Roiz, o qual meo Sobrinho he Cazado nesta freg.a" (1758, PAR-0162); e o testamento do
+        próprio João Valle declara "sou natural da freguezia de S. Martinho de Ruivaens … filho
+        legitimo de João Roiz [de Euzebia] e de Joanna Glz" (1781, PAR-0163). Superado: o nível
+        strong-evidence de 2026-08-10 e 2026-09-24.
   - parent_id: P-0081
     relationship_type: biological
-    status: strong-evidence
+    status: confirmed
     source_ids:
     - PAR-0035
     - PAR-0034
+    - PAR-0162
+    - PAR-0163
     notes:
     - text: >-
-        Joanna Gonçalves is named as the mother in both records cited here: the 1728
-        Ruivais baptism (PAR-0035, "sua molher Joana Gonçalues desta Villa de
-        Ruiuais") and the 1751 Borda do Campo marriage certidão of her son (PAR-0034,
-        "filho legitimo de João Rodrigues, e Joanna Gonçalves"). PAR-0034 added
-        2026-09-24 (under-citation audit); the tier stays strong-evidence for the same
-        reason as the paternal link — see the note on P-0080.
+        Joanna Gonçalves is named as the mother in both records cited here: the 1728 Ruivais baptism
+        (PAR-0035, "sua molher Joana Gonçalues desta Villa de Ruiuais") and the 1751 Borda do Campo
+        marriage certidão of her son (PAR-0034, "filho legitimo de João Rodrigues, e Joanna
+        Gonçalves"). PAR-0034 added 2026-09-24 (under-citation audit); the tier stays
+        strong-evidence for the same reason as the paternal link — see the note on P-0080.
+    - text: >-
+        Upgraded to confirmed on 2026-12-21 with the paternal link: Inácio's will names "sua molher
+        Joanna Glz" as the mother of the brother's family to which João Roiz Valle belongs
+        (PAR-0162), and João Valle's will names "Joanna Glz" his mother (PAR-0163).
+      text_pt: >-
+        Elevado a confirmed em 2026-12-21 com o vínculo paterno: o testamento de Inácio nomeia "sua
+        molher Joanna Glz" como mãe da família do irmão a que pertence João Roiz Valle (PAR-0162), e
+        o testamento de João Valle nomeia "Joanna Glz" sua mãe (PAR-0163).
   notes: []
+documented_children:
+- name: Anna Rodrigues
+  source_ids:
+  - PAR-0162
+  lifespan: "born Ruivães; unmarried and living on 9 March 1758"
+  note: >-
+    Named in her uncle Inácio Rodrigues Guimarães's will: "do defunto meu Irmão João Roiz e de sua
+    molher Joanna Glz [ficou] huã filha por nome Anna", left 200$000 toward her dowry (PAR-0162).
+    Her surname is not stated; "Rodrigues" follows her brothers'. A "Anna Roiz desta freg.a" took a
+    certified copy of her father's 1691 baptism on 22 Dec 1785 (margin of PAR-0153) [INFERENCE:
+    possibly she].
+- name: Antonio Rodrigues
+  source_ids:
+  - PAR-0162
+  - PAR-0158
+  lifespan: "born Ruivães; married by 1762"
+  note: >-
+    Named in Inácio's will as "meo Sobrinho Ant.o Roiz Irmão da dita minha Sobrinha [Anna]",
+    substitute heir of her legacy and heir of Inácio's share of his parents' house (PAR-0162); his
+    mother's 1762 burial records her deed of dowry "a seu filho Antonio Rodriguez e molher"
+    (PAR-0158).
 event_ids:
 - E-0072
 notes:
 - text: >-
-    João Rodrigues (P-0080) × Joanna Gonçalves (P-0081) of São Martinho de Ruivais,
-    Braga, Portugal; parents of João Rodrigues Valle (P-0078). Extends the maternal
-    Toledo line one generation into early-18th-century Portugal.
+    João Rodrigues (P-0080) × Joanna Gonçalves (P-0081) of São Martinho de Ruivais, Braga, Portugal;
+    parents of João Rodrigues Valle (P-0078). Extends the maternal Toledo line one generation into
+    early-18th-century Portugal.
 - text: >-
-    The couple's own parents (Gonçalo Rodrigues † × Elebia Francisca; Domingos
-    Gonçalves † × Maria Fernandes) are named in PAR-0036 and were modelled 2026-08-13
-    as P-0088 × P-0089 (F-0043) and P-0090 × P-0091 (F-0044); no records of their own
-    are located, so this G10 extension rests on the single 1716 marriage entry.
+    The couple's own parents (Gonçalo Rodrigues † × Elebia Francisca; Domingos Gonçalves † × Maria
+    Fernandes) are named in PAR-0036 and were modelled 2026-08-13 as P-0088 × P-0089 (F-0043) and
+    P-0090 × P-0091 (F-0044); no records of their own are located, so this G10 extension rests on
+    the single 1716 marriage entry.
 - text: >-
-    Union tier upgraded strong-evidence → confirmed on 2026-08-13
-    (confidence-tier audit): PAR-0036 is the couple's own 1716 Ruivais marriage
-    act (direct-primary for the union).
+    Union tier upgraded strong-evidence → confirmed on 2026-08-13 (confidence-tier audit): PAR-0036
+    is the couple's own 1716 Ruivais marriage act (direct-primary for the union).
+- text: >-
+    Superseded 2026-12-21: the note above that the parents' generation has "no records of their own"
+    and rests on one entry. Records now held: João's baptism 1691 (PAR-0153) and burial 1755
+    (PAR-0156); Joanna's baptism 1686 (PAR-0157) and burial 1762 (PAR-0158); Gonçalo × Eusébia's
+    marriage 1690 (PAR-0152), Gonçalo's burial 1708 (PAR-0154), Eusébia's burial 1746 (PAR-0155);
+    Maria Fernandes's burial 1722 (PAR-0159); Izabel Gonçalves's marriage 1714 (PAR-0160). The name
+    read "Elebia" is "Euzebia" (Eusébia). Besides João Valle, the held records name two more
+    children of the couple, Anna and Antonio (documented_children). The household byname was "de
+    Eusébia" (from João's mother). The surname "Valle" is borne by Domingos Rodrigues Valle, a
+    brother of Gonçalo Rodrigues who married Joanna's sister Izabel in 1714 (PAR-0160); a "Domingos
+    Rodrigues Valle" witnessed João Valle's 1728 baptism (PAR-0035) [INFERENCE: the same man, João
+    Valle's great-uncle and uncle by marriage].
+  text_pt: >-
+    Superado em 2026-12-21: a nota acima de que a geração dos pais "não tem registos próprios" e
+    assenta num só assento. Registos agora guardados: batismo de João 1691 (PAR-0153) e óbito 1755
+    (PAR-0156); batismo de Joanna 1686 (PAR-0157) e óbito 1762 (PAR-0158); casamento de Gonçalo ×
+    Eusébia 1690 (PAR-0152), óbito de Gonçalo 1708 (PAR-0154), óbito de Eusébia 1746 (PAR-0155);
+    óbito de Maria Fernandes 1722 (PAR-0159); casamento de Izabel Gonçalves 1714 (PAR-0160). O nome
+    lido "Elebia" é "Euzebia" (Eusébia). Além de João Valle, os registos guardados nomeiam mais dois
+    filhos do casal, Anna e Antonio (documented_children). O apelido da casa era "de Eusébia" (da
+    mãe de João). O sobrenome "Valle" é usado por Domingos Rodrigues Valle, irmão de Gonçalo
+    Rodrigues que casou em 1714 com Izabel, irmã de Joanna (PAR-0160); um "Domingos Rodrigues Valle"
+    foi testemunha do batismo de João Valle em 1728 (PAR-0035) [INFERÊNCIA: o mesmo homem, tio-avô e
+    tio por afinidade de João Valle].

@@ -6,6 +6,72 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-21 — Drop dfb7e146: the colonial ancestors above Ladisláo × Mathilde, Júlia's 1903 inventário, STATUS conflict 15 resolved
+
+Question: process the retrieval drop of 2026-12-20 (`dfb7e146…`; findings/armond-toledo.md §"★★ 2026-12-20" and its
+(b)–(d)): the Argirita civil-register checks, Júlia Ferreira Armond's 1903 inventário, the 1884 accounts of Mathilde's
+estate, and the producer's deep research on the colonial ancestors above Ladisláo × Mathilde (39 records filed,
+corrections C1–C12 proposed to the owner). Owner: "please do your work"; transfer authorised as "owner 2026-12-21: 'please
+do your work' (drop dfb7e146)". Five parallel value-gate agents; every decisive reading checked on the image here.
+
+Read and promoted (110 producer scans: 105 promoted, 4 reviewed-lead, 1 FAN; each copy SHA-256-checked):
+- **PRB-0020** (new, 61 pages) — the 1884 prestação de contas of Cezario José de Toledo, inventariante of "seus finados
+  pais Ladislao Egydio Ferr.a de Toledo e D. Mathilde Maria de Jesus" (COARPE 38406941; DGS 108695880 imgs 00262–00322).
+  Mathilde's IOU of 8 Mar 1877, signed for her "por não saber ler e nem escrever" by "meu filho Francisco Leocadio de
+  Toledo" (00287); Simplício's account with her household, Oct 1877 – Apr 1879, and his autograph receipt, Serra da
+  Concordia, 25 Jan 1881, "Simplicio Jozé Ferr.a Armond" (00290–00292); Francisco Leocádio d. 6 Sep 1883 and D. Mariana
+  Claudina de Toledo d. 6 Dec 1882, both intestate (00269); Cezario José calls Lindolpho "seu genro" (00283).
+- **PRB-0021** (new; 20 of 108 pages extracted losslessly) — the inventário of Francisco José Fernandes, Muriaé
+  1903–1908 (COARPE 43903072): his widow D. Julia Ferreira Armond had given coffee "a seu Pai Sempillcio Ferreira
+  Armo[n]d" (p.27, 18 Dec 1903); the judge: "embora esse terceiro seja pai da inventariante" (p.33, 24 Mar 1904); 1907:
+  "A rogo de Julia Ferr.a Armond / Por não poder escrever / Simplicio José Ferr.a Armond" (p.82; father or son [OPEN]).
+  Júlia added to F-0006 as a documented child (father named, mother not). The COARPE index's "Júlio Simplício Armond" is
+  a reading of "D.a Julia Simplicio Armond" (p.3); this repository never carried it.
+- **Rodrigues Valle, Ruivães and Borda do Campo** — PAR-0151–PAR-0163 and GOV-0014 (the 1773 sesmaria: "comprara a seu
+  Sogro Manoel Machado Pestana"): the 1650 and 1690 marriages, baptisms and burials 1660–1762 of P-0080/P-0081,
+  P-0088/P-0089, P-0091, Inácio Rodrigues Guimarães's 1760 will and João Rodrigues Valle's 1781 will (twelve children).
+  New P-0156–P-0163, F-0079–F-0082, E-0164–E-0181; F-0039, F-0043, F-0044 and E-0072 raised to confirmed.
+- **Machado Pestana / Izabel Ribeira** — PAR-0164 (the 1751 marriage original, "M.do Pestana"), PAR-0165–PAR-0167
+  (baptisms 1749–1754 naming all four grandparents), PAR-0168 (1745), PAR-0169 (Rosais 1739), GOV-0015 (1785: Izabel a
+  widow, made tutor of her children). New P-0164–P-0167, F-0083–F-0084, E-0182–E-0187; F-0046 raised to confirmed.
+- **Toledo apex; Mello × Cordeira** — PAR-0170 (1792: "Gaspar Francisco Ferreira natural do Reino … Gertrudes Maria de
+  Toledo natural da Cid.e de S. Paulo"), PAR-0171–PAR-0175 (São João del-Rei and Carrancas, 1739–1767), PRB-0022 (one
+  page of Joaquim José's inventário: d. 11 May "deste corrente anno", catalogued 1837, intestate), PAR-0176–PAR-0177
+  (Viana 1715, 1711), PAR-0178–PAR-0180 (Manga 1765–1780; blog photographs of the register, capped at
+  strong-evidence). New P-0168–P-0173, F-0085–F-0087, E-0188–E-0198; F-0045 raised to confirmed.
+
+Corrected (old readings kept as superseded, 2026-12-21): Joaquim José "n.al e batiz.do na freg.a da Villa de S. João del
+Rey", not Vila Rica (PAR-0018 re-read; C5; amends LOG 2026-10-08); P-0092 → Gaspar Francisco Ferreira, Portuguese, and
+P-0093 Brazilian (C6); P-0094 Manoel Machado Pestana of Rosais (C3); P-0095 born at São José del-Rei, not the Azores
+(PAR-0049 re-read); P-0079 preferred name Izabel Ribeira (C4); P-0089 Eusébia Francisca, not "Elebia" (C1); P-0088 of
+Ruivães, not "de Frades" (C2); the 1751 "natural … desta freguezia" a slip corrected in the act itself (C8); P-0066's
+1715 baptism is in PVCT43 (C7; the 2026-09-10 negative superseded); P-0064 "Tenente", not "Sargento" (C9); Manoel
+Rodrigues Valle a maternal first cousin (C10); "Lourença" = Santa Leocádia (C11).
+
+Conflict 15 resolved: son. Read on the images (producer's Ladisláo-inventário PDF; PRB-0006, PRB-0009 held): the 1882
+judgment's "sobreviveu ao seu pai Ladislau" can refer to her husband's father; the embargos it received call Maria
+Joaquina only Francisco Leocádio's wife and the embargantes' mother; the 1867 and 1879 títulos and the 1885 partilha
+("Quinto filho. Francisco Leocadio de Toledo, Viuvo de Dona Maria Joaquina") enter him as the child; Mathilde writes "meu
+filho" (1877). F-0027's links of P-0061 raised to confirmed; P-0062 a daughter-in-law of unknown parents.
+
+Not promoted: the 1655 and 1659 Ruivães marriages of a "G.lo Jorge" to a "M.a Glz" (which bride was Gonçalo's mother is
+open; reviewed-lead); the 1752 Rosais burial of an "Anna Per.a" and the 1823 Borda do Campo burial of an "Izabel
+Ribeira" (candidates; reviewed-lead); the 1731 Rosais witness entry of João Machado Pestana (FAN; no ID allocated); 88
+unheld PRB-0021 pages; the 1895 Argirita death of a Francisca Leocadia de Toledo (index only; image Center-only).
+
+Negatives (retrieval side, 2026-12-20; index searches, not register negatives): the Argirita civil registers 1889–1936
+(DGS 8161440–8161442) are FamilySearch-Center only; no Armond and no Simplício × Eliza record in the indexed Minas civil
+and Catholic collections or the Leopoldina baptisms 1878–1892; no civil registers filmed for Leopoldina or Tebas; the
+five FamilySearch-tree records of his kin (1877, 1885, 1886, 1907, 1924) do not name Simplício under any surname
+(bounded); conflicts to carry: the 1885 tutela gives Geraldo 24, and Josepha Olympia is 64 in 1924. Colonial (bounds in
+findings §(d)(6)): no marriage of Domingos Gonçalves × Maria Fernandes naming their parents in the Ruivães books 1637–1761
+(one 1665 candidate names none); no Machado Pestana baptism or marriage on Culturaçores (no Rosais baptisms online before 1749); nothing in the
+ANTT/AHU catalogues for Gaspar or Gertrudes.
+
+Open: why "Armond" (unchanged); Júlia's civil marriage (c.1898–99) and mother; Gaspar's parents (his marriage before
+1739 and Joaquim José's baptism, São João del-Rei); which Maria Gonçalves; the AEAM request to re-aim (owner; nothing
+sent); the AHU document numbers (slips "8996" and "9831" vs cited D. 8899 and D. 9783).
+
 ## 2026-12-19 — STATUS conflict 16 resolved: Simplício is José Cezário × Claudina's son; Eliza is Francisco Leocádio's daughter
 
 Question: is Simplício José Ferreira Armond (P-0016) the heir no. 6 "Simplicio José Ferreira de Tolledo" of José Cezário

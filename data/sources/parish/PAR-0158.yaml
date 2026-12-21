@@ -1,0 +1,107 @@
+schema_version: 1
+id: PAR-0158
+title: >-
+  Burial register entry of Joanna Gonçalves, widow of João Rodrigues, died 21 March 1762, São
+  Martinho de Ruivães (Braga, Portugal)
+title_pt: >-
+  Assento de óbito de Joanna Gonçalves, viúva de João Rodrigues, falecida em 21 de março de 1762,
+  São Martinho de Ruivães (Braga, Portugal)
+record_type: Parish burial register entry (óbito, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+reading_reliability: complete
+event_date:
+  kind: exact
+  value: "1762-03-21"
+  original_text: >-
+    "Aos vinte e hum dias do mes de Março de mil e sete sentos e sessenta e dous annos, faleceo"
+event_place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+repository:
+  name: >-
+    Arquivo Distrital de Braga (Universidade do Minho), digitised parish registers
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho), Arquidiocese de Braga; original registers
+    held by the Arquivo Distrital de Braga
+  collection: Registos paroquiais de São Martinho de Ruivães (PT/UM-ADB/PRQ/PVRM14)
+  book: "Deaths, book 0039 (1753–1800); second entry of the left-hand page"
+  image: Digital frame 00572
+  catalogue_reference: >-
+    PT/UM-ADB/PRQ/PVRM14/003/0039 (ADB description id 1015542), digital frame 00572. Delivered
+    through the research/from-retrieval/ handoff dfb7e146… as
+    rec-rodrigues-valle-joana-goncalves-obito-1762-ruivaes.jpg (producer path
+    evidence/images/rec-rodrigues-valle-joana-goncalves-obito-1762-ruivaes.jpg) and promoted
+    2026-12-21.
+  repository_path: evidence/parish/PAR-0158-joanna-goncalves-death-1762-ruivaes.jpg
+access_date: "2026-12-21"
+language: pt-PT
+transcription: >-
+  [São Martinho de Ruivães, livro de óbitos (PVRM14/003/0039), segunda entrada da página da
+  esquerda; frame 00572. Read on the image 2026-12-21 with an enlarged crop. " / " marks a line
+  break.]
+
+  [Margin:] "Teve 1.o, 2.o, 3.o off.o de 7 [padres] cada hu' e 9 lições"
+
+  "Aos vinte e hum dias do mes de Março de mil / e sete sentos e sessenta e dous annos, faleceo com
+  / os Sacramentos da Penitencia, Eucharistia, e / extrema unção, Joanna Gonçalves de [uncertain:
+  Euzevia] vi-/uva que ficou de João Rodriguez desta vil-/la e freguezia de São Martinho de Ruivaes,
+  / e foi sepultada no adro da Igreja Matriz / desta freguezia: fes escriptura de dote a / seu filho
+  Antonio Rodriguez e molher, da / qual constará o que dispos quanto ao pio: / dia, mes, e era ut
+  supra. / O R.dor Fran.co X.er Fr.a de Az.do"
+
+  [The byname after "Gonçalves de" sits under the archive's watermark and is read as the household
+  byname "de Eusébia". On the facing page an entry of 1762 names "Joanna Francisca molher de
+  Francisco Ferreira Velho do lugar de Santa Leocadia desta freguezia de São Martinho de Ruivaes" —
+  evidence that Santa Leocádia is a lugar of this parish. The other entries of the opening are of
+  other people and are not transcribed.]
+abstract: >-
+  Original Ruivães burial entry: on 21 March 1762 Joanna Gonçalves "de Eusébia", widow of João
+  Rodrigues of the villa and parish of São Martinho de Ruivães, died with the sacraments and was
+  buried in the churchyard; she had made a deed of dowry (escritura de dote) to her son Antonio
+  Rodrigues and his wife. This is the death of Joanna Gonçalves (P-0081), widow of João Rodrigues
+  (P-0080, †1755) and mother of João Rodrigues Valle (P-0078).
+abstract_pt: >-
+  Assento original de óbito em Ruivães: a 21 de março de 1762 faleceu com os sacramentos Joanna
+  Gonçalves "de Eusébia", viúva de João Rodrigues, da vila e freguesia de São Martinho de Ruivães,
+  sepultada no adro; tinha feito escritura de dote ao filho Antonio Rodrigues e mulher. É o óbito de
+  Joanna Gonçalves (P-0081), viúva de João Rodrigues (P-0080, †1755) e mãe de João Rodrigues Valle
+  (P-0078).
+reliability:
+  assessment: >-
+    Direct primary evidence of the death, date, place, widowhood and the husband's name. Identity
+    with P-0081 is strong-evidence: name, husband João Rodrigues of the villa, the household byname
+    "de Eusébia", and the son Antonio Rodrigues whom Inácio's 1758 will names as João Roiz × Joanna
+    Glz's son (PAR-0162).
+  informant: >-
+    Reitor Francisco Xavier Ferreira de Azevedo, São Martinho de Ruivães (1762).
+  limitations: "No age; the byname is read under a watermark."
+digital_file:
+  path: evidence/parish/PAR-0158-joanna-goncalves-death-1762-ruivaes.jpg
+  sha256: b21bd43d41fa4c8915ebc2f7f7d763055101b4968d8cffb6bf6b400e671f5c0b
+linked_people:
+- P-0081
+- P-0080
+linked_families:
+- F-0039
+linked_events:
+- E-0173
+linked_places: []
+private: false
+notes:
+- text: >-
+    Provenance. Read and filed by the retrieval agent in its 2026-12-20 colonial-ancestors research
+    (findings/armond-toledo.md §"★★ 2026-12-20 (d)") as
+    rec-rodrigues-valle-joana-goncalves-obito-1762-ruivaes.jpg; synced in handoff dfb7e146…; read on
+    the image here and promoted 2026-12-21 on the owner's instruction (owner 2026-12-21: 'please do
+    your work' (drop dfb7e146)). The held file is byte-identical to the producer file (SHA-256
+    checked).
+  text_pt: >-
+    Proveniência. Lido e arquivado pelo agente de recolha na sua pesquisa dos antepassados coloniais
+    de 2026-12-20 (findings/armond-toledo.md §"★★ 2026-12-20 (d)") como
+    rec-rodrigues-valle-joana-goncalves-obito-1762-ruivaes.jpg; sincronizado na entrega dfb7e146…;
+    lido na imagem aqui e promovido a 2026-12-21 por instrução do proprietário (owner 2026-12-21:
+    'please do your work' (drop dfb7e146)). O ficheiro guardado é idêntico byte a byte ao do
+    produtor (SHA-256 verificado).

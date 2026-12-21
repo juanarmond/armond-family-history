@@ -1,625 +1,232 @@
 schema_version: 1
 id: P-0092
-preferred_name: Gaspar Ferreira
+preferred_name: Gaspar Francisco Ferreira
 privacy: deceased
 sex: male
-nationality: Brazilian
+nationality: Portuguese
 name_variants:
+- value: Gaspar Francisco Ferreira
+  type: source
+  source_ids:
+  - PAR-0170
+  - PAR-0174
+  - PAR-0175
+  - PRB-0022
 - value: Gaspar Ferreira
   type: source
   source_ids:
   - PAR-0018
-event_ids: []
+  - PAR-0172
+  note: >-
+    Written "Gaspar Ferr.a" in PAR-0018.
+- value: Gaspar Francisco Ferr.a
+  type: source
+  source_ids:
+  - PAR-0173
+- value: Gaspar Francisco
+  type: source
+  source_ids:
+  - PAR-0171
+event_ids:
+- E-0189
+- E-0190
+- E-0191
 family_ids:
 - F-0062
 - F-0045
+deliberate_omissions:
+- field: parents
+  reason: >-
+    Not named in any held record: his son's marriage (PAR-0018), his grandson's baptism (PAR-0170) and his son's inventário (PRB-0022) give only "natural do Reino". The former parent link F-0062 (Belchior da Ponte Cardoso × Mariana Fagundes) is rejected by owner decision of 2026-10-10 (STATUS conflict 18) and kept only as history.
+  reason_pt: >-
+    Não nomeados em nenhum registo guardado: o casamento do filho (PAR-0018), o batismo do neto (PAR-0170) e o inventário do filho (PRB-0022) dão apenas "natural do Reino". O antigo vínculo de filiação F-0062 (Belchior da Ponte Cardoso × Mariana Fagundes) está rejeitado por decisão do proprietário de 2026-10-10 (conflito 18 do STATUS) e fica só como histórico.
+- field: death
+  reason: >-
+    No death record or bound is held; the 1792 baptism (PAR-0170) does not call him deceased.
+  reason_pt: >-
+    Não se guarda registo nem limite de morte; o batismo de 1792 (PAR-0170) não o diz defunto.
 notes:
 - text: >-
-    Named as the father of Joaquim José Ferreira de Toledo (P-0057) in the groom's
-    1783 Barbacena marriage act (PAR-0018): "filho leg.[itimo] de Gaspar Fer[reira]
-    e de Gertrudes M[aria] [de Toledo], de [Villa] Rica" [misread — corrected 2026-10-08: the act gives the groom as "n.al e batiz.do na freg.a de Villa Rica", his birthplace, not the parents' residence]. His wife is Gertrudes Maria
-    de Toledo (P-0093, family F-0045). No record of his own is located; birth, death
-    and own vital records are unknown. The parentage rests on the informant-reported
-    filiation in his son's marriage, not a birth/baptism, hence strong-evidence.
+    Named as the father of Joaquim José Ferreira de Toledo (P-0057) in the groom's 1783 Barbacena marriage act (PAR-0018): "filho leg.[itimo] de Gaspar Fer[reira] e de Gertrudes M[aria] [de Toledo], de [Villa] Rica" [misread — corrected 2026-10-08: the act gives the groom as "n.al e batiz.do na freg.a de Villa Rica", his birthplace, not the parents' residence]. His wife is Gertrudes Maria de Toledo (P-0093, family F-0045). No record of his own is located; birth, death and own vital records are unknown. The parentage rests on the informant-reported filiation in his son's marriage, not a birth/baptism, hence strong-evidence. [Superseded 2026-12-21: his name is "Gaspar Francisco Ferreira" (PAR-0170, PAR-0174, PAR-0175, PRB-0022); records of his own family are now held (the baptisms and marriages of his children in São João del-Rei, PAR-0171–PAR-0175), and the son's birthplace in PAR-0018 reads "da Villa de S. João del Rey", not Villa Rica (correction C5). The parentage of P-0057 is now confirmed on three records (F-0045).]
   text_pt: >-
-    Nomeado como pai de Joaquim José Ferreira de Toledo (P-0057) no assento de
-    casamento do noivo, em Barbacena em 1783 (PAR-0018): "filho leg.[itimo]
-    de Gaspar Fer[reira] e de Gertrudes M[aria] [de Toledo], de [Villa] Rica" [leitura errada — corrigido em 2026-10-08: o ato dá o noivo como "n.al e batiz.do na freg.a de Villa Rica", local de nascimento dele, não residência dos pais]. Sua
-    esposa é Gertrudes Maria de Toledo (P-0093, família F-0045). Nenhum registro
-    próprio localizado; nascimento, óbito e registros vitais próprios desconhecidos.
-    A filiação assenta na declaração informada no casamento do filho, não em um
-    registro de nascimento/batismo, portanto evidência forte.
+    Nomeado como pai de Joaquim José Ferreira de Toledo (P-0057) no assento de casamento do noivo, em Barbacena em 1783 (PAR-0018): "filho leg.[itimo] de Gaspar Fer[reira] e de Gertrudes M[aria] [de Toledo], de [Villa] Rica" [leitura errada — corrigido em 2026-10-08: o ato dá o noivo como "n.al e batiz.do na freg.a de Villa Rica", local de nascimento dele, não residência dos pais]. Sua esposa é Gertrudes Maria de Toledo (P-0093, família F-0045). Nenhum registro próprio localizado; nascimento, óbito e registros vitais próprios desconhecidos. A filiação assenta na declaração informada no casamento do filho, não em um registro de nascimento/batismo, portanto evidência forte. [Superado em 2026-12-21: o nome é "Gaspar Francisco Ferreira" (PAR-0170, PAR-0174, PAR-0175, PRB-0022); há agora registos da própria família (batismos e casamentos dos filhos em São João del-Rei, PAR-0171–PAR-0175), e a naturalidade do filho em PAR-0018 lê-se "da Villa de S. João del Rey", não Villa Rica (correção C5). A filiação de P-0057 está agora confirmada por três registos (F-0045).]
 - text: >-
-    Nationality Brazilian [INFERRED]: PAR-0018 records his son Joaquim José as "n.al e
-    batiz.do na freg.a de Villa Rica" — born and baptised in the parish of Villa Rica
-    (Ouro Preto, Minas Gerais) — which places Gaspar there around the son's birth
-    (c.1750s–60s) by inference; the act states no residence, nacionalidade or
-    birthplace for Gaspar himself. [Corrected 2026-10-08 on a direct image re-read:
-    the clause was earlier transcribed "de [Villa] Rica" and read as placing the
-    family there.]
+    Nationality Brazilian [INFERRED]: PAR-0018 records his son Joaquim José as "n.al e batiz.do na freg.a de Villa Rica" — born and baptised in the parish of Villa Rica (Ouro Preto, Minas Gerais) — which places Gaspar there around the son's birth (c.1750s–60s) by inference; the act states no residence, nacionalidade or birthplace for Gaspar himself. [Corrected 2026-10-08 on a direct image re-read: the clause was earlier transcribed "de [Villa] Rica" and read as placing the family there.] [Superseded 2026-12-21: his grandson's 1792 baptism states "Gaspar Francisco Ferreira natural do Reino" (PAR-0170, E-0191) — born in the Kingdom of Portugal — so his nationality is now Portuguese on a stated naturalidade, replacing the inferred Brazilian; and the Villa Rica inference is void, because the son was born in the São João del-Rei parish (C5).]
   text_pt: >-
-    Nacionalidade brasileira [INFERRED]: PAR-0018 registra seu filho Joaquim José como
-    "n.al e batiz.do na freg.a de Villa Rica" — nascido e batizado na freguesia de
-    Villa Rica (Ouro Preto, Minas Gerais) — o que situa Gaspar ali por volta do
-    nascimento do filho (c.1750–60), por inferência; o assento não declara residência,
-    nacionalidade nem local de nascimento do próprio Gaspar. [Corrigido em 2026-10-08
-    após releitura direta da imagem: a cláusula fora transcrita "de [Villa] Rica" e
-    lida como situando a família ali.]
+    Nacionalidade brasileira [INFERRED]: PAR-0018 registra seu filho Joaquim José como "n.al e batiz.do na freg.a de Villa Rica" — nascido e batizado na freguesia de Villa Rica (Ouro Preto, Minas Gerais) — o que situa Gaspar ali por volta do nascimento do filho (c.1750–60), por inferência; o assento não declara residência, nacionalidade nem local de nascimento do próprio Gaspar. [Corrigido em 2026-10-08 após releitura direta da imagem: a cláusula fora transcrita "de [Villa] Rica" e lida como situando a família ali.] [Superado em 2026-12-21: o batismo do neto em 1792 declara "Gaspar Francisco Ferreira natural do Reino" (PAR-0170, E-0191) — nascido no Reino de Portugal — pelo que a nacionalidade é agora portuguesa por naturalidade declarada, substituindo a brasileira inferida; e a inferência de Villa Rica cai, porque o filho nasceu na freguesia de São João del-Rei (C5).]
 - text: >-
-    Azorean origin hypothesis [COMPILED]: Mendes Forjaz Vol. IX (PUB-0005) lists a "Gaspar de
-    Souto-Maior" born [corrected 2026-10-09: baptised — the book prints "b.", its abbreviation
-    for baptised] 23.2.1657 in S. Sebastião, Terceira, as a son of Belchior da Ponte Cardoso
-    × Mariana Fagundes (F-0062). The retrieval agent has identified this Gaspar as P-0092. The
-    birth event E-0135 records his 23.2.1657 birth [corrected 2026-10-09: E-0135 is now a
-    baptism event]. ⚠ CONFLICT: Vol. IX gives his death as 2.12.1727 in S. Sebastião [corrected
-    2026-10-09: the book prints no place], but P-0092 is placed at Villa Rica, Minas Gerais, only by his son's birthplace, with a son
-    (Joaquim José, P-0057) marrying in 1783 — inconsistent if they are the same person (the son
-    would need to have been born c.1750-65, after the compiled death date). Resolution pending:
-    either the 1727 death date is an error (Gaspar emigrated and the Azorean compiler lacked
-    records), or P-0092 is a later-generation descendant of this Gaspar. The F-0062 parentage
-    is flagged [COMPILED/LEAD] until primary evidence confirms the emigration link. [Added
-    2026-10-09: the full transcription of p.261 also records his second marriage at São
-    Sebastião on 8.2.1694 to Maria Mendes de Borba and three children baptised there in
-    1698–1701, which keeps him on Terceira into his forties and makes the identification with
-    P-0092 weaker; it remains an unresolved hypothesis, not a rejected one.] [Superseded
-    2026-10-10: the identification is REJECTED on the owner's decision. The Terceira Gaspar de
-    Souto Maior is now a separate person, P-0131 — baptised at São Sebastião on 23 December 1657
-    (PAR-0099) and dead there on 2 December 1727 aged about seventy (PAR-0100) — and the F-0062
-    parent link for P-0092 is rejected. "The retrieval agent has identified this Gaspar as
-    P-0092" was this repository's overstatement: the retrieval research's own synthesis keeps
-    the Vila Rica Gaspar Ferreira on the Toledo line and never made the identification. This
-    note is kept as the history of a rejected hypothesis.]
+    Azorean origin hypothesis [COMPILED]: Mendes Forjaz Vol. IX (PUB-0005) lists a "Gaspar de Souto-Maior" born [corrected 2026-10-09: baptised — the book prints "b.", its abbreviation for baptised] 23.2.1657 in S. Sebastião, Terceira, as a son of Belchior da Ponte Cardoso × Mariana Fagundes (F-0062). The retrieval agent has identified this Gaspar as P-0092. The birth event E-0135 records his 23.2.1657 birth [corrected 2026-10-09: E-0135 is now a baptism event]. ⚠ CONFLICT: Vol. IX gives his death as 2.12.1727 in S. Sebastião [corrected 2026-10-09: the book prints no place], but P-0092 is placed at Villa Rica, Minas Gerais, only by his son's birthplace, with a son (Joaquim José, P-0057) marrying in 1783 — inconsistent if they are the same person (the son would need to have been born c.1750-65, after the compiled death date). Resolution pending: either the 1727 death date is an error (Gaspar emigrated and the Azorean compiler lacked records), or P-0092 is a later-generation descendant of this Gaspar. The F-0062 parentage is flagged [COMPILED/LEAD] until primary evidence confirms the emigration link. [Added 2026-10-09: the full transcription of p.261 also records his second marriage at São Sebastião on 8.2.1694 to Maria Mendes de Borba and three children baptised there in 1698–1701, which keeps him on Terceira into his forties and makes the identification with P-0092 weaker; it remains an unresolved hypothesis, not a rejected one.] [Superseded 2026-10-10: the identification is REJECTED on the owner's decision. The Terceira Gaspar de Souto Maior is now a separate person, P-0131 — baptised at São Sebastião on 23 December 1657 (PAR-0099) and dead there on 2 December 1727 aged about seventy (PAR-0100) — and the F-0062 parent link for P-0092 is rejected. "The retrieval agent has identified this Gaspar as P-0092" was this repository's overstatement: the retrieval research's own synthesis keeps the Vila Rica Gaspar Ferreira on the Toledo line and never made the identification. This note is kept as the history of a rejected hypothesis.]
   text_pt: >-
-    Hipótese de origem açoriana [COMPILED]: Mendes Forjaz, Vol. IX (PUB-0005), arrola um "Gaspar
-    de Souto-Maior" nascido [corrigido em 2026-10-09: batizado — o livro imprime "b.", sua
-    abreviatura de baptizado] em 23.2.1657 em S. Sebastião, Terceira, filho de Belchior da Ponte
-    Cardoso × Mariana Fagundes (F-0062). O agente de recuperação identificou este Gaspar como
-    P-0092. O evento de nascimento E-0135 registra esse nascimento de 23.2.1657 [corrigido em
-    2026-10-09: E-0135 é agora um evento de batismo]. ⚠ CONFLITO: o Vol. IX dá o óbito dele em
-    2.12.1727 em S. Sebastião [corrigido em 2026-10-09: o livro não imprime local — sem local
-    impresso], mas P-0092 é situado em Villa Rica, Minas Gerais, apenas pelo local de nascimento
-    do filho, com um filho (Joaquim José, P-0057) casando em 1783 — inconsistente se forem a
-    mesma pessoa (o filho teria de ter nascido c.1750–65, depois da data de óbito compilada).
-    Resolução pendente: ou a data de óbito de 1727 está errada (Gaspar emigrou e o compilador
-    açoriano não tinha os registros), ou P-0092 é descendente de geração posterior deste Gaspar.
-    A filiação F-0062 fica sinalizada [COMPILED/LEAD] até que evidência primária confirme a
-    emigração. [Acrescentado em 2026-10-09: a transcrição integral da p.261 registra também o
-    segundo casamento dele em São Sebastião em 8.2.1694 com Maria Mendes de Borba e três filhos
-    ali batizados em 1698–1701, o que o mantém na Terceira até passados os quarenta anos e
-    enfraquece a identificação com P-0092; ela continua hipótese não resolvida, não rejeitada.]
-    [Superado em 2026-10-10: a identificação foi REJEITADA por decisão do proprietário. O Gaspar
-    de Souto Maior da Terceira é agora uma pessoa distinta, P-0131 — batizado em São Sebastião a
-    23 de dezembro de 1657 (PAR-0099) e ali falecido a 2 de dezembro de 1727, com cerca de
-    setenta anos (PAR-0100) —, e o vínculo de filiação F-0062 de P-0092 foi rejeitado. "O agente
-    de recuperação identificou este Gaspar como P-0092" foi um exagero deste repositório: a
-    síntese da própria pesquisa de recuperação mantém o Gaspar Ferreira de Vila Rica na linha
-    Toledo e nunca fez a identificação. Esta nota fica como histórico de uma hipótese rejeitada.]
+    Hipótese de origem açoriana [COMPILED]: Mendes Forjaz, Vol. IX (PUB-0005), arrola um "Gaspar de Souto-Maior" nascido [corrigido em 2026-10-09: batizado — o livro imprime "b.", sua abreviatura de baptizado] em 23.2.1657 em S. Sebastião, Terceira, filho de Belchior da Ponte Cardoso × Mariana Fagundes (F-0062). O agente de recuperação identificou este Gaspar como P-0092. O evento de nascimento E-0135 registra esse nascimento de 23.2.1657 [corrigido em 2026-10-09: E-0135 é agora um evento de batismo]. ⚠ CONFLITO: o Vol. IX dá o óbito dele em 2.12.1727 em S. Sebastião [corrigido em 2026-10-09: o livro não imprime local — sem local impresso], mas P-0092 é situado em Villa Rica, Minas Gerais, apenas pelo local de nascimento do filho, com um filho (Joaquim José, P-0057) casando em 1783 — inconsistente se forem a mesma pessoa (o filho teria de ter nascido c.1750–65, depois da data de óbito compilada). Resolução pendente: ou a data de óbito de 1727 está errada (Gaspar emigrou e o compilador açoriano não tinha os registros), ou P-0092 é descendente de geração posterior deste Gaspar. A filiação F-0062 fica sinalizada [COMPILED/LEAD] até que evidência primária confirme a emigração. [Acrescentado em 2026-10-09: a transcrição integral da p.261 registra também o segundo casamento dele em São Sebastião em 8.2.1694 com Maria Mendes de Borba e três filhos ali batizados em 1698–1701, o que o mantém na Terceira até passados os quarenta anos e enfraquece a identificação com P-0092; ela continua hipótese não resolvida, não rejeitada.] [Superado em 2026-10-10: a identificação foi REJEITADA por decisão do proprietário. O Gaspar de Souto Maior da Terceira é agora uma pessoa distinta, P-0131 — batizado em São Sebastião a 23 de dezembro de 1657 (PAR-0099) e ali falecido a 2 de dezembro de 1727, com cerca de setenta anos (PAR-0100) —, e o vínculo de filiação F-0062 de P-0092 foi rejeitado. "O agente de recuperação identificou este Gaspar como P-0092" foi um exagero deste repositório: a síntese da própria pesquisa de recuperação mantém o Gaspar Ferreira de Vila Rica na linha Toledo e nunca fez a identificação. Esta nota fica como histórico de uma hipótese rejeitada.]
 - text: >-
-    2026-10-09 — [LEAD] Lacerda's thesis (PUB-0002, ff. 55–56), following a private typescript
-    ("LUZ, Paulo Ribeiro, Material genealógico sobre a família Ferreira Armonde, digitado,
-    2008") and a RootsWeb AZORES mailing-list post, makes the Barbacena patriarch Francisco
-    Ferreira Armonde (d. 1751) the son of Gaspar de Souto Maior and Margarida das Candeyas
-    Machado and a paternal grandson of Alferes Belchior da Ponte Cardoso and his second wife
-    Mariana Fagundes — that is, the son of the Gaspar of F-0062. Only the parents' names come
-    from the 1751 will as quoted on f. 55 (MRSJDR, fls. 17); the grandparents do not. If the
-    genealogy holds, the Terceira Gaspar's Brazilian line is the Ferreira Armonde of Barbacena,
-    which makes it less likely still that he is this Gaspar Ferreira of Villa Rica: the "two
-    men" reading gains. It is not proof: the thesis's own dates conflict (n. 73 has the
-    patriarch aged 50 in 1747, n. 74 has his mother dying on 9.4.1693), and n. 74 gives
-    Gaspar's baptism as 23.9.1657 against Vol. IX's 23.2.1657. The identification is weakened,
-    not rejected; no status, link or name was changed. [Superseded 2026-10-10: the
-    identification is now rejected — see the 2026-10-10 decision note. This tradition concerns
-    Gaspar de Souto Maior (P-0131), not this Gaspar Ferreira.]
+    2026-10-09 — [LEAD] Lacerda's thesis (PUB-0002, ff. 55–56), following a private typescript ("LUZ, Paulo Ribeiro, Material genealógico sobre a família Ferreira Armonde, digitado, 2008") and a RootsWeb AZORES mailing-list post, makes the Barbacena patriarch Francisco Ferreira Armonde (d. 1751) the son of Gaspar de Souto Maior and Margarida das Candeyas Machado and a paternal grandson of Alferes Belchior da Ponte Cardoso and his second wife Mariana Fagundes — that is, the son of the Gaspar of F-0062. Only the parents' names come from the 1751 will as quoted on f. 55 (MRSJDR, fls. 17); the grandparents do not. If the genealogy holds, the Terceira Gaspar's Brazilian line is the Ferreira Armonde of Barbacena, which makes it less likely still that he is this Gaspar Ferreira of Villa Rica: the "two men" reading gains. It is not proof: the thesis's own dates conflict (n. 73 has the patriarch aged 50 in 1747, n. 74 has his mother dying on 9.4.1693), and n. 74 gives Gaspar's baptism as 23.9.1657 against Vol. IX's 23.2.1657. The identification is weakened, not rejected; no status, link or name was changed. [Superseded 2026-10-10: the identification is now rejected — see the 2026-10-10 decision note. This tradition concerns Gaspar de Souto Maior (P-0131), not this Gaspar Ferreira.]
   text_pt: >-
-    2026-10-09 — [LEAD] A tese de Lacerda (PUB-0002, f. 55–56), seguindo um material
-    genealógico digitado e particular ("LUZ, Paulo Ribeiro, Material genealógico sobre a
-    família Ferreira Armonde, digitado, 2008") e uma mensagem da lista de discussão AZORES do
-    RootsWeb, faz do patriarca de Barbacena Francisco Ferreira Armonde (f. 1751) filho de
-    Gaspar de Souto Maior e de Margarida das Candeyas Machado e neto paterno do Alferes
-    Belchior da Ponte Cardoso e de sua segunda esposa, Mariana Fagundes — ou seja, filho do
-    Gaspar de F-0062. Só os nomes dos pais vêm do testamento de 1751 citado na f. 55 (MRSJDR,
-    fls. 17); os avós, não. Se a genealogia se sustentar, a linha brasileira do Gaspar
-    terceirense é a dos Ferreira Armonde de Barbacena, o que torna ainda menos provável que
-    ele seja este Gaspar Ferreira de Villa Rica: a leitura de "dois homens" ganha força. Não é
-    prova: as datas da própria tese conflitam (a n. 73 dá ao patriarca 50 anos em 1747, a n.
-    74 dá a morte da mãe em 9.4.1693), e a n. 74 dá o batismo de Gaspar em 23.9.1657, contra o
-    23.2.1657 do Vol. IX. A identificação fica enfraquecida, não rejeitada; nenhum status,
-    vínculo ou nome foi alterado. [Superado em 2026-10-10: a identificação está agora rejeitada
-    — ver a nota de decisão de 2026-10-10. Esta tradição diz respeito a Gaspar de Souto Maior
-    (P-0131), não a este Gaspar Ferreira.]
+    2026-10-09 — [LEAD] A tese de Lacerda (PUB-0002, f. 55–56), seguindo um material genealógico digitado e particular ("LUZ, Paulo Ribeiro, Material genealógico sobre a família Ferreira Armonde, digitado, 2008") e uma mensagem da lista de discussão AZORES do RootsWeb, faz do patriarca de Barbacena Francisco Ferreira Armonde (f. 1751) filho de Gaspar de Souto Maior e de Margarida das Candeyas Machado e neto paterno do Alferes Belchior da Ponte Cardoso e de sua segunda esposa, Mariana Fagundes — ou seja, filho do Gaspar de F-0062. Só os nomes dos pais vêm do testamento de 1751 citado na f. 55 (MRSJDR, fls. 17); os avós, não. Se a genealogia se sustentar, a linha brasileira do Gaspar terceirense é a dos Ferreira Armonde de Barbacena, o que torna ainda menos provável que ele seja este Gaspar Ferreira de Villa Rica: a leitura de "dois homens" ganha força. Não é prova: as datas da própria tese conflitam (a n. 73 dá ao patriarca 50 anos em 1747, a n. 74 dá a morte da mãe em 9.4.1693), e a n. 74 dá o batismo de Gaspar em 23.9.1657, contra o 23.2.1657 do Vol. IX. A identificação fica enfraquecida, não rejeitada; nenhum status, vínculo ou nome foi alterado. [Superado em 2026-10-10: a identificação está agora rejeitada — ver a nota de decisão de 2026-10-10. Esta tradição diz respeito a Gaspar de Souto Maior (P-0131), não a este Gaspar Ferreira.]
 - text: >-
-    REPORTED PRIMARY READS, 2026-10-10 (retrieval plan PLAN-armond-azorean-origin-terceira,
-    items A1–A6; images held on the retrieval side, not here): the Terceira Gaspar de Souto
-    Maior's baptism, read on a BPAR 300-dpi original of São Sebastião B-1611-1687 p.0324, is
-    dated 23 December 1657, parents Alferes Belchior da Ponte Cardozo × Mariana Fagundes (Vol.
-    IX prints 23.2.1657; Lacerda's footnote 23.9.1657); his 2 October 1690 marriage to D.
-    Margarida (C-1673-1766 p.0036) and his sister Isabel's 1693 marriage name the same parents;
-    and his death, São Sebastião O-1696-1762 p.0099, 2 December 1727, "de idade de setenta
-    annos". If that death entry is confirmed here, the Terceira Gaspar lived and died on
-    Terceira, and identifying him with P-0092 — the Vila Rica father of Joaquim José, who
-    married in 1783 — becomes untenable. The retrieval side itself attaches this trunk to the
-    owner's line only through Simplício (P-0016) and the Barbacena Ferreira Armonde, never
-    through P-0092. Decision pending with the owner; no status changed. [Resolved 2026-10-10:
-    both acts are now held here — the baptism as PAR-0099, the death as PAR-0100 — and the
-    owner rejected the identification; see the next note.]
+    REPORTED PRIMARY READS, 2026-10-10 (retrieval plan PLAN-armond-azorean-origin-terceira, items A1–A6; images held on the retrieval side, not here): the Terceira Gaspar de Souto Maior's baptism, read on a BPAR 300-dpi original of São Sebastião B-1611-1687 p.0324, is dated 23 December 1657, parents Alferes Belchior da Ponte Cardozo × Mariana Fagundes (Vol. IX prints 23.2.1657; Lacerda's footnote 23.9.1657); his 2 October 1690 marriage to D. Margarida (C-1673-1766 p.0036) and his sister Isabel's 1693 marriage name the same parents; and his death, São Sebastião O-1696-1762 p.0099, 2 December 1727, "de idade de setenta annos". If that death entry is confirmed here, the Terceira Gaspar lived and died on Terceira, and identifying him with P-0092 — the Vila Rica father of Joaquim José, who married in 1783 — becomes untenable. The retrieval side itself attaches this trunk to the owner's line only through Simplício (P-0016) and the Barbacena Ferreira Armonde, never through P-0092. Decision pending with the owner; no status changed. [Resolved 2026-10-10: both acts are now held here — the baptism as PAR-0099, the death as PAR-0100 — and the owner rejected the identification; see the next note.]
   text_pt: >-
-    LEITURAS PRIMÁRIAS INFORMADAS, 2026-10-10 (plano de pesquisa PLAN-armond-azorean-origin-
-    terceira, itens A1–A6; imagens guardadas pela pesquisa de recuperação, não aqui): o batismo
-    do Gaspar de Souto Maior da Terceira, lido num original do BPAR a 300 dpi (São Sebastião
-    B-1611-1687, p.0324), é de 23 de dezembro de 1657, pais Alferes Belchior da Ponte Cardozo ×
-    Mariana Fagundes (o Vol. IX imprime 23.2.1657; a nota de Lacerda, 23.9.1657); o casamento
-    dele com D. Margarida em 2 de outubro de 1690 (C-1673-1766, p.0036) e o da irmã Isabel em
-    1693 nomeiam os mesmos pais; e o óbito, São Sebastião O-1696-1762, p.0099, é de 2 de
-    dezembro de 1727, "de idade de setenta annos". Se esse assento de óbito se confirmar aqui, o
-    Gaspar da Terceira viveu e morreu na Terceira, e identificá-lo com P-0092 — o pai, em Vila
-    Rica, de Joaquim José, que casou em 1783 — torna-se insustentável. A própria pesquisa de
-    recuperação liga este tronco à linha do proprietário apenas por Simplício (P-0016) e pelos
-    Ferreira Armonde de Barbacena, nunca por P-0092. Decisão pendente com o proprietário; nenhum
-    status alterado. [Resolvido em 2026-10-10: os dois assentos estão agora guardados aqui — o
-    batismo como PAR-0099, o óbito como PAR-0100 — e o proprietário rejeitou a identificação;
-    ver a nota seguinte.]
+    LEITURAS PRIMÁRIAS INFORMADAS, 2026-10-10 (plano de pesquisa PLAN-armond-azorean-origin- terceira, itens A1–A6; imagens guardadas pela pesquisa de recuperação, não aqui): o batismo do Gaspar de Souto Maior da Terceira, lido num original do BPAR a 300 dpi (São Sebastião B-1611-1687, p.0324), é de 23 de dezembro de 1657, pais Alferes Belchior da Ponte Cardozo × Mariana Fagundes (o Vol. IX imprime 23.2.1657; a nota de Lacerda, 23.9.1657); o casamento dele com D. Margarida em 2 de outubro de 1690 (C-1673-1766, p.0036) e o da irmã Isabel em 1693 nomeiam os mesmos pais; e o óbito, São Sebastião O-1696-1762, p.0099, é de 2 de dezembro de 1727, "de idade de setenta annos". Se esse assento de óbito se confirmar aqui, o Gaspar da Terceira viveu e morreu na Terceira, e identificá-lo com P-0092 — o pai, em Vila Rica, de Joaquim José, que casou em 1783 — torna-se insustentável. A própria pesquisa de recuperação liga este tronco à linha do proprietário apenas por Simplício (P-0016) e pelos Ferreira Armonde de Barbacena, nunca por P-0092. Decisão pendente com o proprietário; nenhum status alterado. [Resolvido em 2026-10-10: os dois assentos estão agora guardados aqui — o batismo como PAR-0099, o óbito como PAR-0100 — e o proprietário rejeitou a identificação; ver a nota seguinte.]
 - text: >-
-    2026-10-10 — DECISION (owner): two men. The identification of this Gaspar Ferreira — the
-    Vila Rica father of Cap. Joaquim José Ferreira de Toledo (P-0057), known only from his son's
-    1783 Barbacena marriage act (PAR-0018) — with Gaspar de Souto Maior of São Sebastião,
-    Terceira, son of Belchior da Ponte Cardoso (P-0123) × Mariana Fagundes (P-0124), is
-    REJECTED. The Terceira man was baptised on 23 December 1657 (PAR-0099) and died at São
-    Sebastião on 2 December 1727 "de idade de setenta annos", "casado com Maria Mendes"
-    (PAR-0100): he lived and died on Terceira, decades before Joaquim José was born
-    (c.1750–65). He is now a separate person, P-0131, and the F-0062 parent link that made
-    P-0092 a son of Belchior × Mariana is rejected (kept for the record, never joining the two).
-    This Gaspar Ferreira's own parents and origin are unknown; he stays on the Toledo line,
-    connected to the owner through P-0057. The notes above are kept as the history of the
-    hypothesis.
+    2026-10-10 — DECISION (owner): two men. The identification of this Gaspar Ferreira — the Vila Rica father of Cap. Joaquim José Ferreira de Toledo (P-0057), known only from his son's 1783 Barbacena marriage act (PAR-0018) — with Gaspar de Souto Maior of São Sebastião, Terceira, son of Belchior da Ponte Cardoso (P-0123) × Mariana Fagundes (P-0124), is REJECTED. The Terceira man was baptised on 23 December 1657 (PAR-0099) and died at São Sebastião on 2 December 1727 "de idade de setenta annos", "casado com Maria Mendes" (PAR-0100): he lived and died on Terceira, decades before Joaquim José was born (c.1750–65). He is now a separate person, P-0131, and the F-0062 parent link that made P-0092 a son of Belchior × Mariana is rejected (kept for the record, never joining the two). This Gaspar Ferreira's own parents and origin are unknown; he stays on the Toledo line, connected to the owner through P-0057. The notes above are kept as the history of the hypothesis.
   text_pt: >-
-    2026-10-10 — DECISÃO (proprietário): dois homens. A identificação deste Gaspar Ferreira —
-    o pai, em Vila Rica, do Cap. Joaquim José Ferreira de Toledo (P-0057), conhecido apenas pelo
-    assento de casamento do filho, em Barbacena em 1783 (PAR-0018) — com Gaspar de Souto Maior,
-    de São Sebastião, Terceira, filho de Belchior da Ponte Cardoso (P-0123) × Mariana Fagundes
-    (P-0124), foi REJEITADA. O homem da Terceira foi batizado a 23 de dezembro de 1657
-    (PAR-0099) e faleceu em São Sebastião a 2 de dezembro de 1727, "de idade de setenta annos",
-    "casado com Maria Mendes" (PAR-0100): viveu e morreu na Terceira, décadas antes do
-    nascimento de Joaquim José (c.1750–65). É agora uma pessoa distinta, P-0131, e o vínculo de
-    filiação F-0062 que fazia de P-0092 filho de Belchior × Mariana foi rejeitado (mantido para
-    registro, sem nunca ligar os dois). Os pais e a origem deste Gaspar Ferreira são
-    desconhecidos; ele continua na linha Toledo, ligado ao proprietário por P-0057. As notas
-    acima ficam como histórico da hipótese.
+    2026-10-10 — DECISÃO (proprietário): dois homens. A identificação deste Gaspar Ferreira — o pai, em Vila Rica, do Cap. Joaquim José Ferreira de Toledo (P-0057), conhecido apenas pelo assento de casamento do filho, em Barbacena em 1783 (PAR-0018) — com Gaspar de Souto Maior, de São Sebastião, Terceira, filho de Belchior da Ponte Cardoso (P-0123) × Mariana Fagundes (P-0124), foi REJEITADA. O homem da Terceira foi batizado a 23 de dezembro de 1657 (PAR-0099) e faleceu em São Sebastião a 2 de dezembro de 1727, "de idade de setenta annos", "casado com Maria Mendes" (PAR-0100): viveu e morreu na Terceira, décadas antes do nascimento de Joaquim José (c.1750–65). É agora uma pessoa distinta, P-0131, e o vínculo de filiação F-0062 que fazia de P-0092 filho de Belchior × Mariana foi rejeitado (mantido para registro, sem nunca ligar os dois). Os pais e a origem deste Gaspar Ferreira são desconhecidos; ele continua na linha Toledo, ligado ao proprietário por P-0057. As notas acima ficam como histórico da hipótese.
+- text: >-
+    2026-12-21 — DROP dfb7e146 (correction C6). Name and origin: "Gaspar Francisco Ferreira natural do Reino" (PAR-0170, 1792); "filho legitimo de Gaspar Francisco Ferreira, e Gertrudes Maria de Tolledo" (PRB-0022, 1837). His household is in the São João del-Rei parish from at least January 1739: children baptised in its filial chapels — Anna 1739 (PAR-0171), Brízida 1745 (PAR-0172), a son 1748 (PAR-0173) — and married there or nearby — Brízida 1764 (PAR-0174), Manoel Francisco de Tolledo 1767 at Carrancas (PAR-0175); identification of that couple with him is strong-evidence (names, parish). The F-0062 parent link stays rejected (owner decision 2026-10-10, STATUS conflict 18); "do Reino" names no island and does not reopen it. Nothing is inferred from the surname. Every "Vila Rica" / "Villa Rica" placement of him or of his son in the notes above is superseded (correction C5: PAR-0018 reads "n.al e batiz.do na freg.a da Villa de S. João del Rey"); those notes are kept as history.
+  text_pt: >-
+    2026-12-21 — DROP dfb7e146 (correção C6). Nome e origem: "Gaspar Francisco Ferreira natural do Reino" (PAR-0170, 1792); "filho legitimo de Gaspar Francisco Ferreira, e Gertrudes Maria de Tolledo" (PRB-0022, 1837). A casa dele está na freguesia de São João del-Rei pelo menos desde janeiro de 1739: filhos batizados nas capelas filiais — Anna 1739 (PAR-0171), Brízida 1745 (PAR-0172), um filho 1748 (PAR-0173) — e casados ali ou perto — Brízida 1764 (PAR-0174), Manoel Francisco de Tolledo 1767 em Carrancas (PAR-0175); a identificação desse casal com ele é strong-evidence (nomes, freguesia). O vínculo de filiação F-0062 continua rejeitado (decisão do proprietário de 2026-10-10, conflito 18 do STATUS); "do Reino" não nomeia ilha e não o reabre. Nada se infere do apelido. Toda a localização dele ou do filho em "Vila Rica" / "Villa Rica" nas notas acima está superada (correção C5: PAR-0018 diz "n.al e batiz.do na freg.a da Villa de S. João del Rey"); essas notas ficam como histórico.
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** He is known from exactly one clause in one document — his son Joaquim
-  José's 1783 Barbacena marriage act (PAR-0018), which names him "Gaspar Fer[reira]" and
-  places the family at Villa Rica only through the son's birthplace ("n.al e batiz.do na freg.a de
-  Villa Rica"; corrected 2026-10-08 from "seats the family"). No record of his own has been located in Brazil.
+  - **[PROVEN]** For two years this repository knew him from a single clause in one document; it now holds eight records that name him — his son's 1783 marriage (PAR-0018), five São João del-Rei and Carrancas acts of 1739–1767 naming him as a father (PAR-0171–PAR-0175), his grandson's 1792 baptism (PAR-0170) and his son's 1837 inventário (PRB-0022).
 
-  - **[CONTEXTUAL]** Villa Rica (today Ouro Preto) was the capital of colonial Minas
-  Gerais and the heart of gold production. By 1783, when his son married, the peak of
-  around 1750 was long past and the mining economy was in decline; the family's shift
-  toward Barbacena is the classic Minas trajectory off exhausted gold districts toward
-  agricultural highland land.
+  - **[PROVEN]** He was "natural do Reino" — born in the Kingdom of Portugal — and his wife "natural da Cid.e de S. Paulo" (PAR-0170). The Toledo apex is a Portuguese immigrant married to a paulista woman, the same pairing as the line's other colonial founders (Rodrigues Valle × Ribeira, Mello × Cordeira).
 
-  - **[INFERRED]** The "de Toledo" surname came through his wife Gertrudes, not through
-  him — he is "Ferreira" alone. It is their son who became "Ferreira de Toledo", fusing
-  both. The Toledo patriline label is therefore, at its apex, a maternal inheritance.
+  - **[PROVEN]** His name appears in four forms in his own lifetime: "Gaspar Francisco" (1739), "Gaspar Ferreira" (1745, 1783), "Gaspar Francisco Ferr.a" (1748), "Gaspar Francisco Ferreira" (1764, 1767, 1792, 1837). The short "Gaspar Ferreira" of his son's marriage was a scribe's shortening, not his whole name.
 
-  - **[PROVEN — bounded negative]** SILB, the Sesmarias do Império Luso-Brasileiro
-  database, returns no Toledo or Ferreira sesmeiro in Minas Gerais, and his son's Fazenda
-  Cascalhaes title is likewise absent. If this family ever held a colonial land grant, it
-  is not in the published record.
+  - **[PROVEN]** By 1767 a son of his was already "Manoel Francisco de Tolledo" (PAR-0175) — the "de Toledo" of the branch was in use among his children a generation before Joaquim José's 1783 marriage.
 
-  - **[REJECTED 2026-10-10]** A proposed Azorean origin did not survive. He was once
-  identified with Gaspar de Souto Maior of São Sebastião, Ilha Terceira, a son of Belchior da
-  Ponte Cardoso × Mariana Fagundes (Mendes Forjaz, PUB-0005, Vol. IX, p.261). That man's own
-  records are now held: baptised 23 December 1657 (PAR-0099), he died at São Sebastião on 2
-  December 1727 aged about seventy (PAR-0100) — decades before this Gaspar's son was born at
-  Villa Rica. They were two men; the Terceira man is P-0131. See below.
+  - **[REJECTED 2026-10-10]** He is not Gaspar de Souto Maior of São Sebastião, Terceira (P-0131), who died there in 1727 (PAR-0100). "Natural do Reino" does not revive that identification: it names no island, and the Terceira man's own death act is held.
 
   ## Identity
 
-  **Gaspar Ferreira** [PROVEN name via PAR-0018] — recovered only as the father of Joaquim
-  José Ferreira de Toledo (P-0057), named in his son's 1783 Barbacena marriage act: "filho
-  legítimo de Gaspar Ferreira e de Gertrudes Maria [de Toledo], de [Villa] Rica" [misread — corrected 2026-10-08: the act gives the groom as "n.al e batiz.do na freg.a de Villa Rica", his birthplace, not the parents' residence]. He sits
-  at the recovered apex of the documented Toledo patriline, six generations above the
-  present day and three above Eliza Balbina de Toledo (P-0017). His wife was Gertrudes
-  Maria de Toledo (P-0093, family F-0045).
+  **Gaspar Francisco Ferreira** [PROVEN — PAR-0170, PAR-0174, PAR-0175, PRB-0022], earlier recorded here as "Gaspar Ferreira" from PAR-0018 alone (corrected 2026-12-21, C6).
 
-  - **Residence / nationality:** the record gives no residence for him; it records his son
-  as born and baptised in the parish of Villa Rica (Ouro Preto), Comarca de Vila Rica,
-  Minas Gerais ("n.al e batiz.do na freg.a de Villa Rica"), which places Gaspar there
-  around that birth by inference and is the basis for the Brazilian nationality assigned
-  here; no explicit *nacionalidade* or birthplace of his own is stated. [INFERRED from the
-  son's birthplace; Corrected 2026-10-08 — earlier read as the record seating the family
-  at Villa Rica]
+  - **Relationship:** father of Capitão Joaquim José Ferreira de Toledo (P-0057), hence Eliza Balbina de Toledo's (P-0017) 2×-great-grandfather and Juan's 6×-great-grandfather twice over — through Joaquim José's son Ladisláo (P-0056) and Ladisláo's sons José Cezário (P-0054) and Francisco Leocádio (P-0061), whose children Simplício (P-0016) and Eliza (P-0017) married. [derived from families F-0045, F-0028, F-0027, F-0026/F-0030, F-0006, F-0003, F-0002, F-0011]
 
-  - **Birth / death / own parents:** unknown from any held Brazilian record — no baptism,
-  marriage or death record of his own is held. He would have been born in the first third
-  of the 18th century to have a son marrying in 1783. His parents are unknown: the former
-  modelling of him as a son of Belchior da Ponte Cardoso × Mariana Fagundes (F-0062) was
-  rejected on 10 October 2026. [OPEN; birth window INFERRED, soft]
+  - **Origin:** "natural do Reino" — Portugal; town and parish not stated (PAR-0170, E-0191). Portuguese. [PROVEN as stated in his grandson's baptism; STRONG as informant-reported]
 
-  - **The Azorean identification — REJECTED 2026-10-10, kept here as history.** This
-  person was tentatively identified with "Gaspar de Souto-Maior" of Mendes Forjaz Vol. IX
-  (PUB-0005), a son of Belchior da Ponte Cardoso × Mariana Fagundes (family F-0062), and the
-  tree modelled that son-ship and the Terceira baptism (event E-0135) on him. The reading
-  required that he had emigrated from Terceira to Villa Rica and used the name "Gaspar
-  Ferreira" in place of "Gaspar de Souto-Maior". It was weak on the compiled entry itself: a
-  man baptised in 1657 and given a 1727 death date could not father a son who married in
-  1783, and the same entry has him marrying twice — D. Margarida Machado at the Convento da
-  Graça, Angra, in 1690, and Maria Mendes de Borba at São Sebastião in 1694 — with three
-  children baptised at São Sebastião in 1698–1701. The primary records now held end it: the
-  Terceira Gaspar's own baptism, 23 December 1657 (PAR-0099; Vol. IX misprints 23.2.1657),
-  and his death act, São Sebastião, 2 December 1727, "de idade de setenta annos", "casado com
-  Maria Mendes" (PAR-0100). He lived and died on Terceira, decades before Joaquim José was
-  born (c.1750–65). On 10 October 2026 the owner rejected the identification; the Terceira
-  man is now a separate person, P-0131, and the F-0062 parent link for this Gaspar is
-  rejected. The retrieval research's own synthesis had never made the identification: it
-  keeps this Gaspar on the Toledo line. [REJECTED — two men]
+  - **Marriage:** Gertrudes Maria de Toledo (P-0093), "natural da Cid.e de S. Paulo", family F-0045 — the union is confirmed by PAR-0018, PAR-0170 and PRB-0022. Their marriage act (before January 1739) is not located. [PROVEN — confirmed]
 
-  - **[LEAD] The Terceira Gaspar's own claimed Brazilian line — not this man's.** Lacerda's
-  doctoral thesis on the Barbacena Ferreira Armonde (PUB-0002, ff. 55–56), following a
-  private 2008 typescript by Paulo Ribeiro Luz, makes Gaspar de Souto Maior (P-0131) — the
-  son of Belchior da Ponte Cardoso × Mariana Fagundes — the father of the Barbacena patriarch
-  Francisco Ferreira Armonde (d. 1751) by Margarida das Candeyas Machado, a name that fits
-  Vol. IX's first wife of 1690, D. Margarida Machado. Before the death act settled it, that
-  tradition was one of the strands that pointed to "two men". It belongs to P-0131 and the
-  Barbacena family, not to this Gaspar, and it is not proof: only the parents' names come
-  from the patriarch's 1751 will as the thesis quotes it; the grandparents rest on the
-  typescript and a mailing-list post, and the thesis's own dates conflict (an age of 50 in
-  1747 against a mother who died in April 1693).
+  - **Residence:** the parish of N.S. do Pilar de São João del-Rei — children baptised in its filial chapels of Santo Antônio do Rio das Mortes Pequeno (1739) and N.S. de Nazareth do Ribeiro Fundo (1745, 1748); his son Manoel Francisco "natural" of the Pilar parish; his son Joaquim José "n.al e batiz.do na freg.a da Villa de S. João del Rey" (PAR-0018, re-read 2026-12-21). [PROVEN records; identity of the 1739–1767 couple STRONG]
+
+  - **Birth / death:** born by about 1720 [INFERRED — a father in 1739]; no death record is held. The 1792 baptism does not call him deceased. [OPEN]
+
+  - **Parents:** unknown. The F-0062 link that once made him a son of Belchior da Ponte Cardoso × Mariana Fagundes stays rejected (owner decision 2026-10-10). [OPEN]
 
   ## Standing and profession
 
-  - **Nothing is documented for him** in any held Brazilian source: no occupation, no
-  rank, no property, no office. This is the honest position and should not be filled in
-  from his son.
+  - **No rank, office or occupation is recorded for him** in any of the eight records — not even in his grandson's 1792 baptism, which styles the other grandfather "Capitam". [PROVEN absence]
 
-  - **Literacy [UNCLASSIFIABLE].** No signable record of his is held.
+  - Literacy [UNCLASSIFIABLE] — no signable record.
 
   ## Family and social network
 
-  - Wife: Gertrudes Maria de Toledo (P-0093), family F-0045 — the apparent source of the
-  family's "de Toledo" element.
+  - Wife: Gertrudes Maria de Toledo (P-0093).
 
-  - Son (the direct line): Capitão Joaquim José Ferreira de Toledo (P-0057), who married
-  Ritta Angélica Rodrigues at Barbacena in 1783 and fathered the thirteen-child Barbacena
-  Toledo generation. No other children of Gaspar × Gertrudes are known. [PROVEN the son;
-  siblings OPEN]
+  - Children: Capitão Joaquim José Ferreira de Toledo (P-0057, the direct line) [PROVEN — confirmed]; and, as documented children of F-0045, Anna (bapt. 1739), Brízida Angélica (bapt. 1745, m. 1764 Manoel Pereira de Carvalho), a son of 1748 (forename blotted, probably Francisco) and Manoel Francisco de Tolledo (m. 1767 Dona Anna Felicia da Fonceca at Carrancas) [STRONG — the couple's identity rests on names and parish].
 
-  - **Not a son of Belchior da Ponte Cardoso × Mariana Fagundes [corrected 2026-10-10].**
-  Until 10 October 2026 the repository placed him as a child of P-0123 × P-0124 in family
-  F-0062, on compiled evidence only, while the same family also carried a "Gaspar de
-  Souto-Maior" among its documented children, described there as distinct from P-0092. That
-  double reading is resolved: the parent link is marked rejected, and the Terceira Gaspar is
-  modelled as P-0131. This Gaspar's own parents are unknown.
+  - The godparents chosen for his children were local: Pedro de Almeyda Rebelo and Anna da Fonceca of Carrancas (1739), Pedro and Antonia de Almeida (1745), Francisco Vieyra de Menezes (1748). [PROVEN]
 
   ## What we can extrapolate
 
-  - **The rise this family is known for appears AT his son, not above him** [INFERRED —
-  the key discipline point]. It is tempting to read Joaquim José's militia captaincy and
-  Fazenda Cascalhaes backwards and conclude that Gaspar was already a propertied man of
-  Villa Rica. Nothing supports that. A captaincy in the Companhias de Ordenanças was a
-  locally conferred, unpaid status marker earned by service and standing in a
-  neighbourhood, not an inherited title; a man could acquire one without a propertied
-  father. On the held evidence the Toledo line's documented ascent is one generation deep,
-  and it begins with the son. What Gaspar demonstrably transmitted is a surname.
+  - **A reinol in the Rio das Mortes, not a man of Vila Rica** [INFERRED from the corrected records]. Until 2026-12-21 this profile placed him at Vila Rica on the strength of a misread clause; the records now put his whole documented family life, 1739–1767, in the São João del-Rei parish and its chapels toward the Rio Grande and Carrancas. The "Villa Rica → Barbacena" story of the Toledo line is void; the move was a short one, within the comarca do Rio das Mortes, from São João del-Rei to Barbacena.
 
-  - **A surname is the one thing here that transmitted intact** [INFERRED]. Land was
-  divided, enslaved property was abolished, offices ended with their holders — but
-  "Ferreira", carried from him, and "de Toledo", carried from his wife, fused into a
-  compound name that four further generations bore through Barbacena, São João del Rei and
-  the Zona da Mata, and that still labels a whole branch of this tree. In a family whose
-  every material asset proved perishable, the most durable inheritance was onomastic.
+  - **A Portuguese immigrant married into a paulista family** [INFERRED]. The Minas gold rush drew men from the Reino and São Paulo families alike; a reinol husband and a paulista wife is the commonest founding couple of the mining parishes. His children's names show the two halves: "Ferreira" from him, "de Toledo" from her.
 
-  - **Where he stood in the colonial economy is a matter of position, not of record**
-  [CONTEXTUAL]. Villa Rica in the mid-18th century was the administrative and fiscal
-  centre of the richest colonial district in the Portuguese empire, and also the place
-  where that wealth was visibly ending: placer gold peaked around 1750, and thereafter
-  families of the comarca dispersed toward agriculture. His household is recorded there at
-  the point of decline, and his son is recorded settled on Barbacena farmland by 1783.
-  Whether that was a fall, a hedge or an opportunity taken, no record says.
+  - **The captaincy his son held did not come from him** [INFERRED]. Nothing in eight records styles him anything; the rank in this line appears with Joaquim José. That remains the honest reading.
 
-  - **Nothing about his origin can be read from his name** [INFERRED — a caution].
-  "Ferreira" is among the most common surnames in Portugal and Brazil and carries no
-  regional, ethnic or class information. The compiled Azorean hypothesis rests on a
-  published genealogy that is internally inconsistent with his Brazilian dates, not on
-  anything in the Brazilian record; the Brazilian record says only that the family was at
-  Villa Rica. No origin may be inferred here from a surname. [Corrected 2026-10-10: that
-  Azorean hypothesis is now rejected — the compiled man proved to have lived and died on
-  Terceira (PAR-0099, PAR-0100). His origin is simply unknown; the rejection does not rule
-  out a birth anywhere, the Azores included.]
-
-  - **The gap above him is a single, identifiable document** [INFERRED]. His son's Villa
-  Rica baptism, of about 1750–1762, would name Gaspar's and Gertrudes's own parents and
-  settle both the surname read and the question of where he came from in one stroke. Every online index
-  is exhausted; the record, if it survives, is in the Arquivo Eclesiástico da Arquidiocese
-  de Mariana. This is an unusually well-defined research target: one parish, one decade,
-  one act.
+  - **Nothing about his origin can be read from his name** [caution]. "Ferreira" is among the commonest Portuguese surnames; "do Reino" is the only origin the records give, and the parish behind it is unknown.
 
   ## Open questions
 
-  - His own baptism, marriage, death and parents — the generation above the Toledo apex.
-  Online indexes are exhausted (bounded-negative across FamilySearch full-text OCR,
-  FamilySearch personas, the Nilza/COARPE inventário index and the LAMPEH Mariana
-  catalogue). The decisive off-tool record is his son's Villa Rica baptism (~1750–1762),
-  held by the Arquivo Eclesiástico da Arquidiocese de Mariana (AEAM), which would name all
-  four grandparents. [OPEN]
+  - His son Joaquim José's baptism (São João del-Rei parish, about 1739–1765; FamilySearch DGS 004644143 covers the Nazaré chapel 1738–1753), which would name all four of Joaquim José's grandparents' origins in a primary entry. [OPEN — next record]
 
-  - The "two Gaspars" question — RESOLVED 2026-10-10: two men. For P-0092 (Villa Rica, a
-  son marrying in 1783) to be the Terceira "Gaspar de Souto-Maior" of PUB-0005, the compiled
-  dates would have had to be wrong. They are not: his own baptism (23 December 1657,
-  PAR-0099) and death act (São Sebastião, 2 December 1727, aged about seventy, PAR-0100) are
-  now held, and he lived and died on Terceira. The owner rejected the identification; the
-  Terceira man is P-0131, whose family the archive keeps as the Terceira Armond trunk — a
-  family tradition that touches the owner only through Simplício José Ferreira Armond
-  (P-0016), never through this Gaspar. [RESOLVED — identification rejected]
+  - His own marriage to Gertrudes (before January 1739; São João del-Rei or São Paulo) and its parish, which would name his parents and his Portuguese parish. [OPEN]
 
-  - The former inconsistency in the data graph, where family F-0062 held P-0092 as a
-  structured child *and* a separate "Gaspar de Souto-Maior" among its documented_children.
-  [RESOLVED 2026-10-10: the F-0062 parent link for P-0092 is rejected and the Terceira
-  Gaspar is P-0131.]
+  - His death and inventory (São João del-Rei, after 1767?). [OPEN]
 
-  - Any colonial land grant in his name — SILB returns no Toledo or Ferreira sesmeiro in
-  Minas Gerais; if the family held a sesmaria it would be in the Registro de Sesmarias de
-  Minas Gerais / Arquivo Público Mineiro. [OPEN — bounded negative]
-
-  - Any other children of Gaspar × Gertrudes — the same Villa Rica registers. [OPEN]
+  - Whether the AEAM request (aimed at a Vila Rica baptism) should be re-aimed at São João del-Rei — owner decides. [OPEN]
 
   ## Sources held (this repository)
 
-  - PAR-0018 (his son Joaquim José's 1783 Barbacena marriage — the sole record naming him,
-  giving his name and his wife's name, and recording the son as born and baptised in the
-  parish of Villa Rica) · PUB-0005
-  (Genealogias da Ilha Terceira, Vol. IX, SOUTO-MAIOR § 1º — the source of the Azorean
-  identification, rejected 2026-10-10; its Gaspar is P-0131, not this man) · PUB-0002
-  (Lacerda 2010, ff. 55–56 — the Barbacena-patriarch genealogy above, which concerns P-0131;
-  a lead only).
+  - PAR-0018 (his son Joaquim José's 1783 marriage — names him "Gaspar Ferr.a") · PAR-0170 (his grandson Francisco's 1792 baptism — his full name and "natural do Reino") · PRB-0022 (his son's 1837 inventário — "filho legitimo de Gaspar Francisco Ferreira") · PAR-0171, PAR-0172, PAR-0173 (baptisms of his children Anna 1739, Brízida 1745, a son 1748) · PAR-0174, PAR-0175 (marriages of Brízida 1764 and Manoel Francisco de Tolledo 1767) · PUB-0005, PUB-0002 (the rejected Terceira identification and the Barbacena tradition that belongs to P-0131; history only).
 
   ## Regional and migration context
 
-  Placed at Villa Rica (Ouro Preto), Comarca de Vila Rica, Capitania de Minas Gerais, by
-  inference from his son's recorded birth and baptism there [INFERRED] — the administrative
-  and mining heart of 18th-century Minas. No move is documented for
-  him personally. The family's Villa Rica → Barbacena movement appears in his son's
-  generation and is the local expression of the gold-to-agriculture shift that followed
-  the exhaustion of the placers after about 1760, when families of the mining district
-  relocated to the farming Campo das Vertentes. He is the origin end of that movement, not
-  its author. [CONTEXTUAL]
+  Born in Portugal ("do Reino") and settled in the parish of São João del-Rei, comarca do Rio das Mortes, by 1739 — the gold-and-farming district south of Vila Rica, whose chapelries ran out to the Rio Grande and Carrancas. His children married within the same district (Nazaré 1764, Carrancas 1767), and his son Joaquim José moved a short way east to Barbacena by 1783. [PROVEN for the places; CONTEXTUAL for the district] He crossed under the Provisão of 20 March 1720 passport regime that governed emigration from the Reino to Minas. [CONTEXTUAL]
 
   ## Where to go today
 
-  - **His son's birth and baptism parish (Villa Rica):** Basílica de N.S. do Pilar / Igreja de N.S. da
-  Conceição de Antônio Dias, Ouro Preto, MG [RESOLVED] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=Praca%20Monsenhor%20Castilho%20Barbosa%2017%2C%20Ouro%20Preto%2C%20MG)
+  - **His children's baptisms (1745, 1748) and Brízida's marriage (1764):** Capela de Nossa Senhora de Nazaré, São João del-Rei district, MG [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Capela%20Nossa%20Senhora%20de%20Nazar%C3%A9%2C%20S%C3%A3o%20Jo%C3%A3o%20del%20Rei%2C%20MG)
 
-  - **The record that would name his parents (his son's ~1750s–60s Villa Rica baptism):**
-  Arquivo Eclesiástico da Arquidiocese de Mariana (AEAM), Mariana, MG [RESOLVED] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20de%20Sao%20Pedro%20dos%20Clerigos%2C%20Mariana%2C%20MG)
+  - **His parish:** Catedral Basílica de Nossa Senhora do Pilar, São João del-Rei, MG [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20do%20Pilar%2C%20S%C3%A3o%20Jo%C3%A3o%20del%20Rei%2C%20MG)
 
-  - **Colonial Ouro Preto probate, if any:** Arquivo Público Mineiro (APM), Belo
-  Horizonte, MG [RESOLVED] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=-19.928377,-43.937097)
+  - **His son Manoel Francisco's marriage (1767):** Carrancas, MG [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Carrancas%2C%20MG)
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** É conhecido por exatamente uma cláusula em um documento — o assento de
-  casamento de 1783, em Barbacena, de seu filho Joaquim José (PAR-0018), que o nomeia
-  "Gaspar Fer[reira]" e situa a família em Villa Rica apenas pelo local de nascimento do filho
-  ("n.al e batiz.do na freg.a de Villa Rica"; corrigido em 2026-10-08). Nenhum registro próprio foi
-  localizado no Brasil.
+  - **[PROVEN]** Durante dois anos este repositório conheceu-o por uma única cláusula de um documento; guarda agora oito registos que o nomeiam — o casamento do filho em 1783 (PAR-0018), cinco assentos de São João del-Rei e Carrancas de 1739–1767 que o nomeiam como pai (PAR-0171–PAR-0175), o batismo do neto em 1792 (PAR-0170) e o inventário do filho em 1837 (PRB-0022).
 
-  - **[CONTEXTUAL]** Villa Rica (hoje Ouro Preto) era a capital de Minas Gerais colonial e
-  o coração da produção aurífera. Em 1783, quando seu filho se casou, o auge de cerca de
-  1750 havia muito passara e a economia mineradora estava em declínio; o deslocamento da
-  família rumo a Barbacena é a trajetória mineira clássica, dos distritos auríferos
-  esgotados para terra agrícola de planalto.
+  - **[PROVEN]** Era "natural do Reino" — nascido no Reino de Portugal — e a mulher "natural da Cid.e de S. Paulo" (PAR-0170). O ápice Toledo é um imigrante português casado com uma paulista, o mesmo par dos outros fundadores coloniais da linha (Rodrigues Valle × Ribeira, Mello × Cordeira).
 
-  - **[INFERRED]** O sobrenome "de Toledo" veio por sua esposa Gertrudes, não por ele —
-  ele é apenas "Ferreira". É o filho que se torna "Ferreira de Toledo", fundindo os dois.
-  O rótulo de patrilinha Toledo é, portanto, em seu ápice, uma herança materna.
+  - **[PROVEN]** O nome aparece em quatro formas em vida: "Gaspar Francisco" (1739), "Gaspar Ferreira" (1745, 1783), "Gaspar Francisco Ferr.a" (1748), "Gaspar Francisco Ferreira" (1764, 1767, 1792, 1837). O curto "Gaspar Ferreira" do casamento do filho foi uma abreviação do escrivão, não o nome inteiro.
 
-  - **[PROVEN — negativa delimitada]** O SILB, base das Sesmarias do Império
-  Luso-Brasileiro, não retorna nenhum sesmeiro Toledo ou Ferreira em Minas Gerais, e o
-  título da Fazenda Cascalhaes de seu filho também está ausente. Se esta família alguma
-  vez deteve concessão de terras colonial, ela não está no registro publicado.
+  - **[PROVEN]** Em 1767 um filho dele já era "Manoel Francisco de Tolledo" (PAR-0175) — o "de Toledo" do ramo estava em uso entre os filhos uma geração antes do casamento de Joaquim José em 1783.
 
-  - **[REJEITADA em 2026-10-10]** Uma origem açoriana proposta não se sustentou. Ele chegou
-  a ser identificado com Gaspar de Souto Maior, de São Sebastião, Ilha Terceira, filho de
-  Belchior da Ponte Cardoso × Mariana Fagundes (Mendes Forjaz, PUB-0005, Vol. IX, p.261). Os
-  registros próprios desse homem estão agora disponíveis: batizado a 23 de dezembro de 1657
-  (PAR-0099), faleceu em São Sebastião a 2 de dezembro de 1727, com cerca de setenta anos
-  (PAR-0100) — décadas antes de o filho deste Gaspar nascer em Villa Rica. Eram dois homens;
-  o da Terceira é P-0131. Ver abaixo.
+  - **[REJECTED 2026-10-10]** Não é Gaspar de Souto Maior de São Sebastião, Terceira (P-0131), que ali morreu em 1727 (PAR-0100). "Natural do Reino" não reabre essa identificação: não nomeia ilha, e o assento de óbito do homem da Terceira está guardado.
 
   ## Identidade
 
-  **Gaspar Ferreira** [PROVEN o nome, via PAR-0018] — recuperado apenas como pai de
-  Joaquim José Ferreira de Toledo (P-0057), nomeado no assento de casamento de 1783 do
-  filho, em Barbacena: "filho legítimo de Gaspar Ferreira e de Gertrudes Maria [de
-  Toledo], de [Villa] Rica" [leitura errada — corrigido em 2026-10-08: o ato dá o noivo como "n.al e batiz.do na freg.a de Villa Rica", local de nascimento dele, não residência dos pais]. Está no ápice recuperado da patrilinha Toledo documentada,
-  seis gerações acima do presente e três acima de Eliza Balbina de Toledo (P-0017). Sua
-  esposa era Gertrudes Maria de Toledo (P-0093, família F-0045).
+  **Gaspar Francisco Ferreira** [PROVEN — PAR-0170, PAR-0174, PAR-0175, PRB-0022], antes registado aqui como "Gaspar Ferreira" só por PAR-0018 (corrigido em 2026-12-21, C6).
 
-  - **Residência / nacionalidade:** o registro não lhe dá residência; registra o filho como
-  nascido e batizado na freguesia de Villa Rica (Ouro Preto), Comarca de Vila Rica, Minas
-  Gerais ("n.al e batiz.do na freg.a de Villa Rica"), o que situa Gaspar ali por volta
-  desse nascimento, por inferência, e é a base da nacionalidade brasileira aqui
-  atribuída; nenhuma *nacionalidade* ou local de nascimento próprio é declarado.
-  [INFERRED a partir do local de nascimento do filho; Corrigido em 2026-10-08 — antes lido
-  como se o registro situasse a família em Villa Rica]
+  - **Parentesco:** pai do Capitão Joaquim José Ferreira de Toledo (P-0057), portanto trisavô de Eliza Balbina de Toledo (P-0017) e hexavô de Juan por dois caminhos — pelo filho de Joaquim José, Ladisláo (P-0056), e pelos filhos deste, José Cezário (P-0054) e Francisco Leocádio (P-0061), cujos filhos Simplício (P-0016) e Eliza (P-0017) casaram entre si. [derivado das famílias F-0045, F-0028, F-0027, F-0026/F-0030, F-0006, F-0003, F-0002, F-0011]
 
-  - **Nascimento / óbito / pais próprios:** desconhecidos em qualquer registro brasileiro
-  disponível — nenhum batismo, casamento ou óbito próprio está disponível. Teria nascido
-  no primeiro terço do século XVIII para ter um filho casando em 1783. Os pais são
-  desconhecidos: a antiga modelação dele como filho de Belchior da Ponte Cardoso × Mariana
-  Fagundes (F-0062) foi rejeitada em 10 de outubro de 2026. [OPEN; janela de nascimento
-  INFERRED, aproximada]
+  - **Origem:** "natural do Reino" — Portugal; vila e freguesia não declaradas (PAR-0170, E-0191). Português. [PROVEN como declarado no batismo do neto; STRONG por ser informação de declarante]
 
-  - **A identificação açoriana — REJEITADA em 2026-10-10, mantida aqui como histórico.**
-  Esta pessoa foi identificada tentativamente com o "Gaspar de Souto-Maior" de Mendes
-  Forjaz, Vol. IX (PUB-0005), filho de Belchior da Ponte Cardoso × Mariana Fagundes (família
-  F-0062), e a árvore modelou nele essa filiação e o batismo terceirense (evento E-0135). A
-  leitura exigia que ele tivesse emigrado da Terceira para Villa Rica e usado o nome "Gaspar
-  Ferreira" em lugar de "Gaspar de Souto-Maior". Era fraca na própria entrada compilada: um
-  homem batizado em 1657 e com óbito dado em 1727 não poderia gerar um filho que se casasse
-  em 1783, e a mesma entrada o faz casar duas vezes — com D. Margarida Machado no Convento
-  da Graça, em Angra, em 1690, e com Maria Mendes de Borba em São Sebastião em 1694 — com
-  três filhos batizados em São Sebastião em 1698–1701. Os registros primários agora
-  disponíveis encerram a questão: o próprio batismo do Gaspar terceirense, de 23 de dezembro
-  de 1657 (PAR-0099; o Vol. IX imprime por engano 23.2.1657), e o seu assento de óbito, São
-  Sebastião, 2 de dezembro de 1727, "de idade de setenta annos", "casado com Maria Mendes"
-  (PAR-0100). Viveu e morreu na Terceira, décadas antes do nascimento de Joaquim José
-  (c.1750–65). Em 10 de outubro de 2026 o proprietário rejeitou a identificação; o homem da
-  Terceira é agora uma pessoa distinta, P-0131, e o vínculo de filiação F-0062 deste Gaspar
-  foi rejeitado. A síntese da própria pesquisa de recuperação nunca fizera a identificação:
-  mantém este Gaspar na linha Toledo. [REJEITADA — dois homens]
+  - **Casamento:** Gertrudes Maria de Toledo (P-0093), "natural da Cid.e de S. Paulo", família F-0045 — a união está confirmada por PAR-0018, PAR-0170 e PRB-0022. O assento de casamento (antes de janeiro de 1739) não está localizado. [PROVEN — confirmado]
 
-  - **[LEAD] A linha brasileira atribuída ao Gaspar terceirense — não a este homem.** A tese
-  de doutorado de Lacerda sobre os Ferreira Armonde de Barbacena (PUB-0002, f. 55–56),
-  seguindo um material genealógico digitado e particular de 2008, de Paulo Ribeiro Luz, faz
-  de Gaspar de Souto Maior (P-0131) — o filho de Belchior da Ponte Cardoso × Mariana Fagundes
-  — o pai do patriarca de Barbacena, Francisco Ferreira Armonde (f. 1751), com Margarida das
-  Candeyas Machado, nome que condiz com a primeira mulher de 1690 dada pelo Vol. IX, D.
-  Margarida Machado. Antes de o assento de óbito decidir a questão, essa tradição foi um dos
-  fios que apontavam para "dois homens". Pertence a P-0131 e à família de Barbacena, não a
-  este Gaspar, e não é prova: só os nomes dos pais vêm do testamento de 1751 do patriarca,
-  tal como a tese o cita; os avós assentam no material digitado e numa mensagem de lista de
-  discussão, e as datas da própria tese conflitam (50 anos de idade em 1747 contra uma mãe
-  falecida em abril de 1693).
+  - **Morada:** a freguesia de N.S. do Pilar de São João del-Rei — filhos batizados nas capelas filiais de Santo Antônio do Rio das Mortes Pequeno (1739) e de N.S. de Nazareth do Ribeiro Fundo (1745, 1748); o filho Manoel Francisco "natural" da freguesia do Pilar; o filho Joaquim José "n.al e batiz.do na freg.a da Villa de S. João del Rey" (PAR-0018, relido em 2026-12-21). [PROVEN; identidade do casal de 1739–1767 STRONG]
+
+  - **Nascimento / óbito:** nascido até cerca de 1720 [INFERRED — pai em 1739]; não se guarda registo de óbito. O batismo de 1792 não o diz defunto. [OPEN]
+
+  - **Pais:** desconhecidos. O vínculo F-0062 que o fazia filho de Belchior da Ponte Cardoso × Mariana Fagundes continua rejeitado (decisão do proprietário de 2026-10-10). [OPEN]
 
   ## Posição social e profissão
 
-  - **Nada está documentado sobre ele** em qualquer fonte brasileira disponível: nenhuma
-  ocupação, posto, propriedade ou cargo. Essa é a posição honesta, e não deve ser
-  preenchida a partir do filho.
+  - **Nenhuma patente, cargo ou ofício lhe é registado** em nenhum dos oito registos — nem no batismo do neto em 1792, que dá ao outro avô o título de "Capitam". [PROVEN absence]
 
-  - **Letramento [UNCLASSIFIABLE].** Nenhum registro assinável dele está disponível.
+  - Letramento [UNCLASSIFIABLE] — nenhum registo assinável.
 
   ## Família e rede social
 
-  - Esposa: Gertrudes Maria de Toledo (P-0093), família F-0045 — a aparente fonte do
-  elemento "de Toledo" da família.
+  - Mulher: Gertrudes Maria de Toledo (P-0093).
 
-  - Filho (a linha direta): Capitão Joaquim José Ferreira de Toledo (P-0057), que se casou
-  com Ritta Angélica Rodrigues em Barbacena em 1783 e foi pai da geração Toledo de treze
-  filhos de Barbacena. Não se conhecem outros filhos de Gaspar × Gertrudes. [PROVEN o
-  filho; irmãos OPEN]
+  - Filhos: o Capitão Joaquim José Ferreira de Toledo (P-0057, a linha direta) [PROVEN — confirmado]; e, como filhos documentados de F-0045, Anna (bat. 1739), Brízida Angélica (bat. 1745, c. 1764 com Manoel Pereira de Carvalho), um filho de 1748 (prenome borrado, provavelmente Francisco) e Manoel Francisco de Tolledo (c. 1767 com Dona Anna Felicia da Fonceca em Carrancas) [STRONG — a identidade do casal assenta nos nomes e na freguesia].
 
-  - **Não é filho de Belchior da Ponte Cardoso × Mariana Fagundes [corrigido em
-  2026-10-10].** Até 10 de outubro de 2026 o repositório o colocava como filho de P-0123 ×
-  P-0124 na família F-0062, apenas com base em evidência compilada, enquanto a mesma família
-  carregava também um "Gaspar de Souto-Maior" entre seus filhos documentados, ali descrito
-  como distinto de P-0092. Essa dupla leitura está resolvida: o vínculo de filiação está
-  marcado como rejeitado, e o Gaspar terceirense é modelado como P-0131. Os pais deste
-  Gaspar são desconhecidos.
+  - Os padrinhos escolhidos para os filhos eram locais: Pedro de Almeyda Rebelo e Anna da Fonceca de Carrancas (1739), Pedro e Antonia de Almeida (1745), Francisco Vieyra de Menezes (1748). [PROVEN]
 
   ## O que podemos extrapolar
 
-  - **A ascensão pela qual esta família é conhecida aparece NO filho, não acima dele**
-  [INFERRED — o ponto disciplinar central]. É tentador ler a capitania de milícia e a
-  Fazenda Cascalhaes de Joaquim José de trás para frente e concluir que Gaspar já era
-  homem proprietário de Villa Rica. Nada sustenta isso. Uma capitania nas Companhias de
-  Ordenanças era marcador de status conferido localmente, não remunerado, conquistado por
-  serviço e posição numa vizinhança, e não título hereditário; um homem podia obtê-la sem
-  pai proprietário. Na evidência disponível, a ascensão documentada da linha Toledo tem
-  uma geração de profundidade e começa no filho. O que Gaspar comprovadamente transmitiu
-  foi um sobrenome.
+  - **Um reinol no Rio das Mortes, não um homem de Vila Rica** [INFERRED dos registos corrigidos]. Até 2026-12-21 este perfil situava-o em Vila Rica por uma cláusula mal lida; os registos põem agora toda a vida familiar documentada, 1739–1767, na freguesia de São João del-Rei e nas suas capelas para o lado do Rio Grande e de Carrancas. A história "Villa Rica → Barbacena" da linha Toledo cai; a mudança foi curta, dentro da comarca do Rio das Mortes, de São João del-Rei para Barbacena.
 
-  - **Um sobrenome é a única coisa aqui que se transmitiu intacta** [INFERRED]. A terra
-  foi dividida, a propriedade escravista foi abolida, os cargos terminaram com seus
-  titulares — mas "Ferreira", vindo dele, e "de Toledo", vindo de sua esposa, fundiram-se
-  num nome composto que outras quatro gerações carregaram por Barbacena, São João del Rei
-  e a Zona da Mata, e que ainda rotula um ramo inteiro desta árvore. Numa família cujos
-  bens materiais se mostraram todos perecíveis, a herança mais durável foi onomástica.
+  - **Um imigrante português casado numa família paulista** [INFERRED]. A corrida do ouro mineira atraiu homens do Reino e famílias de São Paulo; marido reinol e mulher paulista é o casal fundador mais comum das freguesias mineiras. Os nomes dos filhos mostram as duas metades: "Ferreira" dele, "de Toledo" dela.
 
-  - **Onde ele estava na economia colonial é questão de posição, não de registro**
-  [CONTEXTUAL]. Villa Rica em meados do século XVIII era o centro administrativo e fiscal
-  do distrito colonial mais rico do império português, e também o lugar onde essa riqueza
-  visivelmente terminava: o ouro de aluvião teve seu auge por volta de 1750 e, depois
-  disso, as famílias da comarca dispersaram-se rumo à agricultura. Sua casa está ali
-  registrada no ponto do declínio, e seu filho está registrado estabelecido em terra
-  agrícola de Barbacena em 1783. Se foi queda, proteção ou oportunidade aproveitada,
-  nenhum registro diz.
+  - **A patente do filho não veio dele** [INFERRED]. Nada em oito registos lhe dá título; a patente surge nesta linha com Joaquim José. Essa continua a ser a leitura honesta.
 
-  - **Nada sobre sua origem pode ser lido em seu nome** [INFERRED — uma cautela].
-  "Ferreira" está entre os sobrenomes mais comuns de Portugal e do Brasil e não carrega
-  informação regional, étnica ou de classe. A hipótese açoriana compilada repousa numa
-  genealogia publicada que é internamente inconsistente com suas datas brasileiras, não em
-  algo do registro brasileiro; o registro brasileiro diz apenas que a família estava em
-  Villa Rica. Nenhuma origem pode ser inferida aqui a partir de um sobrenome. [Corrigido em
-  2026-10-10: essa hipótese açoriana está agora rejeitada — o homem compilado viveu e morreu
-  na Terceira (PAR-0099, PAR-0100). A origem dele é simplesmente desconhecida; a rejeição não
-  exclui um nascimento em parte alguma, Açores incluídos.]
-
-  - **A lacuna acima dele é um único documento identificável** [INFERRED]. O batismo de
-  seu filho em Villa Rica, de cerca de 1750–1762, nomearia os próprios pais de Gaspar e de
-  Gertrudes e resolveria de uma só vez tanto a leitura do sobrenome quanto a questão de
-  onde ele veio. Todos os índices on-line estão esgotados; o registro, se sobreviveu, está no
-  Arquivo Eclesiástico da Arquidiocese de Mariana. É um alvo de pesquisa incomumente bem
-  definido: uma freguesia, uma década, um assento.
+  - **Nada sobre a origem se pode ler no nome** [cautela]. "Ferreira" é dos apelidos portugueses mais comuns; "do Reino" é a única origem que os registos dão, e a freguesia por trás dela é desconhecida.
 
   ## Questões em aberto
 
-  - Seu próprio batismo, casamento, óbito e pais — a geração acima do ápice Toledo. Os
-  índices on-line estão esgotados (negativa delimitada em OCR de texto integral do
-  FamilySearch, personas do FamilySearch, índice de inventários Nilza/COARPE e catálogo
-  LAMPEH de Mariana). O registro decisivo, fora das ferramentas, é o batismo de seu filho
-  em Villa Rica (~1750–1762), sob guarda do Arquivo Eclesiástico da Arquidiocese de
-  Mariana (AEAM), que nomearia os quatro avós. [OPEN]
+  - O batismo do filho Joaquim José (freguesia de São João del-Rei, c.1739–1765; o DGS 004644143 do FamilySearch cobre a capela de Nazaré, 1738–1753). [OPEN — próximo registo]
 
-  - A questão dos "dois Gaspares" — RESOLVIDA em 2026-10-10: dois homens. Para que P-0092
-  (Villa Rica, com um filho casando em 1783) fosse o "Gaspar de Souto-Maior" terceirense de
-  PUB-0005, as datas compiladas teriam de estar erradas. Não estão: o próprio batismo dele
-  (23 de dezembro de 1657, PAR-0099) e o assento de óbito (São Sebastião, 2 de dezembro de
-  1727, com cerca de setenta anos, PAR-0100) estão agora disponíveis, e ele viveu e morreu na
-  Terceira. O proprietário rejeitou a identificação; o homem da Terceira é P-0131, cuja
-  família o arquivo guarda como o tronco Armond terceirense — uma tradição familiar que só
-  toca o proprietário por Simplício José Ferreira Armond (P-0016), nunca por este Gaspar.
-  [RESOLVIDA — identificação rejeitada]
+  - O casamento dele com Gertrudes (antes de janeiro de 1739; São João del-Rei ou São Paulo) e a freguesia, que nomearia os pais e a freguesia portuguesa dele. [OPEN]
 
-  - A antiga inconsistência no grafo de dados, em que a família F-0062 mantinha P-0092 como
-  filho estruturado *e* um "Gaspar de Souto-Maior" separado entre seus
-  documented_children. [RESOLVIDA em 2026-10-10: o vínculo de filiação F-0062 de P-0092 foi
-  rejeitado e o Gaspar terceirense é P-0131.]
+  - A morte e o inventário (São João del-Rei, depois de 1767?). [OPEN]
 
-  - Qualquer concessão de terras colonial em seu nome — o SILB não retorna sesmeiro Toledo
-  ou Ferreira em Minas Gerais; se a família deteve sesmaria, estaria no Registro de
-  Sesmarias de Minas Gerais / Arquivo Público Mineiro. [OPEN — negativa delimitada]
+  - Se o pedido ao AEAM (dirigido a um batismo em Vila Rica) deve ser redirigido para São João del-Rei — decide o proprietário. [OPEN]
 
-  - Quaisquer outros filhos de Gaspar × Gertrudes — os mesmos registros de Villa Rica.
-  [OPEN]
+  ## Fontes guardadas (neste repositório)
 
-  ## Fontes disponíveis (neste repositório)
-
-  - PAR-0018 (casamento de 1783, em Barbacena, de seu filho Joaquim José — o único
-  registro que o nomeia, dando seu nome e o da esposa, e registrando o filho como nascido
-  e batizado na freguesia de Villa Rica) ·
-  PUB-0005 (Genealogias da Ilha Terceira, Vol. IX, SOUTO-MAIOR § 1º — a fonte da
-  identificação açoriana, rejeitada em 2026-10-10; o seu Gaspar é P-0131, não este homem) ·
-  PUB-0002 (Lacerda 2010, f. 55–56 — a genealogia do patriarca de Barbacena acima, que diz
-  respeito a P-0131; apenas pista).
+  - PAR-0018 (casamento do filho Joaquim José em 1783 — nomeia-o "Gaspar Ferr.a") · PAR-0170 (batismo do neto Francisco em 1792 — nome completo e "natural do Reino") · PRB-0022 (inventário do filho em 1837 — "filho legitimo de Gaspar Francisco Ferreira") · PAR-0171, PAR-0172, PAR-0173 (batismos dos filhos Anna 1739, Brízida 1745, um filho 1748) · PAR-0174, PAR-0175 (casamentos de Brízida 1764 e de Manoel Francisco de Tolledo 1767) · PUB-0005, PUB-0002 (a identificação terceirense rejeitada e a tradição de Barbacena que pertence a P-0131; só histórico).
 
   ## Contexto regional e migratório
 
-  Situado em Villa Rica (Ouro Preto), Comarca de Vila Rica, Capitania de Minas Gerais, por
-  inferência a partir do nascimento e batismo do filho ali registrados [INFERRED] — o
-  coração administrativo e minerador das Minas setecentistas. Nenhum
-  deslocamento está documentado para ele pessoalmente. O movimento Villa Rica → Barbacena
-  da família aparece na geração de seu filho e é a expressão local do giro do ouro para a
-  lavoura que se seguiu ao esgotamento das lavras depois de cerca de 1760, quando as
-  famílias do distrito minerador se deslocaram para o Campo das Vertentes agrícola. Ele é
-  a ponta de origem desse movimento, não seu autor. [CONTEXTUAL]
+  Nascido em Portugal ("do Reino") e estabelecido na freguesia de São João del-Rei, comarca do Rio das Mortes, por volta de 1739 — o distrito de ouro e lavoura a sul de Vila Rica, cujas capelas iam até ao Rio Grande e a Carrancas. Os filhos casaram no mesmo distrito (Nazaré 1764, Carrancas 1767), e o filho Joaquim José passou pouco para leste, para Barbacena, até 1783. [PROVEN para os lugares; CONTEXTUAL para o distrito] Atravessou sob o regime de passaportes da Provisão de 20 de março de 1720, que regulava a emigração do Reino para Minas. [CONTEXTUAL]
 
   ## Onde ir hoje
 
-  - **Freguesia de nascimento e batismo do filho (Villa Rica):** Basílica de N.S. do Pilar / Igreja de N.S. da
-  Conceição de Antônio Dias, Ouro Preto, MG [RESOLVED] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=Praca%20Monsenhor%20Castilho%20Barbosa%2017%2C%20Ouro%20Preto%2C%20MG)
+  - **Batismos dos filhos (1745, 1748) e casamento de Brízida (1764):** Capela de Nossa Senhora de Nazaré, distrito de São João del-Rei, MG [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Capela%20Nossa%20Senhora%20de%20Nazar%C3%A9%2C%20S%C3%A3o%20Jo%C3%A3o%20del%20Rei%2C%20MG)
 
-  - **O registro que nomearia seus pais (o batismo de seu filho em Villa Rica,
-  ~1750–60):** Arquivo Eclesiástico da Arquidiocese de Mariana (AEAM), Mariana, MG
-  [RESOLVED] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=Igreja%20de%20Sao%20Pedro%20dos%20Clerigos%2C%20Mariana%2C%20MG)
+  - **A freguesia dele:** Catedral Basílica de Nossa Senhora do Pilar, São João del-Rei, MG [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Catedral%20Bas%C3%ADlica%20Nossa%20Senhora%20do%20Pilar%2C%20S%C3%A3o%20Jo%C3%A3o%20del%20Rei%2C%20MG)
 
-  - **Inventário colonial de Ouro Preto, se houver:** Arquivo Público Mineiro (APM), Belo
-  Horizonte, MG [RESOLVED] ·
-  [Maps](https://www.google.com/maps/search/?api=1&query=-19.928377,-43.937097)
+  - **Casamento do filho Manoel Francisco (1767):** Carrancas, MG [APPROX] · [Maps](https://www.google.com/maps/search/?api=1&query=Carrancas%2C%20MG)

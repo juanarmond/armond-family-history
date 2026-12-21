@@ -6,46 +6,114 @@ partners:
 - person_id: P-0095
   role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
+  - PAR-0167
+  - PAR-0164
+  - PAR-0165
+  - PAR-0166
   - PAR-0034
+  - PAR-0049
   notes:
   - text: >-
-      Manoel Nado Pestana (P-0094) × Anna Francisca (P-0095), named together as the
-      parents of the bride Isabel Ribeiro (P-0079) in her 22 February 1751 Borda do
-      Campo (Barbacena) marriage act (PAR-0034): "Isabel Ribeyro ... filha legitima de
-      Manoel Nado Pestana e de Anna Francisca". No marriage record of their own is
-      located; the union rests on the informant-reported filiation in the daughter's
-      marriage, so strong-evidence rather than a confirmed marriage.
+      Manoel Machado Pestana (P-0094) × Anna Francisca (P-0095). Their union is stated in the baptism of
+      their own son Manoel, 29 September 1749 ("Manoel filho legitimo de Manoel Machado Pestana ... e de
+      sua mulher Anna Francisca ... moradores nesta freg.a", PAR-0167), and they are named together as
+      the bride's parents in their daughter Izabel's 1751 marriage (original PAR-0164; certidão
+      PAR-0034) and as the maternal grandparents ("e sua mulher") in her children's baptisms of 1751
+      and 1754 (PAR-0165, PAR-0166) and 1764 (PAR-0049). A coherent body of independent primary
+      records: confirmed (upgraded 2026-12-21 from strong-evidence, which rested on PAR-0034 alone). No
+      marriage record of their own is located.
+    text_pt: >-
+      Manoel Machado Pestana (P-0094) × Anna Francisca (P-0095). A união está declarada no batismo do
+      próprio filho Manoel, 29 de setembro de 1749 ("Manoel filho legitimo de Manoel Machado Pestana
+      ... e de sua mulher Anna Francisca ... moradores nesta freg.a", PAR-0167), e são nomeados juntos
+      como pais da noiva no casamento da filha Izabel em 1751 (original PAR-0164; certidão PAR-0034) e
+      como avós maternos ("e sua mulher") nos batismos dos filhos dela de 1751 e 1754 (PAR-0165,
+      PAR-0166) e 1764 (PAR-0049). Um corpo coerente de registos primários independentes: confirmado
+      (elevado em 2026-12-21 de evidência forte, que assentava só em PAR-0034). Não se localizou o
+      casamento do próprio casal.
 children:
 - person_id: P-0079
   parent_relationships:
   - parent_id: P-0094
-    relationship_type: unknown
-    status: strong-evidence
+    relationship_type: biological
+    status: confirmed
     source_ids:
+    - PAR-0164
     - PAR-0034
-    notes: []
+    - PAR-0165
+    - PAR-0166
+    - PAR-0049
+    - GOV-0014
+    notes:
+    - text: >-
+        Izabel Ribeyro is "filha legitima de Manoel M.do Pestana e de Anna Francisca" in her own 1751
+        marriage (original PAR-0164; the certidão PAR-0034 reads "Nado"), and Manoel Machado Pestana
+        and Anna Francisca are the maternal grandparents in her sons' baptisms of 1751 and 1754
+        (PAR-0165, PAR-0166) and her daughter Ritta's of 1764 (PAR-0049). A sesmaria of 1773 (GOV-0014,
+        AHU Cx. 112 D. 8899) calls Manoel Machado Pestana João Valle's "Sogro". Upgraded 2026-12-21 from strong-evidence (PAR-0034 alone) to
+        confirmed: a coherent body of independent primary records. relationship_type biological from
+        "filha legitima".
+      text_pt: >-
+        Izabel Ribeyro é "filha legitima de Manoel M.do Pestana e de Anna Francisca" no seu próprio
+        casamento de 1751 (original PAR-0164; a certidão PAR-0034 lê "Nado"), e Manoel Machado Pestana
+        e Anna Francisca são os avós maternos nos batismos dos filhos dela de 1751 e 1754 (PAR-0165,
+        PAR-0166) e no da filha Ritta de 1764 (PAR-0049). Uma sesmaria de 1773 (GOV-0014, AHU Cx. 112 D.
+        8899) chama a Manoel Machado Pestana "Sogro" de João Valle. Elevado em 2026-12-21 de evidência forte (só PAR-0034) a confirmado: um corpo
+        coerente de registos primários independentes. relationship_type biological por "filha
+        legitima".
   - parent_id: P-0095
-    relationship_type: unknown
-    status: strong-evidence
+    relationship_type: biological
+    status: confirmed
     source_ids:
+    - PAR-0164
     - PAR-0034
+    - PAR-0165
+    - PAR-0166
+    - PAR-0049
     notes: []
   notes: []
+documented_children:
+- name: Manoel
+  source_ids:
+  - PAR-0167
+  lifespan: bapt. 29 September 1749
+  note: >-
+    Baptised 29 September 1749 at the Capela de N. Senhora do Rosário e S. José do Ribeirão (Borda do
+    Campo) as "Manoel filho legitimo de Manoel Machado Pestana ... e de sua mulher Anna Francisca";
+    godparents João Marques Vianna and his wife Izabel Francisca, his mother's sister (PAR-0167).
+    Brother of Izabel Ribeira (P-0079). Birth date not stated; long deceased.
 event_ids: []
 notes:
 - text: >-
-    Parents of Isabel Ribeiro (P-0079), named in her 1751 Borda do Campo marriage
-    (PAR-0034) as "Manoel Nado Pestana e ... Anna Francisca". Extends Eliza's maternal
-    Toledo line one generation above P-0079. The parentage rests on the daughter's
-    marriage filiation (informant-reported), not a birth/baptism, hence strong-evidence.
+    Parents of Izabel Ribeira (P-0079). Manoel Machado Pestana was a native of Nossa Senhora do Rosário
+    dos Rosais, Ilha de São Jorge (Açores) and Anna Francisca of Santo Antônio, Vila de São José do Rio
+    das Mortes (Minas Gerais) — both stated in their son's 1749 baptism and their grandchildren's
+    baptisms of 1751, 1754 and 1764 (PAR-0167, PAR-0165, PAR-0166, PAR-0049); they lived in the Borda
+    do Campo parish in 1749. His parents are João Machado Pestana × Anna Pereira Maciel (F-0083); hers,
+    Lourenço Garcia Fontoura × Izabel Ribeyra / Ribeira de Lima (F-0084).
+  text_pt: >-
+    Pais de Izabel Ribeira (P-0079). Manoel Machado Pestana era natural de Nossa Senhora do Rosário dos
+    Rosais, Ilha de São Jorge (Açores), e Anna Francisca de Santo Antônio, Vila de São José do Rio das
+    Mortes (Minas Gerais) — ambos declarados no batismo do filho em 1749 e nos batismos dos netos de
+    1751, 1754 e 1764 (PAR-0167, PAR-0165, PAR-0166, PAR-0049); moravam na freguesia da Borda do Campo
+    em 1749. Os pais dele são João Machado Pestana × Anna Pereira Maciel (F-0083); os dela, Lourenço
+    Garcia Fontoura × Izabel Ribeyra / Ribeira de Lima (F-0084).
 - text: >-
-    Their granddaughter Ritta Angélica's 1764 Barbacena baptism (PAR-0049) tentatively
-    adds their origin: Manoel Pestana "natural da freguesia de Nossa Senhora do Rosário
-    da Ilha de São Jorge, Bispado de Angra [dos Açores]" and Anna Francisca "natural
-    [da freguesia de São Jorge]" — the Azorean (Portuguese) origin behind both
-    spouses' nationality. Those grandparent clauses are ink-damaged and read only
-    tentatively (recorded in PAR-0049 as a LEAD, and Anna Francisca's name itself
-    marked [uncertain]), so the origin carries read-uncertainty. No records of their
-    own are located.
+    SUPERSEDED 2026-12-21. (1) The name "Manoel Nado Pestana" (from the certidão PAR-0034) is a
+    misreading of "Manoel M.do Pestana" — Machado — on the original register (PAR-0164) and in three
+    baptisms that write it in full (correction C3 of the drop dfb7e146). (2) The earlier tentative
+    reading of their granddaughter Ritta's 1764 baptism (PAR-0049) as giving Anna Francisca a São Jorge
+    origin is wrong: re-read on the image, the clause says "Anna Francisca natural da freguezia de S.
+    Joze desta Comarca"; only Manoel's São Jorge origin stands, and it is now confirmed by three more
+    records. (3) The relationship_type of P-0079's parent edges was "unknown"; it is "biological" from
+    "filha legitima".
+  text_pt: >-
+    SUPERADO em 2026-12-21. (1) O nome "Manoel Nado Pestana" (da certidão PAR-0034) é leitura errada de
+    "Manoel M.do Pestana" — Machado — no assento original (PAR-0164) e em três batismos que o escrevem
+    por extenso (correção C3 da entrega dfb7e146). (2) A leitura tentativa anterior do batismo da neta
+    Ritta em 1764 (PAR-0049) como dando a Anna Francisca origem em São Jorge está errada: relida na
+    imagem, a cláusula diz "Anna Francisca natural da freguezia de S. Joze desta Comarca"; só a origem
+    de Manoel em São Jorge se mantém, agora confirmada por mais três registos. (3) O relationship_type
+    das arestas parentais de P-0079 era "unknown"; passa a "biological" por "filha legitima".

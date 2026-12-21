@@ -1,0 +1,33 @@
+schema_version: 1
+id: E-0173
+event_type: death
+date:
+  kind: exact
+  value: "1762-03-21"
+  original_text: >-
+    "Aos vinte e hum dias do mes de Março de mil e sete sentos e sessenta e dous annos, faleceo"
+place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal; buried in
+  the churchyard (adro) of the Matriz
+participants:
+- person_id: P-0081
+  role: principal
+- person_id: P-0080
+  role: spouse
+  role_detail: "her late husband, named (\"viuva que ficou de João Rodriguez\")"
+status: strong-evidence
+source_ids:
+- PAR-0158
+notes:
+- text: >-
+    Death of Joanna Gonçalves "de [Eusébia]" (P-0081), widow of João Rodrigues of the villa, on 21
+    March 1762 at Ruivães; she had made a deed of dowry to her son Antonio Rodrigues and his wife
+    (PAR-0158). Strong-evidence: identity rests on name, husband, villa, the household byname and
+    the son Antonio, whom Inácio's will also names (PAR-0162). Supersedes, 2026-12-21, "no death
+    record located".
+  text_pt: >-
+    Óbito de Joanna Gonçalves "de [Eusébia]" (P-0081), viúva de João Rodrigues, da vila, a 21 de
+    março de 1762 em Ruivães; fizera escritura de dote ao filho Antonio Rodrigues e mulher
+    (PAR-0158). Strong-evidence: a identidade assenta no nome, no marido, na vila, no apelido da
+    casa e no filho Antonio, que o testamento de Inácio também nomeia (PAR-0162). Supera,
+    2026-12-21, "nenhum registo de óbito localizado".

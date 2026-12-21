@@ -1,0 +1,44 @@
+schema_version: 1
+id: F-0086
+partners:
+- person_id: P-0170
+  role: spouse
+- person_id: P-0171
+  role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+  - PAR-0177
+  notes:
+  - text: >-
+      Amaro Nunes (P-0170) and Anna Frz (Fernandes) (P-0171) are named together as "Amaro Nunes, e de sua mulher Anna Frz" in their daughter Maria Nunes's 1711 Viana marriage (PAR-0177), which attests the couple; their own marriage is not located.
+    text_pt: >-
+      Amaro Nunes (P-0170) e Anna Frz (Fernandes) (P-0171) são nomeados juntos como "Amaro Nunes, e de sua mulher Anna Frz" no casamento da filha Maria Nunes em Viana em 1711 (PAR-0177), que atesta o casal; o casamento deles não está localizado.
+children:
+- person_id: P-0169
+  parent_relationships:
+  - parent_id: P-0170
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0177
+    notes:
+    - text: >-
+        Stated directly in Maria Nunes's own marriage ("Maria Nunes filha de Amaro Nunes, e de sua mulher Anna Frz"), the only record naming these parents; strong-evidence by the repository's rule for a parentage named in a single marriage act.
+      text_pt: >-
+        Declarado diretamente no próprio casamento de Maria Nunes ("Maria Nunes filha de Amaro Nunes, e de sua mulher Anna Frz"), o único registo que nomeia estes pais; strong-evidence pela regra do repositório para uma filiação nomeada num só assento de casamento.
+  - parent_id: P-0171
+    relationship_type: biological
+    status: strong-evidence
+    source_ids:
+    - PAR-0177
+    notes:
+    - text: As for the paternal link (PAR-0177).
+      text_pt: Como para o vínculo paterno (PAR-0177).
+  notes: []
+event_ids: []
+notes:
+- text: >-
+    Created 2026-12-21. Parents of Maria Nunes (P-0169), hence great-grandparents of Ignez Francisca de Lima (P-0060) and Juan's 8×-great-grandparents through the Mathilde line [derived from F-0086 → F-0085 → F-0032 → F-0029 → F-0027 …]. In 1711 the family lived in the Rua da Bandeira, Viana; no origin is stated for Amaro or Anna. Next: Maria Nunes's baptism (Viana, before 1696), which would name them again.
+  text_pt: >-
+    Criado em 2026-12-21. Pais de Maria Nunes (P-0169), portanto bisavós de Ignez Francisca de Lima (P-0060) e octavós de Juan pela linha de Mathilde [derivado de F-0086 → F-0085 → F-0032 → F-0029 → F-0027 …]. Em 1711 a família morava na Rua da Bandeira, Viana; não se declara a origem de Amaro nem de Anna. Próximo: o batismo de Maria Nunes (Viana, antes de 1696), que os nomearia de novo.

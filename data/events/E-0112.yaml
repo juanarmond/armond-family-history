@@ -4,15 +4,47 @@ event_type: birth
 date:
   kind: unknown
   text: >-
-    No age stated; born some years before her 1751 marriage — no basis to compute.
+    No age stated in any held record; born some years before her 1751 marriage. A candidate baptism of
+    19 November 1738 at Borda do Campo is unconfirmed (lead only).
 place_text: >-
-  Freguesia de Nossa Senhora da Piedade da Borda do Campo (Barbacena), Minas Gerais, Brazil
+  Freguesia de Nossa Senhora da Piedade da Borda do Campo (Barbacena), Minas Gerais, Brazil — baptised
+  at its filial Capela do Ribeirão (per the 1792 baptism of her grandson Francisco)
 participants:
 - person_id: P-0079
   role: principal
+- person_id: P-0094
+  role: parent
+- person_id: P-0095
+  role: parent
 status: strong-evidence
 source_ids:
 - PAR-0034
+- PAR-0164
+- PAR-0166
+- PAR-0049
+- PAR-0170
 notes:
 - text: >-
-    Birthplace from her own 1751 marriage certidão (PAR-0034): "Isabel Ribeyro natural, e baptizada nesta freguesia" (N.S. da Piedade da Borda do Campo, Barbacena) — a deliberate statement, since the same act corrects that her groom was NOT local but from Braga.
+    Birthplace from her own 1751 marriage — "Izabel Ribeyro natural e baptizada nesta freguezia"
+    (original PAR-0164; certidão PAR-0034) — a deliberate statement, since the same page corrects that
+    her groom was not local but from Ruivães. Repeated in her son Ignacio's 1754 baptism ("Izabel
+    Ribeiro natural desta freguezia", PAR-0166) and her daughter Ritta's 1764 baptism ("natural desta
+    freguezia", PAR-0049). Her grandson Francisco's baptism at the Capela da Ressaca, 22 July 1792,
+    names her "Dona Izabel Ribeira, natural e baptizada na Capella do Ribeiraõ de Barbacena" (read on
+    the image 2026-12-21; PAR-0170). The Ribeirão chapel (São José do Ribeirão, also "de Alberto Dias")
+    is the filial of the Borda do Campo matriz where her parents' son Manoel (1749) and her own sons
+    João (1751) and Ignacio (1754) were baptised. Her parents are Manoel Machado Pestana (P-0094) and
+    Anna Francisca (P-0095). The date is unknown: the candidate baptism of 19 November 1738 ("Izabel
+    filha de Manoel", Borda do Campo; parents' surnames faded) is not proven to be hers.
+  text_pt: >-
+    Local de nascimento pelo seu próprio casamento de 1751 — "Izabel Ribeyro natural e baptizada nesta
+    freguezia" (original PAR-0164; certidão PAR-0034) —, declaração deliberada, pois a mesma página
+    corrige que o noivo não era dali, mas de Ruivães. Repetido no batismo do filho Ignacio em 1754
+    ("Izabel Ribeiro natural desta freguezia", PAR-0166) e no da filha Ritta em 1764 ("natural desta
+    freguezia", PAR-0049). O batismo do neto Francisco na Capela da Ressaca, 22 de julho de 1792,
+    nomeia-a "Dona Izabel Ribeira, natural e baptizada na Capella do Ribeiraõ de Barbacena" (lido na
+    imagem em 2026-12-21; PAR-0170). A capela do Ribeirão (São José do Ribeirão, também "de Alberto
+    Dias") é a filial da matriz da Borda do Campo onde foram batizados o irmão Manoel (1749) e os filhos
+    João (1751) e Ignacio (1754). Os pais são Manoel Machado Pestana (P-0094) e Anna Francisca (P-0095).
+    A data é desconhecida: o batismo candidato de 19 de novembro de 1738 ("Izabel filha de Manoel",
+    Borda do Campo; apelidos dos pais apagados) não está provado ser o dela.

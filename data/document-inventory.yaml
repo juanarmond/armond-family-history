@@ -3482,6 +3482,83 @@ documents:
       pixel_height: 4220
     privacy_review: cleared
     sensitive_content: []
+  - path: evidence/probate/PRB-0009-ladislao-toledo-inventario-pdfp0242-embargos-fl122.jpg
+    sha256: 09a16584a5f887dce77c7628f0b514f65cb28e63a21603c1584d09e3b5566e10
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3065
+      pixel_height: 4193
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0009-ladislao-toledo-inventario-pdfp0243-embargos-fl122v.jpg
+    sha256: 236e37e2a438896e9f2e117a7571bb0ce4aef15f27ff47d73d8735e1cbb86c99
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3099
+      pixel_height: 4186
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0009-ladislao-toledo-inventario-pdfp0378-certidao-batismos-fl190.jpg
+    sha256: ec3b29dcad92e49b086a1cd80ef8f16dde620bffb8b81d7a2a834acc830689ff
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3158
+      pixel_height: 4157
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0009-ladislao-toledo-inventario-pdfp0379-certidao-batismos-fl190v.jpg
+    sha256: cb225c779cdc8b01fdf2a54bd751582ac11fe5f9f62d1379be1911f17fd1b90f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3005
+      pixel_height: 4148
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0009-ladislao-toledo-inventario-pdfp0382-sentenca-1882-fl191.jpg
+    sha256: 688049c14f17f42745feb8f044694a5399496f290be0e707b15e33536089d913
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3165
+      pixel_height: 4141
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0009-ladislao-toledo-inventario-pdfp0383-sentenca-1882-fl191v.jpg
+    sha256: 58693c4868fb2b76758177301483e758a495d92b882902aa43aa1e271cd40b4c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3028
+      pixel_height: 4154
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0009-ladislao-toledo-inventario-pdfp0384-sentenca-1882-fl192.jpg
+    sha256: 6d53731ce9b4603cc403060125ce5d7cdf0ac68e4b64da0d8a1dfd03c9819107
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3149
+      pixel_height: 4141
+    privacy_review: cleared
+    sensitive_content: []
   duplicate_of: null
   proposed_source_id: PRB-0009
   notes:
@@ -3498,6 +3575,7 @@ documents:
     statement of this marriage. Two new JC×Claudina children confirmed (added to F-0026):
     Cesário José de Toledo ⚭ Margi de Jesus, and Antonio Ladislau de Toledo.'
   - "2026-12-19 extension: 9 pages (FOCUSED PDF pp. 148, 149, 150, 151, 256, 257, 258, 259, 260) — the 1873 circular addressed to \"Simplicio José Ferreira de Tolledo\" and acknowledged \"Simplicio José Ferr.a Armond\", and the hearing of 14 Aug 1880 naming Maria Joaquina's children (\"Elisa hoje casada com Simplicio José Ferreira Armond\") with the 1866 funeral-mass certidão — extracted losslessly with pdfimages -j from the producer's rec-toledo-ladislao-inventario-1867-FOCUSED.pdf (read in place). Authorisation: owner 2026-12-19: 'please do your work' — authorised processing the 2026-12-19 retrieval drop (0abec5f7…), including promotion and the transfer of the pages that settle STATUS conflict 16, after the owner asked on 2026-12-19 for the documents to settle it."
+  - "2026-12-21 extension (drop dfb7e146): 7 pages (FOCUSED PDF pp. 242, 243, 378, 379, 382, 383, 384) — the embargos of July 1880 (fl. 122–122v), the Rio Pardo priest's certidão of the baptisms of Lindolpho (1854) and Antonia (1858), children of Francisco Leocádio and Maria Joaquina (fl. 190–190v), and the judgment of 29 April 1882 that received the embargos (fl. 191–192); they settle STATUS conflict 15 (Francisco Leocádio was Ladisláo's son). Derived files: each is the page's embedded JPEG extracted unaltered with pdfimages -j from the producer's rec-toledo-ladislao-inventario-1867-FOCUSED.pdf (SHA-256 54408e17ad7a7096861a480c4d799c2639cc637518e01caa35978fcca867bc72, read in place; hashes re-checked against a fresh extraction on 2026-12-21); the PDF is the original download, so no producer_sha256 equals these files and no transfer block is recorded (PRB-0018/PRB-0019 precedent). All persons deceased. Authorisation: owner 2026-12-21: 'please do your work' (drop dfb7e146)."
 - inventory_id: DOC-0060
   status: catalogued
   added_date: '2026-08-07'
@@ -10231,3 +10309,2532 @@ documents:
   notes:
   - "Mandado de penhora of 5 Dec 1870 naming \"Simplicio José Ferreira de Tolledo\" first among the minor \"filhos … do finado José Cezario de Tolledo Lima\" and the citation at the Fazenda da Concordia on 6 Dec 1870; Maria Blandina \"filha do finado José Cezario de Toledo Lima e D. Claudina Blandina de Jesus\" (1871). All persons deceased."
   - "Derived files: each is the page's embedded JPEG, unaltered; the producer's PDF (rec-toledo-jose-cesario-herdeiros-execucao-banco-brasil-leopoldina-1870-coarpe38408625.pdf) is the original download, so no producer_sha256 equals these files and no transfer block is recorded."
+- inventory_id: DOC-0193
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Estate accounts (autos de prestação de contas) of the inventariante of D. Mathilde
+    Maria de Jesus and her husband, Juízo dos Órfãos da Leopoldina, 1884 (vouchers 1877–1884) — FamilySearch
+    film images
+  apparent_people:
+  - Mathilde Maria de Jesus (P-0027)
+  - Ladisláo Egídio Ferreira de Toledo (P-0056)
+  - Francisco Leocádio de Toledo (P-0061)
+  - Simplício José Ferreira Armond (P-0016)
+  - Cezario José de Toledo (documented child of F-0027)
+  - Lindolpho José de Toledo (documented child of F-0030)
+  - D. Mariana Claudina de Toledo (not modelled)
+  apparent_event: other
+  image_quality: adequate
+  provenance: Autos de prestação de contas, "Cezario José de Toledo - Inventariante dos bens da finada
+    Mathilde Maria de Jesus e seu marido", Juízo dos Órfãos da Leopoldina, 1884 (COARPE/TJMG 38406941;
+    FamilySearch DGS 108695880, film images 00262–00323; seed ark https://www.familysearch.org/ark:/61903/3:1:3QHJ-HQ4H-WKJJ),
+    downloaded and transcribed by the retrieval agent on 2026-12-20 and synced in handoff dfb7e146… (snapshot
+    dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4). 61 of the auto's 62 film images
+    held (00262–00322); image 00323 is gated (HTTP 403). Read in place at research/evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00262.jpg
+    … -ord00322.jpg in the producer repository and copied byte for byte (SHA-256 verified for every file).
+  rights_status: private-research
+  files:
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00263.jpg
+    sha256: 0f85b56839dfa6bad23c1b6b04ee6a88fb66d6a099194cfea17ac175df29eea1
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2868
+      pixel_height: 4143
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00262.jpg
+    sha256: 6e10e639c8a14e84588ab095d2640a968675504fd4eff5b02c3aafba697cf35c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3067
+      pixel_height: 4184
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00264.jpg
+    sha256: c8fea34b635348178522950f38f75685ccbb51281f2be984f42aa60d561bca94
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2877
+      pixel_height: 4151
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00265.jpg
+    sha256: ce0b817e7e7f43bbb249812a50448d90064caa501d150951d0bc2e10c070e34b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2873
+      pixel_height: 4095
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00266.jpg
+    sha256: 5712a0a75f1d71bb59868242433139a802e5f3131727b12af15674ad8ef40a94
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2870
+      pixel_height: 4113
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00267.jpg
+    sha256: ff7711fc870552b97308c44f36071ed34b1d7dfcb88a77d127faf23743da497e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2881
+      pixel_height: 4104
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00268.jpg
+    sha256: 8cfe215a3ba3a981e2c476e09742f0ccbe84da89a005b3eca1729c127a8674ba
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2918
+      pixel_height: 4117
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00269.jpg
+    sha256: 08e2a7ec3c5f6dd7ae21f2abbdc2964d36d0ea470591aeec47749a4d76e672d9
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2896
+      pixel_height: 4123
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00270.jpg
+    sha256: c100d076d71c52ad92b738562728dd62a9320c8ae772826f2a47a9c06f8d4f0f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2874
+      pixel_height: 4099
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00271.jpg
+    sha256: 818281ac81563528f852928efd64f6b5bb58d5e1b199326e00061f71d30e178c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2858
+      pixel_height: 4094
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00272.jpg
+    sha256: f38d9526efe94420b71a9bf761d1e0f6dff2ea7c36557e8e19efc370face591b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2897
+      pixel_height: 4097
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00273.jpg
+    sha256: 450666de02a0f2b0fdc4ea500c894b37aaa323894eb1c5cd3ce2d3d61f344aa4
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2889
+      pixel_height: 4092
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00274.jpg
+    sha256: 2793b0fae78187812b3ccd811a72edd1063955c191c6050c639bcb1098903cad
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2855
+      pixel_height: 4092
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00275.jpg
+    sha256: 3ee24bd3b24f757cba51503e19547a45a58dc936b852052aa8aa42e02a92b9ac
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2849
+      pixel_height: 4091
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00276.jpg
+    sha256: 762eec6090d3e9a041089053a59611f177b23fbdd5605d0ce6a2168c30ef7650
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2865
+      pixel_height: 4088
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00277.jpg
+    sha256: bc97d2aeae2a7f700d4ee5cb7c95d6abcf108d8c4abcd14a9c0417bb37cb5c2e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2860
+      pixel_height: 4088
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00278.jpg
+    sha256: 3b76a6284a2b1355b4c581bc57425c2950be3cd58add57fda91c593c63a61b41
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2859
+      pixel_height: 4089
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00279.jpg
+    sha256: 67ad3ee97e2eb68afd7e97a9f6a8d05d642fbef1cb2417550d522dd6cc66c5e8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2846
+      pixel_height: 4091
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00280.jpg
+    sha256: 3be35477da638132bbd3c451eb951c6f070f2efcce6a994452fff1f1f52c82f7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2841
+      pixel_height: 4090
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00281.jpg
+    sha256: fe5e922bf09bd5f4b5632633dabd465dfe28d9f891fc4be6f7114f01d99bd80f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2903
+      pixel_height: 4154
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00282.jpg
+    sha256: 4749f2346249a5746f03b3c566268600eec71e120b162c3a9ced2c492dea9f1c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2842
+      pixel_height: 4091
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00283.jpg
+    sha256: a4c2fa46bd771a1366c359259988f8514cd1e00571faa6ac00b046d2ff3b2916
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2825
+      pixel_height: 4083
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00284.jpg
+    sha256: a1fce901381f915368da18ab4cd0b9d2c44a4d022b2dd5ca942e8d9a86e76d88
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2908
+      pixel_height: 4110
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00285.jpg
+    sha256: 672fc0f587cbbf42d9d19ab8611b934671db7445419c53bef0140d470f60b630
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2871
+      pixel_height: 4094
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00286.jpg
+    sha256: 5c95d07785a485e04505eac40c5132f4c37d137e409a49ac48ea82339e69b521
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2844
+      pixel_height: 4089
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00287.jpg
+    sha256: c53952d93de424a18e4856370535d9f10dfa612610507f30b80da6f36535cadb
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2839
+      pixel_height: 4107
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00288.jpg
+    sha256: 5573d8de45646767966e6da62456f91e8408fe057e028ce8e93aa413436396ff
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2837
+      pixel_height: 4109
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00289.jpg
+    sha256: 70a513e64835ef27fc745c7ade58fcc2d5a4dfe51aee5bdcd035b32ae1a87969
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2865
+      pixel_height: 4106
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00290.jpg
+    sha256: fe57ceb99797900905568c79fc3580d43aff9df43e207ada9aef72b8e6787d79
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2841
+      pixel_height: 4065
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00291.jpg
+    sha256: 6fe3040ff34e925763f03092d65be18145e2724fa66f9dc3e71e40e457a5d1d0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2841
+      pixel_height: 4090
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00292.jpg
+    sha256: 55f4a2d2cc5f13ff5768888c88b15a17efe0d5546c13176869cbc91a61aa21e8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2857
+      pixel_height: 4085
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00293.jpg
+    sha256: 09754fd531f9cac474f329fbc88d6233bb998928be9c8b57ecc22d58d0d70c85
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2855
+      pixel_height: 4080
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00294.jpg
+    sha256: 07aee94528b6a6f5ed63a947e718081a181bfa0808b153ab0632d5a3b6523f32
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2862
+      pixel_height: 4088
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00295.jpg
+    sha256: 8ad146ccf0cc0b24c908c7f1e17bcacf3166e4336080f0ca6971e6567e9f1a3f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2857
+      pixel_height: 4080
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00296.jpg
+    sha256: c75d9bbba7ebde798cbcf071453d55e5a302bc26f8a8756235553108109c336e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2845
+      pixel_height: 4064
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00297.jpg
+    sha256: 9ec9128bbfd4d3cfff1fd9d44019a8e093d6c1f1ed575f03bdcb77ffbd60dc41
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2849
+      pixel_height: 4072
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00298.jpg
+    sha256: f2c5c091b8aba3bb57eb496b4c760ef2e1b0bd007bc5ee570e7cbe30045c02bd
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2914
+      pixel_height: 4107
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00299.jpg
+    sha256: 74579e132ed7ff398942e191621231504b49aef0fb40d24b4e917e739d00fa13
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2844
+      pixel_height: 4060
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00300.jpg
+    sha256: 6588f287bcfd9fbbf294eb93b221a6da0d37ac0447be85c55a4ab4ea427e8d30
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2843
+      pixel_height: 4078
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00301.jpg
+    sha256: 3ca269e1d5d7e85ade15ae6031cff3c927054a40d0baf1f08bfa723a1fe45e86
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2835
+      pixel_height: 4056
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00302.jpg
+    sha256: cbc2613c6eb94f3848c788777b891ba9410b18f03fe50b2c445e320b64ad67af
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2849
+      pixel_height: 4089
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00303.jpg
+    sha256: 63fe6c7512304964a96345fa61ba5b58570e0792151af6a29922239ad56af77d
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2841
+      pixel_height: 4065
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00304.jpg
+    sha256: e2ec591055f78c3d466f0fb52b1df7b58fc90358fa906053cfc5cf6d3090f1d1
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2892
+      pixel_height: 4073
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00305.jpg
+    sha256: cada91f0f95a18dd4a2421f5139d87b474a75f759624e0464c09923e486081a8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2853
+      pixel_height: 4055
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00306.jpg
+    sha256: 98d914b74602f3d35c7198718b1af865b3f47399303b07c4a7a7dfbb09887ca6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2861
+      pixel_height: 4053
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00307.jpg
+    sha256: 8a2471ece63d3e67f6099010551dadf7efbc1b5f0fa745ea7fd85bcf06cd3869
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2852
+      pixel_height: 4060
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00308.jpg
+    sha256: e7eca4a3f5a907a9a2a94774efdf44829de914c546fd809ca1c36b95f5da13fa
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2850
+      pixel_height: 4076
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00309.jpg
+    sha256: bc3b80ecf4878447d23430e5b7a2af2749599f166ea08e5335612eb5b0d79d53
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2874
+      pixel_height: 4100
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00310.jpg
+    sha256: 7b10b2427a929747bd7601d1710926dd6174df87a2c1da4b9a698fcb5709fbd3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2863
+      pixel_height: 4067
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00311.jpg
+    sha256: f6b14e71b144bc690bc0eb5fc3893d64b47fbe92837f7a3c06851af3e925cc21
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2860
+      pixel_height: 4064
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00312.jpg
+    sha256: 9361ac19718bd3b8d2d601f8928fddae8d96f223a47e42fee299acec80ff5a1a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2849
+      pixel_height: 4055
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00313.jpg
+    sha256: 179754d031b32dab71ac2853b0207a197d2c978e8b6d2dc43dc451639d29388e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2892
+      pixel_height: 4079
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00314.jpg
+    sha256: d647a083120923f1f198b96a45a770c19590555da78a764ee3f0c4f3dde28cf3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2842
+      pixel_height: 4065
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00315.jpg
+    sha256: 557b4318c8afb9645e894c18ef4d8c96ebfe13721f12cd9af0110a7b1ef57061
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2852
+      pixel_height: 4077
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00316.jpg
+    sha256: 75a0bc19acdbeffddf28e027c751894a593522b08231e94da99841720b67646b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2875
+      pixel_height: 4065
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00317.jpg
+    sha256: 198e26443e29efc4f3485fd32e544159f25c31730b31c786ed594089145fa16b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2843
+      pixel_height: 4054
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00318.jpg
+    sha256: 8d792987f58b3d07a4742ad13c40751381d5d8926bc64e4b136e9b2772963a71
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2842
+      pixel_height: 4053
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00319.jpg
+    sha256: 6fe3be296cae0a029b915b0e26b752e7f375fd0c8771849865c462622b31b66c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2833
+      pixel_height: 4071
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00320.jpg
+    sha256: 061a78df2701205896ee54d232e1e1c578bb638a459bc971e8c7aca3f90e03e2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2865
+      pixel_height: 4068
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00321.jpg
+    sha256: c5ad434677475056bd66402a1c34feee3531a6c7efe579da11b8ccb6279751f3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2858
+      pixel_height: 4071
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0020-prestacao-contas-espolio-matilde-leopoldina-1884-ord00322.jpg
+    sha256: 5ebdb48bab3add38449938567389bb15731fbc491608116933a42ea3fd95c21b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2855
+      pixel_height: 4053
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PRB-0020
+  notes:
+  - Mathilde's IOU of 8 March 1877 signed at her request by "meu filho Francisco Leocadio de Toledo" (traslado,
+    image 00287); the inventariante's sworn declaration of the deaths of D. Mariana Claudina de Toledo
+    (6 Dec 1882) and Francisco Leocadio de Toledo (6 Sep 1883) (image 00269); Cezario José calls Lindolpho
+    José de Toledo "seu genro" (image 00283); Simplício José Ferreira Armond's account with Mathilde 1877–1879
+    and his signed receipt of 25 Jan 1881 (images 00289–00292). All persons named are long deceased; the
+    enslaved people of the estate (Raymundo, Antonio, Martinho, Florencia, Avelino) are named as the record
+    names them.
+  - Every file is byte-identical to its producer file; the transfer block records the primary page (image
+    00263). Producer paths for the others follow the same pattern (evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ordNNNNN.jpg).
+  transfer:
+    producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00263.jpg
+    producer_sha256: 0f85b56839dfa6bad23c1b6b04ee6a88fb66d6a099194cfea17ac175df29eea1
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0194
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Inventário of Francisco José Fernandes, widow and inventariante D. Julia Ferreira
+    Armond, Muriaé, 1903–1908 — archive PDF pages
+  apparent_people:
+  - Simplício José Ferreira Armond (P-0016) — named as Júlia's father ("seu Pai Sempillcio Ferreira Armo[n]d")
+  - Julia Ferreira Armond (documented child on F-0006; not a person entity)
+  - Francisco José Fernandes (deceased; not modelled)
+  apparent_event: probate
+  image_quality: adequate
+  provenance: Acervo Minas Justiça (Tribunal de Justiça de Minas Gerais, COARPE 43903072, Comarca de Muriaé,
+    MAÇO No 147), downloaded whole by the retrieval agent on 2026-12-20 (rec-armond-julia-viuva-francisco-jose-fernandes-inventario-muriae-1903-coarpe43903072.pdf;
+    108 pages, 63,320,208 bytes, SHA-256 5fffc2c0b2f9ff6582cf973211c5aaa06e1518cca2956e8c7755249d2b17d663)
+    and synced in handoff dfb7e146… (2026-12-21). The PDF is not held whole (PRB-0019 precedent); 20 pages
+    (1, 2, 3, 5, 8, 27, 28, 33, 35, 37, 69, 70, 71, 73, 74, 75, 78, 81, 82, 96) were extracted losslessly
+    with pdfimages -j (each page is a single embedded JPEG) and are held here. Read in place at arch/evidence/images/
+    (producer path evidence/images/rec-armond-julia-viuva-francisco-jose-fernandes-inventario-muriae-1903-coarpe43903072.pdf).
+    Catalogue page https://acervominasjustica.tjmg.jus.br/index.php/inventario-n-43903072.
+  rights_status: private-research
+  files:
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p027.jpg
+    sha256: ed4cb3501c0071dc8ba189beefce695e3adc9a1950ade838fe3133d3f82087f9
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3035
+      pixel_height: 4296
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p001.jpg
+    sha256: 70700fc219095ff6312cdd5aba509fee6525ec8b9ea08e1066e4db9690975323
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2990
+      pixel_height: 4375
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p002.jpg
+    sha256: 6edf7ce1d9477adcf46ef4cd072fe74f477355f8708142675cd39f362d3e613c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3122
+      pixel_height: 4304
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p003.jpg
+    sha256: 45162f3362a4c6da643467596089f2020edece6f79d46ef0be852353d8e1d016
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3120
+      pixel_height: 4307
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p005.jpg
+    sha256: f935b9a85e22d9d098892453641d6e204c1d43f81448565bfac0c29d3329657b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3041
+      pixel_height: 4299
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p008.jpg
+    sha256: 61712ba95a79f2165713a2f308bf0d039571cbd7afd0c4ad821cfcade150ece8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3191
+      pixel_height: 4296
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p028.jpg
+    sha256: 909df2a191431803c30023a5a435bb28dfbf261963997757e396a7410ec7daed
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3190
+      pixel_height: 4290
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p033.jpg
+    sha256: 86704c943cb2d1926ad53529d2940c985da1923bf7195b9b988268bc131f26ea
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3036
+      pixel_height: 4288
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p035.jpg
+    sha256: d80e00127fb605c92cb05dc07727c09340a82e0b84dee350dc9054326c239248
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3034
+      pixel_height: 4293
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p037.jpg
+    sha256: 2ff77831766c6d2aaa5a5fcc94fa6de21b7c23c1e86b810e5161420d54e1bf85
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3042
+      pixel_height: 4280
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p069.jpg
+    sha256: 000610fa18fda927db1d2eeb6b38be33eb6bf27f643504eecc5b368d4024b8bf
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3045
+      pixel_height: 4298
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p070.jpg
+    sha256: 0287230d9b6e1ec9fdf40d35fcf3687235aef73e2a6ac103ab239dd498aaf14b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3205
+      pixel_height: 4284
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p071.jpg
+    sha256: 2e336f6560c6dcbb5dc63c2f106a140948c5050693eae963f2542180e3df4012
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3044
+      pixel_height: 4288
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p073.jpg
+    sha256: 1d0eb3cf0576e24422849b587092eb5f9429a0874e7a9804d83bb625b9c677dd
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3043
+      pixel_height: 4276
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p074.jpg
+    sha256: 503339947b4e152d8a0d069701a0984d3907a73b53ec8e0ea6a22e66acccc6f2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3205
+      pixel_height: 4285
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p075.jpg
+    sha256: 28f3ac7f481b2ee473a0c54586235954e6cdd8ffb6b4067aa5103b44dd6d7377
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3044
+      pixel_height: 4278
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p078.jpg
+    sha256: fee25cc3399dfb7b330d83d34aec6c61d3729144f9e466db3bb47d09ff184de6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3200
+      pixel_height: 4312
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p081.jpg
+    sha256: 606b515f0552648bfddc1ac56060d846c85b0cab158f5f21ffe4bd4ba7138cc1
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3044
+      pixel_height: 4282
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p082.jpg
+    sha256: 5b1fea8c6d1e65e86be7d7db46e2f0da348843f717f5eadc0543d394f48b79c7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3232
+      pixel_height: 4317
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0021-inventario-francisco-jose-fernandes-muriae-1903-p096.jpg
+    sha256: 6f5598333852b7f6f14e1b5ec4edb73bc661e274242b73a178b2e0e2c245b7e3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3124
+      pixel_height: 4297
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PRB-0021
+  notes:
+  - Petition of 18 Dec 1903 in which the widow D. Julia Ferreira Armond names her father "Sempillcio Ferreira
+    Armo[n]d" (p.27) and the judge's "pai da inventariante" (p.33); título of 17 Mar 1903 with her two
+    children by the deceased (p.8); her ecclesiastical-only marriage to José de Faria Motta (pp.69, 74–75);
+    1907 accounts signed a rogo by "Simplicio José Ferr.a Armond" (p.82). Fl. 19 removed by the court
+    in 1904 (p.74); fls 37–38 not in the scan. All persons deceased.
+  - 'Derived files: each is the page''s embedded JPEG, unaltered; the producer''s PDF (rec-armond-julia-viuva-francisco-jose-fernandes-inventario-muriae-1903-coarpe43903072.pdf,
+    SHA-256 5fffc2c0b2f9ff6582cf973211c5aaa06e1518cca2956e8c7755249d2b17d663) is the original download,
+    so no producer_sha256 equals these files and no transfer block is recorded. Authorisation: owner 2026-12-21:
+    ''please do your work'' (drop dfb7e146).'
+- inventory_id: DOC-0195
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry (batismo, original) — Baptism register entry of
+    Gonçalo, born and baptised 30 January 1660, São Martinho de Ruivães (Braga, Portugal), son of Gonçalo
+    Jorge and Maria Gonçalves
+  apparent_people:
+  - Gonçalo Rodrigues (P-0088)
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/001/0002 (ADB description id 1015505), digital frame 01150. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-goncalo-baptism-1660-ruivaes.jpg (producer repository)
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0151-goncalo-rodrigues-baptism-1660-ruivaes.jpg
+    sha256: 4ae0030e22f52f39ff1c6e7028eac0d868cefd9fa754b79b56a26c065b524f7e
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2441
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0151
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-goncalo-baptism-1660-ruivaes.jpg
+    producer_sha256: 4ae0030e22f52f39ff1c6e7028eac0d868cefd9fa754b79b56a26c065b524f7e
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0196
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish marriage register entry (casamento, original) — Marriage register entry
+    of Gonçalo Rodrigues and Eusébia Francisca, 8 October 1690, São Martinho de Ruivães (Braga, Portugal),
+    naming both spouses' parents
+  apparent_people:
+  - Gonçalo Rodrigues (P-0088)
+  - Eusébia Francisca (P-0089)
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  - João Francisco (P-0158)
+  - Madalena Dias (P-0159)
+  apparent_event: marriage
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/002/0026 (ADB description id 1015529), digital frame 00181. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-goncalo-eusebia-marriage-1690-ruivaes.jpg (producer
+    repository) and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0152-goncalo-rodrigues-eusebia-francisca-marriage-1690-ruivaes.jpg
+    sha256: ef927678129451d05edefa8fea99c7204022998f7e427222934418bf32574381
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2013
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0152
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-goncalo-eusebia-marriage-1690-ruivaes.jpg
+    producer_sha256: ef927678129451d05edefa8fea99c7204022998f7e427222934418bf32574381
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0197
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry (batismo, original) — Baptism register entry of
+    João, born 14 May and baptised 22 May 1691, São Martinho de Ruivães (Braga, Portugal), son of Gonçalo
+    Rodrigues and Eusébia Francisca
+  apparent_people:
+  - João Rodrigues (P-0080)
+  - Gonçalo Rodrigues (P-0088)
+  - Eusébia Francisca (P-0089)
+  - Gonçalo Jorge (P-0156)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/001/0003 (ADB description id 1015506), digital frame 00133. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-joao-pai-baptism-1691-ruivaes.jpg (producer repository)
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0153-joao-rodrigues-baptism-1691-ruivaes.jpg
+    sha256: 89fc5a58a99fa9a27572dad22e91f999a8fe56e219f8c9248d7ce35bedcc6268
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2092
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0153
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joao-pai-baptism-1691-ruivaes.jpg
+    producer_sha256: 89fc5a58a99fa9a27572dad22e91f999a8fe56e219f8c9248d7ce35bedcc6268
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0198
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish burial register entry (óbito, original) — Burial register entry of Gonçalo
+    Rodrigues, husband of Eusébia Francisca, died 13 October 1708, São Martinho de Ruivães (Braga, Portugal)
+  apparent_people:
+  - Gonçalo Rodrigues (P-0088)
+  - Eusébia Francisca (P-0089)
+  apparent_event: burial
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/003/0038 (ADB description id 1015541), digital frame 00308. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-goncalo-obito-1708-ruivaes.jpg (producer repository)
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0154-goncalo-rodrigues-death-1708-ruivaes.jpg
+    sha256: 411f89c4d6032ef91cb31aee9d63c6c5db492d275a80b5bf23f74bc7b4056424
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2148
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0154
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-goncalo-obito-1708-ruivaes.jpg
+    producer_sha256: 411f89c4d6032ef91cb31aee9d63c6c5db492d275a80b5bf23f74bc7b4056424
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0199
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish burial register entry (óbito, original) — Burial register entry of Eusébia
+    Francisca, widow, died 9 December 1746, São Martinho de Ruivães (Braga, Portugal)
+  apparent_people:
+  - Eusébia Francisca (P-0089)
+  apparent_event: burial
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/003/0038 (ADB description id 1015541), digital frame 00420. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-eusebia-obito-1746-ruivaes.jpg (producer repository)
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0155-eusebia-francisca-death-1746-ruivaes.jpg
+    sha256: 42523f1313e62feda7d8e33336e2ba941d3a869d2250841f2ee088e3c1de407f
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2148
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0155
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-eusebia-obito-1746-ruivaes.jpg
+    producer_sha256: 42523f1313e62feda7d8e33336e2ba941d3a869d2250841f2ee088e3c1de407f
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0200
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish burial register entry (óbito, original) — Burial register entry of João
+    Rodrigues "de Eusébia", died 19 January 1755, São Martinho de Ruivães (Braga, Portugal)
+  apparent_people:
+  - João Rodrigues (P-0080)
+  apparent_event: burial
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/003/0039 (ADB description id 1015542), digital frame 00551. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-joao-pai-obito-1755-ruivaes.jpg (producer repository)
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0156-joao-rodrigues-death-1755-ruivaes.jpg
+    sha256: 0852d5828f27b81a0416b984671055ff59442a0ec987ae200108ae356d182b1a
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2208
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0156
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joao-pai-obito-1755-ruivaes.jpg
+    producer_sha256: 0852d5828f27b81a0416b984671055ff59442a0ec987ae200108ae356d182b1a
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0201
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry (batismo, original) — Baptism register entry of
+    Joanna, born 28 February and baptised 4 March 1686, São Martinho de Ruivães (Braga, Portugal), daughter
+    of Domingos Gonçalves da Quintã and Maria Fernandes
+  apparent_people:
+  - Joanna Gonçalves (P-0081)
+  - Domingos Gonçalves (P-0090)
+  - Maria Fernandes (P-0091)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/001/0003 (ADB description id 1015506), digital frame 00072. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-joana-goncalves-baptism-1686-ruivaes.jpg (producer
+    repository) and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0157-joanna-goncalves-baptism-1686-ruivaes.jpg
+    sha256: e8b11defe24966db8741f1c4b528c74b43778eedb00c664931178950b13c49dc
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2048
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0157
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joana-goncalves-baptism-1686-ruivaes.jpg
+    producer_sha256: e8b11defe24966db8741f1c4b528c74b43778eedb00c664931178950b13c49dc
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0202
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish burial register entry (óbito, original) — Burial register entry of Joanna
+    Gonçalves, widow of João Rodrigues, died 21 March 1762, São Martinho de Ruivães (Braga, Portugal)
+  apparent_people:
+  - Joanna Gonçalves (P-0081)
+  - João Rodrigues (P-0080)
+  apparent_event: burial
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/003/0039 (ADB description id 1015542), digital frame 00572. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-joana-goncalves-obito-1762-ruivaes.jpg (producer
+    repository) and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0158-joanna-goncalves-death-1762-ruivaes.jpg
+    sha256: b21bd43d41fa4c8915ebc2f7f7d763055101b4968d8cffb6bf6b400e671f5c0b
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2259
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0158
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joana-goncalves-obito-1762-ruivaes.jpg
+    producer_sha256: b21bd43d41fa4c8915ebc2f7f7d763055101b4968d8cffb6bf6b400e671f5c0b
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0203
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish burial register entry (óbito, original) — Burial register entry of Maria
+    Fernandes, widow, of the lugar da Quintã, died 16 July 1722, São Martinho de Ruivães (Braga, Portugal)
+  apparent_people:
+  - Maria Fernandes (P-0091)
+  apparent_event: burial
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/003/0038 (ADB description id 1015541), digital frame 00338. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-maria-fernandes-obito-1722-ruivaes.jpg (producer
+    repository) and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0159-maria-fernandes-death-1722-ruivaes.jpg
+    sha256: 13e2f16a2a2ae9a30b62b716c97996156fd4154c1c954bbe0083d3241d7625c0
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2135
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0159
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-maria-fernandes-obito-1722-ruivaes.jpg
+    producer_sha256: 13e2f16a2a2ae9a30b62b716c97996156fd4154c1c954bbe0083d3241d7625c0
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0204
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish marriage register entry (casamento, original), with papal dispensation
+    of fourth-degree consanguinity — Marriage register entry of Domingos Rodrigues Valle and Izabel Gonçalves,
+    21 June 1714, São Martinho de Ruivães (Braga, Portugal), naming the groom's parents Gonçalo Jorge
+    × Maria Gonçalves and the bride's parents Domingos Gonçalves da Quintã × Maria Fernandes
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  - Domingos Gonçalves (P-0090)
+  - Maria Fernandes (P-0091)
+  - Domingos Rodrigues Valle and Izabel Gonçalves (documented children)
+  apparent_event: marriage
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/002/0027 (ADB description id 1015530), digital frame 00445. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-domingos-izabel-goncalves-marriage-1714-ruivaes.jpg
+    (producer repository) and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0160-domingos-rodrigues-valle-izabel-goncalves-marriage-1714-ruivaes.jpg
+    sha256: 570571cb4a8b1561d5907dde5ed22aa6a2fb7b475ccbb0fced46fde928171b7f
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2131
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0160
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-domingos-izabel-goncalves-marriage-1714-ruivaes.jpg
+    producer_sha256: 570571cb4a8b1561d5907dde5ed22aa6a2fb7b475ccbb0fced46fde928171b7f
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0205
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish marriage register entry (casamento, original) — Marriage register entry
+    of João Francisco and Madalena Dias, 21 June 1650, São Martinho de Ruivães (Braga, Portugal), naming
+    both spouses' parents
+  apparent_people:
+  - João Francisco (P-0158)
+  - Madalena Dias (P-0159)
+  - Pedro Francisco (P-0160)
+  - Francisca Gonçalves (P-0161)
+  - Vicente Ferreira da Botica (P-0162)
+  - '[Catarina] Dias (P-0163)'
+  apparent_event: marriage
+  image_quality: adequate
+  provenance: PT/UM-ADB/PRQ/PVRM14/002/0025 (ADB description id 1015528), digital frame 01164. Found and
+    filed by the retrieval agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md
+    §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-joao-francisco-madalena-marriage-1650-ruivaes.jpg
+    (producer repository) and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0161-joao-francisco-madalena-dias-marriage-1650-ruivaes.jpg
+    sha256: 39628d2d1e2d180382c943018f544f40dc5bcc70a34a92c1d8d7338da7c50815
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2144
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0161
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joao-francisco-madalena-marriage-1650-ruivaes.jpg
+    producer_sha256: 39628d2d1e2d180382c943018f544f40dc5bcc70a34a92c1d8d7338da7c50815
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0206
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish burial register entry with the vicar's traslado of the will and codicil
+    (óbito com testamento, original register) — Burial (9 September 1760) and copied will (9 March 1758)
+    and codicil (4 September 1760) of Alferes Inácio Rodrigues Guimarães, Borda do Campo (Barbacena),
+    naming his parents Gonçalo Rodrigues × Eusébia Francisca of Ruivães and his nephew João Rodrigues
+    Valle, son of his late brother João Rodrigues and Joanna Gonçalves
+  apparent_people:
+  - Inácio Rodrigues Guimarães (documented child of F-0043)
+  - João Rodrigues Valle (P-0078)
+  - João Rodrigues (P-0080)
+  - Joanna Gonçalves (P-0081)
+  - Gonçalo Rodrigues (P-0088)
+  - Eusébia Francisca (P-0089)
+  apparent_event: burial
+  image_quality: partly-illegible
+  provenance: FamilySearch DGS 4531680, images 364–369 (fl. 210–214v). Found and filed by the retrieval
+    agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md §"★★ 2026-12-20 (d)")
+    and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-ignacio-guimaraes-obito-testamento-1760-bordadocampo-p*.jpg
+    (producer repository) and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0162-inacio-rodrigues-guimaraes-burial-will-1760-bordadocampo-p1.jpg
+    sha256: cc9126d547b0e046e0e1a7a20a4d65d984721c162794698c4bb0b8b5190bdda5
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4148
+      pixel_height: 2880
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/parish/PAR-0162-inacio-rodrigues-guimaraes-burial-will-1760-bordadocampo-p2.jpg
+    sha256: 3aa707a31f885a93ed8c3d7f0fc7bef9e055a9d15d1a02688d3bf1afcbb3526b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4144
+      pixel_height: 2864
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/parish/PAR-0162-inacio-rodrigues-guimaraes-burial-will-1760-bordadocampo-p3.jpg
+    sha256: 586d52d02d5f021111186ee860d9cbbdab5ca871bd5c0debd2b5a0388642dda1
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4176
+      pixel_height: 2896
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/parish/PAR-0162-inacio-rodrigues-guimaraes-burial-will-1760-bordadocampo-p4.jpg
+    sha256: 11fb80c90ea48af0de76da72fd0e1e8eb9da5d2999093fd0f8e5a4ffaff4c558
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4176
+      pixel_height: 2880
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/parish/PAR-0162-inacio-rodrigues-guimaraes-burial-will-1760-bordadocampo-p5.jpg
+    sha256: 086ad07225a81041283603068c85bb0fe78d0aef640e6587ca4a8bf6ca70c8de
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4176
+      pixel_height: 2896
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/parish/PAR-0162-inacio-rodrigues-guimaraes-burial-will-1760-bordadocampo-p6.jpg
+    sha256: e963bf6efbed2f0e4c917f06f2d5a2cbb0372b165538fc4e918802e27d25595d
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4176
+      pixel_height: 2880
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0162
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). 6 pages of one continuous record, catalogued together
+    (digital_file + additional_pages). All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-ignacio-guimaraes-obito-testamento-1760-bordadocampo-p1.jpg
+    producer_sha256: cc9126d547b0e046e0e1a7a20a4d65d984721c162794698c4bb0b8b5190bdda5
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0207
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish burial register entry with the vicar's traslado of the will (óbito com
+    testamento, original register) — Burial (22 June 1781) and copied will (18 May 1781) of Capitão João
+    Rodrigues Valle, Borda do Campo (Barbacena), naming his birthplace São Martinho de Ruivães, his parents
+    João Rodrigues [de Eusébia] and Joanna Gonçalves, his wife Izabel Ribeira and their twelve children
+  apparent_people:
+  - João Rodrigues Valle (P-0078)
+  - Isabel Ribeiro (P-0079)
+  - João Rodrigues (P-0080)
+  - Joanna Gonçalves (P-0081)
+  - Ritta Angélica Rodrigues (P-0058)
+  apparent_event: burial
+  image_quality: partly-illegible
+  provenance: FamilySearch DGS 4531681, images 302–304 (fl. 228–229v). Found and filed by the retrieval
+    agent in its 2026-12-20 colonial-ancestors research (findings/armond-toledo.md §"★★ 2026-12-20 (d)")
+    and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-joao-obito-testamento-1781-bordadocampo-p*.jpg
+    (producer repository) and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0163-joao-rodrigues-valle-burial-will-1781-bordadocampo-p1.jpg
+    sha256: 57be5125a508312da233423430a600256c5a3d31d7af30e30c8f35b8959dff61
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4704
+      pixel_height: 3152
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/parish/PAR-0163-joao-rodrigues-valle-burial-will-1781-bordadocampo-p2.jpg
+    sha256: e2ffb54337e9d6dedd5de11c0169e8a51f1c8146d505ed2d6259e4d63abdc9c6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4720
+      pixel_height: 3136
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/parish/PAR-0163-joao-rodrigues-valle-burial-will-1781-bordadocampo-p3.jpg
+    sha256: 443e3bef02e151cbb5047ddca3bca0b3a8ab8dd6dab02d5c7583714d3e69a558
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4720
+      pixel_height: 3152
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0163
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). 3 pages of one continuous record, catalogued together
+    (digital_file + additional_pages). All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joao-obito-testamento-1781-bordadocampo-p1.jpg
+    producer_sha256: 57be5125a508312da233423430a600256c5a3d31d7af30e30c8f35b8959dff61
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0208
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: 'Colonial administrative papers: petition (requerimento) to the Crown with annexed
+    carta de sesmaria (land grant) and its registration and survey certificate — Petition of Tenente João
+    Rodrigues Valle for royal confirmation of his sesmaria on the Rio Alberto Dias (despacho, Lisbon,
+    11 March 1778), with the carta de sesmaria granted at Vila Rica on 22 November 1773, which states
+    that he bought the fazenda from "seu Sogro Manoel Machado Pestana" — AHU, Minas Gerais, Cx. 112, Doc.
+    34'
+  apparent_people:
+  - João Rodrigues Valle (P-0078)
+  - Manoel Machado Pestana (P-0094)
+  apparent_event: other
+  image_quality: adequate
+  provenance: 'AHU_CU_011, Cx. 112, Doc. 34 (cover slip: caixa 112, doc. 34, emissão 1778-03-11, código
+    8996; "Requerimento de Joao Rodrigues Vale, pedindo confirmacao de sesmaria de meia legua de terra
+    que possui junto as margens do rio Alberto Dias, no termo da Vila de Sao Jose. Em anexo: 1 carta;
+    1 certidao"). Found and filed by the retrieval agent in its 2026-12-20 colonial-ancestors research
+    (findings/armond-toledo.md §"★★ 2026-12-20 (d)") and synced in handoff dfb7e146… (snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at evidence/images/rec-rodrigues-valle-joao-sesmaria-1773-ahu-mg-cx112-d8899.pdf (producer
+    repository) and copied byte for byte (SHA-256 verified) on 2026-12-21.'
+  rights_status: private-research
+  files:
+  - path: evidence/government/GOV-0014-joao-rodrigues-valle-sesmaria-1773-ahu-mg-cx112.pdf
+    sha256: 30cb8f56cbb7ed678c13bc0b464eb50eed78b0a5f6f68e110d02530351b8764c
+    media_type: application/pdf
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: GOV-0014
+  notes:
+  - Promoted 2026-12-21 by subagent B1 (value gate). Single entry. All persons named are long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joao-sesmaria-1773-ahu-mg-cx112-d8899.pdf
+    producer_sha256: 30cb8f56cbb7ed678c13bc0b464eb50eed78b0a5f6f68e110d02530351b8764c
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0209
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish marriage register entry (original), Borda do Campo (Barbacena), 22 February
+    1751 — FamilySearch film images
+  apparent_people:
+  - João Rodrigues Valle (P-0078)
+  - Izabel Ribeira (P-0079)
+  - Manoel Machado Pestana (P-0094)
+  - Anna Francisca (P-0095)
+  - João Rodrigues [de Eusébia] (P-0080)
+  - Joanna Gonçalves (P-0081)
+  apparent_event: marriage
+  image_quality: adequate
+  provenance: FamilySearch, Brasil, Minas Gerais, Registros da Igreja Católica (collection 2177275), DGS
+    4000733 ("Casamentos 1742–1751 com batismos"), images 107–108; image ARK 3:1:S3HY-65MQ-K1Y. Found
+    by the retrieval agent in the colonial-ancestors deep research of 2026-12-20 and synced in handoff
+    dfb7e146… (pinned snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4). Read
+    in place at armond-genealogy-retrieval/research/evidence/images/rec-rodrigues-valle-joao-izabel-marriage-1751-bordadocampo-p1.jpg
+    and -p2.jpg and copied byte for byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0164-joao-rodrigues-valle-izabel-ribeyro-marriage-1751-bordadocampo-p1.jpg
+    sha256: 6a7297b34a35a9f280248a3d9e30bf02e0632d9a1a70d41d30bd4da0be6f537f
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4168
+      pixel_height: 3752
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/parish/PAR-0164-joao-rodrigues-valle-izabel-ribeyro-marriage-1751-bordadocampo-p2.jpg
+    sha256: 68097a68f6a4d41b4a6b070d8cc488b7a984775fd9ccf89823769097b66c6052
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4168
+      pixel_height: 3752
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0164
+  notes:
+  - The original register entry of the act already held as the certified transcript PAR-0034 (Livro D
+    10, pp. 234/234v; fl. 234 visible on image 107). Catalogued as a separate source because it is the
+    original and reads "Manoel M.do Pestana" where the certidão printed "Nado". All persons long deceased.
+  - Transfer recorded for p1; p2 (rec-rodrigues-valle-joao-izabel-marriage-1751-bordadocampo-p2.jpg, sha256
+    68097a68f6a4d41b4a6b070d8cc488b7a984775fd9ccf89823769097b66c6052) was copied the same way, byte-identical,
+    under the same authorisation.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joao-izabel-marriage-1751-bordadocampo-p1.jpg
+    producer_sha256: 6a7297b34a35a9f280248a3d9e30bf02e0632d9a1a70d41d30bd4da0be6f537f
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0210
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry (original), Capela do Ribeirão de Alberto Dias (Borda
+    do Campo), 17 November 1751 — FamilySearch film images
+  apparent_people:
+  - João, son of João Rodrigues Valle and Izabel Ribeira (documented child, F-0038)
+  - João Rodrigues Valle (P-0078)
+  - Izabel Ribeira (P-0079)
+  - Manoel Machado Pestana (P-0094)
+  - Anna Francisca (P-0095)
+  - João Rodrigues de Eusébia (P-0080)
+  - Joanna Gonçalves (P-0081)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: FamilySearch collection 2177275, DGS 4000733, images 329–330 (index persona QL9M-BCYQ).
+    Found by the retrieval agent (2026-12-20), synced in handoff dfb7e146… (pinned snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at armond-genealogy-retrieval/research/evidence/images/rec-rodrigues-valle-joao-filho-baptism-1751-bordadocampo-p1.jpg
+    and -p2.jpg and copied byte for byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0165-joao-son-of-joao-rodrigues-valle-baptism-1751-bordadocampo-p1.jpg
+    sha256: db135e2fee90710db953bfe3b33f2efa99610aaf98ba4c2cb829dd444c4d7cbc
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3976
+      pixel_height: 3752
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/parish/PAR-0165-joao-son-of-joao-rodrigues-valle-baptism-1751-bordadocampo-p2.jpg
+    sha256: 6685b4633ec63b3395a7737b19f69fbd26d8fec8d179805f2ee75f16ca15a09d
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3976
+      pixel_height: 3752
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0165
+  notes:
+  - Names all four grandparents with their naturalidades (Ruivães; Rosais, São Jorge; Santo Antônio de
+    São José do Rio das Mortes). Page 2 also holds, on the right-hand page, the 3 December 1751 baptism
+    of Guiteria with Izabel Francisca, wife of João Marques Vianna, as godmother. All persons long deceased.
+  - Transfer recorded for p1; p2 (rec-rodrigues-valle-joao-filho-baptism-1751-bordadocampo-p2.jpg, sha256
+    6685b4633ec63b3395a7737b19f69fbd26d8fec8d179805f2ee75f16ca15a09d) was copied the same way, byte-identical,
+    under the same authorisation.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joao-filho-baptism-1751-bordadocampo-p1.jpg
+    producer_sha256: db135e2fee90710db953bfe3b33f2efa99610aaf98ba4c2cb829dd444c4d7cbc
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0211
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry (original), Capela de São Joseph do Ribeirão (Borda
+    do Campo), 1 December 1754 — FamilySearch film image
+  apparent_people:
+  - Ignacio, son of João Roiz Valle and Izabel Ribeiro (documented child, F-0038)
+  - João Rodrigues Valle (P-0078)
+  - Izabel Ribeira (P-0079)
+  - Manoel Machado Pestana (P-0094)
+  - Anna Francisca (P-0095)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: FamilySearch collection 2177275, DGS 4000733, image 387 (both pages of the opening on one
+    image; fl. 115). Found by the retrieval agent (2026-12-20), synced in handoff dfb7e146… (pinned snapshot
+    dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4). Read in place at armond-genealogy-retrieval/research/evidence/images/rec-rodrigues-valle-ignacio-baptism-1754-bordadocampo.jpg
+    and copied byte for byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0166-ignacio-son-of-joao-rodrigues-valle-baptism-1754-bordadocampo.jpg
+    sha256: 49540c3f1cd1d0f4bb6e42d6d72aaf3a154ace004d1f32aa622d12a80dfd62a0
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3984
+      pixel_height: 3752
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0166
+  notes:
+  - Names all four grandparents; the birth day reads "vinte e [coatro]" of November [uncertain]. All persons
+    long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-ignacio-baptism-1754-bordadocampo.jpg
+    producer_sha256: 49540c3f1cd1d0f4bb6e42d6d72aaf3a154ace004d1f32aa622d12a80dfd62a0
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0212
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry (original), Capela de N. Senhora do Rosário e S.
+    José do Ribeirão (Borda do Campo), 29 September 1749 — FamilySearch film images
+  apparent_people:
+  - Manoel, son of Manoel Machado Pestana and Anna Francisca (documented child, F-0046)
+  - Manoel Machado Pestana (P-0094)
+  - Anna Francisca (P-0095)
+  - João Machado Pestana (P-0164)
+  - Anna Pereira Maciel (P-0165)
+  - Lourenço Garcia Fontoura (P-0166)
+  - Izabel Ribeyra / Ribeira de Lima (P-0167)
+  apparent_event: baptism
+  image_quality: partly-illegible
+  provenance: FamilySearch collection 2177275, DGS 4000733, images 291–292 (image ARK 3:1:S3HY-65MQ-294).
+    Found by the retrieval agent (2026-12-20), synced in handoff dfb7e146… (pinned snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at armond-genealogy-retrieval/research/evidence/images/rec-rodrigues-valle-pestana-manoel-baptism-1749-bordadocampo-p1.jpg
+    and -p2.jpg and copied byte for byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0167-manoel-son-of-manoel-machado-pestana-baptism-1749-bordadocampo-p1.jpg
+    sha256: 2083b87a7055a3ceae9251cf4e6abdb3998ec1d7c97594f58fa4212cac728188
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3856
+      pixel_height: 3752
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/parish/PAR-0167-manoel-son-of-manoel-machado-pestana-baptism-1749-bordadocampo-p2.jpg
+    sha256: fa635b663483fe94063b5925300100861237ec21cdd197f0cdc0fa0ce7d3947c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3856
+      pixel_height: 3752
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0167
+  notes:
+  - Names Izabel Ribeira's grandparents and their naturalidades; the name of Lourenço Garcia Fontoura's
+    parish in the termo of Barcelos is faded past reading (image_quality partly-illegible). All persons
+    long deceased.
+  - Transfer recorded for p1; p2 (rec-rodrigues-valle-pestana-manoel-baptism-1749-bordadocampo-p2.jpg,
+    sha256 fa635b663483fe94063b5925300100861237ec21cdd197f0cdc0fa0ce7d3947c) was copied the same way,
+    byte-identical, under the same authorisation.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-pestana-manoel-baptism-1749-bordadocampo-p1.jpg
+    producer_sha256: 2083b87a7055a3ceae9251cf4e6abdb3998ec1d7c97594f58fa4212cac728188
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0213
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish marriage register entry (original), Capela de Sam Joze do Ribeiram de Alberto
+    Dias (Borda do Campo), 7 July 1745 — FamilySearch film image
+  apparent_people:
+  - Izabel Francisca de Jesus (documented child, F-0084)
+  - Joam Marques Vianna
+  - Lourenço Gracia Frontoura = Lourenço Garcia Fontoura (P-0166)
+  - Izabel Ribeira de Lima (P-0167)
+  apparent_event: marriage
+  image_quality: adequate
+  provenance: FamilySearch collection 2177275, DGS 4000733, image 61. Found by the retrieval agent (2026-12-20),
+    synced in handoff dfb7e146… (pinned snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at armond-genealogy-retrieval/research/evidence/images/rec-rodrigues-valle-pestana-izabel-francisca-marriage-1745-bordadocampo.jpg
+    and copied byte for byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0168-joao-marques-vianna-izabel-francisca-de-jesus-marriage-1745-bordadocampo.jpg
+    sha256: cb4e718c304668d1290fbecc4e5166b2609f16361cf36ff610c0714b1917fadb
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4168
+      pixel_height: 3752
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0168
+  notes:
+  - 'A record about the parents of a modelled ancestor (P-0166 × P-0167; identity strong-evidence: names,
+    parish, and the couple were godparents in 1749). Supplies the grandmother''s full name "Izabel Ribeira
+    de Lima" (correction C4). All persons long deceased.'
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-pestana-izabel-francisca-marriage-1745-bordadocampo.jpg
+    producer_sha256: cb4e718c304668d1290fbecc4e5166b2609f16361cf36ff610c0714b1917fadb
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0214
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish marriage register entry (original), Nossa Senhora do Rosário, Rosais (Ilha
+    de São Jorge), 10 May 1739 — Culturaçores web image
+  apparent_people:
+  - Bento Machado Pereira (documented child, F-0083)
+  - Martha do Rozario
+  - João Machado Pestana (P-0164)
+  - Anna Pereira Maciel (P-0165)
+  apparent_event: marriage
+  image_quality: low-resolution
+  provenance: Culturaçores, Biblioteca Digital, SJR-VL-ROSAIS-C-1731-1741, image 0014 (https://culturacores.azores.gov.pt/biblioteca_digital/SJR-VL-ROSAIS-C-1731-1741/SJR-VL-ROSAIS-C-1731-1741_master/SJR-VL-ROSAIS-C-1731-1741_JPG/SJR-VL-ROSAIS-C-1731-1741_0014.jpg).
+    Downloaded by the retrieval agent (2026-12-20), synced in handoff dfb7e146… (pinned snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at armond-genealogy-retrieval/research/evidence/images/rec-rodrigues-valle-pestana-bento-marriage-1739-rosais.jpg
+    and copied byte for byte (SHA-256 verified).
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0169-bento-machado-pereira-martha-do-rosario-marriage-1739-rosais.jpg
+    sha256: 03341dbdd36fea8853517fe1a6c3b28a348cb8d8b9cc7550c503ce9e4a4790b7
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1111
+      pixel_height: 808
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0169
+  notes:
+  - The groom is "filho de Joam Machado Pestana ja defunto e de sua m.er Anna Pereira Maciel" — the couple
+    named as Manoel Machado Pestana's parents in 1749 (identity strong-evidence). The image is a 1111×808
+    web copy (the size Culturaçores serves). All persons long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-pestana-bento-marriage-1739-rosais.jpg
+    producer_sha256: 03341dbdd36fea8853517fe1a6c3b28a348cb8d8b9cc7550c503ce9e4a4790b7
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0215
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Colonial administrative petition with annexed judicial instrument (AHU, Conselho
+    Ultramarino, Minas Gerais, Cx. 123, Doc. 110), 1785 — Projeto Resgate PDF
+  apparent_people:
+  - Izabel Ribeira (P-0079)
+  - João Rodrigues Valle (P-0078)
+  - Joaquim José Ferreira de Toledo (P-0057)
+  apparent_event: other
+  image_quality: adequate
+  provenance: Arquivo Histórico Ultramarino, Conselho Ultramarino, Brasil/Minas Gerais, Cx. 123, Doc.
+    110 (cover sheet "código 9831"; cited by the retrieval agent as D. 9783, unverified), via the Biblioteca
+    Nacional's Projeto Resgate; 9 pages (bi-level CCITT images in one PDF). Downloaded by the retrieval
+    agent (2026-12-20), synced in handoff dfb7e146… (pinned snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at armond-genealogy-retrieval/research/evidence/images/rec-rodrigues-valle-izabel-tutela-1785-ahu-mg-cx123-d9783.pdf
+    and copied byte for byte (SHA-256 verified); held as the downloaded PDF.
+  rights_status: private-research
+  files:
+  - path: evidence/government/GOV-0015-izabel-ribeira-tutela-1785-ahu-mg-cx123-doc110.pdf
+    sha256: 046d3fae25016d6da28631f92157cb74f7c82742e87097379b1f73c69740893f
+    media_type: application/pdf
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4390
+      pixel_height: 3181
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: GOV-0015
+  notes:
+  - The PDF's pages are 4390×3181 bi-level images; pixel_width/pixel_height give one page. The BN catalogue
+    (mulheres no Brasil colonial, Minas Gerais, entry 2369) confirms Cx. 123, Doc. 110, dated 1785-12-20.
+    All persons long deceased; the minor children are not named.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-izabel-tutela-1785-ahu-mg-cx123-d9783.pdf
+    producer_sha256: 046d3fae25016d6da28631f92157cb74f7c82742e87097379b1f73c69740893f
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0216
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry — Capela da Ressaca (Barbacena), 22 July 1792 —
+    FamilySearch film image
+  apparent_people:
+  - Joaquim José Ferreira de Toledo (P-0057)
+  - Ritta Angélica Rodrigues (P-0058)
+  - Gaspar Francisco Ferreira (P-0092)
+  - Gertrudes Maria de Toledo (P-0093)
+  - João Rodrigues Valle (P-0078)
+  - Izabel Ribeira (P-0079)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: FamilySearch DGS 110737932, image 170 (ARK 3:1:3QHK-SQV2-K7BH-H), folio 77. Filed by the
+    retrieval agent in the 2026-12-20 (d) colonial-ancestors cycle and synced on 2026-12-21 (handoff dfb7e146…,
+    pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-toledo-francisco-baptism-1792-ressaca.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0170-francisco-toledo-baptism-1792-ressaca.jpg
+    sha256: d09824218f5b6d06290a02e668d1f235b9735cf74ebf6ec2a23dbd75cc0673b8
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3063
+      pixel_height: 5830
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0170
+  notes:
+  - Baptism of Francisco, son of P-0057 × P-0058, naming all four grandparents with their origins (Gaspar
+    Francisco Ferreira "natural do Reino"; Gertrudes Maria de Toledo "natural da Cid.e de S. Paulo").
+    All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-francisco-baptism-1792-ressaca.jpg
+    producer_sha256: d09824218f5b6d06290a02e668d1f235b9735cf74ebf6ec2a23dbd75cc0673b8
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0217
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry — Capela de Santo Antônio do Rio das Mortes Pequeno
+    (São João del-Rei), 7 January 1739 — FamilySearch film image
+  apparent_people:
+  - Gaspar Francisco [Ferreira] (P-0092)
+  - Getrudes Maria de Toledo (P-0093)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: FamilySearch DGS 110742005, image 199 (also DGS 004644143, image 339). Filed by the retrieval
+    agent in the 2026-12-20 (d) colonial-ancestors cycle and synced on 2026-12-21 (handoff dfb7e146…,
+    pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-toledo-anna-baptism-1739-saojoaodelrei.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0171-anna-toledo-baptism-1739-saojoaodelrei.jpg
+    sha256: f9d2a023e6cf8c20fb58825bd15082e5860379f596f69b9db2a1c5d8216714db
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3736
+      pixel_height: 5488
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0171
+  notes:
+  - Baptism of Anna, daughter of Gaspar Francisco × Getrudes Maria de Toledo — a documented collateral
+    of F-0045. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-anna-baptism-1739-saojoaodelrei.jpg
+    producer_sha256: f9d2a023e6cf8c20fb58825bd15082e5860379f596f69b9db2a1c5d8216714db
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0218
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry — Capela de N.S. de Nazareth do Ribeiro Fundo (São
+    João del-Rei), 8 December 1745 — FamilySearch film image
+  apparent_people:
+  - Gaspar Ferreira (P-0092)
+  - Gertrudes Maria de Toledo (P-0093)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: FamilySearch DGS 110743433, image 254. Filed by the retrieval agent in the 2026-12-20 (d)
+    colonial-ancestors cycle and synced on 2026-12-21 (handoff dfb7e146…, pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-toledo-brizida-baptism-1745-saojoaodelrei.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0172-brizida-toledo-baptism-1745-saojoaodelrei.jpg
+    sha256: 8420daa63f6e83cfc20e53aad86c73baaec676c0661e7093941400122a8a4b75
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3736
+      pixel_height: 5488
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0172
+  notes:
+  - Baptism of Brezida (Brízida), daughter of Gaspar Ferreira × Gertrudes Maria de Toledo — documented
+    collateral of F-0045. Page damaged below the entry. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-brizida-baptism-1745-saojoaodelrei.jpg
+    producer_sha256: 8420daa63f6e83cfc20e53aad86c73baaec676c0661e7093941400122a8a4b75
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0219
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry — Capela de N.S. de Nazareth (São João del-Rei),
+    19 March 1748 — FamilySearch film image
+  apparent_people:
+  - Gaspar Francisco Ferr.a (P-0092)
+  - Gertrudes Maria (P-0093)
+  apparent_event: baptism
+  image_quality: partly-illegible
+  provenance: FamilySearch DGS 004644143, image 681. Filed by the retrieval agent in the 2026-12-20 (d)
+    colonial-ancestors cycle and synced on 2026-12-21 (handoff dfb7e146…, pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-toledo-filho-gaspar-baptism-1748-saojoaodelrei.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0173-son-of-gaspar-francisco-baptism-1748-saojoaodelrei.jpg
+    sha256: 82b055a42f9454eaa6ccb5ad92917eb9a1edab095760c22368e35c52760d0399
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4290
+      pixel_height: 2708
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0173
+  notes:
+  - Baptism of a son (forename blotted, probably Francisco) of Gaspar Francisco Ferr.a × Gertrudes Maria
+    — documented collateral of F-0045. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-filho-gaspar-baptism-1748-saojoaodelrei.jpg
+    producer_sha256: 82b055a42f9454eaa6ccb5ad92917eb9a1edab095760c22368e35c52760d0399
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0220
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish marriage register entry — Capela de N.S. de Nazaré (São João del-Rei),
+    13 February 1764 — FamilySearch film image
+  apparent_people:
+  - Gaspar Francisco Ferreira (P-0092)
+  - Gertrudes Maria de Toledo (P-0093)
+  apparent_event: marriage
+  image_quality: partly-illegible
+  provenance: FamilySearch DGS 004644155, image 145. Filed by the retrieval agent in the 2026-12-20 (d)
+    colonial-ancestors cycle and synced on 2026-12-21 (handoff dfb7e146…, pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-toledo-brizida-marriage-1764-saojoaodelrei.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0174-brizida-angelica-marriage-1764-saojoaodelrei.jpg
+    sha256: 673f65e356c9f42c2282f48824fdb993ca9c1b4f5c24559af51a07c4d80323e8
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 5684
+      pixel_height: 3701
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0174
+  notes:
+  - Marriage of Manoel Pereira de Carvalho × Brizida [An]gelica, daughter of Gaspar Francisco Ferreira
+    × Gertrudes Maria de Toledo. Water-stained leaf under transparent paper. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-brizida-marriage-1764-saojoaodelrei.jpg
+    producer_sha256: 673f65e356c9f42c2282f48824fdb993ca9c1b4f5c24559af51a07c4d80323e8
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0221
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish marriage register entry — Capela do Rosário (Carrancas), 10 November 1767
+    — FamilySearch film image
+  apparent_people:
+  - Gaspar Francisco Ferreira (P-0092)
+  - Getrudes Maria de Tolledo (P-0093)
+  apparent_event: marriage
+  image_quality: adequate
+  provenance: FamilySearch DGS 004644128, image 352. Filed by the retrieval agent in the 2026-12-20 (d)
+    colonial-ancestors cycle and synced on 2026-12-21 (handoff dfb7e146…, pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-toledo-manoel-francisco-marriage-1767-carrancas.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0175-manoel-francisco-tolledo-marriage-1767-carrancas.jpg
+    sha256: 6a044d8c24fe5c63c87e47effa865ff95d085265befc10634c4b419523010f54
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4732
+      pixel_height: 3110
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0175
+  notes:
+  - Marriage of Manoel Francisco de Tolledo, "natural" of the Pilar parish of São João del-Rei and son
+    of Gaspar Francisco Ferreira × Getrudes Maria de Tolledo, to Dona Anna Felicia da Fonceca. All persons
+    deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-manoel-francisco-marriage-1767-carrancas.jpg
+    producer_sha256: 6a044d8c24fe5c63c87e47effa865ff95d085265befc10634c4b419523010f54
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0222
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry — Colegiada of Viana (Cónego Cura's register), 6
+    January 1715 — ADVCT DigitArq image
+  apparent_people:
+  - João Rodrigues de Mello (P-0066) [identity strong]
+  - Domingos Rodrigues Lima (P-0168)
+  - Maria Nunes (P-0169)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: ADVCT PT/ADVCT/PRQ/PVCT43/001/00006, fol. 71r, viewer image 70 (m0071), DigitArq fileId
+    52879959. Filed by the retrieval agent in the 2026-12-20 (d) colonial-ancestors cycle and synced on
+    2026-12-21 (handoff dfb7e146…, pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-joao-baptism-1715-viana.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0176-joao-baptism-1715-viana.jpg
+    sha256: e2170543c690cdce1dc3a460d4346469814c676e7201d0d50d44ea959aa497eb
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4024
+      pixel_height: 3000
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0176
+  notes:
+  - 'Baptism of João, son of Domingos Roiz Sapateyro × Maria Nunes of the Rua da Bandeira, identified
+    with P-0066 on strong evidence (correction C7: the entry is in PVCT43, not PVCT31). All persons deceased.'
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-joao-baptism-1715-viana.jpg
+    producer_sha256: e2170543c690cdce1dc3a460d4346469814c676e7201d0d50d44ea959aa497eb
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0223
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish marriage register entry — Igreja Matriz (Colegiada) of Viana, 9 February
+    1711 — ADVCT DigitArq image
+  apparent_people:
+  - Domingos Rodrigues Lima (P-0168)
+  - Maria Nunes (P-0169)
+  - Amaro Nunes (P-0170)
+  - Anna Fernandes (P-0171)
+  apparent_event: marriage
+  image_quality: adequate
+  provenance: ADVCT PT/ADVCT/PRQ/PVCT31/002/00004, fol. 124r, image 112 (m1025), DigitArq fileId 52468406.
+    Filed by the retrieval agent in the 2026-12-20 (d) colonial-ancestors cycle and synced on 2026-12-21
+    (handoff dfb7e146…, pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-domingos-maria-nunes-marriage-1711-viana.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0177-domingos-roiz-lima-maria-nunes-marriage-1711-viana.jpg
+    sha256: 7e29404e65e7eb91e2c2f3638d710d0356a130badd2e555d085effc3b10f13b4
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4302
+      pixel_height: 3116
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0177
+  notes:
+  - Marriage of Domingos Roiz Lima (widower of Maria Mayor Barboza) × Maria Nunes, daughter of Amaro Nunes
+    × Anna Frz, all of the Rua da Bandeira. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-domingos-maria-nunes-marriage-1711-viana.jpg
+    producer_sha256: 7e29404e65e7eb91e2c2f3638d710d0356a130badd2e555d085effc3b10f13b4
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0224
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry — Matriz de Santo Antônio da Manga do Paracatu,
+    13 December 1765 — photograph of the original register as published on a blog
+  apparent_people:
+  - João Rodrigues de Mello (P-0066)
+  - Maria Francisca Cordeira (P-0067)
+  - Domingos Rodrigues Lima (P-0168)
+  - Maria Nunes (P-0169)
+  - Francisco Leme do Prado (P-0172)
+  - Francisca Cordeira de Godoy (P-0173)
+  apparent_event: baptism
+  image_quality: cropped
+  provenance: blog "A Raposa da Chapada", post of December 2016 "Série Pioneiros do Arraial do Ouro 17
+    – Leme do Prado"; book, folio and custodian not shown. Filed by the retrieval agent in the 2026-12-20
+    (d) colonial-ancestors cycle and synced on 2026-12-21 (handoff dfb7e146…, pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-francisca-baptism-1765-manga-blog.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0178-francisca-mello-baptism-1765-manga.jpg
+    sha256: b89d4358f16b5675dad82bc98d840f2849b33825150e2e997e0de3706fa37fcc
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1346
+      pixel_height: 1010
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0178
+  notes:
+  - 'Baptism of Francisca, daughter of P-0066 × P-0067, naming all four grandparents. A published photograph,
+    not an archival scan: resolution as published, crop at the right margin and foot; promoted with conclusions
+    capped at strong-evidence (see PAR-0178 notes). All persons deceased.'
+  - 'Transfer resolution recorded as "unknown": the producer downloaded the photograph as published on
+    the blog; whether a larger copy exists is not known.'
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-francisca-baptism-1765-manga-blog.jpg
+    producer_sha256: b89d4358f16b5675dad82bc98d840f2849b33825150e2e997e0de3706fa37fcc
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: unknown
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0225
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry — Matriz de Santo Antônio da Manga do Paracatu,
+    23 October 1775 — photograph of the original register as published on a blog
+  apparent_people:
+  - João Rodrigues de Mello (P-0066)
+  - Maria Francisca Cordeira (P-0067)
+  - Domingos Rodrigues Lima (P-0168)
+  - Maria Nunes (P-0169)
+  - Francisco Leme do Prado (P-0172)
+  - Francisca Cordeira de Godoy (P-0173)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: blog "A Raposa da Chapada", post of December 2016 "Série Pioneiros do Arraial do Ouro 17
+    – Leme do Prado"; book, folio and custodian not shown. Filed by the retrieval agent in the 2026-12-20
+    (d) colonial-ancestors cycle and synced on 2026-12-21 (handoff dfb7e146…, pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-francisco-baptism-1775-manga-blog.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0179-francisco-mello-baptism-1775-manga.jpg
+    sha256: 72c2d096b06740f6bb7eea9a160f157b5864e06fad6e2d7014f005705cc1b5f5
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1791
+      pixel_height: 1168
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0179
+  notes:
+  - Baptism of Francisco, son of P-0066 × P-0067, naming all four grandparents; godmother Ygnes Francisca
+    de Lima. Published photograph (a finger visible at the lower left); promoted with conclusions capped
+    at strong-evidence. All persons deceased.
+  - 'Transfer resolution recorded as "unknown": the producer downloaded the photograph as published on
+    the blog; whether a larger copy exists is not known.'
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-francisco-baptism-1775-manga-blog.jpg
+    producer_sha256: 72c2d096b06740f6bb7eea9a160f157b5864e06fad6e2d7014f005705cc1b5f5
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: unknown
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0226
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Parish baptism register entry — Matriz de Santo Antônio da Manga de Paracatu,
+    15 June 1780 — photograph of the original register as published on a blog
+  apparent_people:
+  - João Rodrigues de Mello (P-0066)
+  - Maria Francisca Cordeira (P-0067)
+  - Domingos Rodrigues Lima (P-0168)
+  - Maria Nunes (P-0169)
+  - Francisco Leme do Prado (P-0172)
+  - Francisca Cordeira de Godoy (P-0173)
+  apparent_event: baptism
+  image_quality: cropped
+  provenance: blog "A Raposa da Chapada", post of December 2016 "Série Pioneiros do Arraial do Ouro 17
+    – Leme do Prado"; book, folio and custodian not shown. Filed by the retrieval agent in the 2026-12-20
+    (d) colonial-ancestors cycle and synced on 2026-12-21 (handoff dfb7e146…, pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-amatildes-baptism-1780-manga-blog.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0180-amatildes-mello-baptism-1780-manga.jpg
+    sha256: 8017d463f255ad5d4ef970c94da06272854f1ee7c9cd14131a5f74a42627235a
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1173
+      pixel_height: 462
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0180
+  notes:
+  - Baptism of Amatildes, daughter of P-0066 × P-0067, naming all four grandparents and their origins.
+    Published photograph, a cropped strip of the page; promoted with conclusions capped at strong-evidence.
+    All persons deceased.
+  - 'Transfer resolution recorded as "unknown": the producer downloaded the photograph as published on
+    the blog; whether a larger copy exists is not known.'
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-amatildes-baptism-1780-manga-blog.jpg
+    producer_sha256: 8017d463f255ad5d4ef970c94da06272854f1ee7c9cd14131a5f74a42627235a
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: unknown
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0227
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Inventário (probate inventory), Rio Pomba, 1837 — one page (declaration of the
+    inventariante and the first heirs) — FamilySearch film image
+  apparent_people:
+  - Joaquim José Ferreira de Toledo (P-0057)
+  - Ritta Angélica Rodrigues (P-0058)
+  - Gaspar Francisco Ferreira (P-0092)
+  - Gertrudes Maria de Tolledo (P-0093)
+  - Ladisláu Egidio Ferreira de Toledo (P-0056)
+  apparent_event: probate
+  image_quality: adequate
+  provenance: FamilySearch DGS 108441674, image 107 (ARK 3:1:3QHK-PQ7M-D9Z4-C). Filed by the retrieval
+    agent in the 2026-12-20 (d) colonial-ancestors cycle and synced on 2026-12-21 (handoff dfb7e146…,
+    pinned snapshot research/.intake/snapshots/dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at the producer's research/evidence/images/rec-toledo-joaquimjose-inventario-1837-riopomba-ord00107.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/probate/PRB-0022-inventario-joaquim-jose-ferreira-toledo-1837-riopomba-p107.jpg
+    sha256: ca55fdec36839dac06a2cad7ab2a745293d88c92e7acf7e71be665b824519dff
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2992
+      pixel_height: 3923
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PRB-0022
+  notes:
+  - 'One page of the inventário of P-0057: his death on 11 May "deste corrente anno" (1837 per the catalogue)
+    intestate, his birthplace and parents, and heirs nos 1–6. PARTIAL: the heading (image 106) and the
+    remaining heirs (image 108 on) were not pulled. All persons deceased.'
+  transfer:
+    producer_path: evidence/images/rec-toledo-joaquimjose-inventario-1837-riopomba-ord00107.jpg
+    producer_sha256: ca55fdec36839dac06a2cad7ab2a745293d88c92e7acf7e71be665b824519dff
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0228
+  status: reviewed
+  added_date: '2026-12-21'
+  apparent_record_type: Parish marriage register entry (original), Nossa Senhora do Rosário, Rosais (Ilha
+    de São Jorge), 5 August 1731 — Culturaçores web image; a third-party marriage with a family witness
+  apparent_people:
+  - Manoel de Avila Marques (groom; not modelled)
+  - Maria [uncertain surname] (bride; not modelled)
+  - João Machado Pestana (witness; P-0164, probable identification)
+  apparent_event: marriage
+  image_quality: low-resolution
+  provenance: Culturaçores, Biblioteca Digital, SJR-VL-ROSAIS-C-1731-1741, image 0005 (fol. 113). Downloaded
+    by the retrieval agent (2026-12-20), synced in handoff dfb7e146… (pinned snapshot dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4).
+    Read in place at armond-genealogy-retrieval/research/evidence/images/rec-rodrigues-valle-pestana-joao-testemunha-1731-rosais.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/references/FAN-0025.jpg
+    sha256: 966939cb741acbae99a9830ae08c9dbf11d1366098f209120541d56ae161bf08
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1111
+      pixel_height: 808
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: null
+  notes:
+  - Catalogued as the FAN entity FAN-0025 (usage context, never evidence); FAN entities carry no source ID,
+    so proposed_source_id is null and the status is reviewed (the schema reserves catalogued for a
+    source; DOC-0102 precedent). The family appears only as a witness ("Joam Machado Pestana e Ant.o
+    Teixeira homens cazados mor.es neste dito lugar"; mark "Joam + M.do Pestana"). All persons long deceased.
+    The image is a 1111×808 web copy (the size Culturaçores serves). First FAN image to receive an inventory
+    record (FAN-0001–FAN-0024 have none); recorded here for provenance and the privacy review of a transferred file.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-pestana-joao-testemunha-1731-rosais.jpg
+    producer_sha256: 966939cb741acbae99a9830ae08c9dbf11d1366098f209120541d56ae161bf08
+    handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'

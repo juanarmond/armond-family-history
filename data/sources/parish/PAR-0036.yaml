@@ -50,9 +50,12 @@ transcription: >-
   [p.1 — pé da coluna inferior direita:] "Aos treze dias do mês de Mayo de
   mil sete centos e dezaseis annos, dadas as denunciaçõis na forma do Sag.do
   Conc.[ilio] Trid.[entino], e não avendo impedimento algum, recebi eu o Padre
-  Bento [Pereira?] de licença do Reverendo Reitor Luiz Pirez dos Santos a Joam
-  Rodr.[igue]s filho de Gonçallo Roiz [Rodrigues] já defunto, e de sua Molher
-  Elebia Francisca — moradores nesta villa de Ruivais, e se recebeo com Joanna
+  Bento Pereyra de licença do Reverendo Reitor Luiz Pirez dos Santos a Joam
+  Roiz filho de Gonçallo Roiz [Rodrigues] ia defunto, e de sua Molher
+  Euzebia Francisca — moradores nesta villa de Ruivais, [re-read on the image 2026-12-21 (agent B1
+  and the integration pass): "Bento Pereyra" (earlier "Bento [Pereira?]"), "Joam Roiz" (earlier
+  expanded "Joam Rodr.[igue]s"), and "Euzebia" — the earlier "Elebia" was a misreading (correction
+  C1)] e se recebeo com Joanna
   Gonçalves filha de Domingos Gonçalves já defunto, e de sua Molher Maria Fernandes
   moradores no lugar da quinta, todos desta freguezia de São Martinho de Ruivais,
   estando por testemunhas Duarte Dias, e Domingos Afonso, e Gregorio do Rego Macedo
@@ -60,7 +63,7 @@ transcription: >-
   todos aqui
 
   [p.2 — alto do canto superior esquerdo da imagem seguinte, fecho do assento:]
-  asignaram comigo dia mes era ut supra. O Padre Bento [Pereira?]" [seguem a
+  asignaram comigo dia mes era ut supra. O Padre Bento Pereyra" [seguem a
   rubrica do celebrante e rubricas de testemunhas]. [À margem da mesma imagem,
   anotação de visitação: "Visto em auto de correição, Agosto [5?] de 1716"
   (assinatura do visitador, leitura incerta [uncertain]). O restante da imagem
@@ -68,7 +71,8 @@ transcription: >-
   (p.ex. a entrada "Aos des dias do mês de Mayo…"), não transcritos aqui.]
 abstract: >-
   Original Ruivais (Braga, Portugal) marriage entry for the 13 May 1716 marriage of
-  João Rodrigues (P-0080), son of Gonçalo Rodrigues (deceased) and Elebia Francisca,
+  João Rodrigues (P-0080), son of Gonçalo Rodrigues (deceased) and Eusébia (Euzebia) Francisca
+  [read "Elebia" until 2026-12-21],
   and Joanna Gonçalves (P-0081), daughter of Domingos Gonçalves (deceased) and Maria
   Fernandes — all of the freguesia de São Martinho de Ruivais. This couple are the
   parents of João Rodrigues Valle (P-0078, baptized here in 1728, PAR-0035), the
@@ -77,7 +81,7 @@ abstract: >-
 abstract_pt: >-
   Assento original de casamento em Ruivais (Braga, Portugal) do casamento em 13 de
   maio de 1716 de João Rodrigues (P-0080), filho de Gonçalo Rodrigues (falecido) e
-  de Elebia Francisca, com Joanna Gonçalves (P-0081), filha de Domingos Gonçalves
+  de Eusébia (Euzebia) Francisca [lida "Elebia" até 2026-12-21], com Joanna Gonçalves (P-0081), filha de Domingos Gonçalves
   (falecido) e de Maria Fernandes — todos da freguesia de São Martinho de Ruivais.
   Este casal é o dos pais de João Rodrigues Valle (P-0078, aqui batizado em 1728,
   PAR-0035), o ancestral nascido em Portugal que se casou com Isabel Ribeiro na
@@ -89,17 +93,22 @@ reliability:
     parent pair matches the 1728 Ruivais baptism of their son João Rodrigues Valle
     (PAR-0035).
   informant: >-
-    Padre Bento [Pereira?], by licence of Reitor Luiz Pirez dos Santos, São Martinho
-    de Ruivais (1716).
+    Padre Bento Pereyra, by licence of Reitor Luiz Pirez dos Santos, São Martinho
+    de Ruivais (1716); his surname is confirmed by his own burial, 5 November 1722, "o padre Bento
+    Pereyra do lugar de Frades" (on the facing page of PAR-0159).
   limitations: >-
-    Dense early-18th-century Portuguese cursive; the officiant's surname and Joanna
-    Gonçalves's mother's forename ("Maria" Fernandes) carry some uncertainty. The
-    named parents of the couple (Gonçalo Rodrigues × Elebia Francisca; Domingos
-    Gonçalves × Maria Fernandes) were modelled 2026-08-13 as P-0088–P-0091 (families
+    Dense early-18th-century Portuguese cursive; Joanna Gonçalves's mother's forename
+    ("Maria" Fernandes) carried some uncertainty [the officiant's surname, formerly also listed,
+    reads "Pereyra" — 2026-12-21; Maria Fernandes is confirmed by her 1722 burial, PAR-0159]. The
+    named parents of the couple (Gonçalo Rodrigues × Eusébia Francisca, formerly read "Elebia";
+    Domingos Gonçalves × Maria Fernandes) were modelled 2026-08-13 as P-0088–P-0091 (families
     F-0043, F-0044). Gonçalo's clause reads "já defunto" here (parallel to the bride's
     father "Domingos Gonçalves já defunto"); the retrieval synthesis alternatively read
     it "de Frades" from a lower-resolution copy — "já defunto" is preferred and
-    "de Frades" kept as a less-certain alternative on P-0088.
+    "de Frades" kept as a less-certain alternative on P-0088. [Superseded 2026-12-21: the image reads
+    "ia defunto"; "de Frades" is rejected (correction C2) — probably a confusion with the officiant,
+    "o padre Bento Pereyra do lugar de Frades" [INFERENCE]. His burial (PAR-0154) calls Gonçalo "desta
+    villa de Ruivais".]
 digital_file:
   path: evidence/parish/PAR-0036-joao-rodrigues-joanna-goncalves-marriage-1716-ruivais.jpg
   sha256: e983f6f5abce9ff14d376234daff76618fb7d75b6a47a07a0f96783be0a053ed
@@ -119,13 +128,29 @@ linked_families:
 - F-0044
 linked_events:
 - E-0072
+- E-0176
 linked_places: []
 private: false
 notes:
 - text: >-
     Establishes João Rodrigues (P-0080) × Joanna Gonçalves (P-0081) and names their
-    parents (Gonçalo Rodrigues † × Elebia Francisca; Domingos Gonçalves † × Maria
+    parents (Gonçalo Rodrigues † × Eusébia (Euzebia) Francisca — read "Elebia" until 2026-12-21;
+    Domingos Gonçalves † × Maria
     Fernandes), modelled 2026-08-13 as P-0088–P-0091. The retrieval filename token
     "barbacena" is a mislabel: the
     register is São Martinho de Ruivais, Braga, Portugal (confirmed by the marginal
     "Ruiuay" note, the "villa de Ruivais" text, and consistency with PAR-0035).
+- text: >-
+    Re-read 2026-12-21 (drop dfb7e146, corrections C1 and C2) on the held image: "a Joam Roiz filho de
+    gonçallo Roiz ia defunto e de sua Molher Euzebia Francisca". The forename is Euzebia (Eusébia) —
+    "Elebia"/"Estêbia" were misreadings — and the clause after Gonçalo is "ia defunto", not "de Frades".
+    The officiant is Padre Bento Pereyra. The 2026-08-10 readings are kept above, marked superseded.
+    This act also bounds the death of Domingos Gonçalves (P-0090, "ia defunto" on 13 May 1716; event
+    E-0176).
+  text_pt: >-
+    Relido em 2026-12-21 (entrega dfb7e146, correções C1 e C2) na imagem guardada: "a Joam Roiz filho de
+    gonçallo Roiz ia defunto e de sua Molher Euzebia Francisca". O prenome é Euzebia (Eusébia) —
+    "Elebia"/"Estêbia" eram leituras erradas — e a cláusula depois de Gonçalo é "ia defunto", não "de
+    Frades". O celebrante é o Padre Bento Pereyra. As leituras de 2026-08-10 ficam acima, marcadas como
+    superadas. Este assento também limita a morte de Domingos Gonçalves (P-0090, "ia defunto" em 13 de
+    maio de 1716; evento E-0176).

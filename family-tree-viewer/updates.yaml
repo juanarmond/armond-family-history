@@ -18,6 +18,34 @@
 #            so the deploy does not send its notification a second time.
 
 updates:
+  - date: "2026-12-21"
+    kind: milestone
+    title: "The colonial Toledo ancestry, read on the original registers: eighteen new ancestors join the tree — Ritta Angélica Rodrigues's father's family, traced in Ruivães, in the Minho, back to a wedding of 1650; four of her great-grandparents on her mother's side, the parents of Manoel Machado Pestana, an islander from Rosais on São Jorge in the Azores, and of Anna Francisca, born in Minas; and the parents of João Rodrigues de Mello, of Viana do Castelo, with two of his grandparents, and those of Maria Francisca Cordeira, of Itu — while Gaspar Francisco Ferreira, at the head of the Toledo line, proves to have been born in Portugal and his wife Gertrudes Maria de Toledo in the city of São Paulo; the new links are strong identifications, not yet proof"
+    title_pt: "A ascendência colonial Toledo, lida nos livros originais: dezoito novos antepassados entram na árvore — a família do pai de Ritta Angélica Rodrigues, seguida em Ruivães, no Minho, até um casamento de 1650; quatro bisavós dela do lado materno, os pais de Manoel Machado Pestana, ilhéu de Rosais, na ilha de São Jorge, nos Açores, e os de Anna Francisca, nascida em Minas; e os pais de João Rodrigues de Mello, de Viana do Castelo, com dois dos avós dele, e os de Maria Francisca Cordeira, de Itu — enquanto Gaspar Francisco Ferreira, no topo da linha Toledo, se revela nascido em Portugal, e a mulher, Gertrudes Maria de Toledo, na cidade de São Paulo; os novos vínculos são identificações fortes, ainda não provas"
+    primary: P-0078
+    links: [P-0058, P-0078, P-0079, P-0094, P-0095, P-0092, P-0093, P-0156, P-0158, P-0164, P-0166, P-0168, P-0172]
+
+  - date: "2026-12-21"
+    kind: correction
+    title: "Correction: readings on the colonial Toledo side, checked on the original registers — Joaquim José Ferreira de Toledo was born and baptised in the parish of São João del-Rei, not Vila Rica, the son of Gaspar Francisco Ferreira, and died on 11 May 1837; his wife Ritta's mother's parents were Manoel Machado Pestana (\"M.do\", for Machado, had been read \"Nado\") and Anna Francisca, born in Minas, not the Azores; and Ritta's great-grandmother at Ruivães was Eusébia Francisca, not \"Elebia\""
+    title_pt: "Correção: leituras do lado colonial Toledo, conferidas nos livros originais — Joaquim José Ferreira de Toledo nasceu e foi batizado na freguesia de São João del-Rei, e não em Vila Rica, era filho de Gaspar Francisco Ferreira e morreu em 11 de maio de 1837; os pais da mãe de Ritta, a mulher dele, eram Manoel Machado Pestana (\"M.do\", de Machado, fora lido \"Nado\") e Anna Francisca, nascida em Minas, e não nos Açores; e a bisavó de Ritta em Ruivães era Eusébia Francisca, e não \"Elebia\""
+    primary: P-0057
+    links: [P-0057, P-0092, P-0079, P-0094, P-0095, P-0089, PAR-0018]
+
+  - date: "2026-12-21"
+    kind: correction
+    title: "Correction: an open question closed — Francisco Leocádio de Toledo was the son of Ladisláo Egídio Ferreira de Toledo and Mathilde Maria de Jesus, not their son-in-law: read on the images, the 1882 ruling that seemed to make his wife their daughter can as well mean her father-in-law, the appeal it answered calls her only his wife and the mother of his children, every heir list and the 1885 partition enter him as a son, and Mathilde herself calls him \"meu filho\" in an IOU of 1877; so Eliza and Simplício were first cousins through their fathers"
+    title_pt: "Correção: uma questão em aberto encerrada — Francisco Leocádio de Toledo era filho de Ladisláo Egídio Ferreira de Toledo e de Mathilde Maria de Jesus, e não genro deles: lidos nas imagens, a sentença de 1882 que parecia fazer da mulher dele filha do casal pode igualmente referir-se ao sogro dela, os embargos a que respondia chamam-na apenas mulher dele e mãe dos seus filhos, todas as listas de herdeiros e a partilha de 1885 o lançam como filho, e a própria Mathilde o chama \"meu filho\" num crédito de 1877; assim, Eliza e Simplício eram primos-irmãos pelos pais"
+    primary: P-0061
+    links: [P-0061, P-0062, P-0056, P-0027, P-0017, PRB-0020]
+
+  - date: "2026-12-21"
+    kind: person
+    title: "A daughter names her father: in her late husband's 1903 inventário at Muriaé, the widow Júlia Ferreira Armond says she had handed coffee for the costs to \"seu Pai Sempillcio Ferreira Armo[n]d\" — Simplício José Ferreira Armond — and the judge calls him \"pai da inventariante\"; she now appears among Simplício's children (the record does not name her mother), and the \"Júlio Simplício Armond\" of an archive index proves to be a misreading of her name"
+    title_pt: "Uma filha nomeia o pai: no inventário de 1903 do falecido marido, em Muriaé, a viúva Júlia Ferreira Armond diz que entregara café para as custas a \"seu Pai Sempillcio Ferreira Armo[n]d\" — Simplício José Ferreira Armond — e o juiz o chama \"pai da inventariante\"; ela passa a figurar entre os filhos de Simplício (o registro não nomeia a mãe), e o \"Júlio Simplício Armond\" de um índice do arquivo revela-se uma leitura errada do nome dela"
+    primary: P-0016
+    links: [P-0016, P-0008, PRB-0021]
+
   - date: "2026-12-19"
     kind: correction
     title: "Correction: Simplício José Ferreira Armond was born a Toledo — he is the son of José Cezário de Toledo Lima and Claudina Brandina de Jesus, and Eliza Balbina de Toledo is the daughter of José Cezário's brother Francisco Leocádio de Toledo and Maria Joaquina de Jesus, so the two were first cousins; the 1876–77 court division of the Fazenda do Retiro names him among Claudina's children and shows him signing \"Armond\"; why he took that name is still unknown"

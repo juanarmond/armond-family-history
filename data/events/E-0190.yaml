@@ -1,0 +1,31 @@
+schema_version: 1
+id: E-0190
+event_type: marriage
+date:
+  kind: exact
+  value: "1783-01-15"
+  original_text: >-
+    Aos quinze dias do mes de Jan.ro de mil e sete centos e oitenta e tres annos
+place_text: >-
+  Capela de Nossa Senhora da Glória, filial of the Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena), Minas Gerais, Brazil
+participants:
+- person_id: P-0057
+  role: principal
+- person_id: P-0058
+  role: principal
+- person_id: P-0092
+  role: parent
+- person_id: P-0093
+  role: parent
+- person_id: P-0078
+  role: parent
+- person_id: P-0079
+  role: parent
+status: confirmed
+source_ids:
+- PAR-0018
+notes:
+- text: >-
+    Created 2026-12-21: the 1783 marriage of Joaquim José Ferreira de Toledo (P-0057) and Ritta Angélica Rodrigues (P-0058) was catalogued as PAR-0018 in August 2026 but had no event, so the viewer did not show it. The act names both parent couples: the groom's, Gaspar Ferr.a × Gertrudes M.a de Toledo (P-0092 × P-0093), the groom "n.al e batiz.do na freg.a da Villa de S. João del Rey"; the bride's, João Roiz Valle × Izabel Ribeira (P-0078 × P-0079), the bride "n.al e batizada nesta freg.a da Borda do Campo" (re-read 2026-12-21). Vigário Feliciano Pitta de Castro signs. The year was re-read as 1783 on 2026-09-03.
+  text_pt: >-
+    Criado em 2026-12-21: o casamento de 1783 de Joaquim José Ferreira de Toledo (P-0057) e Ritta Angélica Rodrigues (P-0058) foi catalogado como PAR-0018 em agosto de 2026 mas não tinha evento, pelo que o visualizador não o mostrava. O assento nomeia os dois casais de pais: os do noivo, Gaspar Ferr.a × Gertrudes M.a de Toledo (P-0092 × P-0093), sendo o noivo "n.al e batiz.do na freg.a da Villa de S. João del Rey"; os da noiva, João Roiz Valle × Izabel Ribeira (P-0078 × P-0079), sendo a noiva "n.al e batizada nesta freg.a da Borda do Campo" (relido em 2026-12-21). Assina o Vigário Feliciano Pitta de Castro. O ano foi relido como 1783 em 2026-09-03.

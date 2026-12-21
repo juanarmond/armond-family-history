@@ -217,6 +217,16 @@ entries:
   - PRB-0009
   decided: null
   source: ledger-migration-2026-10-11
+- sha256: 03341dbdd36fea8853517fe1a6c3b28a348cb8d8b9cc7550c503ce9e4a4790b7
+  size: 278363
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-pestana-bento-marriage-1739-rosais.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0169
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 03366afc0a19f1d0ca9ddd772887d946e63cbba2ffb6bd4de6ed0234cd0986d5
   size: 951996
   media_type: image/jpeg
@@ -303,6 +313,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 046d3fae25016d6da28631f92157cb74f7c82742e87097379b1f73c69740893f
+  size: 1712809
+  media_type: application/pdf
+  producer_path: evidence/images/rec-rodrigues-valle-izabel-tutela-1785-ahu-mg-cx123-d9783.pdf
+  disposition: promoted
+  target_ids:
+  - GOV-0015
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 04737cce53108ce0ae17cd74b9200fee91639e92f934925821c4f2889f3444bf
   size: 509747
   media_type: image/jpeg
@@ -429,6 +449,16 @@ entries:
   - PRB-0012
   decided: '2026-10-10'
   source: ledger-migration-2026-10-11
+- sha256: 061a78df2701205896ee54d232e1e1c578bb638a459bc971e8c7aca3f90e03e2
+  size: 838751
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00320.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 061ad63a7a6be52223d92f5d97ff0ee83f7771183992aa93c9334cf70dab1312
   size: 997998
   media_type: image/jpeg
@@ -450,10 +480,10 @@ entries:
   size: 1147839
   media_type: image/jpeg
   producer_path: evidence/images/ft_sp-batismo-maria-francisca-cordeira-3SGV-L.jpg
-  disposition: reviewed-lead
+  disposition: candidate-for-promotion
   target_ids: []
-  decided: '2026-12-17'
-  source: value-gate-2026-12-17
+  decided: '2026-12-21'
+  source: value-gate-2026-12-21
 - sha256: 06350c78f1f8ea238b6736f1cadd0146e7b67ecc23205f6b86bdb2f2713e0ba9
   size: 702650
   media_type: image/jpeg
@@ -537,6 +567,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 07aee94528b6a6f5ed63a947e718081a181bfa0808b153ab0632d5a3b6523f32
+  size: 738538
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00294.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 07e95da6b5ec4d053e12aa1b0c5ab5768b9aa67fabbc1f1b583046706c14b87f
   size: 807469
   media_type: image/jpeg
@@ -594,6 +634,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 0852d5828f27b81a0416b984671055ff59442a0ec987ae200108ae356d182b1a
+  size: 321163
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-pai-obito-1755-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0156
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 086072620d7514ca4539f561ebfd31969f1faededabe709e20874100b6cd541a
   size: 404674
   media_type: image/jpeg
@@ -602,6 +652,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 086ad07225a81041283603068c85bb0fe78d0aef640e6587ca4a8bf6ca70c8de
+  size: 1185886
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-ignacio-guimaraes-obito-testamento-1760-bordadocampo-p5.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0162
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 0880223e8eef7152522a808b36359f80914fdf981cd5ffbe84dd26914d3354c5
   size: 819233
   media_type: image/jpeg
@@ -651,6 +711,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 08e2a7ec3c5f6dd7ae21f2abbdc2964d36d0ea470591aeec47749a4d76e672d9
+  size: 799968
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00269.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 090a0748584a960c3acae87f5ad1e6d92768fcd67b5bd28787e8c83fb4c44633
   size: 1072040
   media_type: image/jpeg
@@ -695,6 +765,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 09754fd531f9cac474f329fbc88d6233bb998928be9c8b57ecc22d58d0d70c85
+  size: 788204
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00293.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 099dad893fa31f698ddeedef231316abf431f8969a6cd55b82155586d839b899
   size: 569157
   media_type: image/jpeg
@@ -1144,6 +1224,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 0f85b56839dfa6bad23c1b6b04ee6a88fb66d6a099194cfea17ac175df29eea1
+  size: 943636
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00263.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 0f89ee83e2edfacd392d691be1bea4b12f865fb9230f9d99572539223732b50e
   size: 529559
   media_type: image/jpeg
@@ -1219,6 +1309,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: 11fb80c90ea48af0de76da72fd0e1e8eb9da5d2999093fd0f8e5a4ffaff4c558
+  size: 1200414
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-ignacio-guimaraes-obito-testamento-1760-bordadocampo-p4.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0162
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 1232eec7e72b8af08a22934f614978928540bb766a7fecd34c2341d387c5e34a
   size: 449499
   media_type: image/jpeg
@@ -1337,6 +1437,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 13e2f16a2a2ae9a30b62b716c97996156fd4154c1c954bbe0083d3241d7625c0
+  size: 380755
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-maria-fernandes-obito-1722-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0159
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 13f9f5208253b0ce584d0865aa239033e1f4a1cb00cedc1c1cbc4d9af855c374
   size: 735105
   media_type: image/jpeg
@@ -1552,6 +1662,16 @@ entries:
   - GOV-0010
   decided: null
   source: ledger-migration-2026-10-11
+- sha256: 179754d031b32dab71ac2853b0207a197d2c978e8b6d2dc43dc451639d29388e
+  size: 772352
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00313.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 17c6c94a515b1bd71be3ff75ef31888f58cee1ebfe659b3cf6cdc491e006f037
   size: 400920
   media_type: image/jpeg
@@ -1728,6 +1848,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 198e26443e29efc4f3485fd32e544159f25c31730b31c786ed594089145fa16b
+  size: 856616
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00317.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 19aab375a57fead983ac2925df446f6368df32514295e5d16d548c3ceb3a11fa
   size: 1088252
   media_type: image/jpeg
@@ -2056,6 +2186,14 @@ entries:
   target_ids: []
   decided: '2026-09-23'
   source: ledger-migration-2026-10-11
+- sha256: 1f8a77ea3295ab3f77509cdd4b94c695d6e3d7e396047f2606e8997a2445f623
+  size: 345791
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-goncalo-jorge-marriage-1659-ruivaes-candidate.jpg
+  disposition: reviewed-lead
+  target_ids: []
+  decided: '2026-12-21'
+  source: value-gate-2026-12-21
 - sha256: 1fa9a4c81cd9476411dd231ea5029dba1b2b756999cac29be88f70c54b943c2f
   size: 169671
   media_type: image/jpeg
@@ -2131,6 +2269,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 2083b87a7055a3ceae9251cf4e6abdb3998ec1d7c97594f58fa4212cac728188
+  size: 765552
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-pestana-manoel-baptism-1749-bordadocampo-p1.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0167
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 209c53205b0e7889c7b846ac4703d769752ba5994faf8009e4e7ecb6963d5d91
   size: 178023
   media_type: image/jpeg
@@ -2665,6 +2813,16 @@ entries:
   decided: '2026-12-18'
   authorisation_ref: "owner 2026-12-18: 'please do your work' — authorised processing the 2026-12-18 retrieval drop, including promotion (the owner's standing instruction that strong-evidence promotions need no separate approval)"
   source: value-gate-2026-12-18
+- sha256: 2793b0fae78187812b3ccd811a72edd1063955c191c6050c639bcb1098903cad
+  size: 958879
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00274.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 27f9b9ad7197b1ce12a651647752eb2d77e6c01710ecf08aa276f788aa0174cc
   size: 571032
   media_type: image/jpeg
@@ -2785,6 +2943,14 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 28d8aff6c75ab0b0dfc145f919995619bee7c663fdbc34ecd3ea2a95e9585405
+  size: 2385353
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-izabel-ribeira-obito-1823-bordadocampo-candidate.jpg
+  disposition: reviewed-lead
+  target_ids: []
+  decided: '2026-12-21'
+  source: value-gate-2026-12-21
 - sha256: 28ebed5c72663f3a9dad05a6ab42d77eccc73ff6476cf7f57a1cf34c63a29fa8
   size: 956484
   media_type: image/jpeg
@@ -3333,6 +3499,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: 30cb8f56cbb7ed678c13bc0b464eb50eed78b0a5f6f68e110d02530351b8764c
+  size: 1299905
+  media_type: application/pdf
+  producer_path: evidence/images/rec-rodrigues-valle-joao-sesmaria-1773-ahu-mg-cx112-d8899.pdf
+  disposition: promoted
+  target_ids:
+  - GOV-0014
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 310d4c3019739ba5b700deef471df54d8bd98e2047c02fa03b1bcf2158fea08c
   size: 84579880
   media_type: application/pdf
@@ -3926,6 +4102,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 39628d2d1e2d180382c943018f544f40dc5bcc70a34a92c1d8d7338da7c50815
+  size: 356673
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-francisco-madalena-marriage-1650-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0161
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 397db29ff53ac4c0556372a90dd0d825ab0a03e7b31e5b59d475eb5d4f7d0a1b
   size: 86098
   media_type: application/pdf
@@ -4010,6 +4196,16 @@ entries:
   - PRB-0008
   decided: '2026-09-02'
   source: ledger-migration-2026-10-11
+- sha256: 3aa707a31f885a93ed8c3d7f0fc7bef9e055a9d15d1a02688d3bf1afcbb3526b
+  size: 1245139
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-ignacio-guimaraes-obito-testamento-1760-bordadocampo-p2.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0162
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 3ac3642dffd903ed85b847bbe0f2bf511bf355d91b45fe96bd867e3dd20e1331
   size: 1196012
   media_type: image/jpeg
@@ -4061,6 +4257,16 @@ entries:
   - PRB-0008
   decided: '2026-09-02'
   source: ledger-migration-2026-10-11
+- sha256: 3b76a6284a2b1355b4c581bc57425c2950be3cd58add57fda91c593c63a61b41
+  size: 1009658
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00278.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 3b7e000dc056588ef8e646aedd85d30597ec29ac44359061fe38f723b4220a66
   size: 158929
   media_type: image/jpeg
@@ -4089,6 +4295,16 @@ entries:
   - NWS-0005
   decided: '2026-08-10'
   source: ledger-migration-2026-10-11
+- sha256: 3be35477da638132bbd3c451eb951c6f070f2efcce6a994452fff1f1f52c82f7
+  size: 982376
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00280.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 3be87fe5bb32d455d5dfda955469581e51cc0be091b7aeecf1e4fd205c4d88bc
   size: 1016891
   media_type: image/jpeg
@@ -4162,6 +4378,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 3ca269e1d5d7e85ade15ae6031cff3c927054a40d0baf1f08bfa723a1fe45e86
+  size: 669326
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00301.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 3cb344ba213cec40513deb6fab8c946f57e02fa836b63f278c493d3b19985c1f
   size: 1470886
   media_type: image/jpeg
@@ -4286,6 +4512,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 3ee24bd3b24f757cba51503e19547a45a58dc936b852052aa8aa42e02a92b9ac
+  size: 1039732
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00275.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 3f5eeeb72006f357c899882bb009b99a75538a1d0124e52756279bfb29ede532
   size: 1408688
   media_type: image/jpeg
@@ -4461,6 +4697,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 411f89c4d6032ef91cb31aee9d63c6c5db492d275a80b5bf23f74bc7b4056424
+  size: 408910
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-goncalo-obito-1708-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0154
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 41c68db774431c98eca0feffb89b6170a03397e9f608d8b87ba4a5de70718d67
   size: 326116
   media_type: image/jpeg
@@ -4486,6 +4732,16 @@ entries:
   - PRB-0008
   decided: '2026-09-02'
   source: ledger-migration-2026-10-11
+- sha256: 42523f1313e62feda7d8e33336e2ba941d3a869d2250841f2ee088e3c1de407f
+  size: 482205
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-eusebia-obito-1746-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0155
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 4276a5fa890ca58c1f0c31a2190f7d5752c2a1ee6abcba2ae92fba732740de49
   size: 587158
   media_type: image/jpeg
@@ -4642,6 +4898,16 @@ entries:
   - CIV-0038
   decided: null
   source: holdings-backfill-2026-10-11
+- sha256: 443e3bef02e151cbb5047ddca3bca0b3a8ab8dd6dab02d5c7583714d3e69a558
+  size: 1511830
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-obito-testamento-1781-bordadocampo-p3.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0163
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 4447052ccbafcc6ef0a2b8295d7215ff7520d7df0fd30512e20821d29301140b
   size: 1127410
   media_type: application/pdf
@@ -4700,6 +4966,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 450666de02a0f2b0fdc4ea500c894b37aaa323894eb1c5cd3ce2d3d61f344aa4
+  size: 1007173
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00273.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 45196aa032ad3ef0a432cd458af36edd76a108e26501cf332fa881becf240cfb
   size: 421879
   media_type: image/jpeg
@@ -4753,6 +5029,14 @@ entries:
   - PAR-0053
   decided: '2026-09-09'
   source: ledger-migration-2026-10-11
+- sha256: 459a945f26fb9526a8b33c81f76f0ffa764af0919fb4591fd712605f93a7db09
+  size: 322498
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-pestana-anna-pereira-obito-1752-rosais-candidate.jpg
+  disposition: reviewed-lead
+  target_ids: []
+  decided: '2026-12-21'
+  source: value-gate-2026-12-21
 - sha256: 45c0c6b9861ecac2ea3978ebf5524379e217b09c1c2da1d3127bd77ccabc7174
   size: 462513
   media_type: image/jpeg
@@ -4869,6 +5153,16 @@ entries:
   - PRB-0010
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 4749f2346249a5746f03b3c566268600eec71e120b162c3a9ced2c492dea9f1c
+  size: 780029
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00282.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 475ce760d2e5c4c3e4d921be750403c31f8254643d498144f0bb2cd897656b14
   size: 875039
   media_type: image/jpeg
@@ -5023,6 +5317,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 49540c3f1cd1d0f4bb6e42d6d72aaf3a154ace004d1f32aa622d12a80dfd62a0
+  size: 1026445
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-ignacio-baptism-1754-bordadocampo.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0166
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 497716c9ae3f63f42e63ab28f9226ae608a5c85a5b7ef04b8e524f1324ad73eb
   size: 733008
   media_type: image/jpeg
@@ -5153,6 +5457,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 4ae0030e22f52f39ff1c6e7028eac0d868cefd9fa754b79b56a26c065b524f7e
+  size: 407437
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-goncalo-baptism-1660-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0151
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 4ae2ae153801644b7443b1bb408a731b2bfaecd1756922a72a2b3d1569f165eb
   size: 530947
   media_type: image/jpeg
@@ -5938,6 +6252,26 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 5573d8de45646767966e6da62456f91e8408fe057e028ce8e93aa413436396ff
+  size: 938154
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00288.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
+- sha256: 557b4318c8afb9645e894c18ef4d8c96ebfe13721f12cd9af0110a7b1ef57061
+  size: 677509
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00315.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 5593f8995e76e39ec7b923417d5ea8954b302bc94bdc4b60bf97d671b726040e
   size: 6087015
   media_type: image/jpeg
@@ -5996,6 +6330,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 55f4a2d2cc5f13ff5768888c88b15a17efe0d5546c13176869cbc91a61aa21e8
+  size: 813078
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00292.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 5625b698af0facc167ae8480cb78427a81e8133a71549c8108a502d155004f28
   size: 489226
   media_type: image/jpeg
@@ -6054,6 +6398,26 @@ entries:
   target_ids: []
   decided: '2026-08-10'
   source: ledger-migration-2026-10-11
+- sha256: 570571cb4a8b1561d5907dde5ed22aa6a2fb7b475ccbb0fced46fde928171b7f
+  size: 373513
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-domingos-izabel-goncalves-marriage-1714-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0160
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
+- sha256: 5712a0a75f1d71bb59868242433139a802e5f3131727b12af15674ad8ef40a94
+  size: 592909
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00266.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 57b027e0c391e8b3553be5028662489488c4c6f8a3086a43eba75abfd62e3da2
   size: 1140489
   media_type: image/jpeg
@@ -6062,6 +6426,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 57be5125a508312da233423430a600256c5a3d31d7af30e30c8f35b8959dff61
+  size: 1457082
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-obito-testamento-1781-bordadocampo-p1.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0163
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 57c944ebe3bb0e1fc5a03619df0d186cf8540fce966a1a04c7ff340a6a99847a
   size: 163445
   media_type: image/jpeg
@@ -6112,6 +6486,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 586d52d02d5f021111186ee860d9cbbdab5ca871bd5c0debd2b5a0388642dda1
+  size: 1280381
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-ignacio-guimaraes-obito-testamento-1760-bordadocampo-p3.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0162
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 58881c9efc51e3a50cceddd587e3d7a43378c7b87729e07fbbe4e2eaaf24bf9d
   size: 761673
   media_type: image/jpeg
@@ -6408,6 +6792,16 @@ entries:
   target_ids: []
   decided: '2026-09-18'
   source: ledger-migration-2026-10-11
+- sha256: 5c95d07785a485e04505eac40c5132f4c37d137e409a49ac48ea82339e69b521
+  size: 923241
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00286.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 5ca282d092558f83442cbb9f43256f3c053e8d9f5474611f9775c69d9caf4a33
   size: 397004
   media_type: image/jpeg
@@ -6525,6 +6919,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 5ebdb48bab3add38449938567389bb15731fbc491608116933a42ea3fd95c21b
+  size: 745244
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00322.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 5ed4f151d7e8f50661033bd8e680bbb65c5036b3fe97f8456ca154ccf6a5c0cf
   size: 639894
   media_type: image/jpeg
@@ -6663,6 +7067,15 @@ entries:
   decided: '2026-12-18'
   authorisation_ref: "owner 2026-12-18: 'please yes to this' — authorised promoting the four Muniz records (the 1796 marriage, the 1797 and 1799 baptisms and the 1876 death) as strong-evidence"
   source: value-gate-2026-12-17
+- sha256: 5fffc2c0b2f9ff6582cf973211c5aaa06e1518cca2956e8c7755249d2b17d663
+  size: 63320208
+  media_type: application/pdf
+  producer_path: evidence/images/rec-armond-julia-viuva-francisco-jose-fernandes-inventario-muriae-1903-coarpe43903072.pdf
+  disposition: reviewed
+  target_ids:
+  - PRB-0021
+  decided: '2026-12-21'
+  source: value-gate-2026-12-21
 - sha256: 601f1188ed661905183ea20e1ca3abfcb732b2f72a360a348fb5c832bc44a6c8
   size: 534660
   media_type: image/jpeg
@@ -6774,6 +7187,14 @@ entries:
   - PRB-0008
   decided: '2026-09-02'
   source: ledger-migration-2026-10-11
+- sha256: 61f86bdf4f70ab1a780f2df54497c993bf856fe51c56fb124767d676525f0e1c
+  size: 315938
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-goncalo-jorge-marriage-1655-ruivaes-candidate.jpg
+  disposition: reviewed-lead
+  target_ids: []
+  decided: '2026-12-21'
+  source: value-gate-2026-12-21
 - sha256: 61fef0cdcb7474539f4d6050de415e2c675f3b4dccf5b2a77485d9b26b02c2dd
   size: 7510761
   media_type: image/jpeg
@@ -6992,6 +7413,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 63fe6c7512304964a96345fa61ba5b58570e0792151af6a29922239ad56af77d
+  size: 536027
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00303.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 643c56a758933cf06050b738a1c6ba350470f8e328818003d6931e57542f70ca
   size: 720724
   media_type: image/jpeg
@@ -7067,6 +7498,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 6588f287bcfd9fbbf294eb93b221a6da0d37ac0447be85c55a4ab4ea427e8d30
+  size: 642744
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00300.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 65ceb5b46de6c6cdc0f37937aafff62e34f91c7adaeed2d8bdfc19e46e16f2b6
   size: 988432
   media_type: application/pdf
@@ -7092,6 +7533,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 6685b4633ec63b3395a7737b19f69fbd26d8fec8d179805f2ee75f16ca15a09d
+  size: 1109835
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-filho-baptism-1751-bordadocampo-p2.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0165
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 66a73ebff12b6cb6c7abc878a8c8745a3de2d54614398966db1aea80de56a6d4
   size: 419545
   media_type: image/jpeg
@@ -7133,6 +7584,26 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 672fc0f587cbbf42d9d19ab8611b934671db7445419c53bef0140d470f60b630
+  size: 706331
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00285.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
+- sha256: 673f65e356c9f42c2282f48824fdb993ca9c1b4f5c24559af51a07c4d80323e8
+  size: 2155132
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-brizida-marriage-1764-saojoaodelrei.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0174
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 673fd33723d6c4bcf38da861c9d85254ffe7c975fac67fc97f3c4ed2f6442c0f
   size: 1186850
   media_type: image/jpeg
@@ -7149,6 +7620,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 67ad3ee97e2eb68afd7e97a9f6a8d05d642fbef1cb2417550d522dd6cc66c5e8
+  size: 964133
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00279.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 67d6c8ae26096a5dd0bb58a189d43006ce69bc43543acb516fdd7489e83abaa2
   size: 514463
   media_type: image/jpeg
@@ -7165,6 +7646,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: 68097a68f6a4d41b4a6b070d8cc488b7a984775fd9ccf89823769097b66c6052
+  size: 1072791
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-izabel-marriage-1751-bordadocampo-p2.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0164
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 6841e14c5f519c1088c0bb1b312356d3bcb58e51ae5d2123850094d6393340df
   size: 581212
   media_type: image/jpeg
@@ -7353,6 +7844,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 6a044d8c24fe5c63c87e47effa865ff95d085265befc10634c4b419523010f54
+  size: 1319640
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-manoel-francisco-marriage-1767-carrancas.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0175
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 6a11d98d1fb43a302626a5d62601e06a3022ca7b89997f7ff851edbc56c6352c
   size: 492957
   media_type: image/jpeg
@@ -7394,6 +7895,16 @@ entries:
   - PAR-0006
   decided: '2026-07-31'
   source: ledger-migration-2026-10-11
+- sha256: 6a7297b34a35a9f280248a3d9e30bf02e0632d9a1a70d41d30bd4da0be6f537f
+  size: 1118448
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-izabel-marriage-1751-bordadocampo-p1.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0164
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 6a7f4e2b0b6c316851aa968820edb1b09555eea75f1cfbfb8c379b3207ffe154
   size: 3761964
   media_type: image/jpeg
@@ -7622,6 +8133,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 6e10e639c8a14e84588ab095d2640a968675504fd4eff5b02c3aafba697cf35c
+  size: 180526
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00262.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 6e225f7a07ee492222c6a0d17d45205c1c019b13d3131132af94c3370145cc2b
   size: 894626
   media_type: image/jpeg
@@ -7759,6 +8280,26 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 6fe3040ff34e925763f03092d65be18145e2724fa66f9dc3e71e40e457a5d1d0
+  size: 970093
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00291.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
+- sha256: 6fe3be296cae0a029b915b0e26b752e7f375fd0c8771849865c462622b31b66c
+  size: 706585
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00319.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 6fe3ef1b86ce86852af6258560230276c4c83a6acf1ab55221cba6f3bbea398a
   size: 512801
   media_type: image/jpeg
@@ -7842,6 +8383,16 @@ entries:
   - GOV-0012
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: 70a513e64835ef27fc745c7ade58fcc2d5a4dfe51aee5bdcd035b32ae1a87969
+  size: 657139
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00289.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 70a5d7374da1474e3b54511aba90c8f63479f0d2b4229fbff34f2d1363b07531
   size: 525204
   media_type: image/jpeg
@@ -7968,6 +8519,16 @@ entries:
   - PRB-0008
   decided: '2026-12-18'
   source: prb-0008-correction-2026-12-18
+- sha256: 72c2d096b06740f6bb7eea9a160f157b5864e06fad6e2d7014f005705cc1b5f5
+  size: 381848
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-francisco-baptism-1775-manga-blog.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0179
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 72e0280910d67641ec7968f75059c769848449938b99f0851dd34cba66cb6785
   size: 3101385
   media_type: image/jpeg
@@ -8085,6 +8646,16 @@ entries:
   decided: '2026-10-12'
   authorisation_ref: 'owner 2026-10-12: ''please start your work'' (cycle 2026-10-12 promotion checklists)'
   source: value-gate-2026-10-12
+- sha256: 74579e132ed7ff398942e191621231504b49aef0fb40d24b4e917e739d00fa13
+  size: 661929
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00299.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 7473175836fae494441b607e49c7d50e07ba1be386f3ce719eb914b9d97e007c
   size: 131938
   media_type: image/jpeg
@@ -8159,6 +8730,16 @@ entries:
   target_ids: []
   decided: '2026-08-08'
   source: ledger-migration-2026-10-11
+- sha256: 75a0bc19acdbeffddf28e027c751894a593522b08231e94da99841720b67646b
+  size: 538530
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00316.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 75e70d5b04917ab016bbbb0cf1e25bad2f3c68d16dbf0f324862ffd3ba3e8a38
   size: 445860
   media_type: image/jpeg
@@ -8175,6 +8756,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 762eec6090d3e9a041089053a59611f177b23fbdd5605d0ce6a2168c30ef7650
+  size: 943492
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00276.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 763b6c1c010e89c83cecc5e0911dd75bfa05a4382d1fe675f8403198198f2e1e
   size: 252537
   media_type: image/jpeg
@@ -8504,6 +9095,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: 7b10b2427a929747bd7601d1710926dd6174df87a2c1da4b9a698fcb5709fbd3
+  size: 612888
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00310.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 7b2724bc1f309b559b6512d19aa44134b89eedfaf4bb3701faaffab2f8e857dc
   size: 803783
   media_type: image/jpeg
@@ -8703,6 +9304,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 7e29404e65e7eb91e2c2f3638d710d0356a130badd2e555d085effc3b10f13b4
+  size: 1375218
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-domingos-maria-nunes-marriage-1711-viana.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0177
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 7e2d4f94dae1c41c5bee9891aa44a9ca0fdc4d71b8e09f067a25ac95f5f61b69
   size: 830844
   media_type: image/jpeg
@@ -8880,6 +9491,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 8017d463f255ad5d4ef970c94da06272854f1ee7c9cd14131a5f74a42627235a
+  size: 223711
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-amatildes-baptism-1780-manga-blog.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0180
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 80324f901c4735086a22d1732d27951fc915be00f0d2055b894832c43418798b
   size: 3389791
   media_type: image/jpeg
@@ -8979,6 +9600,16 @@ entries:
   - PAR-0003
   decided: '2026-08-10'
   source: ledger-migration-2026-10-11
+- sha256: 818281ac81563528f852928efd64f6b5bb58d5e1b199326e00061f71d30e178c
+  size: 832154
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00271.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 818c7c495d55bfc3d166133782fab1a839c6f759012db08e5d6daa23fd4d6360
   size: 1052088
   media_type: image/jpeg
@@ -9072,6 +9703,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 82b055a42f9454eaa6ccb5ad92917eb9a1edab095760c22368e35c52760d0399
+  size: 1197667
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-filho-gaspar-baptism-1748-saojoaodelrei.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0173
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 82ec660f7ef9ee52b652dd8e8c0e9b714acaea10cd02c7b6215d7c3efd79f9da
   size: 706070
   media_type: image/jpeg
@@ -9134,6 +9775,16 @@ entries:
   - PRB-0008
   decided: '2026-09-02'
   source: ledger-migration-2026-10-11
+- sha256: 8420daa63f6e83cfc20e53aad86c73baaec676c0661e7093941400122a8a4b75
+  size: 3231837
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-brizida-baptism-1745-saojoaodelrei.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0172
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 8432c913d923461ce1f9f63a8bd57099b945b8a1a7b4ed1e593be8518ab685a3
   size: 530066
   media_type: image/jpeg
@@ -9470,6 +10121,26 @@ entries:
   - PRB-0008
   decided: '2026-09-02'
   source: ledger-migration-2026-10-11
+- sha256: 89fc5a58a99fa9a27572dad22e91f999a8fe56e219f8c9248d7ce35bedcc6268
+  size: 477391
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-pai-baptism-1691-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0153
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
+- sha256: 8a2471ece63d3e67f6099010551dadf7efbc1b5f0fa745ea7fd85bcf06cd3869
+  size: 564878
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00307.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 8a6a737bbc4397578130c33d3d23a9e53f70c8350a6e39c3dc4564c4b6487ac0
   size: 874358
   media_type: image/jpeg
@@ -9515,6 +10186,16 @@ entries:
   - CIV-0002
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 8ad146ccf0cc0b24c908c7f1e17bcacf3166e4336080f0ca6971e6567e9f1a3f
+  size: 787122
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00295.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 8adf221fc02bb75bdc56a35b94189df407851363549e05bb9a1ecd3b39772c28
   size: 834966
   media_type: image/jpeg
@@ -9686,6 +10367,16 @@ entries:
   - PRB-0010
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: 8cfe215a3ba3a981e2c476e09742f0ccbe84da89a005b3eca1729c127a8674ba
+  size: 685180
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00268.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 8d7865f48d80c327579db4349f3bd314f76ecf426d431d4be2ef5448dfb64993
   size: 901177
   media_type: image/jpeg
@@ -9695,6 +10386,16 @@ entries:
   - PRB-0008
   decided: '2026-09-02'
   source: ledger-migration-2026-10-11
+- sha256: 8d792987f58b3d07a4742ad13c40751381d5d8926bc64e4b136e9b2772963a71
+  size: 626385
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00318.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 8d8840697d6c6a700cd1e11be2f0c706363b23e1901a48ed1c1d0569179754ac
   size: 853223
   media_type: image/jpeg
@@ -10218,6 +10919,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 9361ac19718bd3b8d2d601f8928fddae8d96f223a47e42fee299acec80ff5a1a
+  size: 838799
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00312.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 939484cea41406361e12d285d1a81a2ec34b229b6b1a6cfdf5e5be190848abf6
   size: 389457
   media_type: image/jpeg
@@ -10389,6 +11100,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 966939cb741acbae99a9830ae08c9dbf11d1366098f209120541d56ae161bf08
+  size: 250357
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-pestana-joao-testemunha-1731-rosais.jpg
+  disposition: fan
+  target_ids:
+  - FAN-0025
+  decided: '2026-12-21'
+  authorisation_ref: "owner 2026-12-21: 'please do your work' (drop dfb7e146)"
+  source: value-gate-2026-12-21
 - sha256: 967590c50549379f0040259c576ca60203c89c295a31e40083680ffcac1680a9
   size: 18012
   media_type: image/jpeg
@@ -10541,6 +11262,16 @@ entries:
   target_ids: []
   decided: '2026-08-10'
   source: ledger-migration-2026-10-11
+- sha256: 98d914b74602f3d35c7198718b1af865b3f47399303b07c4a7a7dfbb09887ca6
+  size: 643998
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00306.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 98e026a60aee8e04dc7551b260547f3e44f631deb2258b6ec3d33ee6c38e9bfa
   size: 561812
   media_type: image/jpeg
@@ -10824,6 +11555,16 @@ entries:
   - PRB-0008
   decided: '2026-12-18'
   source: prb-0008-correction-2026-12-18
+- sha256: 9ec9128bbfd4d3cfff1fd9d44019a8e093d6c1f1ed575f03bdcb77ffbd60dc41
+  size: 882821
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00297.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: 9ed1c142cad46c1a834969770c41bf79906e966a0411cc79ed11b86be0ad8d25
   size: 404093
   media_type: image/jpeg
@@ -10981,6 +11722,16 @@ entries:
   - PAR-0052
   decided: '2026-09-09'
   source: ledger-migration-2026-10-11
+- sha256: a1fce901381f915368da18ab4cd0b9d2c44a4d022b2dd5ca942e8d9a86e76d88
+  size: 520893
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00284.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: a23f8f76a8161ae4a2d488e29dd7225d0423aecb0085fa2f27dac9b3807b98fb
   size: 859350
   media_type: image/jpeg
@@ -11166,6 +11917,16 @@ entries:
   - PAR-0082
   decided: null
   source: ledger-migration-2026-10-11
+- sha256: a4c2fa46bd771a1366c359259988f8514cd1e00571faa6ac00b046d2ff3b2916
+  size: 646588
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00283.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: a4c69abf31a1734999fbe3b0787130bf36dadd7061fa51043712381070889283
   size: 173246
   media_type: image/jpeg
@@ -11979,6 +12740,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: b21bd43d41fa4c8915ebc2f7f7d763055101b4968d8cffb6bf6b400e671f5c0b
+  size: 363434
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joana-goncalves-obito-1762-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0158
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: b22ce00eae1876e25e552b1a007f932c1f46e5eb01e8e56a6d8c5b8e4499c177
   size: 493348
   media_type: image/jpeg
@@ -12447,6 +13218,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: b89d4358f16b5675dad82bc98d840f2849b33825150e2e997e0de3706fa37fcc
+  size: 471089
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-francisca-baptism-1765-manga-blog.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0178
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: b8b466b3395c4c7128d43bdeddaedf5c39aa8caf4d94c283da5827e610e352ff
   size: 771585
   media_type: image/jpeg
@@ -12712,6 +13493,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: bc3b80ecf4878447d23430e5b7a2af2749599f166ea08e5335612eb5b0d79d53
+  size: 874342
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00309.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: bc3c9c6adf782ec70d16a591ee031dd519350a0f321ca2857595ef1d633e4a96
   size: 929002
   media_type: image/jpeg
@@ -12729,6 +13520,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: bc97d2aeae2a7f700d4ee5cb7c95d6abcf108d8c4abcd14a9c0417bb37cb5c2e
+  size: 960508
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00277.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: bcb22358b205f6dc23cda831e11cdb94d8988f8fe8dae4e1cf571a8fb1f02580
   size: 664303
   media_type: image/jpeg
@@ -13062,6 +13863,16 @@ entries:
   - GOV-0009
   decided: null
   source: ledger-migration-2026-10-11
+- sha256: c100d076d71c52ad92b738562728dd62a9320c8ae772826f2a47a9c06f8d4f0f
+  size: 712175
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00270.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: c160e833422441008c2a402e878b4b442fa1a2329f78d4c8e74c56178c435de2
   size: 288687
   media_type: image/png
@@ -13286,6 +14097,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: c53952d93de424a18e4856370535d9f10dfa612610507f30b80da6f36535cadb
+  size: 1094078
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00287.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: c56942c2d3c08f559d0a14a8c01790d64b8689d7c3f5e07365af988f8651d32c
   size: 790430
   media_type: image/jpeg
@@ -13303,6 +14124,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: c5ad434677475056bd66402a1c34feee3531a6c7efe579da11b8ccb6279751f3
+  size: 852358
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00321.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: c5d52087ab282e8d120b8bc5d2eb4c12fa919a181523a76796ecfd30411ee01b
   size: 405317
   media_type: image/jpeg
@@ -13435,6 +14266,16 @@ entries:
   - GOV-0004
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: c75d9bbba7ebde798cbcf071453d55e5a302bc26f8a8756235553108109c336e
+  size: 698864
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00296.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: c788d4da298e822a88bce126efac9e1a3c82cc6ea4b56b764ab88a693dbf2568
   size: 676057
   media_type: image/jpeg
@@ -13511,6 +14352,16 @@ entries:
   decided: '2026-10-12'
   authorisation_ref: 'owner 2026-10-12: ''please start your work'' (cycle 2026-10-12 promotion checklists)'
   source: value-gate-2026-10-12
+- sha256: c8fea34b635348178522950f38f75685ccbb51281f2be984f42aa60d561bca94
+  size: 693134
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00264.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: c901be6f629e32aff6c69aa55b15eefb6ff70b4678ed37e747170ec1783f71cf
   size: 964295
   media_type: image/jpeg
@@ -13632,6 +14483,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: ca55fdec36839dac06a2cad7ab2a745293d88c92e7acf7e71be665b824519dff
+  size: 646955
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-joaquimjose-inventario-1837-riopomba-ord00107.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0022
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: ca58c476c77cfae38f75ab46078fd572b897a799147c5cada9954e85e36a2f00
   size: 681434
   media_type: image/jpeg
@@ -13682,6 +14543,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: cada91f0f95a18dd4a2421f5139d87b474a75f759624e0464c09923e486081a8
+  size: 575346
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00305.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: caf157432797f93944962e2f20c8e74d0c90a52fc28f48042013e349bd3dda6a
   size: 918121
   media_type: image/jpeg
@@ -13690,6 +14561,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: cb4e718c304668d1290fbecc4e5166b2609f16361cf36ff610c0714b1917fadb
+  size: 1051739
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-pestana-izabel-francisca-marriage-1745-bordadocampo.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0168
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: cb56a6ef22a5b9a934c65c81322fb1efa195d87ec3905c1ce5f6ba71c37af180
   size: 924187
   media_type: image/jpeg
@@ -13706,6 +14587,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: cbc2613c6eb94f3848c788777b891ba9410b18f03fe50b2c445e320b64ad67af
+  size: 984645
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00302.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: cbc7e663d9060534593920fe6a16d697722eecdeeee8f077f9674b83dffe025e
   size: 283065
   media_type: image/jpeg
@@ -13750,6 +14641,16 @@ entries:
   - NWS-0002
   decided: '2026-08-10'
   source: ledger-migration-2026-10-11
+- sha256: cc9126d547b0e046e0e1a7a20a4d65d984721c162794698c4bb0b8b5190bdda5
+  size: 1212892
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-ignacio-guimaraes-obito-testamento-1760-bordadocampo-p1.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0162
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: ccc8ebbd49aba4763ee4c679a8ae697dcbfe79177e2d8d69c4ccabc043682e1b
   size: 583299
   media_type: image/jpeg
@@ -13856,6 +14757,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: ce0b817e7e7f43bbb249812a50448d90064caa501d150951d0bc2e10c070e34b
+  size: 603218
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00265.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: ce0bcca41be09e11634f2f1fdebb686fe12b390d0f6d6a120d193648361743ff
   size: 901938
   media_type: application/pdf
@@ -13983,6 +14894,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: d09824218f5b6d06290a02e668d1f235b9735cf74ebf6ec2a23dbd75cc0673b8
+  size: 2552948
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-francisco-baptism-1792-ressaca.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0170
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: d0bb70b01b7bfdc63a3dfd644a8a3d7daf5777ce0166c91a9f7eacffb09eb93a
   size: 589984
   media_type: image/jpeg
@@ -14317,6 +15238,16 @@ entries:
   - PRB-0008
   decided: '2026-09-02'
   source: ledger-migration-2026-10-11
+- sha256: d647a083120923f1f198b96a45a770c19590555da78a764ee3f0c4f3dde28cf3
+  size: 826973
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00314.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: d674450c1fcf9f11642de2fcb413cefed048f4fb23f1206dc329d9b02895343c
   size: 672213
   media_type: image/jpeg
@@ -14672,6 +15603,16 @@ entries:
   decided: '2026-10-12'
   authorisation_ref: 'owner 2026-10-12: ''please start your work'' (cycle 2026-10-12 promotion checklists)'
   source: value-gate-2026-10-12
+- sha256: db135e2fee90710db953bfe3b33f2efa99610aaf98ba4c2cb829dd444c4d7cbc
+  size: 1230235
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-filho-baptism-1751-bordadocampo-p1.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0165
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: db1a325eace206b9956d3cc956d0329861c0314c489595498e5aa2b298dd1fe9
   size: 135635
   media_type: image/jpeg
@@ -15224,6 +16165,16 @@ entries:
   decided: '2026-10-12'
   authorisation_ref: 'owner 2026-10-12: ''please start your work'' (cycle 2026-10-12 promotion checklists)'
   source: value-gate-2026-10-12
+- sha256: e2170543c690cdce1dc3a460d4346469814c676e7201d0d50d44ea959aa497eb
+  size: 1078320
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-joao-baptism-1715-viana.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0176
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: e2209bbbb617d9d0120cd50de97eb4a08a1ad560087ec2230c94c6aada7aa3d2
   size: 1870096
   media_type: image/jpeg
@@ -15277,6 +16228,16 @@ entries:
   - PRB-0012
   decided: '2026-10-10'
   source: ledger-migration-2026-10-11
+- sha256: e2ec591055f78c3d466f0fb52b1df7b58fc90358fa906053cfc5cf6d3090f1d1
+  size: 585756
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00304.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: e2efacb0e88de1645aba23b3abf4d5274966f790ccf401993b3d4a58f7f52968
   size: 1059846
   media_type: image/jpeg
@@ -15285,6 +16246,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: e2ffb54337e9d6dedd5de11c0169e8a51f1c8146d505ed2d6259e4d63abdc9c6
+  size: 1485763
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-obito-testamento-1781-bordadocampo-p2.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0163
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: e31c8d6a27c7ede48cb38a86bf453d65ff8139e2b2032251d0210ddfb5bbe8a7
   size: 447892
   media_type: image/jpeg
@@ -15586,6 +16557,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: e7eca4a3f5a907a9a2a94774efdf44829de914c546fd809ca1c36b95f5da13fa
+  size: 624965
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00308.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: e8111b23eea3c8bb5f6bfa8a83147d053955940abeac182a1b4b359d45c9f025
   size: 760505
   media_type: image/jpeg
@@ -15652,6 +16633,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: e8b11defe24966db8741f1c4b528c74b43778eedb00c664931178950b13c49dc
+  size: 477565
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joana-goncalves-baptism-1686-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0157
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: e8eba5bff7b3e90053c1336467e61e3f428cee8ee671c0061cdf38b27023f649
   size: 1156827
   media_type: image/jpeg
@@ -15693,6 +16684,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: e963bf6efbed2f0e4c917f06f2d5a2cbb0372b165538fc4e918802e27d25595d
+  size: 1132451
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-ignacio-guimaraes-obito-testamento-1760-bordadocampo-p6.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0162
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: e983f6f5abce9ff14d376234daff76618fb7d75b6a47a07a0f96783be0a053ed
   size: 873849
   media_type: image/jpeg
@@ -15755,10 +16756,10 @@ entries:
   size: 882126
   media_type: image/jpeg
   producer_path: evidence/images/ft_sp-casamento-francisco-leme-x-francisca-godoy-3SZB-R.jpg
-  disposition: reviewed-lead
+  disposition: candidate-for-promotion
   target_ids: []
-  decided: '2026-12-17'
-  source: value-gate-2026-12-17
+  decided: '2026-12-21'
+  source: value-gate-2026-12-21
 - sha256: eae058163a5e864fdcaca473202caa4b573608fdcaa23d2ab84e5717190eb91c
   size: 838643
   media_type: image/jpeg
@@ -16057,6 +17058,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: ef927678129451d05edefa8fea99c7204022998f7e427222934418bf32574381
+  size: 469672
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-goncalo-eusebia-marriage-1690-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0152
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: ef95763d727c05119ae83bbf4bbdd2a7836f14fae22a9287608a19a1acc9334e
   size: 348887
   media_type: image/jpeg
@@ -16298,6 +17309,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: f2c5c091b8aba3bb57eb496b4c760ef2e1b0bd007bc5ee570e7cbe30045c02bd
+  size: 818489
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00298.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: f2de103aedfa3a6874dd5172c8e17210dde61a8efe964093a40f6cffd454d69e
   size: 201486
   media_type: image/jpeg
@@ -16366,6 +17387,16 @@ entries:
   - GOV-0007
   decided: null
   source: ledger-migration-2026-10-11
+- sha256: f38d9526efe94420b71a9bf761d1e0f6dff2ea7c36557e8e19efc370face591b
+  size: 905876
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00272.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: f3ab4d133d273d729607e0813ed0356f0e64faceefb2c3e8bdcb6cd29d81a5c1
   size: 481920
   media_type: image/jpeg
@@ -16540,6 +17571,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: f6b14e71b144bc690bc0eb5fc3893d64b47fbe92837f7a3c06851af3e925cc21
+  size: 685473
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00311.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: f6bd4966fbfc21c2ccccd6ec7cf44c3a03f4c2b9fb57198adecc8e081105c2b0
   size: 2290478
   media_type: image/tiff
@@ -16706,6 +17747,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: f9d2a023e6cf8c20fb58825bd15082e5860379f596f69b9db2a1c5d8216714db
+  size: 2703375
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-anna-baptism-1739-saojoaodelrei.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0171
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: f9dd0b3cacb3f421a186cefa605801a697959383d5f0cac0c20a519228ebb78d
   size: 777768
   media_type: image/jpeg
@@ -16757,6 +17808,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: fa635b663483fe94063b5925300100861237ec21cdd197f0cdc0fa0ce7d3947c
+  size: 709499
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-pestana-manoel-baptism-1749-bordadocampo-p2.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0167
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: fa894326e547984741c45e7c8f0de4001a7a3968965b4a58328ae024a5b7b181
   size: 402054
   media_type: image/jpeg
@@ -17160,6 +18221,26 @@ entries:
   - PRB-0008
   decided: '2026-09-02'
   source: ledger-migration-2026-10-11
+- sha256: fe57ceb99797900905568c79fc3580d43aff9df43e207ada9aef72b8e6787d79
+  size: 934180
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00290.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
+- sha256: fe5e922bf09bd5f4b5632633dabd465dfe28d9f891fc4be6f7114f01d99bd80f
+  size: 709344
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00281.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: fe8cbdbde40ef00beaab4fb98f6172f6a3f394e7d45bc8b403585fb6c4a90b5f
   size: 480149
   media_type: image/jpeg
@@ -17251,6 +18332,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: ff7711fc870552b97308c44f36071ed34b1d7dfcb88a77d127faf23743da497e
+  size: 641532
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-toledo-matilde-espolio-prestacao-contas-1884-leopoldina-coarpe38406941-ord00267.jpg
+  disposition: promoted
+  target_ids:
+  - PRB-0020
+  decided: '2026-12-21'
+  authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+  source: value-gate-2026-12-21
 - sha256: ff8b916a57054b25a442016e9dec91dec8599ef6d217d4a21599049c875a20df
   size: 7892942
   media_type: image/png

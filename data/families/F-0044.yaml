@@ -6,42 +6,100 @@ partners:
 - person_id: P-0091
   role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
   - PAR-0036
+  - PAR-0157
+  - PAR-0160
   notes:
   - text: >-
-      Domingos Gonçalves (P-0090, already deceased by 1716) and Maria Fernandes (P-0091),
-      named as the married parents of the bride Joanna Gonçalves (P-0081) in the 13 May
-      1716 Ruivais marriage (PAR-0036). Their own marriage act is not held; the union is
-      attested by their daughter's stated legitimacy and the "sua molher" wording.
+      Domingos Gonçalves (P-0090, already deceased by 1716) and Maria Fernandes (P-0091), named as
+      the married parents of the bride Joanna Gonçalves (P-0081) in the 13 May 1716 Ruivais marriage
+      (PAR-0036). Their own marriage act is not held; the union is attested by their daughter's
+      stated legitimacy and the "sua molher" wording.
+  - text: >-
+      Upgraded strong-evidence → confirmed on 2026-12-21 on a coherent body of primary evidence:
+      three records name the couple as husband and wife of the Quintã — Joanna's baptism (1686,
+      "D.os Glz da quintam, e … sua m.er M.a Frz", PAR-0157), her sister Izabel's marriage (1714,
+      "Domingos Gonçalves da quinta e sua molher Maria Fernandes", PAR-0160) and Joanna's marriage
+      (1716, PAR-0036). Their own marriage act is still not found: the retrieval side read the
+      Ruivães marriages of 1637–1727 page by page, and the one candidate (22 March 1665) names no
+      parents.
+    text_pt: >-
+      Elevado de strong-evidence a confirmed em 2026-12-21 com base num conjunto coerente de prova
+      primária: três registos nomeiam o casal como marido e mulher, da Quintã — o batismo de Joanna
+      (1686, "D.os Glz da quintam, e … sua m.er M.a Frz", PAR-0157), o casamento da irmã Izabel
+      (1714, "Domingos Gonçalves da quinta e sua molher Maria Fernandes", PAR-0160) e o casamento de
+      Joanna (1716, PAR-0036). O ato de casamento do casal continua por encontrar: o lado da recolha
+      leu os casamentos de Ruivães de 1637–1727 página a página, e o único candidato (22 de março de
+      1665) não nomeia pais.
 children:
 - person_id: P-0081
   parent_relationships:
   - parent_id: P-0090
     relationship_type: biological
-    status: strong-evidence
+    status: confirmed
     source_ids:
     - PAR-0036
+    - PAR-0157
     notes:
     - text: >-
-        Joanna Gonçalves (P-0081) is named "filha de Domingos Gonçalves já defunto e de
-        sua molher Maria Fernandes" in her 1716 Ruivais marriage (PAR-0036). Modelled
-        2026-08-13 from that record (previously an unmodelled lead). Strong-evidence: the
-        identification of the 1716 bride with P-0081 rests on the name-pair, parish and
-        timeline match to P-0078's 1728 Ruivais baptism (PAR-0035).
+        Joanna Gonçalves (P-0081) is named "filha de Domingos Gonçalves já defunto e de sua molher
+        Maria Fernandes" in her 1716 Ruivais marriage (PAR-0036). Modelled 2026-08-13 from that
+        record (previously an unmodelled lead). Strong-evidence: the identification of the 1716
+        bride with P-0081 rests on the name-pair, parish and timeline match to P-0078's 1728 Ruivais
+        baptism (PAR-0035).
+    - text: >-
+        Upgraded to confirmed on 2026-12-21: her own baptism names the same parents and lugar (4
+        March 1686, PAR-0157), and the identification of the 1716 bride with P-0078's mother is now
+        confirmed (see F-0039).
+      text_pt: >-
+        Elevado a confirmed em 2026-12-21: o próprio batismo nomeia os mesmos pais e lugar (4 de
+        março de 1686, PAR-0157), e a identificação da noiva de 1716 com a mãe de P-0078 está agora
+        confirmada (ver F-0039).
   - parent_id: P-0091
     relationship_type: biological
-    status: strong-evidence
+    status: confirmed
     source_ids:
     - PAR-0036
-    notes: []
+    - PAR-0157
+    notes:
+    - text: >-
+        Confirmed 2026-12-21 for the same records as the paternal link (PAR-0036, PAR-0157: "sua
+        m.er M.a Frz").
+      text_pt: >-
+        Confirmado em 2026-12-21 pelos mesmos registos do vínculo paterno (PAR-0036, PAR-0157: "sua
+        m.er M.a Frz").
   notes: []
+documented_children:
+- name: Izabel Gonçalves
+  source_ids:
+  - PAR-0160
+  lifespan: "born Ruivães; married 21 June 1714"
+  note: >-
+    "Izabel Gonçalves filha legitima de Domingos Gonçalves da quinta e sua molher Maria Fernandes",
+    married at Ruivães on 21 June 1714 Domingos Rodrigues Valle, son of Gonçalo Jorge × Maria
+    Gonçalves (a brother of P-0088), with a papal dispensation of fourth-degree consanguinity
+    (PAR-0160). Mother of Manoel Rodrigues Valle, buried at Barbacena 2 July 1793 (reported by the
+    retrieval side; the burial is not held), who was thus João Rodrigues Valle's maternal first
+    cousin.
 event_ids: []
 notes:
 - text: >-
-    Domingos Gonçalves (P-0090) × Maria Fernandes (P-0091) of the lugar da quinta, São
-    Martinho de Ruivais, Braga, Portugal; parents of Joanna Gonçalves (P-0081). Modelled
-    2026-08-13 from the 1716 Ruivais marriage (PAR-0036), extending the maternal Toledo
-    line to Juan's 8×-great-grandparents. Domingos was already deceased ("já defunto") by
-    the 1716 marriage.
+    Domingos Gonçalves (P-0090) × Maria Fernandes (P-0091) of the lugar da quinta, São Martinho de
+    Ruivais, Braga, Portugal; parents of Joanna Gonçalves (P-0081). Modelled 2026-08-13 from the
+    1716 Ruivais marriage (PAR-0036), extending the maternal Toledo line to Juan's
+    8×-great-grandparents. Domingos was already deceased ("já defunto") by the 1716 marriage.
+- text: >-
+    2026-12-21: records of the couple and their children now held — Joanna's baptism (PAR-0157),
+    Izabel's marriage (PAR-0160) and Maria Fernandes's burial as a widow of the Quintã on 16 July
+    1722 (PAR-0159; event E-0175). Domingos's death is bounded before 13 May 1716 (E-0176). No
+    marriage event: their own marriage act is not found (bounded negative, above). The 1722 burial
+    mentions a son and daughter-in-law who received her deed; they are not named.
+  text_pt: >-
+    2026-12-21: registos do casal e dos filhos agora guardados — o batismo de Joanna (PAR-0157), o
+    casamento de Izabel (PAR-0160) e o óbito de Maria Fernandes como viúva, da Quintã, a 16 de julho
+    de 1722 (PAR-0159; evento E-0175). A morte de Domingos fica limitada a antes de 13 de maio de
+    1716 (E-0176). Sem evento de casamento: o ato do casal não foi encontrado (negativo delimitado,
+    acima). O óbito de 1722 menciona um filho e uma nora que receberam a escritura; não são
+    nomeados.

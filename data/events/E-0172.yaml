@@ -1,0 +1,26 @@
+schema_version: 1
+id: E-0172
+event_type: baptism
+date:
+  kind: exact
+  value: "1686-03-04"
+  original_text: "\"Aos quatro de Março de mil, e seis.tos e Oitenta e seis bautizei\""
+place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+participants:
+- person_id: P-0081
+  role: principal
+- person_id: P-0090
+  role: parent
+- person_id: P-0091
+  role: parent
+status: confirmed
+source_ids:
+- PAR-0157
+notes:
+- text: >-
+    Baptism of Joanna (P-0081) on 4 March 1686 at São Martinho de Ruivães by Sebastião Rodrigues;
+    godparents Ambrosio [Gonçalves?] and Joanna, daughter of [Ignacio?] de Barros (PAR-0157).
+  text_pt: >-
+    Batismo de Joanna (P-0081) a 4 de março de 1686 em São Martinho de Ruivães, por Sebastião
+    Rodrigues; padrinhos Ambrosio [Gonçalves?] e Joanna, filha de [Ignacio?] de Barros (PAR-0157).

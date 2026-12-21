@@ -1,0 +1,28 @@
+schema_version: 1
+id: E-0169
+event_type: baptism
+date:
+  kind: exact
+  value: "1691-05-22"
+  original_text: "\"Aos vinte, e dous de Mayo de mil, e seis.tos e Noventa e hu bautizei\""
+place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+participants:
+- person_id: P-0080
+  role: principal
+- person_id: P-0088
+  role: parent
+- person_id: P-0089
+  role: parent
+status: confirmed
+source_ids:
+- PAR-0153
+notes:
+- text: >-
+    Baptism of João (P-0080) on 22 May 1691 at São Martinho de Ruivães by Sebastião Rodrigues;
+    godparents Balthesar, son of Gonçalo Jorge of Ruivães, and Maria dos R[eis?], wife of João de
+    [Azevedo?] of Guimarães (PAR-0153).
+  text_pt: >-
+    Batismo de João (P-0080) a 22 de maio de 1691 em São Martinho de Ruivães, por Sebastião
+    Rodrigues; padrinhos Balthesar, filho de Gonçalo Jorge, de Ruivães, e Maria dos R[eis?], mulher
+    de João de [Azevedo?], de Guimarães (PAR-0153).

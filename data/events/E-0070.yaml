@@ -5,21 +5,57 @@ date:
   kind: exact
   value: "1751-02-22"
   original_text: >-
-    "Aos vinte, dous dias do mês de Fevereyro de mil sete centos cincoenta, hum anos"
+    "Aos vinte e dous dias do mes de Fevereyro de mil setecentos cincoenta e hum annos" (original,
+    PAR-0164); "Aos vinte, dous dias do mês de Fevereyro de mil sete centos cincoenta, hum anos"
+    (certidão, PAR-0034)
 place_text: >-
-  Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena), Comarca do Rio
-  das Mortes, Minas Gerais, Brazil
+  Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena), Comarca do Rio das Mortes, Minas
+  Gerais, Brazil
 participants:
 - person_id: P-0078
   role: spouse
 - person_id: P-0079
   role: spouse
+- person_id: P-0080
+  role: parent
+  role_detail: groom's father ("filho legitimo de Joaõ Rodriguez")
+- person_id: P-0081
+  role: parent
+  role_detail: groom's mother ("e de Joanna Gonçalvez")
+- person_id: P-0094
+  role: parent
+  role_detail: bride's father ("Manoel M.do Pestana")
+- person_id: P-0095
+  role: parent
+  role_detail: bride's mother ("Anna Francisca")
 status: confirmed
 source_ids:
+- PAR-0164
 - PAR-0034
 notes:
 - text: >-
-    Marriage of João Rodrigues Valle (P-0078) and Isabel Ribeiro (P-0079) on 22
-    February 1751 at the Matriz de Nossa Senhora da Piedade da Borda do Campo
-    (Barbacena), per the certified transcript PAR-0034. Witnesses: Coronel Joseph
-    Lopes de Oliveira and Ignacio Rodrigues Guimaraens.
+    Marriage of João Rodrigues Valle (P-0078) and Izabel Ribeyro / Ribeira (P-0079) on 22 February 1751,
+    at about midday, at the Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena), by
+    provisão of the Vigário da Vara Dr. Joseph Sobral e Souza. Witnesses: Coronel Joseph Lopes de
+    Oliveyra and Ignacio Rodriguez Guimaraens (the groom's uncle). Sources: the original register entry
+    (PAR-0164, FamilySearch DGS 4000733 images 107–108, read 2026-12-21) and its modern certified
+    transcript (PAR-0034, Livro D 10 pp. 234/234v). The original names the bride's father "Manoel M.do
+    [Machado] Pestana", where the certidão printed "Nado"; the groom's "natural e baptizado nesta mesma
+    freguezia" is a scribe's slip corrected by a later note on the same page ("pois he de Ruivans do
+    Arcebispado de Braga"). The act names both spouses' parents — the groom "filho legitimo de Joaõ
+    Rodriguez, e de Joanna Gonçalvez" (P-0080 × P-0081), the bride "filha legitima de Manoel M.do
+    Pestana e de Anna Francisca" (P-0094 × P-0095) — so the four are listed as participants (added
+    2026-12-21, with the reciprocal event_ids).
+  text_pt: >-
+    Casamento de João Rodrigues Valle (P-0078) e Izabel Ribeyro / Ribeira (P-0079) em 22 de fevereiro de
+    1751, por volta do meio-dia, na Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena),
+    por provisão do Vigário da Vara Dr. Joseph Sobral e Souza. Testemunhas: o Coronel Joseph Lopes de
+    Oliveyra e Ignacio Rodriguez Guimaraens (tio do noivo). Fontes: o assento original (PAR-0164,
+    FamilySearch DGS 4000733 imagens 107–108, lido em 2026-12-21) e o seu traslado certificado moderno
+    (PAR-0034, Livro D 10 pp. 234/234v). O original nomeia o pai da noiva "Manoel M.do [Machado]
+    Pestana", onde a certidão imprimiu "Nado"; o "natural e baptizado nesta mesma freguezia" do noivo é
+    lapso do escrivão, corrigido por nota posterior na mesma página ("pois he de Ruivans do Arcebispado
+    de Braga"). O assento nomeia os pais dos dois cônjuges — o noivo "filho legitimo de Joaõ Rodriguez,
+    e de Joanna Gonçalvez" (P-0080 × P-0081), a noiva "filha legitima de Manoel M.do Pestana e de Anna
+    Francisca" (P-0094 × P-0095) — e por isso os quatro figuram como participantes (acrescentados em
+    2026-12-21, com os event_ids recíprocos).

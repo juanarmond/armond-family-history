@@ -1,0 +1,153 @@
+schema_version: 1
+id: P-0168
+preferred_name: Domingos Rodrigues Lima
+privacy: deceased
+sex: male
+nationality: Portuguese
+name_variants:
+- value: Domingos Roiz Lima
+  type: source
+  source_ids:
+  - PAR-0177
+- value: Domingos Roiz Sapateyro
+  type: source
+  source_ids:
+  - PAR-0176
+  note: >-
+    "Sapateyro" (shoemaker) stands where a byname would; it is read here as his trade.
+- value: Domingos Rodriguez Lima
+  type: source
+  source_ids:
+  - PAR-0178
+- value: Domingos Rodrigues Lima
+  type: source
+  source_ids:
+  - PAR-0179
+- value: >-
+    Domingos [Pires?] Lima
+  type: source
+  source_ids:
+  - PAR-0180
+  note: >-
+    Middle name uncertain on the 1780 photograph; probably a scribal variant or misreading of "Roiz".
+occupations:
+- value: Sapateiro (shoemaker)
+  source_ids:
+  - PAR-0176
+  note: >-
+    From "Domingos Roiz Sapateyro" in the 1715 baptism of his son João; the word is written in the place of a byname, so it is an occupational designation rather than a stated "oficio".
+event_ids:
+- E-0119
+- E-0193
+- E-0194
+- E-0195
+family_ids:
+- F-0085
+deliberate_omissions:
+- field: parents
+  reason: >-
+    Not named in any held record: his 1711 marriage (PAR-0177) gives his widowhood but not his parents, and the Manga baptisms name him only as a grandparent.
+  reason_pt: >-
+    Não nomeados em nenhum registo guardado: o casamento de 1711 (PAR-0177) dá a viuvez mas não os pais, e os batismos da Manga só o nomeiam como avô.
+- field: death
+  reason: >-
+    No death record or bound is held; he was alive in January 1715 (PAR-0176).
+  reason_pt: >-
+    Não se guarda registo nem limite de morte; vivia em janeiro de 1715 (PAR-0176).
+notes:
+- text: >-
+    Created 2026-12-21. Father of João Rodrigues de Mello (P-0066), named as such in three Manga baptisms of João's children (1765, 1775, 1780; PAR-0178–PAR-0180: "Domingos Rodriguez Lima, e de sua mulher Maria Nunes da mesma terra do Pay"; "naturais da villa de Vianna"). Identified with the Domingos Roiz Lima, widower of Maria Mayor Barboza, who married Maria Nunes at Viana on 9 February 1711 (PAR-0177, E-0194), and with the "Domingos Roiz Sapateyro" of the Rua da Bandeira whose son João was baptised on 6 January 1715 (PAR-0176, E-0193) — strong-evidence (names, wife, street and town agree; the Manga records are published photographs without book or folio). Nationality Portuguese from the stated naturalidade Viana (PAR-0180). His first wife, Maria Mayor Barboza, is not modelled.
+  text_pt: >-
+    Criado em 2026-12-21. Pai de João Rodrigues de Mello (P-0066), assim nomeado em três batismos da Manga dos filhos de João (1765, 1775, 1780; PAR-0178–PAR-0180: "Domingos Rodriguez Lima, e de sua mulher Maria Nunes da mesma terra do Pay"; "naturais da villa de Vianna"). Identificado com o Domingos Roiz Lima, viúvo de Maria Mayor Barboza, que casou com Maria Nunes em Viana a 9 de fevereiro de 1711 (PAR-0177, E-0194), e com o "Domingos Roiz Sapateyro" da Rua da Bandeira cujo filho João foi batizado a 6 de janeiro de 1715 (PAR-0176, E-0193) — strong-evidence (nomes, mulher, rua e vila concordam; os registos da Manga são fotografias publicadas sem livro nem folha). Nacionalidade portuguesa pela naturalidade declarada, Viana (PAR-0180). A primeira mulher, Maria Mayor Barboza, não é modelada.
+profile: >-
+  ## Identity
+
+  **Domingos Rodrigues Lima** — written "Domingos Roiz Lima" at his 1711 Viana marriage (PAR-0177), "Domingos Roiz Sapateyro" at his son João's 1715 baptism (PAR-0176), and "Domingos Rodriguez/Rodrigues Lima" in the Manga baptisms of his grandchildren (PAR-0178, PAR-0179). [PROVEN record; identity across the records STRONG]
+
+  - **Relationship:** father of João Rodrigues de Mello (P-0066), hence Juan's 7×-great-grandfather twice over — through João's daughter Ignez Francisca de Lima (P-0060), her daughter Mathilde Maria de Jesus (P-0027) and Mathilde's sons José Cezário (P-0054) and Francisco Leocádio (P-0061), whose children Simplício (P-0016) and Eliza (P-0017) married. [derived from families F-0085, F-0032, F-0029, F-0027, F-0026/F-0030, F-0006, F-0003, F-0002, F-0011]
+
+  - **Origin:** Viana, Arcebispado de Braga (today Viana do Castelo), Portugal — "naturais da villa de Vianna" (1780, PAR-0180); "da mesma terra do Pay" (1765, PAR-0178). Portuguese. [PROVEN as stated in his grandchildren's baptisms; STRONG]
+
+  - **Marriages:** (1) Maria Mayor Barboza, dead by February 1711; (2) Maria Nunes (P-0169), 9 February 1711, Igreja Matriz of the Colegiada of Viana, both "moradores na Rua da Bandeira" (PAR-0177). [PROVEN]
+
+  - **Life:** born by about 1690 (a widower in 1711) [INFERRED]; living in January 1715. No death record is held.
+
+  ## Standing and profession
+
+  - **A shoemaker.** At his son's baptism the Cónego Cura wrote him "Domingos Roiz Sapateyro" — the trade standing where a byname would be (PAR-0176). [PROVEN as written; read as occupation]
+
+  - The family lived in the Rua da Bandeira, inside the walled town, parishioners of the Colegiada. Nothing else is recorded. [PROVEN for residence]
+
+  ## Family and social network
+
+  - Wife: Maria Nunes (P-0169), daughter of Amaro Nunes and Anna Fernandes (F-0086). Son: João (b. 1 January 1715), identified with João Rodrigues de Mello (P-0066). [STRONG]
+
+  - The 1711 witnesses were Belchior Barboza, Manoel Cazado, Antonio Pires of Vila Fria and Lourenço Rodrigues da Rocha. [PROVEN]
+
+  ## What we can extrapolate
+
+  - **"Lima" travelled further than he did** [INFERRED]. His byname reappears, not in his son's name (João took "de Mello"), but in his granddaughter Ignez Francisca **de Lima** and the São João del-Rei "de Lima" cluster of the next generations. The records show the name; they do not show why it was chosen.
+
+  - **An artisan's son on the emigrant road** [CONTEXTUAL]. A Viana shoemaker's son who became a household head on the Paracatu gold frontier fits the Minho pattern: the town's artisan and seafaring families supplied a large share of Minas emigrants in the first half of the 18th century.
+
+  ## Open questions
+
+  - His parents and baptism (Viana, before about 1690). [OPEN]
+
+  - Other children of the 1711 marriage, or an infant death of the 1715 João — the sweep of PVCT43 and PVCT31 (1711–1728) that would test the identification of João. [OPEN]
+
+  - His death and that of his first wife, Maria Mayor Barboza. [OPEN]
+
+  ## Sources held (this repository)
+
+  - PAR-0177 (his 1711 marriage to Maria Nunes) · PAR-0176 (the 1715 baptism of his son João) · PAR-0178, PAR-0179, PAR-0180 (the 1765, 1775 and 1780 Manga baptisms of his grandchildren, naming him; published photographs).
+
+  ## Where to go today
+
+  - **Lived and married:** Rua da Bandeira and the Igreja Matriz (Sé) of Viana do Castelo, Portugal [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Rua%20da%20Bandeira%2C%20Viana%20do%20Castelo)
+profile_pt: >-
+  ## Identidade
+
+  **Domingos Rodrigues Lima** — escrito "Domingos Roiz Lima" no casamento em Viana de 1711 (PAR-0177), "Domingos Roiz Sapateyro" no batismo do filho João em 1715 (PAR-0176) e "Domingos Rodriguez/Rodrigues Lima" nos batismos dos netos na Manga (PAR-0178, PAR-0179). [PROVEN record; identidade entre os registos STRONG]
+
+  - **Parentesco:** pai de João Rodrigues de Mello (P-0066), portanto heptavô de Juan por dois caminhos — pela filha de João, Ignez Francisca de Lima (P-0060), pela filha desta, Mathilde Maria de Jesus (P-0027), e pelos filhos de Mathilde, José Cezário (P-0054) e Francisco Leocádio (P-0061), cujos filhos Simplício (P-0016) e Eliza (P-0017) casaram entre si. [derivado das famílias F-0085, F-0032, F-0029, F-0027, F-0026/F-0030, F-0006, F-0003, F-0002, F-0011]
+
+  - **Origem:** Viana, Arcebispado de Braga (hoje Viana do Castelo), Portugal — "naturais da villa de Vianna" (1780, PAR-0180); "da mesma terra do Pay" (1765, PAR-0178). Português. [PROVEN como declarado nos batismos dos netos; STRONG]
+
+  - **Casamentos:** (1) Maria Mayor Barboza, falecida antes de fevereiro de 1711; (2) Maria Nunes (P-0169), 9 de fevereiro de 1711, Igreja Matriz da Colegiada de Viana, ambos "moradores na Rua da Bandeira" (PAR-0177). [PROVEN]
+
+  - **Vida:** nascido até cerca de 1690 (viúvo em 1711) [INFERRED]; vivo em janeiro de 1715. Não se guarda registo de óbito.
+
+  ## Posição social e profissão
+
+  - **Sapateiro.** No batismo do filho o Cónego Cura escreveu "Domingos Roiz Sapateyro" — o ofício no lugar de um apelido (PAR-0176). [PROVEN como escrito; lido como ofício]
+
+  - A família morava na Rua da Bandeira, dentro da vila, fregueses da Colegiada. Nada mais é registado. [PROVEN para a morada]
+
+  ## Família e rede social
+
+  - Mulher: Maria Nunes (P-0169), filha de Amaro Nunes e Anna Fernandes (F-0086). Filho: João (n. 1 de janeiro de 1715), identificado com João Rodrigues de Mello (P-0066). [STRONG]
+
+  - As testemunhas de 1711 foram Belchior Barboza, Manoel Cazado, Antonio Pires de Vila Fria e Lourenço Rodrigues da Rocha. [PROVEN]
+
+  ## O que podemos extrapolar
+
+  - **O "Lima" viajou mais longe do que ele** [INFERRED]. O apelido reaparece, não no nome do filho (João usou "de Mello"), mas na neta Ignez Francisca **de Lima** e no grupo "de Lima" de São João del-Rei das gerações seguintes. Os registos mostram o nome; não mostram porque foi escolhido.
+
+  - **Filho de artesão no caminho da emigração** [CONTEXTUAL]. Um filho de sapateiro de Viana que se tornou chefe de casa na fronteira aurífera de Paracatu encaixa no padrão minhoto: as famílias de artesãos e de marítimos da vila deram uma grande parte dos emigrantes para Minas na primeira metade do século XVIII.
+
+  ## Questões em aberto
+
+  - Os pais e o batismo dele (Viana, antes de cerca de 1690). [OPEN]
+
+  - Outros filhos do casamento de 1711, ou a morte em criança do João de 1715 — a pesquisa nos livros PVCT43 e PVCT31 (1711–1728) que testaria a identificação de João. [OPEN]
+
+  - A morte dele e a da primeira mulher, Maria Mayor Barboza. [OPEN]
+
+  ## Fontes guardadas (neste repositório)
+
+  - PAR-0177 (casamento de 1711 com Maria Nunes) · PAR-0176 (batismo do filho João em 1715) · PAR-0178, PAR-0179, PAR-0180 (batismos dos netos na Manga em 1765, 1775 e 1780, que o nomeiam; fotografias publicadas).
+
+  ## Onde ir hoje
+
+  - **Morou e casou:** Rua da Bandeira e Igreja Matriz (Sé) de Viana do Castelo, Portugal [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Rua%20da%20Bandeira%2C%20Viana%20do%20Castelo)

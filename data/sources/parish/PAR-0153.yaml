@@ -1,0 +1,121 @@
+schema_version: 1
+id: PAR-0153
+title: >-
+  Baptism register entry of João, born 14 May and baptised 22 May 1691, São Martinho de Ruivães
+  (Braga, Portugal), son of Gonçalo Rodrigues and Eusébia Francisca
+title_pt: >-
+  Assento de batismo de João, nascido em 14 e batizado em 22 de maio de 1691, São Martinho de
+  Ruivães (Braga, Portugal), filho de Gonçalo Rodrigues e de Eusébia Francisca
+record_type: Parish baptism register entry (batismo, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+reading_reliability: complete
+event_date:
+  kind: exact
+  value: "1691-05-22"
+  original_text: >-
+    "Aos vinte, e dous de Mayo de mil, e seis.tos e Noventa e hu bautizei … e naceo aos quatorze do
+    mesmo mes"
+event_place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+repository:
+  name: >-
+    Arquivo Distrital de Braga (Universidade do Minho), digitised parish registers
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho), Arquidiocese de Braga; original registers
+    held by the Arquivo Distrital de Braga
+  collection: Registos paroquiais de São Martinho de Ruivães (PT/UM-ADB/PRQ/PVRM14)
+  book: >-
+    Baptisms, book 0003; third entry of the right-hand page (numbered [uncertain: 29])
+  image: Digital frame 00133
+  catalogue_reference: >-
+    PT/UM-ADB/PRQ/PVRM14/001/0003 (ADB description id 1015506), digital frame 00133. Delivered
+    through the research/from-retrieval/ handoff dfb7e146… as
+    rec-rodrigues-valle-joao-pai-baptism-1691-ruivaes.jpg (producer path
+    evidence/images/rec-rodrigues-valle-joao-pai-baptism-1691-ruivaes.jpg) and promoted 2026-12-21.
+  repository_path: evidence/parish/PAR-0153-joao-rodrigues-baptism-1691-ruivaes.jpg
+access_date: "2026-12-21"
+language: pt-PT
+transcription: >-
+  [São Martinho de Ruivães, livro de batismos (PVRM14/001/0003), terceira entrada da página da
+  direita; frame 00133. Read on the image 2026-12-21 with enlarged crops. " / " marks a line break.]
+
+  [Margin:] "R / João" — and, in a later hand: "P.ou se certidão a Anna Roiz desta freg.a a 22 de
+  Dez.o de 1785 e se [fez] a averbação" [uncertain wording]
+
+  "Aos vinte, e dous de Mayo de mil, e seis.tos e Noventa e / hu bautizei a João f.o de G.co Roiz de
+  Ruivais, e de sua / m.er Eusevia F.ca e naceo aos quatorze do mesmo mes / forão padrinhos
+  Balthesar f.o de G.co Jorge de Ruivais / e M.a dos R[uncertain: eis] m.er de João de [uncertain:
+  Azevedo] de Gimarais dia ut / s.a / Sebastião Roiz"
+
+  [Expansions: G.co Roiz = Gonçalo Rodrigues; Eusevia F.ca = Eusébia Francisca (the middle letters
+  of the forename are blotted but legible as "Eusevia"); Gimarais = Guimarães. The marginal note of
+  22 December 1785 records a certified copy issued to an Anna Rodrigues of the parish — the period
+  of the Lisbon justification of the Ruivães heirs of Inácio Rodrigues Guimarães (ANTT, Juízo da
+  Índia e Mina, mç. 148 n.º 7, read by the retrieval side, not held).]
+abstract: >-
+  Original Ruivães baptism entry: on 22 May 1691 Sebastião Rodrigues baptised João, son of Gonçalo
+  Rodrigues of Ruivães and his wife Eusébia Francisca, born on the 14th; godparents Balthesar, son
+  of Gonçalo Jorge of Ruivães (the child's grandfather's name), and Maria dos R[eis?], wife of João
+  de [Azevedo?] of Guimarães. This is the baptism of João Rodrigues (P-0080), father of João
+  Rodrigues Valle (P-0078), born seven months after his parents' marriage (PAR-0152).
+abstract_pt: >-
+  Assento original de batismo em Ruivães: a 22 de maio de 1691 Sebastião Rodrigues batizou João,
+  filho de Gonçalo Rodrigues, de Ruivães, e de sua mulher Eusébia Francisca, nascido a 14; padrinhos
+  Balthesar, filho de Gonçalo Jorge, de Ruivães (o nome do avô da criança), e Maria dos R[eis?],
+  mulher de João de [Azevedo?], de Guimarães. É o batismo de João Rodrigues (P-0080), pai de João
+  Rodrigues Valle (P-0078), nascido sete meses depois do casamento dos pais (PAR-0152).
+reliability:
+  assessment: >-
+    Direct primary evidence of the birth, baptism and parents. Identity with P-0080 (the João who
+    married Joanna Gonçalves in 1716) is confirmed by the coherent body of records: his 1716
+    marriage names the same parents (PAR-0036); his brother Inácio's will names "meu Irmão João
+    Roiz" married to Joanna Gonçalves and father of João Roiz Valle (PAR-0162); his 1755 burial and
+    his widow's 1762 burial carry the byname "de Eusébia", his mother's name (PAR-0156, PAR-0158).
+  informant: Sebastião Rodrigues, priest of São Martinho de Ruivães (1691).
+  limitations: >-
+    The godmother's surname and her husband's surname are uncertain. [LEAD, not held] The Ruivães
+    priest's certificate of 1785 in the ANTT justification of Inácio's heirs (read by the retrieval
+    side) lists João (May 1691), Jozé (April 1693) and Izabel (February 1699) as the children of
+    Gonçalo and Eusébia found in the register.
+digital_file:
+  path: evidence/parish/PAR-0153-joao-rodrigues-baptism-1691-ruivaes.jpg
+  sha256: "89fc5a58a99fa9a27572dad22e91f999a8fe56e219f8c9248d7ce35bedcc6268"
+linked_people:
+- P-0080
+- P-0088
+- P-0089
+- P-0156
+linked_families:
+- F-0043
+linked_events:
+- E-0168
+- E-0169
+linked_places: []
+private: false
+notes:
+- text: >-
+    The godfather "Balthesar f.o de G.co Jorge de Ruivais" is a son of a Gonçalo Jorge of Ruivães —
+    the name of the child's paternal grandfather (P-0156). That he is the child's uncle is likely
+    but not stated, and his mother is not named; he is not entered as a documented child of F-0079
+    for that reason [INFERENCE].
+  text_pt: >-
+    O padrinho "Balthesar f.o de G.co Jorge de Ruivais" é filho de um Gonçalo Jorge de Ruivães — o
+    nome do avô paterno da criança (P-0156). Que seja tio da criança é provável mas não declarado, e
+    a mãe dele não é nomeada; por isso não entra como filho documentado de F-0079 [INFERÊNCIA].
+- text: >-
+    Provenance. Read and filed by the retrieval agent in its 2026-12-20 colonial-ancestors research
+    (findings/armond-toledo.md §"★★ 2026-12-20 (d)") as
+    rec-rodrigues-valle-joao-pai-baptism-1691-ruivaes.jpg; synced in handoff dfb7e146…; read on the
+    image here and promoted 2026-12-21 on the owner's instruction (owner 2026-12-21: 'please do your
+    work' (drop dfb7e146)). The held file is byte-identical to the producer file (SHA-256 checked).
+  text_pt: >-
+    Proveniência. Lido e arquivado pelo agente de recolha na sua pesquisa dos antepassados coloniais
+    de 2026-12-20 (findings/armond-toledo.md §"★★ 2026-12-20 (d)") como
+    rec-rodrigues-valle-joao-pai-baptism-1691-ruivaes.jpg; sincronizado na entrega dfb7e146…; lido
+    na imagem aqui e promovido a 2026-12-21 por instrução do proprietário (owner 2026-12-21: 'please
+    do your work' (drop dfb7e146)). O ficheiro guardado é idêntico byte a byte ao do produtor
+    (SHA-256 verificado).

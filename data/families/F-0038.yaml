@@ -8,12 +8,21 @@ partners:
 partner_relationship:
   status: confirmed
   source_ids:
+  - PAR-0164
   - PAR-0034
+  - GOV-0015
+  - PAR-0163
   notes:
   - text: >-
-      João Rodrigues Valle (P-0078) and Isabel Ribeiro (P-0079) married 22 February
-      1751 at the Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena),
-      per the certified transcript PAR-0034 (event E-0070).
+      João Rodrigues Valle (P-0078) and Izabel Ribeyro / Ribeira (P-0079) married 22 February 1751 at
+      the Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena), per the original register
+      entry (PAR-0164) and its certified transcript (PAR-0034) (event E-0070). The union ended with his
+      death; she petitioned in 1785 as "viuva que ficou do Cap.m Joaõ Roiz Valle" (GOV-0015).
+    text_pt: >-
+      João Rodrigues Valle (P-0078) e Izabel Ribeyro / Ribeira (P-0079) casaram-se em 22 de fevereiro
+      de 1751 na Matriz de Nossa Senhora da Piedade da Borda do Campo (Barbacena), segundo o assento
+      original (PAR-0164) e o seu traslado certificado (PAR-0034) (evento E-0070). A união terminou com
+      a morte dele; ela requereu em 1785 como "viuva que ficou do Cap.m Joaõ Roiz Valle" (GOV-0015).
 children:
 - person_id: P-0058
   parent_relationships:
@@ -24,14 +33,14 @@ children:
     - PAR-0049
     - PAR-0018
     - PAR-0034
+    - PAR-0163
     notes:
     - text: >-
-        Ritta Angélica Rodrigues (P-0058) is named daughter of João Rodrigues (Roiz)
-        Valle × Isabel Ribeira in her own 1764 Barbacena baptism (PAR-0049) — the
-        PRIMARY confirmation, which upgrades the earlier strong-evidence (a name-match
-        from her 1783 marriage PAR-0018, tied to the 1751 Borda do Campo marriage of
-        that couple, PAR-0034). The baptism gives the father's origin "natural da
-        freguesia de São Martinho de Ruivães, Arcebispado de Braga" and resolves the
+        Ritta Angélica Rodrigues (P-0058) is named daughter of João Rodrigues (Roiz) Valle × Isabel
+        Ribeira in her own 1764 Barbacena baptism (PAR-0049) — the PRIMARY confirmation, which upgrades
+        the earlier strong-evidence (a name-match from her 1783 marriage PAR-0018, tied to the 1751
+        Borda do Campo marriage of that couple, PAR-0034). The baptism gives the father's origin
+        "natural da freguesia de São Martinho de Ruivães, Arcebispado de Braga" and resolves the
         low-legibility "José vs João" marriage-folio doubt in favour of João.
   - parent_id: P-0079
     relationship_type: biological
@@ -40,21 +49,137 @@ children:
     - PAR-0049
     - PAR-0018
     - PAR-0034
+    - PAR-0163
     notes: []
   notes: []
+documented_children:
+- name: João
+  source_ids:
+  - PAR-0165
+  lifespan: bapt. 17 November 1751
+  note: >-
+    Baptised 17 November 1751 at the Capela do Ribeirão de Alberto Dias (Borda do Campo) as "Joaõ filho
+    legitimo de Joaõ Rodriguez Valle, e de Izabel Ribeira moradores nesta freguesia"; godparents
+    Manoel Rodriguez Valle, solteiro viandante, and Francisca de Salles (PAR-0165). Their first known
+    child. The FamilySearch index gives him a death on 24 January 1754 (persona QGTC-MPTG) — a lead,
+    the burial is not held.
+- name: Maria
+  source_ids:
+  - PAR-0163
+  note: >-
+    Named first of the twelve children in her father's will of 18 May 1781 (PAR-0163), already married
+    then to Francisco Gomes Correa ("Sendo Cazadas Maria Com Francisco Gomes Corr.a"), whom the will
+    names first executor and a creditor of money lent for the Fazenda Contra Mestre.
+- name: Anna
+  source_ids:
+  - PAR-0163
+  note: >-
+    Named in her father's will of 18 May 1781 (PAR-0163), already married then to Antonio Gonçalves
+    Cortes ("e Anna Com Antonio Glz Cortes"), the will's second executor and a creditor. An "Antonio Glz
+    Cortes" witnessed her sister Ritta's marriage in 1783 (PAR-0018) — very probably this brother-in-law
+    [INFERENCE from name, parish and date].
+- name: Manoel
+  source_ids:
+  - PAR-0163
+  note: >-
+    Named in his father's will of 18 May 1781 (PAR-0163) and, in the will's executor list as
+    transcribed, one of its executors ("meu f.o M.el Roiz Vale"), so of age by 1781.
+- name: Custodia
+  source_ids:
+  - PAR-0163
+  note: >-
+    Named in her father's will of 18 May 1781 (PAR-0163).
+- name: Francisca
+  source_ids:
+  - PAR-0163
+  note: >-
+    Named in her father's will of 18 May 1781 (PAR-0163).
+- name: Victoria
+  source_ids:
+  - PAR-0163
+  note: >-
+    Named in her father's will of 18 May 1781 (PAR-0163). The retrieval dossier found no indexed baptism
+    for her.
+- name: Joaquim
+  source_ids:
+  - PAR-0163
+  note: >-
+    Named in his father's will of 18 May 1781 (PAR-0163).
+- name: Francisco
+  source_ids:
+  - PAR-0163
+  note: >-
+    Named in his father's will of 18 May 1781 ("Fran.co", PAR-0163). Not the Francisco Rodriguez Vale
+    who stood godfather in 1792 (PAR-0170) unless a record ties them [no identification made].
+- name: Izabel
+  source_ids:
+  - PAR-0163
+  note: >-
+    Named in her father's will of 18 May 1781 (PAR-0163).
+- name: Joze
+  source_ids:
+  - PAR-0163
+  note: >-
+    Named in his father's will of 18 May 1781 (PAR-0163).
+- name: Ignacio
+  source_ids:
+  - PAR-0166
+  - PAR-0163
+  lifespan: "b. 24 [uncertain] November 1754, bapt. 1 December 1754"
+  note: >-
+    Baptised 1 December 1754 at the Capela de São Joseph do Ribeirão (Borda do Campo) as "Ignacio filho
+    legitimo de João Roiz Valle ... e de sua mulher Izabel Ribeiro"; born "vinte e [uncertain: coatro]"
+    of November; godfather Ignacio Roiz Guimaraens, solteiro, his father's uncle (PAR-0166). Named last
+    of the twelve children in his father's will of 18 May 1781 and, as transcribed, an executor and a
+    creditor of the estate ("meu filho Ign.co Roiz Vale"), so of age by 1781 (PAR-0163).
 event_ids:
 - E-0070
 notes:
 - text: >-
-    João Rodrigues Valle (P-0078, Portuguese-born at Ruivais, Braga) × Isabel
-    Ribeiro (P-0079, of Borda do Campo). Their daughter Ritta Angélica Rodrigues
-    (P-0058) married Joaquim José Ferreira de Toledo (P-0057, F-0028), grafting the
-    Portuguese Rodrigues/Valle line onto the maternal Toledo trunk of Eliza Balbina
-    de Toledo (P-0017).
+    João Rodrigues Valle (P-0078, Portuguese-born at Ruivães, Braga) × Izabel Ribeira (P-0079, of the
+    Borda do Campo). Their daughter Ritta Angélica Rodrigues (P-0058) married Joaquim José Ferreira de
+    Toledo (P-0057, F-0028), grafting the Portuguese Rodrigues Valle line onto the Toledo trunk; Ritta's
+    great-grandchildren Eliza Balbina de Toledo (P-0017) and Simplício José Ferreira Armond (P-0016)
+    are this couple's great-great-grandchildren (through Ladisláo, P-0056).
+  text_pt: >-
+    João Rodrigues Valle (P-0078, nascido em Portugal, em Ruivães, Braga) × Izabel Ribeira (P-0079, da
+    Borda do Campo). A filha Ritta Angélica Rodrigues (P-0058) casou-se com Joaquim José Ferreira de
+    Toledo (P-0057, F-0028), enxertando a linha portuguesa Rodrigues Valle no tronco Toledo; os bisnetos de
+    Ritta, Eliza Balbina de Toledo (P-0017) e Simplício José Ferreira Armond (P-0016), são trinetos
+    deste casal (por Ladisláo, P-0056).
 - text: >-
-    Isabel Ribeiro's parents, Manoel Nado Pestana × Anna Francisca, are named in her
-    1751 marriage (PAR-0034) and are now modelled as family F-0046 (P-0094 × P-0095).
-    Their Portuguese/Azorean origin — Manoel Pestana "natural da Ilha de São Jorge,
-    Bispado de Angra [dos Açores]" — remains a tentative LEAD only, resting on an
-    ink-damaged read of their granddaughter Ritta's 1764 baptism (PAR-0049), so it is
-    not promoted to evidence. No records of their own are located.
+    Izabel Ribeira's parents are Manoel Machado Pestana × Anna Francisca (F-0046, P-0094 × P-0095),
+    confirmed 2026-12-21 by her marriage (PAR-0164, PAR-0034) and her children's baptisms of 1751, 1754
+    and 1764 (PAR-0165, PAR-0166, PAR-0049). SUPERSEDED: until 2026-12-21 this note gave the father as
+    "Manoel Nado Pestana" (a certidão misreading of "M.do", Machado) and treated the couple's São Jorge
+    origin as a tentative lead; Manoel's São Jorge (Rosais) origin is now stated in four records, and
+    Anna Francisca was of São José do Rio das Mortes, not São Jorge.
+  text_pt: >-
+    Os pais de Izabel Ribeira são Manoel Machado Pestana × Anna Francisca (F-0046, P-0094 × P-0095),
+    confirmados em 2026-12-21 pelo casamento dela (PAR-0164, PAR-0034) e pelos batismos dos filhos de
+    1751, 1754 e 1764 (PAR-0165, PAR-0166, PAR-0049). SUPERADO: até 2026-12-21 esta nota dava o pai como
+    "Manoel Nado Pestana" (leitura errada de "M.do", Machado, na certidão) e tratava a origem do casal
+    em São Jorge como pista tentativa; a origem de Manoel em São Jorge (Rosais) consta agora de quatro
+    registos, e Anna Francisca era de São José do Rio das Mortes, não de São Jorge.
+- text: >-
+    2026-12-21 — João Valle's will of 18 May 1781 (PAR-0163, copied into the Borda do Campo burial book)
+    declares "sou Cazado Com Izabel Ribeira de quem tenho doze filhos = a saber = Maria = Anna = Manoel
+    = Ritta = Custodia = Francisca = Victoria = Joaquim = Fran.co = Izabel = Joze = Ignacio Sendo
+    Cazadas Maria Com Francisco Gomes Corr.a = e Anna Com Antonio Glz Cortes" (read on the image by
+    agents B1 and B2 and in the integration pass). Ritta is modelled (P-0058); the other eleven are
+    documented children above, citing PAR-0163, with Ignacio's entry (from his 1754 baptism) extended
+    rather than duplicated. João of 1751 is not among the twelve (consistent with the indexed death of
+    1754, a lead). PAR-0163 is also cited on the union and on Ritta's two parent links. The 1785 tutela
+    (GOV-0015) says the widow kept "seus filhos e filhas" in her care, minors among them, but names
+    none. This replaces the coordinator placeholder of the same day.
+  text_pt: >-
+    2026-12-21 — O testamento de João Valle de 18 de maio de 1781 (PAR-0163, trasladado no livro de
+    óbitos da Borda do Campo) declara "sou Cazado Com Izabel Ribeira de quem tenho doze filhos = a saber
+    = Maria = Anna = Manoel = Ritta = Custodia = Francisca = Victoria = Joaquim = Fran.co = Izabel =
+    Joze = Ignacio Sendo Cazadas Maria Com Francisco Gomes Corr.a = e Anna Com Antonio Glz Cortes" (lido
+    na imagem pelos agentes B1 e B2 e na passagem de integração). Ritta está modelada (P-0058); os
+    outros onze são filhos documentados acima, citando PAR-0163, sendo a entrada de Ignacio (do batismo
+    de 1754) ampliada e não duplicada. O João de 1751 não está entre os doze (coerente com o óbito
+    indexado de 1754, uma pista). O PAR-0163 é também citado na união e nos dois vínculos de filiação de
+    Ritta. A tutela de 1785 (GOV-0015) diz que a viúva mantinha consigo "seus filhos e filhas", alguns
+    menores, mas não nomeia nenhum. Isto substitui o marcador do coordenador do mesmo dia.

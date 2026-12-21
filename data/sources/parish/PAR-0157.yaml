@@ -1,0 +1,105 @@
+schema_version: 1
+id: PAR-0157
+title: >-
+  Baptism register entry of Joanna, born 28 February and baptised 4 March 1686, São Martinho de
+  Ruivães (Braga, Portugal), daughter of Domingos Gonçalves da Quintã and Maria Fernandes
+title_pt: >-
+  Assento de batismo de Joanna, nascida em 28 de fevereiro e batizada em 4 de março de 1686, São
+  Martinho de Ruivães (Braga, Portugal), filha de Domingos Gonçalves da Quintã e de Maria Fernandes
+record_type: Parish baptism register entry (batismo, original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+reading_reliability: complete
+event_date:
+  kind: exact
+  value: "1686-03-04"
+  original_text: >-
+    "Aos quatro de Março de mil, e seis.tos e Oitenta e seis bautizei … q' naceo aos vinte e oito de
+    Fev.ro proximo passado"
+event_place_text: >-
+  Freguesia de São Martinho de Ruivães (Vila de Ruivães), Arcebispado de Braga, Portugal
+repository:
+  name: >-
+    Arquivo Distrital de Braga (Universidade do Minho), digitised parish registers
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho), Arquidiocese de Braga; original registers
+    held by the Arquivo Distrital de Braga
+  collection: Registos paroquiais de São Martinho de Ruivães (PT/UM-ADB/PRQ/PVRM14)
+  book: "Baptisms, book 0003; third entry of the right-hand page"
+  image: Digital frame 00072
+  catalogue_reference: >-
+    PT/UM-ADB/PRQ/PVRM14/001/0003 (ADB description id 1015506), digital frame 00072. Delivered
+    through the research/from-retrieval/ handoff dfb7e146… as
+    rec-rodrigues-valle-joana-goncalves-baptism-1686-ruivaes.jpg (producer path
+    evidence/images/rec-rodrigues-valle-joana-goncalves-baptism-1686-ruivaes.jpg) and promoted
+    2026-12-21.
+  repository_path: evidence/parish/PAR-0157-joanna-goncalves-baptism-1686-ruivaes.jpg
+access_date: "2026-12-21"
+language: pt-PT
+transcription: >-
+  [São Martinho de Ruivães, livro de batismos (PVRM14/001/0003), terceira entrada da página da
+  direita; frame 00072. Read on the image 2026-12-21 with an enlarged crop. " / " marks a line
+  break.]
+
+  [Margin:] "Joanna"
+
+  "Aos quatro de Março de mil, e seis.tos e Oitenta e seis / bautizei a Joanna f.a de D.os Glz da
+  quintam, e de / sua m.er M.a Frz q' naceo aos vinte e oito de Fev.ro / proximo passado forão
+  padrinhos Ambrosio [uncertain: Glz] e Jo-/anna f.a de [uncertain: Jgnacio] de Barros ambos de
+  Ruivais / dia [ut sup.] / Sebastião Roiz"
+
+  [Expansions: D.os Glz = Domingos Gonçalves; da quintam = of the lugar da Quintã (Quinta); M.a Frz
+  = Maria Fernandes. The other entries of the opening (Isabel, Maria, Maria, Balthesar, Joseph,
+  Magdalena, Thomas, 1685–1686) are of other families and are not transcribed.]
+abstract: >-
+  Original Ruivães baptism entry: on 4 March 1686 Sebastião Rodrigues baptised Joanna, daughter of
+  Domingos Gonçalves of the Quintã and his wife Maria Fernandes, born on 28 February; godparents
+  Ambrosio [Gonçalves?] and Joanna, daughter of [Ignacio?] de Barros, both of Ruivães. This is the
+  baptism of Joanna Gonçalves (P-0081), mother of João Rodrigues Valle (P-0078): her 1716 marriage
+  names the same parents "moradores no lugar da quinta" (PAR-0036).
+abstract_pt: >-
+  Assento original de batismo em Ruivães: a 4 de março de 1686 Sebastião Rodrigues batizou Joanna,
+  filha de Domingos Gonçalves, da Quintã, e de sua mulher Maria Fernandes, nascida a 28 de
+  fevereiro; padrinhos Ambrosio [Gonçalves?] e Joanna, filha de [Ignacio?] de Barros, ambos de
+  Ruivães. É o batismo de Joanna Gonçalves (P-0081), mãe de João Rodrigues Valle (P-0078): o seu
+  casamento de 1716 nomeia os mesmos pais, "moradores no lugar da quinta" (PAR-0036).
+reliability:
+  assessment: >-
+    Direct primary evidence of the birth, baptism and parents. Identity with P-0081 is confirmed by
+    the coherent body of records: same parents and lugar in her 1716 marriage (PAR-0036), her sister
+    Izabel's 1714 marriage naming the same couple (PAR-0160), and her own 1762 burial as widow of
+    João Rodrigues (PAR-0158).
+  informant: Sebastião Rodrigues, priest of São Martinho de Ruivães (1686).
+  limitations: The godparents' surnames are partly uncertain.
+digital_file:
+  path: evidence/parish/PAR-0157-joanna-goncalves-baptism-1686-ruivaes.jpg
+  sha256: e8b11defe24966db8741f1c4b528c74b43778eedb00c664931178950b13c49dc
+linked_people:
+- P-0081
+- P-0090
+- P-0091
+linked_families:
+- F-0044
+linked_events:
+- E-0171
+- E-0172
+linked_places: []
+private: false
+notes:
+- text: >-
+    Provenance. Read and filed by the retrieval agent in its 2026-12-20 colonial-ancestors research
+    (findings/armond-toledo.md §"★★ 2026-12-20 (d)") as
+    rec-rodrigues-valle-joana-goncalves-baptism-1686-ruivaes.jpg; synced in handoff dfb7e146…; read
+    on the image here and promoted 2026-12-21 on the owner's instruction (owner 2026-12-21: 'please
+    do your work' (drop dfb7e146)). The held file is byte-identical to the producer file (SHA-256
+    checked).
+  text_pt: >-
+    Proveniência. Lido e arquivado pelo agente de recolha na sua pesquisa dos antepassados coloniais
+    de 2026-12-20 (findings/armond-toledo.md §"★★ 2026-12-20 (d)") como
+    rec-rodrigues-valle-joana-goncalves-baptism-1686-ruivaes.jpg; sincronizado na entrega dfb7e146…;
+    lido na imagem aqui e promovido a 2026-12-21 por instrução do proprietário (owner 2026-12-21:
+    'please do your work' (drop dfb7e146)). O ficheiro guardado é idêntico byte a byte ao do
+    produtor (SHA-256 verificado).
