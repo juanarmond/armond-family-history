@@ -24,6 +24,17 @@ name_variants:
   source_ids:
   - PAR-0160
   note: Father of Domingos Rodrigues Valle in the 1714 marriage.
+- value: Gonçalo Jorge
+  type: source
+  source_ids:
+  - PRB-0023
+  - PRB-0024
+  note: >-
+    Written in full in the certified copies of the 1780s–1800s: "Gonçalo Jorge de Reyvaes" (1691
+    baptism, copied 1785, PRB-0023 m0064); "Gonçalo Jorge ja defunto" (1699 baptism, copied 1785,
+    PRB-0023 m0065; identification by name, villa and date); "Domingos Rodriguez Valle filho
+    legitimo de Gonçalo Jorge e sua mulher Maria Gonçalvez" (1714 marriage, copied 1805, PRB-0024
+    m0072). The copies are not independent of the originals, but they expand the abbreviated forename.
 event_ids:
 - E-0164
 - E-0165
@@ -51,6 +62,10 @@ notes:
   text_pt: >-
     Nacionalidade portuguesa: nomeado como residente ("de Ruivaes") da freguesia de São Martinho de
     Ruivães (Braga) nos seus próprios registos; nenhuma origem estrangeira é declarada.
+- text: >-
+    2026-12-21 (drop 70e95afa…, whole-entry readings) — The two candidate marriages, now read in full by the retrieval side, stay unpromoted and consistent with this entry: on 18 July 1655 "G.lo Jorge de Ruivaes" married "M.a Glz f.a de Silvestre Glz de Valle e de sua m.er M.a Glz" before P.e [Dr.] André de Campos (witnesses Gaspar Gil, Balthesar Dias and João de Agiar); on 28 July 1659 "G.lo Gorge de Ruivaes" married "M.a Glz f.a de João Glz [Golespa?] e de sua m.er Madallena Glz" (witnesses Gorge Dias and João de Sampayo). Neither names the groom's parents, so the deliberate omission of his parents stands; which bride was his — or whether there were two men — is open. The 1714 marriage of his son Domingos (PAR-0160) was by papal dispensation ("em que Sua Santidade dispensou") for kinship in the fourth degree.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa…, leituras de assento inteiro) — Os dois casamentos candidatos, agora lidos por inteiro pelo lado da recolha, continuam não promovidos e consistentes com esta ficha: a 18 de julho de 1655 "G.lo Jorge de Ruivaes" casou com "M.a Glz f.a de Silvestre Glz de Valle e de sua m.er M.a Glz" perante o P.e [Dr.] André de Campos (testemunhas Gaspar Gil, Balthesar Dias e João de Agiar); a 28 de julho de 1659 "G.lo Gorge de Ruivaes" casou com "M.a Glz f.a de João Glz [Golespa?] e de sua m.er Madallena Glz" (testemunhas Gorge Dias e João de Sampayo). Nenhum nomeia os pais do noivo, pelo que a omissão deliberada dos pais dele se mantém; qual das noivas foi a dele — ou se houve dois homens — está em aberto. O casamento de 1714 do filho Domingos (PAR-0160) foi por dispensa papal ("em que Sua Santidade dispensou") de parentesco em quarto grau.
 deliberate_omissions:
 - field: parents
   reason: >-
@@ -65,9 +80,17 @@ deliberate_omissions:
   reason_pt: Batismo não encontrado.
 - field: death
   reason: >-
-    No burial found; alive or dead at his sons' marriages (1690, 1714) is not stated.
+    No burial found; alive or dead at his sons' marriages (1690, 1714) is not stated. Probably dead
+    by 14 February 1699, when "Salvador Rodrigues, e Izabel Rodrigues solteiros filhos de Gonçalo
+    Jorge ja defunto, e de sua molher Maria Gonçalves" stood godparents at a Ruivães baptism
+    (certified copy, PRB-0023 m0065) — the identification of that couple with him and P-0157 rests
+    on name, villa and date [INFERENCE], so no death event is created.
   reason_pt: >-
     Óbito não encontrado; os casamentos dos filhos (1690, 1714) não dizem se estava vivo.
+    Provavelmente já morto a 14 de fevereiro de 1699, quando "Salvador Rodrigues, e Izabel Rodrigues
+    solteiros filhos de Gonçalo Jorge ja defunto, e de sua molher Maria Gonçalves" foram padrinhos
+    num batismo de Ruivães (certidão, PRB-0023 m0065) — a identificação desse casal com ele e P-0157
+    assenta no nome, na vila e na data [INFERÊNCIA], pelo que não se cria evento de óbito.
 profile: >-
   ## Identity
 
@@ -96,7 +119,10 @@ profile: >-
 
   ## Sources held (this repository)
 
-  - PAR-0151 · PAR-0152 · PAR-0153 · PAR-0160.
+  - PAR-0151 · PAR-0152 · PAR-0153 · PAR-0160 · PRB-0023 and PRB-0024 (certified copies of 1785 and
+  1805 in the Lisbon cases of the Ruivães heirs of Inácio Rodrigues Guimarães and of his grandson
+  Manoel Rodrigues Valle: they write his name in full, and the 1699 copy probably shows him dead by
+  then, with two more children, Salvador and Izabel Rodrigues [INFERENCE]).
 profile_pt: >-
   ## Identidade
 
@@ -125,4 +151,7 @@ profile_pt: >-
 
   ## Fontes disponíveis (neste repositório)
 
-  - PAR-0151 · PAR-0152 · PAR-0153 · PAR-0160.
+  - PAR-0151 · PAR-0152 · PAR-0153 · PAR-0160 · PRB-0023 e PRB-0024 (certidões de 1785 e 1805 nos
+  processos de Lisboa dos herdeiros de Ruivães de Inácio Rodrigues Guimarães e do neto Manoel
+  Rodrigues Valle: escrevem o nome por extenso, e a certidão de 1699 mostra-o provavelmente já
+  morto então, com mais dois filhos, Salvador e Izabel Rodrigues [INFERÊNCIA]).

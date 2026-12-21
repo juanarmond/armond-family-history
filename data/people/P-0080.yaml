@@ -11,6 +11,10 @@ name_variants:
   - PAR-0034
   - PAR-0036
   - PAR-0164
+  - PRB-0023
+  note: >-
+    Also "João Rodrigues" as the father in his daughter Anna's 1724 baptism, certified in 1785
+    (PRB-0023, m0051–m0052).
 - value: "Joam Rodrigues [Valle]"
   type: source
   source_ids:
@@ -22,7 +26,10 @@ name_variants:
   type: source
   source_ids:
   - PAR-0153
-  note: The infant in his own 1691 baptism.
+  - PRB-0023
+  note: >-
+    The infant in his own 1691 baptism (original PAR-0153; certified copy of 22 December 1785,
+    PRB-0023, m0064).
 - value: João Rodriguez de Eusébia
   type: alias
   source_ids:
@@ -40,7 +47,21 @@ name_variants:
   type: source
   source_ids:
   - PAR-0162
-  note: "\"o defunto meu Irmão João Roiz\" in his brother Inácio's 1758 will."
+  - PRB-0023
+  note: >-
+    "o defunto meu Irmão João Roiz" in his brother Inácio's 1758 will (PAR-0162); "João Roiz'" in his
+    daughter Anna's petition and "João Roiz, Irmão inteiro do d.o Ignacio Roiz Guim.es" in the
+    advogado's arrazoado of 1786 (PRB-0023, m0051, m0063, m0095).
+- value: João Rodrigues da Euzebia
+  type: alias
+  source_ids:
+  - PRB-0023
+  note: >-
+    Byname in the 1783–1786 justification of his brother Inácio's heirs (PRB-0023): "João Rodrigues da
+    Euzebia" (the Ruivães witnesses, 26 August 1785, m0029, m0030, m0032; the Promotor Fiscal, 30 May
+    1786, m0097), "João Roiz da Euzebia" (the Ouvidor of Bragança, m0035), "João Roiz [uncertain:
+    deuzevia / deurevia]" (the petition, m0004) and "João Rodriguez [uncertain: Duzebia]" (its copy in
+    the carta, m0011).
 event_ids:
 - E-0071
 - E-0072
@@ -93,6 +114,32 @@ notes:
     "João Roiz Valle … Cazado nesta freg.a", PAR-0162) e pelo testamento do próprio João Valle
     (PAR-0163). Parentesco: octavô (7×) de Juan pela cadeia modelada. Filhos guardados: João
     Rodrigues Valle (P-0078), Anna e Antonio (documented_children de F-0039).
+- text: >-
+    2026-12-21 (drop 70e95afa, PRB-0023). The Lisbon justification of the Ruivães heirs of his
+    brother Inácio (1783–1786) names him as the father of the petitioner Anna and the testator's
+    "Irmaõ legitimo": "filha de João Rodrigues da Euzebia e de sua Mulher Joanna Gonçalves ja
+    defuntos" (witnesses, 26 August 1785, m0029–m0032; the Ouvidor, 5 September 1785, m0035; the
+    Promotor Fiscal, 30 May 1786, m0097) — dead by 1785, as his 1755 burial shows (PAR-0156). It
+    holds a certified copy of his 1691 baptism (m0064–m0065) whose folio ("fl. 129") and signature
+    ("Sebastião Pires") differ from the held original (PAR-0153: "[uncertain: 2]29", "Sebastião
+    Roiz") — unresolved; date, parents and godparents agree. His daughter Anna was born on 28
+    February 1724 (m0051–m0052; F-0039 documented child). His brothers and sisters, per the Braga
+    justification: Inácio, José (b. April 1693), Izabel (bapt. 14 February 1699), Manoel and Antonio
+    (F-0043 documented children). The case holds no marriage or burial record of his (the Promotor
+    asked for them).
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa, PRB-0023). A justificação de Lisboa dos herdeiros de Ruivães do
+    irmão Inácio (1783–1786) nomeia-o como pai da justificante Anna e "Irmaõ legitimo" do testador:
+    "filha de João Rodrigues da Euzebia e de sua Mulher Joanna Gonçalves ja defuntos" (testemunhas,
+    26 de agosto de 1785, m0029–m0032; o Ouvidor, 5 de setembro de 1785, m0035; o Promotor Fiscal,
+    30 de maio de 1786, m0097) — falecido antes de 1785, como mostra o óbito de 1755 (PAR-0156).
+    Guarda uma certidão do batismo dele de 1691 (m0064–m0065) cuja folha ("fl. 129") e assinatura
+    ("Sebastião Pires") diferem do original guardado (PAR-0153: "[incerto: 2]29", "Sebastião Roiz")
+    — em aberto; data, pais e padrinhos concordam. A filha Anna nasceu a 28 de fevereiro de 1724
+    (m0051–m0052; filha documentada de F-0039). Os irmãos, segundo a justificação de Braga: Inácio,
+    José (n. abril de 1693), Izabel (bat. 14 de fevereiro de 1699), Manoel e Antonio (filhos
+    documentados de F-0043). O processo não tem registo de casamento nem de óbito dele (o Promotor
+    pediu-os).
 profile: >-
   ## Interesting facts
 
@@ -104,24 +151,32 @@ profile: >-
   do Campo in 1760, called him "o defunto meu Irmão João Roiz" and made his son the chief heir
   (PAR-0162); that son, dying in 1781, called him "João Roiz de Euzebia" (PAR-0163).
 
-  - **[INFERRED]** He carried his mother's name as a byname — "de Eusébia" — and so did his wife
-  after him ("Joanna Gonçalves de Eusébia", PAR-0158). In a parish full of João Rodrigues, the
+  - **[PROVEN]** Thirty years after his death a Lisbon court still heard him called by his mother's
+  name: in 1785 the Ruivães witnesses in the case of his brother Inácio's heirs described his
+  daughter Anna as "filha de João Rodrigues da Euzebia e de sua Mulher Joanna Gonçalves ja defuntos"
+  (PRB-0023).
+
+  - **[INFERRED]** He carried his mother's name as a byname — "de / da Eusébia" — and so did his
+  wife after him ("Joanna Gonçalves de Eusébia", PAR-0158). In a parish full of João Rodrigues, the
   household was known by the widow Eusébia, who lived until 1746.
 
   ## Identity
 
-  **João Rodrigues** ("de Eusébia"), of the villa of Ruivães. Juan's 7×-great-grandfather by the
-  modelled chain.
+  **João Rodrigues** ("de / da Eusébia"), of the villa of Ruivães. Juan's 7×-great-grandfather by
+  the modelled chain.
 
   - **Birth and baptism:** born 14 May 1691, baptised 22 May 1691 at São Martinho de Ruivães, son of
   Gonçalo Rodrigues (P-0088) and Eusébia Francisca (P-0089); godparents Balthesar, son of Gonçalo
-  Jorge, and Maria dos R[eis?] of Guimarães (PAR-0153; E-0168, E-0169) [PROVEN].
+  Jorge, and Maria dos Reis, wife of João de Azevedo, of Guimarães (PAR-0153; E-0168, E-0169)
+  [PROVEN]. A certified copy made at Braga in 1785 repeats the entry and confirms the godmother's
+  names, but cites it at folio 129 with the signature "Sebastião Pires", where the original reads
+  "[2]29" and "Sebastião Roiz" (PRB-0023) [CONFLICT — unresolved].
 
   - **Marriage:** 13 May 1716 at Ruivães, to Joanna Gonçalves (P-0081) of the Quintã (PAR-0036;
   E-0072) [PROVEN].
 
   - **Death:** 19 January 1755 at Ruivães, buried inside the Matriz; he made a will (PAR-0156;
-  E-0170) [PROVEN record; identity STRONG — no wife named].
+  E-0170) [PROVEN record; identity STRONG — no wife named]. "Ja defunto" in 1785 (PRB-0023).
 
   ## Standing and profession
 
@@ -136,11 +191,15 @@ profile: >-
 
   - **Wife:** Joanna Gonçalves (P-0081), widow from 1755 to 1762.
 
-  - **Children held:** **João Rodrigues Valle** (P-0078, b. 1728), emigrant to Minas; **Anna**
-  (unmarried in 1758); **Antonio** (married by 1762) (PAR-0162, PAR-0158).
+  - **Children held:** **João Rodrigues Valle** (P-0078, b. 1728), emigrant to Minas; **Anna** (b.
+  28 February 1724; still unmarried in 1786, and unable to read or write), her uncle Inácio's
+  legatee; **Antonio** (married by 1762) (PAR-0162, PAR-0158, PRB-0023).
 
-  - **Siblings:** Inácio Rodrigues Guimarães (Alferes, Borda do Campo, d. 1760), Antonio, Izabel;
-  [LEADS] Joseph, Manoel.
+  - **Siblings:** Inácio Rodrigues Guimarães (Alferes, Borda do Campo, d. 1760); José (b. April
+  1693); Izabel (bapt. 14 February 1699; wife of Domingos Gonçalves Figueira of the Quintã; d. a
+  widow 1778); Manoel; Antonio — all named as the full brothers and sisters of Inácio by the 1785
+  witnesses (PRB-0023) [PROVEN record]. Izabel's children Maria Gonçalves (da Silva) and Domingos
+  Gonçalves Figueira were his nephew and niece.
 
   - **Double kinship:** his wife's sister Izabel married his uncle Domingos Rodrigues Valle in 1714
   (PAR-0160), so Manoel Rodrigues Valle (d. Barbacena 1793), son of that marriage, was both his own
@@ -155,17 +214,27 @@ profile: >-
   - **His son's emigration followed an uncle, not a stranger's path.** João Valle married at the
   Borda do Campo in 1751 with Inácio as his witness. [INFERRED from PAR-0034, PAR-0162]
 
+  - **His daughter took the family's claim to Lisbon.** In 1785–1786 Anna, then about sixty-one and
+  unmarried, petitioned the Juízo da Índia e Mina with her cousin Domingos Gonçalves Figueira for
+  the legacies their uncle had left them; the case stops in June 1786 without a sentence, so whether
+  she was ever paid is not recorded (PRB-0023). [PROVEN record; outcome OPEN]
+
   ## Open questions
 
   - His will (1755), probably notarial — not searched. [OPEN]
+
+  - The folio of his baptism: 129 (the 1785 copy) or [2]29 (the original as read); a re-reading of
+  the original leaf would settle it. [OPEN]
 
   ## Sources held (this repository)
 
   - PAR-0153 (baptism 1691) · PAR-0036 (marriage 1716) · PAR-0035 (son João's baptism 1728) ·
   PAR-0156 (burial 1755) · PAR-0158 (widow's burial 1762) · PAR-0162 (brother Inácio's will) ·
   PAR-0163 (son João's will 1781) · PAR-0034 (son's marriage certidão 1751) · PAR-0164 (the original
-  register entry of that marriage, naming him) · PAR-0165, PAR-0049 (grandchildren's baptisms of 1751
-  and 1764 naming him "Joaõ Rodriguez de Eusebia" / "João Roiz da Euzebia").
+  register entry of that marriage, naming him) · PAR-0165, PAR-0049 (grandchildren's baptisms of
+  1751 and 1764 naming him "Joaõ Rodriguez de Eusebia" / "João Roiz da Euzebia") · PRB-0023 (the
+  1783–1786 Lisbon justification of Inácio's heirs: his byname "da Euzebia", his daughter Anna's
+  baptism, a certified copy of his own).
 
   ## Regional and migration context
 
@@ -195,24 +264,33 @@ profile_pt: >-
   Borda do Campo em 1760, chamou-o "o defunto meu Irmão João Roiz" e fez do filho dele o herdeiro
   principal (PAR-0162); esse filho, morrendo em 1781, chamou-o "João Roiz de Euzebia" (PAR-0163).
 
-  - **[INFERRED]** Usava o nome da mãe como apelido — "de Eusébia" — e a mulher também, depois dele
-  ("Joanna Gonçalves de Eusébia", PAR-0158). Numa freguesia cheia de João Rodrigues, a casa era
+  - **[PROVEN]** Trinta anos depois da morte, um tribunal de Lisboa ainda o ouviu chamar pelo nome
+  da mãe: em 1785 as testemunhas de Ruivães no processo dos herdeiros do irmão Inácio descreveram a
+  filha Anna como "filha de João Rodrigues da Euzebia e de sua Mulher Joanna Gonçalves ja defuntos"
+  (PRB-0023).
+
+  - **[INFERRED]** Usava o nome da mãe como apelido — "de / da Eusébia" — e a mulher também, depois
+  dele ("Joanna Gonçalves de Eusébia", PAR-0158). Numa freguesia cheia de João Rodrigues, a casa era
   conhecida pela viúva Eusébia, que viveu até 1746.
 
   ## Identidade
 
-  **João Rodrigues** ("de Eusébia"), da vila de Ruivães. Octavô (7×) de Juan pela cadeia modelada.
+  **João Rodrigues** ("de / da Eusébia"), da vila de Ruivães. Octavô (7×) de Juan pela cadeia
+  modelada.
 
   - **Nascimento e batismo:** nascido a 14 de maio de 1691, batizado a 22 de maio de 1691 em São
   Martinho de Ruivães, filho de Gonçalo Rodrigues (P-0088) e de Eusébia Francisca (P-0089);
-  padrinhos Balthesar, filho de Gonçalo Jorge, e Maria dos R[eis?], de Guimarães (PAR-0153; E-0168,
-  E-0169) [PROVEN].
+  padrinhos Balthesar, filho de Gonçalo Jorge, e Maria dos Reis, mulher de João de Azevedo, de
+  Guimarães (PAR-0153; E-0168, E-0169) [PROVEN]. Uma certidão feita em Braga em 1785 repete o
+  assento e confirma os nomes da madrinha, mas cita-o a fl. 129 com a assinatura "Sebastião Pires",
+  onde o original lê "[2]29" e "Sebastião Roiz" (PRB-0023) [CONFLITO — em aberto].
 
   - **Casamento:** 13 de maio de 1716 em Ruivães, com Joanna Gonçalves (P-0081), da Quintã
   (PAR-0036; E-0072) [PROVEN].
 
   - **Óbito:** 19 de janeiro de 1755 em Ruivães, sepultado dentro da Matriz; fez testamento
-  (PAR-0156; E-0170) [PROVEN quanto ao registo; identidade STRONG — mulher não nomeada].
+  (PAR-0156; E-0170) [PROVEN quanto ao registo; identidade STRONG — mulher não nomeada]. "Ja
+  defunto" em 1785 (PRB-0023).
 
   ## Posição social e profissão
 
@@ -228,10 +306,14 @@ profile_pt: >-
   - **Mulher:** Joanna Gonçalves (P-0081), viúva de 1755 a 1762.
 
   - **Filhos guardados:** **João Rodrigues Valle** (P-0078, n. 1728), emigrante para Minas; **Anna**
-  (solteira em 1758); **Antonio** (casado em 1762) (PAR-0162, PAR-0158).
+  (n. 28 de fevereiro de 1724; ainda solteira em 1786, e sem saber ler nem escrever), legatária do
+  tio Inácio; **Antonio** (casado em 1762) (PAR-0162, PAR-0158, PRB-0023).
 
-  - **Irmãos:** Inácio Rodrigues Guimarães (Alferes, Borda do Campo, m. 1760), Antonio, Izabel;
-  [PISTAS] Joseph, Manoel.
+  - **Irmãos:** Inácio Rodrigues Guimarães (Alferes, Borda do Campo, m. 1760); José (n. abril de
+  1693); Izabel (bat. 14 de fevereiro de 1699; mulher de Domingos Gonçalves Figueira, da Quintã; m.
+  viúva em 1778); Manoel; Antonio — todos nomeados como irmãos inteiros de Inácio pelas testemunhas
+  de 1785 (PRB-0023) [PROVEN quanto ao registo]. Os filhos de Izabel, Maria Gonçalves (da Silva) e
+  Domingos Gonçalves Figueira, eram sobrinhos dele.
 
   - **Parentesco duplo:** Izabel, irmã da mulher, casou em 1714 com o tio dele, Domingos Rodrigues
   Valle (PAR-0160), de modo que Manoel Rodrigues Valle (m. Barbacena 1793), filho desse casamento,
@@ -246,17 +328,27 @@ profile_pt: >-
   - **A emigração do filho seguiu um tio, não um caminho de estranhos.** João Valle casou na Borda
   do Campo em 1751 com Inácio por testemunha. [INFERRED de PAR-0034, PAR-0162]
 
+  - **A filha levou a pretensão da família a Lisboa.** Em 1785–1786 Anna, então com cerca de
+  sessenta e um anos e solteira, requereu no Juízo da Índia e Mina, com o primo Domingos Gonçalves
+  Figueira, os legados que o tio lhes deixara; o processo pára em junho de 1786 sem sentença, pelo
+  que não se sabe se chegou a receber (PRB-0023). [PROVEN quanto ao registo; desfecho OPEN]
+
   ## Questões em aberto
 
   - O testamento dele (1755), provavelmente notarial — não procurado. [OPEN]
+
+  - A folha do batismo: 129 (a cópia de 1785) ou [2]29 (o original tal como lido); uma releitura da
+  folha original decidiria. [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
   - PAR-0153 (batismo 1691) · PAR-0036 (casamento 1716) · PAR-0035 (batismo do filho João 1728) ·
   PAR-0156 (óbito 1755) · PAR-0158 (óbito da viúva 1762) · PAR-0162 (testamento do irmão Inácio) ·
-  PAR-0163 (testamento do filho João 1781) · PAR-0034 (certidão de casamento do filho 1751) · PAR-0164
-  (o assento original desse casamento, que o nomeia) · PAR-0165, PAR-0049 (batismos de netos, 1751 e
-  1764, que o nomeiam "Joaõ Rodriguez de Eusebia" / "João Roiz da Euzebia").
+  PAR-0163 (testamento do filho João 1781) · PAR-0034 (certidão de casamento do filho 1751) ·
+  PAR-0164 (o assento original desse casamento, que o nomeia) · PAR-0165, PAR-0049 (batismos de
+  netos, 1751 e 1764, que o nomeiam "Joaõ Rodriguez de Eusebia" / "João Roiz da Euzebia") · PRB-0023
+  (a justificação de Lisboa de 1783–1786 dos herdeiros de Inácio: o apelido "da Euzebia", o batismo
+  da filha Anna, uma certidão do próprio batismo).
 
   ## Contexto regional e migratório
 

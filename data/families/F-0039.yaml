@@ -12,6 +12,7 @@ partner_relationship:
   - PAR-0158
   - PAR-0162
   - PAR-0163
+  - PRB-0023
   notes:
   - text: >-
       João Rodrigues (P-0080) and Joanna Gonçalves (P-0081) married 13 May 1716 at the Freguesia de
@@ -26,6 +27,24 @@ partner_relationship:
       Rodriguez desta villa" (1762, PAR-0158), pelo testamento do irmão de João, Inácio ("o defunto
       meu Irmão João Roiz e … sua molher Joanna Glz", 1758, PAR-0162) e pelo testamento do filho
       ("filho legitimo de João Roiz [de Euzebia] e de Joanna Glz", 1781, PAR-0163).
+  - text: >-
+      2026-12-21 (drop 70e95afa): the 1783–1786 justification of the Ruivães heirs of João's brother
+      Inácio (PRB-0023) names the couple again: their daughter Anna's certified baptism, "Anna filha
+      legitima de João Rodrigues, e de sua mulher Joanna Gonçalves desta Villa" (born 28 February
+      1724; m0051–m0052), and the Ruivães witnesses and the Ouvidor of Bragança, "filha de João
+      Rodrigues da Euzebia e de sua Mulher Joanna Gonçalves ja defuntos" (26 August and 5 September
+      1785; m0032, m0035). The Promotor Fiscal's demand of 30 May 1786 for "Cert.am do Recebim.to de
+      João Rodrigues da Euzebia com Joanna Gonçalves" (m0097) shows that their 1716 marriage act
+      (PAR-0036) was not filed in that case.
+    text_pt: >-
+      2026-12-21 (entrega 70e95afa): a justificação de 1783–1786 dos herdeiros de Ruivães de Inácio,
+      irmão de João (PRB-0023), volta a nomear o casal: a certidão de batismo da filha Anna, "Anna
+      filha legitima de João Rodrigues, e de sua mulher Joanna Gonçalves desta Villa" (nascida a 28
+      de fevereiro de 1724; m0051–m0052), e as testemunhas de Ruivães e o Ouvidor de Bragança,
+      "filha de João Rodrigues da Euzebia e de sua Mulher Joanna Gonçalves ja defuntos" (26 de
+      agosto e 5 de setembro de 1785; m0032, m0035). O pedido do Promotor Fiscal de 30 de maio de
+      1786 de "Cert.am do Recebim.to de João Rodrigues da Euzebia com Joanna Gonçalves" (m0097)
+      mostra que o ato de casamento de 1716 (PAR-0036) não foi junto a esse processo.
 children:
 - person_id: P-0078
   parent_relationships:
@@ -56,7 +75,7 @@ children:
         P-0081, and that identification still rests on name, parish and timeline alone.
     - text: >-
         Upgraded strong-evidence → confirmed on 2026-12-21. The limiting question named above is now
-        answered by two records that state the relationship as family: his great-uncle Inácio
+        answered by two records that state the relationship as family: his uncle [corrected 2026-12-21 from "great-uncle": Inácio was his father's brother] Inácio
         Rodrigues Guimarães, himself "filho legitimo de Gon.lo Roiz e de s.a molher Eurebia Fran.ca"
         of Ruivães (the parents of the 1716 groom), leaves "a meo Sobrinho João Roiz Valle filho de
         meu Irmão João Roiz, o qual meo Sobrinho he Cazado nesta freg.a" (1758, PAR-0162); and João
@@ -65,7 +84,7 @@ children:
         strong-evidence tier of 2026-08-10 and 2026-09-24.
       text_pt: >-
         Elevado de strong-evidence a confirmed em 2026-12-21. A questão limitante acima tem agora
-        resposta em dois registos que declaram a relação como de família: o tio-avô Inácio Rodrigues
+        resposta em dois registos que declaram a relação como de família: o tio [corrigido em 2026-12-21 de "tio-avô": Inácio era irmão do pai] Inácio Rodrigues
         Guimarães, ele mesmo "filho legitimo de Gon.lo Roiz e de s.a molher Eurebia Fran.ca" de
         Ruivães (os pais do noivo de 1716), deixa "a meo Sobrinho João Roiz Valle filho de meu Irmão
         João Roiz, o qual meo Sobrinho he Cazado nesta freg.a" (1758, PAR-0162); e o testamento do
@@ -100,13 +119,25 @@ documented_children:
 - name: Anna Rodrigues
   source_ids:
   - PAR-0162
-  lifespan: "born Ruivães; unmarried and living on 9 March 1758"
+  - PRB-0023
+  lifespan: >-
+    born 28 February 1724, baptised 29 February 1724, Ruivães; unmarried ("solteira", "donzella") and
+    living 1783–1786
   note: >-
     Named in her uncle Inácio Rodrigues Guimarães's will: "do defunto meu Irmão João Roiz e de sua
     molher Joanna Glz [ficou] huã filha por nome Anna", left 200$000 toward her dowry (PAR-0162).
-    Her surname is not stated; "Rodrigues" follows her brothers'. A "Anna Roiz desta freg.a" took a
-    certified copy of her father's 1691 baptism on 22 Dec 1785 (margin of PAR-0153) [INFERENCE:
-    possibly she].
+    Her surname is "Rodrigues" / "Roiz" in the 1783–1786 justification of Inácio's heirs, in which
+    she was the second petitioner, "Anna Roiz Solteyra da Villa de Ruivaes" (PRB-0023): her
+    certified baptism, "Anna filha legitima de João Rodrigues, e de sua mulher Joanna Gonçalves
+    desta Villa", born 28 February and baptised 29 February 1724 by Padre Domingos Pereira,
+    coadjutor (Ruivães baptism book fl. 53; copy of 22 December 1785, m0051–m0052); "filha de João
+    Rodrigues da Euzebia e de sua Mulher Joanna Gonçalves ja defuntos" (witnesses, 26 August 1785,
+    m0029–m0032); a legatee of Inácio's will (m0003, m0095); "Solteira" (6 March 1786, m0077) and
+    "existente no estado de donzella" (m0095); she could not read or write, and Domingos Pereira de
+    Araujo signed her procuração of 7 January 1786 for her (m0084–m0085). Superseded 2026-12-21: the
+    earlier "[INFERENCE: possibly she]" for the "Anna Roiz desta freg.a" of the 1785 margin note on
+    her father's baptism (PAR-0153) — that note records the certificate she requested in this case
+    (m0063–m0065), so it is she.
 - name: Antonio Rodrigues
   source_ids:
   - PAR-0162

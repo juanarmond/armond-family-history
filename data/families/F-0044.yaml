@@ -11,6 +11,7 @@ partner_relationship:
   - PAR-0036
   - PAR-0157
   - PAR-0160
+  - PRB-0024
   notes:
   - text: >-
       Domingos Gonçalves (P-0090, already deceased by 1716) and Maria Fernandes (P-0091), named as
@@ -33,6 +34,20 @@ partner_relationship:
       Joanna (1716, PAR-0036). O ato de casamento do casal continua por encontrar: o lado da recolha
       leu os casamentos de Ruivães de 1637–1727 página a página, e o único candidato (22 de março de
       1665) não nomeia pais.
+  - text: >-
+      2026-12-21 (drop 70e95afa…): the 1805 Braga certified copy of Izabel's 1714 marriage in
+      PRB-0024 (m0071–m0072) names the couple again — "Domingos Gonçalvez da Quinta, e de sua mulher
+      Maria Fernandez" — a copy of the PAR-0160 entry, not independent corroboration. The certified
+      copy of the baptism of Izabel's son José (25 November 1714, PRB-0024 m0080) calls her "Maria
+      Fernandez viuva do lugar da Quintam": the union had ended with Domingos's death before that
+      date.
+    text_pt: >-
+      2026-12-21 (entrega 70e95afa…): a certidão de Braga de 1805 do casamento de Izabel em 1714, em
+      PRB-0024 (m0071–m0072), volta a nomear o casal — "Domingos Gonçalvez da Quinta, e de sua
+      mulher Maria Fernandez" —, cópia do assento de PAR-0160, não corroboração independente. A
+      certidão do batismo de José, filho de Izabel (25 de novembro de 1714, PRB-0024 m0080),
+      chama-lhe "Maria Fernandez viuva do lugar da Quintam": a união terminara com a morte de
+      Domingos antes dessa data.
 children:
 - person_id: P-0081
   parent_relationships:
@@ -63,6 +78,7 @@ children:
     source_ids:
     - PAR-0036
     - PAR-0157
+    - PRB-0024
     notes:
     - text: >-
         Confirmed 2026-12-21 for the same records as the paternal link (PAR-0036, PAR-0157: "sua
@@ -70,19 +86,38 @@ children:
       text_pt: >-
         Confirmado em 2026-12-21 pelos mesmos registos do vínculo paterno (PAR-0036, PAR-0157: "sua
         m.er M.a Frz").
+    - text: >-
+        2026-12-21 (drop 70e95afa…): a further statement — the godmother of Izabel's son José on 25
+        November 1714 was "Joanna filha d[e] Maria Fernandez viuva do lugar da Quintam desta mesma
+        freguezia" (PRB-0024, m0080, Braga certified copy of 1805; the original entry is not held).
+        That this Joanna is P-0081 rests on the name, the mother's name and lugar, and her being the
+        sister of the baby's mother [INFERENCE, strong].
+      text_pt: >-
+        2026-12-21 (entrega 70e95afa…): mais uma declaração — a madrinha de José, filho de Izabel, a
+        25 de novembro de 1714 foi "Joanna filha d[e] Maria Fernandez viuva do lugar da Quintam
+        desta mesma freguezia" (PRB-0024, m0080, certidão de Braga de 1805; o assento original não
+        está guardado). Que esta Joanna seja P-0081 assenta no nome, no nome e lugar da mãe e em ser
+        irmã da mãe da criança [INFERÊNCIA, forte].
   notes: []
 documented_children:
 - name: Izabel Gonçalves
   source_ids:
   - PAR-0160
-  lifespan: "born Ruivães; married 21 June 1714"
+  - PRB-0024
+  lifespan: "of the Quintã, Ruivães; married 21 June 1714; deceased by 6 June 1793"
   note: >-
     "Izabel Gonçalves filha legitima de Domingos Gonçalves da quinta e sua molher Maria Fernandes",
     married at Ruivães on 21 June 1714 Domingos Rodrigues Valle, son of Gonçalo Jorge × Maria
     Gonçalves (a brother of P-0088), with a papal dispensation of fourth-degree consanguinity
-    (PAR-0160). Mother of Manoel Rodrigues Valle, buried at Barbacena 2 July 1793 (reported by the
-    retrieval side; the burial is not held), who was thus João Rodrigues Valle's maternal first
-    cousin.
+    (PAR-0160; the 1805 Braga certified copy in PRB-0024, m0071–m0072, reads the same). Their
+    children, from the certified copies in PRB-0024: José, born 9 November and baptised 25 November
+    1714, with her sister Joanna (P-0081) as godmother (m0080); Manoel, born 5 April and baptised 11
+    April 1719 (m0064, m0080); and Maria, born 29 May 1724 (m0064), who married Ignacio Rodrigues
+    Dias in 1741 and died a widow at Ruivães on 9 May 1805 (m0068, m0084). The couple lived at the
+    lugar da Quintã in 1756 (m0089); both were dead when Manoel made his will on 6 June 1793 ("ja
+    Defuntos", m0114–m0115). Manoel died single at Barbacena, Minas Gerais; his will was opened
+    there on 2 July 1793 (PRB-0024, m0135; his burial of that date is reported by the retrieval
+    side, not held). He was João Rodrigues Valle's (P-0078) maternal first cousin.
 event_ids: []
 notes:
 - text: >-
@@ -103,3 +138,19 @@ notes:
     1716 (E-0176). Sem evento de casamento: o ato do casal não foi encontrado (negativo delimitado,
     acima). O óbito de 1722 menciona um filho e uma nora que receberam a escritura; não são
     nomeados.
+- text: >-
+    2026-12-21 (drop 70e95afa…): PRB-0024 (ANTT JIM-JJU mç. 187 n.º 10, the 1805–1808 habilitação of
+    the Ruivães heirs of Izabel's son Manoel Rodrigues Valle) adds, in certified copies of 1805:
+    Izabel's children José (1714), Manoel (1719) and Maria (1724); Joanna (P-0081) as godmother of
+    José on 25 November 1714; and Maria Fernandes a widow of the Quintã that day, which places
+    Domingos's death before 25 November 1714 — derived from her widowhood, not stated (the narrowing
+    of E-0176 is proposed). Her children's lines are not modelled; the case names no son of the
+    couple.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa…): PRB-0024 (ANTT JIM-JJU mç. 187 n.º 10, a habilitação de
+    1805–1808 dos herdeiros de Ruivães de Manoel Rodrigues Valle, filho de Izabel) acrescenta, em
+    certidões de 1805: os filhos de Izabel, José (1714), Manoel (1719) e Maria (1724); Joanna
+    (P-0081) como madrinha de José a 25 de novembro de 1714; e Maria Fernandes viúva, da Quintã,
+    nesse dia, o que situa a morte de Domingos antes de 25 de novembro de 1714 — derivado da viuvez
+    dela, não declarado (propõe-se estreitar E-0176). As linhas dos filhos não estão modeladas; o
+    processo não nomeia filho varão do casal.

@@ -12089,7 +12089,7 @@ documents:
   duplicate_of: null
   proposed_source_id: PAR-0166
   notes:
-  - Names all four grandparents; the birth day reads "vinte e [coatro]" of November [uncertain]. All persons
+  - Names all four grandparents; the birth day reads "vinte e dous" (22) of November (re-read 2026-12-21; formerly "[coatro]"). All persons
     long deceased.
   transfer:
     producer_path: evidence/images/rec-rodrigues-valle-ignacio-baptism-1754-bordadocampo.jpg
@@ -12837,4 +12837,3494 @@ documents:
     handoff_digest: dfb7e1460bcdb2a7777fa19a40a24a98aa7cd22400641f391665d49985e032f4
     resolution: max-res
     authorisation: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0229
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Court record (justificação ultramarina / autos de habilitação of legatees and
+    heirs), Juízo da Índia e Mina, Lisbon, 1783–1786, with the Ruivães inquiry of 1785, the Braga justification
+    of a baptism and certified Ruivães parish entries — ANTT DigitArq images (102)
+  apparent_people:
+  - João Rodrigues "da Euzebia" (P-0080)
+  - Joanna Gonçalves (P-0081)
+  - Gonçalo Rodrigues (P-0088)
+  - Euzebia Francisca (P-0089)
+  - Gonçalo Jorge (P-0156, probable identification)
+  - Maria Gonçalves, wife of Gonçalo Jorge (P-0157, probable identification)
+  - Anna Rodrigues (documented child of F-0039; petitioner)
+  - Inácio Rodrigues Guimarães (documented child of F-0043; the testator)
+  - Izabel Rodrigues, José, Manoel and Antonio Rodrigues (documented children of F-0043)
+  - Domingos Gonçalves Figueira, father and son, and Maria Gonçalves da Silva (not modelled)
+  apparent_event: probate
+  image_quality: adequate
+  provenance: ANTT, Juízo da Índia e Mina, Justificações Ultramarinas, Brasil, mç. 148, n.º 7 (PT/TT/JIM-JJU/002/0148/00007;
+    DigitArq docId 334dcbe82ea042fa820d6a0c0060f920), images m0001–m0102 (DigitArq fileIds 18300688–18300789),
+    served free by the DigitArq dissemination API at about 930–1100 × 1500 px, the largest available.
+    Downloaded by the retrieval agent on 2026-12-20/21 (findings/armond-toledo.md §"★★ 2026-12-21" (4))
+    and synced in handoff 70e95afa… (pinned snapshot research/.intake/snapshots/70e95afa848c97cdda8ad645059b1583fbf78201cf42de24ba153d0c385f8194).
+    Read in place at research/evidence/images/rec-rodrigues-valle-ignacio-guimaraes-herdeiros-justificacao-1785-antt-m0001.jpg
+    … -m0102.jpg in the producer repository and copied byte for byte (SHA-256 verified for every file)
+    on 2026-12-21.
+  rights_status: private-research
+  files:
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0001.jpg
+    sha256: 163369058d8b4a62f56c17955dae9da9bd6ff4e3ef9357abf0afd2e4f8c92f62
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1069
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0002.jpg
+    sha256: 4280eee807a9d1df3ce7a9bafa6cf3875c44574742b20445530c743a4f5616cb
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1058
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0003.jpg
+    sha256: 44885f015dd87748654050eecba9eab66aabc25be429e513a02b68116f4219f0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1048
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0004.jpg
+    sha256: ca840dfdda70e708108922ccb93b3f454446f82c1ee0591628f37582ba7b6e23
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1027
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0005.jpg
+    sha256: daa1115413480bbe576e93c03eacf0f6712186aba37091be905aee6341e2d03a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1041
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0006.jpg
+    sha256: e791b49efe1afa63b2eff3e9d18159b84fe8fd7bace668d2cd3e5bd85e8d841a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1030
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0007.jpg
+    sha256: 5d4f64060e623be4293a5009bd1c46fa9231c3b54e60cbe51bd057ee72c2b1ac
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1030
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0008.jpg
+    sha256: 14c4020e0f1c75674fc45de88b32af42b9bd98d75f8be66829a8313fbeccc9f7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1044
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0009.jpg
+    sha256: b620cee4baf90a95c5b0a90e2896c723bdebc8341b3e2bef21e50c2708a34314
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1027
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0010.jpg
+    sha256: 573bdd7639ba0951e99339bba6053e2544655044ee970dbab4a788302bb5a5b8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1046
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0011.jpg
+    sha256: c3aba78fa0a6c1dba04ccb867aeb9a33c0d74dd7fc01b9ea187d686c75e5fec9
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1021
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0012.jpg
+    sha256: acd63339a486c3863676a971752ace5785f251a155ace1c148c3c0d3ee0e3589
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1054
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0013.jpg
+    sha256: a41b529ee1ec2a093d5dc862b003776a32a88f36c9b5dcee06d034fdf94d14c9
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1013
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0014.jpg
+    sha256: 85c1b2ab0b1d174d4c0d4b74e0604fb34eee45e68ae456d31e0232c4de63559f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1057
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0015.jpg
+    sha256: 2220d2681bf4d1ef0bc30fd3d38d7e08b440b251cc3560fad9f2ed7a25607734
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1009
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0016.jpg
+    sha256: 7a9e1975089c820d588032dab6b7dfd3c0ff52cad1bde5dc5896a422b81c61ef
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1063
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0017.jpg
+    sha256: 485218c3b9df23380e64712078e3d84a0173fdb8a4a8ef73a0382dfb96e30f44
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1002
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0018.jpg
+    sha256: c216dd85d96e7302f538d6accbc474b377b81663eee2ae74b3523fb3205e1f22
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1072
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0019.jpg
+    sha256: 96e08370b163a27ed8eb0a696a4b89393cda9875c2f2220d33be4f8531314965
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 994
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0020.jpg
+    sha256: c7b13640f071066aa8395b2f59f4b8c67cc0567528730a70ab24d71d29d3daa3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1075
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0021.jpg
+    sha256: c41a186e42ea696b9d617f8b3d7f089d725883d9ef95e01e3a3c1c32d2cc0ec6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 991
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0022.jpg
+    sha256: f5c0b7a5438979460b943a4c2e9a18c8dbb99cd592b819f77fb6d78809e8064a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1068
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0023.jpg
+    sha256: a3ef610cb2a80bcd09768045bdcbd9f6c23b0fd49d33b1e702cc56acd32cd1b7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 988
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0024.jpg
+    sha256: fbf2982e553187174738e7d351933215bd8193ff0c44260e38f3db332f9dfd5e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1071
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0025.jpg
+    sha256: 125088317df470f2324b585f7376cfa7ce8ea7641009d30d6308354efadf8bbd
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 987
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0026.jpg
+    sha256: 933322738714082668546a89fcefe46bccdb192e10bb76c5d1d5e54d3f5db763
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1078
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0027.jpg
+    sha256: 05276ce0f91193303fd952911ca48a9b9b693039c30f33a7be0ccedd33aa7d9f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 986
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0028.jpg
+    sha256: f08e83052053d2c9ce3681a803f304658d33c06539bcc72c0f3a796e215fcc08
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1083
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0029.jpg
+    sha256: 069c3bc9e29a3929d6c1fc21bfd6c77f904de3510ab84c4748de48fc8151793c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 978
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0030.jpg
+    sha256: 138b55a2df95004aa1322b5faae43345bc93e451d67d0c24f7aa9827baaa6d29
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1089
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0031.jpg
+    sha256: 5dc1465eb3c8661a483fdcdc9f6ccee73d16458755eab3c55a884ced74aa8c5f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 974
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0032.jpg
+    sha256: d608895ace15aca2d31179f8d125d96abb462616061a6d5e2bf8c918d68f580c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1084
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0033.jpg
+    sha256: a3e4f4067d3b5a2b63af2b15b8f36aac78753c8dc79b6d4f923e7c736846e13a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 958
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0034.jpg
+    sha256: b8263c3ba68c7fdeb44dc1f406be3734252bd4412a43eabc88b55371ebc64067
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1101
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0035.jpg
+    sha256: f1c16e262647f77e8cf279fff782586ccb35484e8a79f11f9d9982e8df83e91a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 949
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0036.jpg
+    sha256: f9854eece19ebd2297710eb9d8b7429b524cd9e38c60c5c0d31f74b32c671bef
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1098
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0037.jpg
+    sha256: f3aecb25c9120567f278afd688aa74e5965c2ea208d32ad496719769a738ee14
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 945
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0038.jpg
+    sha256: 6f365b84552d1034461c51105517f496c8320aaf042aea5c0b53d2db3a552de4
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1012
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0039.jpg
+    sha256: e3e9958c61c4e4783efe656545cc7e4b0d2cfdeabcb21c024c500d7026146913
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 947
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0040.jpg
+    sha256: a0ab901730155df4108f8194db0c5585fbb6a6da3cd57c20f81c7b4ded30c637
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1016
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0041.jpg
+    sha256: c7b383a3977a28b6e617686ab6b584b76c63c72e9d7d5450894e8721e0ebf81a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 943
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0042.jpg
+    sha256: 4f464af567aa8d8ac66cb34ec0e77bd56fe16419085670ca9f7f35ee7868f941
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1007
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0043.jpg
+    sha256: b044c02d347804b27e8bbb07696828b2b8d4f586efcba6296fafc85f5e451a17
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 941
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0044.jpg
+    sha256: 1e83d55b416d80cfdb2d7e5c107d349bd4a7aaa5068bb63c06a4eabf01297c40
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1019
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0045.jpg
+    sha256: 74f42b65cad50fe4e370185a04dbfd3ce946fdebd6e280a4a907f8e95a27aa62
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 939
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0046.jpg
+    sha256: 574d4750f9141368895df40754ad726f3be4886c71f58a16c95a5eb639b062e4
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1011
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0047.jpg
+    sha256: e886d2b6efbe604a56f5e16db91092bad6be4eb3b6e7100c41a0c9c33b5ed1c3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 937
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0048.jpg
+    sha256: 25785928ab6fbac3d283915a9ed4cd60c26ea9d67d74981a126de306b8dc3e7b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1024
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0049.jpg
+    sha256: 6b4cb0e550606e3f30e1e0f9f654a3345f548c7062d7c0bf1ec28746a46ecdb9
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 931
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0050.jpg
+    sha256: c6462af333f736e00705e82837419ef531bbd213bcb8297f424d94e1064134b0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1028
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0051.jpg
+    sha256: 4c5c29cdf3079b41d1218a7b4b30f371c722cb4f78586b57defe5de0e6f02aa4
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 929
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0052.jpg
+    sha256: f205dfd69217a8ff634330dabdf6361fb8aac3a8209b8a8cc456ee2971886db3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1060
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0053.jpg
+    sha256: 429597b2924b7fbaed315ce81f380528f45e7346662aedad98cf21b18139b112
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 996
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0054.jpg
+    sha256: c2b129ae8e6ee9e0b12807a98838635e2e6510c1223a7bab4997433eb934576b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1058
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0055.jpg
+    sha256: 38c3750f0beae1126d3310c70e154b58ed4c3986c0152b95b0083bd4333de983
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 995
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0056.jpg
+    sha256: 4fe4f1b0302a18b595e6436237b56659301d03d7f1336a0c7aa996ec1d18bf62
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1077
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0057.jpg
+    sha256: e8d57f779a5e2e3ba846f4c5a8ebf92d1a7e6ef4434ec9d5d0d05139f7fcc67c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 988
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0058.jpg
+    sha256: db071a6195869c486273dfe75b0dfd64f29b881cd18d4051caefae51e1ae2460
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1054
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0059.jpg
+    sha256: a792c053266459c95c35cdc6b4d8d4f5d4858c0d1d3e088d10e8c9411b516be1
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 986
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0060.jpg
+    sha256: ed4ef2a72348e7f272299f168aaa36b9e33c8b160165fd6a457b55ca645418ee
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1050
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0061.jpg
+    sha256: 4961d2cde775ace87d7817dc71669391df72dfd305a7506e4e0d5e2657e4bbc9
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 985
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0062.jpg
+    sha256: 2cd98fbdbee2b8ef472bed9be3e2b7684edf93dc5984e44c395028a1a6c9c7e3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1049
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0063.jpg
+    sha256: d850f9a041f52c74e0c61d34c1783cc320576d70578b47b6bb57500bd2c22fca
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 985
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0064.jpg
+    sha256: 53dce64fe4be9288fda3d080ae14d8169d045242d5916b0c3470a985bb397ee2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1044
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0065.jpg
+    sha256: 2d25da763bfebcb516ca7b4e70c3dfbbc5ffca5b6ee46fc33929fcdb303a375d
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 985
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0066.jpg
+    sha256: 120ff1a8e4c52e7f0fb05c70b221ba706fa411f82303bd08b0e679cf990d674e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1049
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0067.jpg
+    sha256: b9daa9b5e462bcd65097884e42d2f171ace87d2426ac2bc1d5f49ab807197f7e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 983
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0068.jpg
+    sha256: 8d99c2db945a1a6209bb1db19fa2802cfd8f2350a233ef7a237e7b04d23bae96
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1050
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0069.jpg
+    sha256: 7bcecd552f093881ca392a28bd7669aafa91032a1af7c956c005d10fa0691e88
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 982
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0070.jpg
+    sha256: b15c8ad2a7adcdba0fc6e69d2444992981677d7c4c5aa3026ae58ed963995b28
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1051
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0071.jpg
+    sha256: 3b0aef6e9efed67aab330290ead00929a95e275bc6a84db436a43aa13e5888ef
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 974
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0072.jpg
+    sha256: 8681724f09c52a763d957065529d9e68e789fb31a6bf90330e5d3a46bf1f95df
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1063
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0073.jpg
+    sha256: 771ce1f869e02dc7f32763119fe8a665142ed4fa77df650e497b6058e1cb19be
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 978
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0074.jpg
+    sha256: 44dfb163c198ef9f444951e782c30212232df4e094c75865072997e4067b5bb3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1058
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0075.jpg
+    sha256: 0e65edff21cc94928c80df860973e54d266f56aef97bbf0a6a4d8631d0f0cf4a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 982
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0076.jpg
+    sha256: 420e4e12ae258b748bc951b0c674018ffe9b3292532e906b55d040774fd0cbf6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1050
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0077.jpg
+    sha256: a3f60dde899dff589fc458e38762bf5483de78e92102f451913c936f32f26804
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 978
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0078.jpg
+    sha256: 629e05fa9829f635a5f0a1d3c637330a41517d0ce31df02f2760b826ececc2c9
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1050
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0079.jpg
+    sha256: a70538612a44333f552cdc2813307dc7c233b5cb1c3a3ab9c380f27034b94539
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 977
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0080.jpg
+    sha256: 32229c69b09d626729c1ba21211d55a1c9fcf483ab0757a95ca407de721953f8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1073
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0081.jpg
+    sha256: cbdaf09349931280b9f6038b167c02d80ca7e7024192de7df790c2ff537f36ed
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 983
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0082.jpg
+    sha256: c68538c157e4896c9afec4546b4158e813bfa5326f3b6b710b7a17ed135ba683
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1045
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0083.jpg
+    sha256: be0f5c67587474012fb9b5b2c1af782d6095ba709f4e09a899a092d7d3d03c12
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1014
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0084.jpg
+    sha256: 3ac2129732bc62e9788e0f027e7339fe54e7d4b8e8b5545ee17fd0d44caf9c77
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1051
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0085.jpg
+    sha256: 90cfd5c758ace230a36502645d1b91b60580421aa13c6804f9a319022792dbf2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1013
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0086.jpg
+    sha256: 4a9ed9412bafa1526d09948595463f1f8fc8505f7e5c7cc9543462b853ffb3c9
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1045
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0087.jpg
+    sha256: eb277f418b837f51232c38c657392bd87e5e30ccd19b1d0f0a21daa668194b31
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1011
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0088.jpg
+    sha256: c1054bedfff3cbb96ddf61d9f2286f3fcf06dc08fdfaa82fc14977e685e3bb1e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1045
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0089.jpg
+    sha256: 41e672672ca9beed814b5a991ee9c86e6951a03385626c84f0251b621d955077
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1010
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0090.jpg
+    sha256: c0e2b55c0912b0d00421e9992884cd7c9d5acea1225f600df4b7adf969093d27
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1045
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0091.jpg
+    sha256: 3fb6aa8f81b2a3f8d9fab36132d2e0099b6a6f4f9a602c3257ec33fbd79710d3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1010
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0092.jpg
+    sha256: 0ca1ecb05f2e7d68cbfd25edfd0f13e73422fd54c9fc8b711070bdca1f09cb5b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1047
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0093.jpg
+    sha256: 5c8319be6e65acf3e4f79922d3df30803d97c82c73340c542d4d1321a97d127d
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1007
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0094.jpg
+    sha256: 43aaadf411363ea8bf0d368e24f4a54258e1b7679aecfab646a3302d2c0353e3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1048
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0095.jpg
+    sha256: 86e2bafcddaa81379e862ff44d84b7ff89071301b7e1985655f418f8df562d92
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1007
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0096.jpg
+    sha256: cb5678882719e3777d2acbc93aad17cae7b8ec26181edae5f0cebf32921762c4
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1019
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0097.jpg
+    sha256: 8c99a0140247f7b3a45e37d20f14f77db2bb71caf42864bb48d52fa4a5cff218
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1019
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0098.jpg
+    sha256: 8612a091ef490d35946325ffc114d455c4543312e145aea58b156ad4dfc6a224
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 994
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0099.jpg
+    sha256: 339bc55cc5b6f55c976d418e8b75499abdc23e83e764c693a795d5e09db4dc6e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1018
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0100.jpg
+    sha256: 18e433396e5d7f930be1439d855adf473cab8b7d24fe34798578e7b5968cbbdf
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1024
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0101.jpg
+    sha256: 388885c8fefe761881307718f45231877e57e51acc2333e173d0d99e0e881d82
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1020
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0023-justificacao-herdeiros-inacio-guimaraes-1785-antt-m0102.jpg
+    sha256: bfba21cc9c41fc2d538e91fd638d24aa4d367fa3d72a9eb1335d3c3a6a461eb6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1020
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PRB-0023
+  notes:
+  - The Ruivães inquiry of 26 August 1785 ("filha de João Rodrigues da Euzebia e de sua Mulher Joanna
+    Gonçalves ja defuntos", image m0032); the Braga justification of Inácio Rodrigues Guimarães's baptism
+    and filiation (6–7 December 1785, m0040–m0049); certified copies of the Ruivães baptisms of João (1691),
+    Izabel (1699), Anna (1724), Maria (1728) and Domingos (1731) and of the burials of 1744, 1778 and
+    1781 (m0051–m0073); the Promotor Fiscal's vista of 30 May 1786 (m0097). The case stops on 8 June 1786
+    without a sentence; no copy of the will. All persons named are long deceased.
+  - Every file is byte-identical to its producer file; the transfer block records the primary page (m0001).
+    Producer paths for the others follow the same pattern (evidence/images/rec-rodrigues-valle-ignacio-guimaraes-herdeiros-justificacao-1785-antt-mNNNN.jpg).
+    The 12 images of the 1808 companion case (JIM-JJU Terras Diversas mç. 5 n.º 3) are not part of this
+    record.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-ignacio-guimaraes-herdeiros-justificacao-1785-antt-m0001.jpg
+    producer_sha256: 163369058d8b4a62f56c17955dae9da9bd6ff4e3ef9357abf0afd2e4f8c92f62
+    handoff_digest: 70e95afa848c97cdda8ad645059b1583fbf78201cf42de24ba153d0c385f8194
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop 70e95afa)'
+    transferred_at: '2026-12-21'
+- inventory_id: DOC-0230
+  status: catalogued
+  added_date: '2026-12-21'
+  apparent_record_type: Autos de habilitação de herdeiros (justificação ultramarina) of the Ruivães heirs
+    of Manoel Rodrigues Valle (d. Barbacena 1793), Juízo da Índia e Mina e Justificações Ultramarinas,
+    Lisbon, 1805–1808 — with certified copies of Ruivães parish entries (1714–1805) and a Lisbon certidão
+    (1805) of the Rio das Mortes Provedoria papers, including his will of 6 June 1793 — ANTT DigitArq
+    images
+  apparent_people:
+  - Manoel Rodrigues Valle (the testator; not modelled — first cousin of P-0078)
+  - Joanna Gonçalves (P-0081), as godmother on 25 November 1714
+  - Domingos Gonçalves da Quinta (P-0090)
+  - Maria Fernandes (P-0091)
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  - Domingos Rodrigues Valle and Izabel Gonçalves, married 1714 (documented children of F-0079 and F-0044)
+  - José Rodrigues (Valle) and Maria Rodrigues, siblings of the testator (not modelled)
+  - Francisco José, Izabel and Senhorinha Rodrigues and Domingos Rodrigues Valle, the heirs (not modelled)
+  - Francisco Rodrigues Valle (a Coadjutor) and Antonio Rodrigues Valle, executors (not modelled)
+  apparent_event: probate
+  image_quality: adequate
+  provenance: ANTT, Juízo da Índia e Mina, Justificações Ultramarinas, Brasil, mç. 187, n.º 10 (PT/TT/JIM-JJU/002/0187/00010;
+    old ref. Feitos Findos, Fundo Geral, letra M, mç. 2553; DigitArq docId eac62a71df9649e2950d57aa75a3bae7),
+    206 images m0001–m0206 served by the DigitArq dissemination API at about 1000×1500 px, the largest
+    available; downloaded by the retrieval agent on 2026-12-20 and synced in handoff 70e95afa… (snapshot
+    70e95afa848c97cdda8ad645059b1583fbf78201cf42de24ba153d0c385f8194; producer dossier findings/transcriptions/rec-rodrigues-valle-manoel-valle-herdeiros-habilitacao-1806-antt.md).
+    Read in place at research/evidence/images/rec-rodrigues-valle-manoel-valle-herdeiros-habilitacao-1806-antt-m0001.jpg
+    … -m0206.jpg in the producer repository and copied byte for byte (SHA-256 verified for every file).
+    All 206 images held.
+  rights_status: private-research
+  files:
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0001.jpg
+    sha256: f960cdb99d8d73911da0320fbf29c002f4e26944a0e69a88f550cfbd45660311
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1056
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0002.jpg
+    sha256: fa147e0643fedc4b2af57d470609cd98f80298c9963a88066705e2134d0ee21f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 994
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0003.jpg
+    sha256: db4009c49f5d64f0ccfd7ddc566aaceae687d074c9265a7b67423612f18f7c9c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 976
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0004.jpg
+    sha256: a1fa6e71a66700b076012d47bd56c0d595a3d535ef9810da04da42f2f9db3604
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1010
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0005.jpg
+    sha256: 1b665bc84b63ffe3d2a8ede91f546940e40062ced46970bd24bd45194deb73db
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 970
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0006.jpg
+    sha256: b65b4c2a0438a54aa400cc1a273ab88e028c57cba75c733d170633eb78c805e8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 999
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0007.jpg
+    sha256: 6d60a06661581a53372bc8c2fd61bd8ee2c634e125d0b3774b18d7908164546f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 968
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0008.jpg
+    sha256: ae19bdea973ae0a0367d7eaa73bb1a680e7ef0aae85d595102bfc2b004769165
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1027
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0009.jpg
+    sha256: 11338281af37e3b46e6daa67ef986f6bf7f19b2c4463aa1868e03c933daf0642
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 913
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0010.jpg
+    sha256: 050b1c14edba337c18cae9b0ac0935c443e1bfaa2a1ae8b434e2379237e372a7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 933
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0011.jpg
+    sha256: 07c8ff458d64fbbc5e8d8a4d1d52872ec14f07f03d9563c6b793e681dd05feb4
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 918
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0012.jpg
+    sha256: 73217bf40c051f68d936fb780ed8fc0cc7af9af7f577350a688225c2c1725dfb
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 962
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0013.jpg
+    sha256: ee39a0dfc19abfd7e230ce1e22eba103cea98e08087547faf9abe5edfdd0226c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 917
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0014.jpg
+    sha256: e61a386c2d86c24c636da4ba626aa71085cd0260d0fa3c3e9da5bc6952e578ed
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 959
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0015.jpg
+    sha256: e7495d0fdf11ea582021b9e43789a45fec1bf3f16b5a93342621d821790ff417
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 917
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0016.jpg
+    sha256: d5ee35594db16ef730162b27c1e5acf93957209c52241ab9ff3d1a2cd0f85190
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 966
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0017.jpg
+    sha256: 5d5f0cca9cd2bb381b455a6517b59476ef5b1f9be4abe27681b87bbca1f05c1c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 882
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0018.jpg
+    sha256: a55c87e41b512eab55246012ff5b3cb19f0c5c5b70d6bb6c05010505ab4bbfe5
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 975
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0019.jpg
+    sha256: a55ad73c14943314d5d1848b4a89045581344ced51b69d53bb3ffa5f5bfe7be2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 880
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0020.jpg
+    sha256: 6b411df4baa6d6b12bcc867c6d48d1d3360ab578e951e58c6d699304f7cebc80
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 966
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0021.jpg
+    sha256: afb2a097eaffba5fefb072f402e7e4e131bff68748331ccfa2441ae5252d377f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 879
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0022.jpg
+    sha256: 580a45324cef87ab28ceb2d665bf9ce9c003c14457339e6c8329fdf3c9719f05
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 991
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0023.jpg
+    sha256: 47922da8f719ef6d6b86f5159f7c2c599142da7b86529be954a51c41c0a03fe1
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 878
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0024.jpg
+    sha256: 1ed3a73c6c313e370472f518b09e94f6a978e84c7e52f8efb3b8949edf9f53ba
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 940
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0025.jpg
+    sha256: 050002dd8e8e10a8d91f1640f1b37b5604c39e34b7845a5204ec4976e9b512ee
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 907
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0026.jpg
+    sha256: 61af28c8eb2d89dc79375ecfb7d86b18433c0225f273b13b7e156253f69bfa2a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 942
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0027.jpg
+    sha256: 011e873aecb1e92f008c9903a432d7a747f2d569ab2832338f3360d2c0d5a222
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 905
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0028.jpg
+    sha256: 305a2d314b5392f2347642e774c97d562ab3633cbe87df77e976af81184a4392
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 945
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0029.jpg
+    sha256: 0d0c8e960bfec792d637ae65bdbbce2926f06d4d58e04f98bfacc101e69e094b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 904
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0030.jpg
+    sha256: 7d974ded66de51a60e6e19a0e5b690f5ae85a9139881b263cbdf06ea92102c3e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 947
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0031.jpg
+    sha256: 882166e4b7718e5bca50753670a3282f28406a03d9ff45c4b37e78c47996b746
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 902
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0032.jpg
+    sha256: 8f4ca8d45eb027e1a5e664f66c54fa0d351860ec5b8036871ace91c86cc379c1
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 949
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0033.jpg
+    sha256: 01e75efd539ba56d90135245f0c94dbafd32a73ee24240b9524911bd3e6f586b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 899
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0034.jpg
+    sha256: 69808b948357a0ae08229bbb503e658864e29c0f5d665f4c9544ff6d0a854526
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 951
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0035.jpg
+    sha256: eff70d877af0212c18042dc2d99ab169d014ef5ade4f4b3165fca979167864a7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 898
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0036.jpg
+    sha256: b5bcb55141a550ebaaf54e951c8ae55b7a0f110f30000592f3b0a3fadc146604
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 953
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0037.jpg
+    sha256: 7ec399f0ff07240f4b41d7ec52889fd2001c8a16caeec98b077287201ba617d5
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 896
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0038.jpg
+    sha256: 7c579fc246b760eb63be538c8f92f97e52c32360a0ce14e98ff3ca67dd3a5f3c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 960
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0039.jpg
+    sha256: 833433977c20d5c022ea859d2fac2eefbb6d63d145db9305a79a93e65b0c1d57
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 889
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0040.jpg
+    sha256: e73760921eb84c09ae673c8d6941962e9799d02d7772a473f44b2dec531bc5ac
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 967
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0041.jpg
+    sha256: bf98d9de57de301d2630f2ff7ed877d3029b03d666427be6ae0b97665e3df261
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 885
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0042.jpg
+    sha256: ea4b4bd209e2f77b9e9fe408ec1bbf6d4e5d2d3426bbe7146d9cee85834a94e0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 967
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0043.jpg
+    sha256: 8e5c033f7c249023310cfc1d9d65b858d388adb01e0b2aed927016a550b2a9e2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 881
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0044.jpg
+    sha256: a1984f4a97bc2254ad6f03cd79105df8692941da288e92e6b2c4a6fd6b6f1aba
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 970
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0045.jpg
+    sha256: be6de17df9573aa652ffecdbc70aba7c4da46b932bc06745f06b71b33c19cebb
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 881
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0046.jpg
+    sha256: 86213adecb0d3b8eb25a7fcfd920616f33ba87a1309bf0541f276fd708a36ff8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 972
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0047.jpg
+    sha256: 32acb6bfc1a420b6c747e5518f8a04c2d5ea23a5765daa3cfdbb7ae0bf3fc93d
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 880
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0048.jpg
+    sha256: bb2d5e30811543cbdb4edb39f89f364d470b8ffb0569d8c914e3522530824ce0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 956
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0049.jpg
+    sha256: 652ed22f6b2d8b6d035cb89d1d32212d586313e0ea4e0b46e39b77f3796dac26
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 864
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0050.jpg
+    sha256: 33c62f8d43c414a8bf353efa6ba433d75d4c71fd5d4c9430e04c92e1d1dae253
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 990
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0051.jpg
+    sha256: fc014320396a748c9c0b2feb132e909f52e47198ae1fdc60d0c5153f8c740dda
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 939
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0052.jpg
+    sha256: 4669f660a771e0484a4472d33f41ffc10490decac2824d749bddb57a3e786dfa
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 992
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0053.jpg
+    sha256: 933bd6d264bd7e6e8ee9f6bf92c999c14328cc1a5a81632592ab08be38ffa83d
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 931
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0054.jpg
+    sha256: 887db95cf911045b62510ee92c932296688461fa4ffc0dd3d621eefae845fda2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 997
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0055.jpg
+    sha256: 5a1843ea5fb90ca6c9e67a8a98988a305c708d7ea5bb67aca47bafe22e07f333
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 939
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0056.jpg
+    sha256: c0f9f11fbf338c514d96a3acf910f88bd5c3856f356a0c6f56c6ca08522477e2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 995
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0057.jpg
+    sha256: 87b7d619430947e9a0250f2cd19c71fd40c68617b16ff99a31892c590928b841
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 933
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0058.jpg
+    sha256: c509caf2178f16b16dc767919785734be074d77e9a2ea18721184c06a5a639c6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 937
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0059.jpg
+    sha256: 1f10362db7186f86d40368b16ec1e0f27a1bb473663945df07a2735ef203cfd5
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 983
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0060.jpg
+    sha256: e59ddffd3a1910eedf69e4df2af07e55377a6743c5059f38e0b39c7bd35dae68
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 980
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0061.jpg
+    sha256: 5346f9b1da29b0ddabdbf33568d2c73242549ac0dd5b0f76cde817d581a8e6e4
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 968
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0062.jpg
+    sha256: 548c4ba9907cacefcb6dfc8f7593c1c9dcc38e50c43f64355f42a448b8b4a525
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 989
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0063.jpg
+    sha256: 9e05cf41f747773ae4b64eefb3ca96bf344533ff54e06c20cd48054d6ddd0d05
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 963
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0064.jpg
+    sha256: 7928c5b25aeb8550f486c4d61bf7a9b4b1b47722928e7f52ebdc84d5cce67537
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 979
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0065.jpg
+    sha256: 26b6c25d1d948598cf0bbbe70afc4c2657394e229ee7aa7d63a5108cf1bfca0f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 956
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0066.jpg
+    sha256: a21731dc264f0b05f0c19052f2e44fc04d21235dc234066cc58cd22bd0e4585a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 993
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0067.jpg
+    sha256: 3052c6618fd3d648734cfc079bffd51f05ba875707fe03e69fc9965959466f08
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 949
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0068.jpg
+    sha256: 2cfbd11c64b75f12afb7b7dbe4546a76b3d89db607e52fbc99ebd6f2673476c2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 993
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0069.jpg
+    sha256: 8155293c7d1e2825d5251b9d4c1942f893a516bcce96e5460f32441ab1729799
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 947
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0070.jpg
+    sha256: 1eb55bb8ef6ca4a8d4feb817e6ec4f0323729f122a63464a4626d0536d412eb2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 987
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0071.jpg
+    sha256: 1177e9c5d050c2c8561b981cab7b4726506c6690b31c37399b0d2e8ae032e5b6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 945
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0072.jpg
+    sha256: ee2b27b7cb858a91949016c98836ceb9cb7d5f001df0e69d5d026c8c8517ddb0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 984
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0073.jpg
+    sha256: 07f65fccb6a249775b4674cfb66a171c4f29a8344ac3b1dc9f2dc882ce20bf91
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1018
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0074.jpg
+    sha256: ce4515045a77b83194b02ecefe04137febdbb3b56ddf1ad6d85413c824cdf6b7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 950
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0075.jpg
+    sha256: c66db850fada167a4279b095ea8b215392a2b977243f0dc48ade46bb93f43b73
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1035
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0076.jpg
+    sha256: 808d142a71ec64cf55aaacec2370b5897af0262ee559e554585cb5c8660959c1
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 973
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0077.jpg
+    sha256: a0639197935dd33640ab4274da883a4bfeeb59cf7ddd0587c8e10df8f963e113
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1016
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0078.jpg
+    sha256: f0db42d72db79e4191a07ba0441fc3029cbcdda43164b8b17f7bb210a080b8d5
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 967
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0079.jpg
+    sha256: af1dc251d9df80fe373a42f198353c28bfb361875e540bb22bb424eb93e61f12
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1028
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0080.jpg
+    sha256: 07c895adc0806c9db9142402ad2ad6eadc369812623bb36879aa75c7f0b32260
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 971
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0081.jpg
+    sha256: 95b302f0529b5a5f152205fee2c3777f1d23b917b48a1d45634e45c3d05ebd8d
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1032
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0082.jpg
+    sha256: d3ae810e688086234375a2e9adeaffd0f08b26be83e2c3e8b96ce051b2f49aa0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 960
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0083.jpg
+    sha256: 0365bd41637eeeec4cea825747cce732675ba8ad574f4bb59bdba42260124729
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1029
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0084.jpg
+    sha256: a432c544513c48ff756c2904fc8abc0bd4195bfa57abc122806ec4f0ca8dc36c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 950
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0085.jpg
+    sha256: a63ecad7f5fcb1c46036caac016df6081b5cc0797b62ea0bd7ce7da19540b606
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1029
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0086.jpg
+    sha256: 4f430d8589657a976eb6a49142d7e5e260f9a0cbfb31c5cc692b6126f9c4ed04
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 965
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0087.jpg
+    sha256: 9f1e4b8d4e4f81025ad8dff9325d91bdcabf9c7b49f82c961981cbfbcd2968e1
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1024
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0088.jpg
+    sha256: a646d80ceef3963646de0c8b4bb50d8d375524af058541d4cbcb6ed149a89f87
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 963
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0089.jpg
+    sha256: d0427be6aa14279ded552b14b2573744602c7d240e7a59f3349019151718b012
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1022
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0090.jpg
+    sha256: cab0bb3cebd960e03099b81a90f2aac3fd9d29dda77cc23726fb9bdb0312b70e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 963
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0091.jpg
+    sha256: 37b18f58f6a805fab87c13e05c0902f94a33cb3b1ce10c34e7b61ef9bd0c4998
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1012
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0092.jpg
+    sha256: 706f07138590a45ee607d913d25516f8bef39aaf711c6f6234810ada0da43d24
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 965
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0093.jpg
+    sha256: 59776a417a1084298147dc6fe34669d0e2e1936911ce8bae17cc3b543657221b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1010
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0094.jpg
+    sha256: fb435dda86c910c6e8b48f0885e4d729e5c7a2f9eaed7891aa13cab0692d6219
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 968
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0095.jpg
+    sha256: 338398651bed11c9b17270b148d571fcef16e84f7f0f67b19e4e4848b094b3ed
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1010
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0096.jpg
+    sha256: 1f05999536c945225f2e3503ee2055a182309e81e16dd5424dd0b0d7a5554223
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 970
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0097.jpg
+    sha256: fc36299cde83f535ee2d346db6bad2340cad1416f424a9f5cf6c0cbdce72754f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1008
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0098.jpg
+    sha256: df0a1088892721f60131d336c5959a8fd4540fe3ddcdfd73245f435f2135aaa1
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 976
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0099.jpg
+    sha256: cab2e6cd86b2b7d078b026663a3f080b81fe41e70c189c981b384c4a236ac950
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 997
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0100.jpg
+    sha256: d84290d1a63b3ddac4e66c446c01706f28111b8886c82df3a86706123ed00e0a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1017
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0101.jpg
+    sha256: 440c95fa9abd71bcf61e577d57f430f9b39179d3499d7452c1c1391b56cb57da
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1010
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0102.jpg
+    sha256: a6dfd974f4b3e0aab24d62c94c2355dc6c1c6bca271af9429d3fc3e3b233a3e3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1020
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0103.jpg
+    sha256: 3e433be7b1ab8f3533589e50256b2c57458edbb7e4b6ec4eb2932c5b6e4047b9
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1002
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0104.jpg
+    sha256: 2d204bdfdd1a2319b043abac9dc32cf1c73aa2dd03b5ef91b0229866cda1defb
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1040
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0105.jpg
+    sha256: 9abd1f00529fa2972dd3beb3044a923bd297f415be4166267c7f551b3f67c15b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1006
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0106.jpg
+    sha256: 2fef348ddabcce8d6ceaf98eae151ac44d620a2e7be6410e984fe7aedffe91e8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1031
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0107.jpg
+    sha256: 675d47b7b99be6c170c39a14f2ff6eb5966d51d9a61d1aa56ecfc57a72f6a2d0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1001
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0108.jpg
+    sha256: 808abbf06fef21e919b01acc41416bc957c9e745ef6ef53ee0f0accc072dd6b7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1037
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0109.jpg
+    sha256: b719aa9f8739311c6ad5a81b86c3546c72e2a93fdee148e7f0f4eefcde1eacce
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1002
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0110.jpg
+    sha256: d2b7f2aa6b776d5a676e1f502055047afd0f7fa04110ec1720ddcb195443fa64
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1047
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0111.jpg
+    sha256: 3ef70838ffc0ad5c7971d0adbc01be380ead3ab2bf7567dc4468ec522215404e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 982
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0112.jpg
+    sha256: 335bf161f1fda6ea9104c4adaa4087effa28512b6c84d50cdd26a1b4efc19411
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1059
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0113.jpg
+    sha256: 152361324d87b8838f1a001fe8a842b8103242cba22b43ce0d91d471d2a7ff51
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 982
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0114.jpg
+    sha256: 92de3b3fb25243eac556c179d3748a320c36fe3505c2000f6e2892de5ebe7620
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1049
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0115.jpg
+    sha256: b543092cd00a00b15bb86897218f05e1233e62597b4c2a43cfc1a7cb7a80cf47
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 980
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0116.jpg
+    sha256: 179398e919e25cbc30018878023f4f1739bf6cf09a1de1983e3cfbaaf4347714
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1072
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0117.jpg
+    sha256: e5aa3c010c6bdf28c016f024829289c540e9baf325f4ac4ecdbf149439a8c759
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 977
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0118.jpg
+    sha256: 6ebcc904464b20e1815d9b32a1055dd7dea306cb37f9b9e6573228722924ebb6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1036
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0119.jpg
+    sha256: 9878c9fd72887d0969d79bfcc4a622fc019a4ab679ac309597d877f1e43d71c8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 977
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0120.jpg
+    sha256: 1d8d997006e97b8c30278722c22be35166b6b94f6916a8749be0d6c5f4b2d9e6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1045
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0121.jpg
+    sha256: b66866cc2febe344a46c2bf297413d46ad1320089e090628a75dd1382547570c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 973
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0122.jpg
+    sha256: be2e066a5c387b88edbbd3ca089d5d4e12aaebb750ef102e47f0c1405c0bd544
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1041
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0123.jpg
+    sha256: 38830efb226ecd03181282097165814c6a7e36373693fe42ab4d8daa6e9aef99
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 969
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0124.jpg
+    sha256: 2fbfffcdfca57ecf521390ffdc15bf5ed1243daa50abcd64d5489e3c0a7250ee
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1045
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0125.jpg
+    sha256: 331c4cabe2d03af6981fb12866f545a28b2a604b6e39df00ab95731fec247a3d
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 965
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0126.jpg
+    sha256: f85c0f206bbc3443f2e15c2aa47383692e55519391b6618caeb2d53bd1812360
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1060
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0127.jpg
+    sha256: 902d522f0856f1c29110089e4afe001632953b2ac259fcb35cb99ddf95890a9a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 964
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0128.jpg
+    sha256: 1247a90a3ca67d3b3f1eae9e0984326d7e65f1a67515f3aa5af5ceaff948b30f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1045
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0129.jpg
+    sha256: 32f5d73f7d87bd152b1815eb7af0f0581eda3553b622e030053311386a5ac1a7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 964
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0130.jpg
+    sha256: 14616fec3b31e64860eda38eeaef787e2c99e0ec391ea6891418f631727ab8ab
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1051
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0131.jpg
+    sha256: 07ee64fd0dd4346b5729d0f20b61d96ded560244b7805b5492d63aa0d4e5d7da
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 962
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0132.jpg
+    sha256: 6cf22f0768f41ca18f706c227304ed287fdb4cf6bcf88ef6c5a9cd5ad7783e5e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1050
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0133.jpg
+    sha256: a04b3ce9c0f26410547cc0b8eda0ee4ee0b55aed060dba17fa137cd5fd829c79
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 962
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0134.jpg
+    sha256: 9bd834903d892ffb420b328ec9ada6ec570b8182d37cde22060758508f97f6d8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1048
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0135.jpg
+    sha256: 2690418050d83541cdcbee3e29ac4de5374c5d0087e9dee286d72a166da44d67
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 967
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0136.jpg
+    sha256: 7bb7301236cf336407e21f6731fdd40faeff134b84085e331b29683b47a70418
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1044
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0137.jpg
+    sha256: 9372fea6dc1bb57bd70e110c7eb21d81ab589ff6d3de9fbb6b4d694216657d55
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 966
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0138.jpg
+    sha256: 7f551b1d84d03c7b13a4aa6e64548909c0595dd51d3d3ec1acae4e09433c2e00
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1045
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0139.jpg
+    sha256: bd1a8f7707081bdb4ab8eeaca1ba9fc77812b2737027399c111402a4b09ffda7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 962
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0140.jpg
+    sha256: 6d1a679c5b0212d36367e66e2f264b009814346f471ae2b4616744ce81df7e34
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1053
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0141.jpg
+    sha256: c3ae756b82d224f8f501f774263865a39ab30ff03c3c0a7204910e3fccfc9acf
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 962
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0142.jpg
+    sha256: 1aa2cdb86eec1509cdf42eedf2b5341b17299c36e309a6181fd2bf81babf538a
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1046
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0143.jpg
+    sha256: 7727959ca32ef0e4761f9db82bf78682e0f7091d4196a513ed428911f427ab6b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 961
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0144.jpg
+    sha256: 292510bc6e90381394e798aad2af332a034b081f9f783825e0dac5b2150a41f6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1046
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0145.jpg
+    sha256: 0d838654b3f686e69ad5a0e0afe661dd85f7e1db1427615e864cc1bb521a343f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 961
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0146.jpg
+    sha256: 13d9f70c2a0537f776bae0b28441efbf3a6aa2b2b81dbc4ce392e78c92906f77
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1044
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0147.jpg
+    sha256: 438bc49e3006eb9b0d4d11c06cb6d9a15df732c38ed9e23f791eba8d80602488
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 960
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0148.jpg
+    sha256: 8288364fa560b8959307711daed98b506206fa2ad1f42afc795a40a8546f9cf0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1045
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0149.jpg
+    sha256: a1463c47d59e1745f3688886dae8470adf3fe39df99ab5d282cb2a5ff5bf60eb
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 960
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0150.jpg
+    sha256: 543bbf170d2508517ea32ee23065192f6acc66d43e46ab394085c98e255b97f2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1046
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0151.jpg
+    sha256: 9530ce371f91ccd2003a8fcf7f8476f049b526ef38897e8f7a749583b039f2bf
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 957
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0152.jpg
+    sha256: d0c054be675a0e74e872874d2af07db64e5f80aef14969b185cabd441dd37302
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1055
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0153.jpg
+    sha256: 2978c9bd213788593858ac6fe528f1f36d245c74399c8e75faf9f8ad48dc62d4
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 955
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0154.jpg
+    sha256: dd6c4744537596b34fa81c85a31e61637c7f1987a63addaf00597c7a26316b7c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1061
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0155.jpg
+    sha256: f90a4f36251d8c08da3aae69e1087294bf5d800fb15bebca3b1c96bccfad6c24
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 954
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0156.jpg
+    sha256: b7ca519b0e033a631bb1eb2910a4e805c9d720d5a7e710c70c469bc7ca5c5646
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1053
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0157.jpg
+    sha256: 999fcc57c7a3f587c157438720efcdb9b19ec62d7101953a087fb43eb7d86cdf
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 951
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0158.jpg
+    sha256: 52157a2b6bfd0372df57408c61ea1e366f126addb70fcccb6b4fc3dc4531d671
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1051
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0159.jpg
+    sha256: 79d8b1a30cadf9503ef496ffce3bf0857c3c24691dd78cad49992ac71ad3085c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 948
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0160.jpg
+    sha256: 00c3fb47cb02d5dc137b0bf03f52d6d81f4baf056f9cce8565833dcba26cb832
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1050
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0161.jpg
+    sha256: 28cfce4a1b2c10e970e83cfeab7ae1eb2ab00efa7562a2f7d40383dd0756beb8
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 946
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0162.jpg
+    sha256: 055d4d1e27d60e5430acfa9d6624d8550c0c55055288ea21dda270a326dde1e3
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1079
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0163.jpg
+    sha256: edc7662da87f2e31f50aa66aec13b859b45c50274736f8ae3a2a5cd4980fa4ed
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 939
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0164.jpg
+    sha256: 4be592f20ed7bedd68d868af0ea127d584850b9da0363b8e7013aa11e3615df5
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1058
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0165.jpg
+    sha256: bd142fc2419c156a4d5dc2a1860c5508bcf89c522a778a9e210ee9e4a0bc9c29
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 956
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0166.jpg
+    sha256: e022a4a5f8e4abdfdfae80f2fba34181f80669a37454c19a562d70bae93c8010
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1052
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0167.jpg
+    sha256: a9c558fef0243546c82a932207b38b66f7e05a6783a617f6a6cfa5b52d2f301b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 955
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0168.jpg
+    sha256: ff0021306b3d287ca1d66c8af2ca67051b806d2c754dc8b243f1ae6e7c3f8d79
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1045
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0169.jpg
+    sha256: 619097b2cc0d4d36dda0595e1e80f51829f5ffe188229872660ad125a6dca3c5
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 959
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0170.jpg
+    sha256: 1da10f83bc34b8c57be4afdb021e961722fdc800928b18932b8a046121ce47cc
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1052
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0171.jpg
+    sha256: 97ea9f574237e436a01ab693e37a617772070249444b6a983fd4b675a3d0f881
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 959
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0172.jpg
+    sha256: 1ff1537cabf71dc671b46d6bc394d9df70c54927588cc56071352e8785081750
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1047
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0173.jpg
+    sha256: 973bc79d1b78c6cbe3fa111c1aa3c44d35b4be823e11ee8ad5ab2a46811477a1
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 958
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0174.jpg
+    sha256: 873be6af3c35e9341dd06ca2f82677eafda0841a0f75fbb86a890698440bf072
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1047
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0175.jpg
+    sha256: ca62b7cc888002e7d4c48ed68a1eaafb86941b85f23524dad9e781eec0db2aa6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 957
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0176.jpg
+    sha256: 92e1858e1096758d10806be12f7f1e41c7584048f5476804cce167144ba543d5
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1048
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0177.jpg
+    sha256: 1313e856042e8d188777f3b5bf63be44ece1f7ee91d70b29c1b365e3570d56c0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 955
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0178.jpg
+    sha256: ad762835e87003c57600b12fa8c7ec9299f73d3ec0f1e9dccb4b2cd43a4613ca
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1066
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0179.jpg
+    sha256: 49b35812e64ad335748aeee6c21f5751ef68c7e077185a34d864f05658e712c9
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 957
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0180.jpg
+    sha256: 96ce4f1d7f06c7710b9a801833eb883563379a1555983770c117c9503ec9dd19
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1052
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0181.jpg
+    sha256: e0734522fa929a2e81a9e8c15698c6793e0a024d8dbff4408fc202379d76a456
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 959
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0182.jpg
+    sha256: 01f2ccd95357d34d4834fdb8e4e92023a939cf5c9a8e604a1d313c04ab28d46f
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1043
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0183.jpg
+    sha256: 9cf37cb60aa116fc3bae83b1baff8c4982acc93b48464eef3afe97e1eaf498c7
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 960
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0184.jpg
+    sha256: 939fe6e605cb65028aed36c6a7b1915dfb342b7b02f3967c6617b8f8e7058c80
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1047
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0185.jpg
+    sha256: 9d9be530c9374e20ad67a39cbc541258f276120c9dc7bafbdd97c0d490cedde0
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 960
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0186.jpg
+    sha256: 943ec7a34488401f6ccfdaff540c95899f84ba807588cffc51a5936345f64379
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1053
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0187.jpg
+    sha256: f051f66dc7b20163b155fc3affe98381969822fd18d11ebb0476ff877579ec4b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 962
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0188.jpg
+    sha256: 8f2fcd3790058ffc8963f538a7f6b522a612640a25bd100b7de3f9e23525efa6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1055
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0189.jpg
+    sha256: f15c7485aea8a449cf4f8739c1317a5b55d9d47e05677485f6b553e21c7eea9b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 956
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0190.jpg
+    sha256: 0979251f1febef4b1f5d53c851470863c80ea5658e12628d2bb3656005c0873c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1065
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0191.jpg
+    sha256: b79948a976a04a6a243d29200f8013040eb49e383a682a9bfab5e839087c3d23
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 958
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0192.jpg
+    sha256: ee50bab31f03d0a6c5931951587415864e96aea87cb77a0ff9ae8a2fe1d67c73
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1059
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0193.jpg
+    sha256: 6e72c5e3fbe141b9142f44054ad04aac57373145d26897fc7e86fca543df1c5b
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 960
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0194.jpg
+    sha256: 7adac533126af8ebb6ee2bae325910291e43bbd250c1c45f39903b93c9d12656
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1061
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0195.jpg
+    sha256: 3ed49d0a65e9669c47f80e9b98718a3bd14874a92f19095a4076b52ae219ca44
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 960
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0196.jpg
+    sha256: 70b7b47aa37b737bdfe823145034842e0475938b320225fef52983a9ccc57009
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1059
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0197.jpg
+    sha256: abf5287add5e10398a17b30e8f2dc81df2f6f0066398d270153adbdd00af8b71
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 959
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0198.jpg
+    sha256: 6bfd60f5d6ef1aca68e2dfd915f1cb4c223e0ed5dcbdf5b3e2a104e7be9ae305
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1068
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0199.jpg
+    sha256: 4bd9b91ef2c58cf527be199c2561344950b7a9b61d6772658d08d5e032afea1c
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 960
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0200.jpg
+    sha256: 0ce686ea4afd1cfcc357cc53ac5f9961e7c7770e59373c0fa476aa34c58dcb73
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1058
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0201.jpg
+    sha256: 6be19c2eff1f77fbace09a74b1dfcd0eb4ce6a95d213523534ab33a072c9b8c2
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 957
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0202.jpg
+    sha256: b483b4db1b4371b3b1db83139181f31e1749e0943cfbc7bf96fc8881ba947fe6
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1062
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0203.jpg
+    sha256: c349608f6bfa4771cd84d97d7b314d8f39f65f352f9945b2c15b674c918b6c87
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 963
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0204.jpg
+    sha256: 17466e7e0ecdd2aed8ea924f14e86807a1b24154cae70fbf29816892d3fba060
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1089
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0205.jpg
+    sha256: 77977949ccdbc1e0b6f8e98fa6a73ccb0c9c5847758417d0ca9d2eaf6d0db187
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 962
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  - path: evidence/probate/PRB-0024-habilitacao-herdeiros-manoel-valle-1806-antt-m0206.jpg
+    sha256: 8e9886e92064ac3598a945f08608d6e9e65241065865d9891f616c9e2e2df19e
+    media_type: image/jpeg
+    role: continuation
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1058
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PRB-0024
+  notes:
+  - The 1714 marriage of Domingos Rodrigues Valle (son of Gonçalo Jorge × Maria Gonçalves) and Izabel
+    Gonçalves (daughter of Domingos Gonçalves da Quinta × Maria Fernandes) in a Braga certified copy of
+    13 Dec 1805 (m0071–m0072); the baptism of their son José, 25 Nov 1714, godmother "Joanna filha d[e]
+    Maria Fernandez viuva do lugar da Quintam" (m0080); the baptisms of Manoel (1719) and Maria (1724)
+    (m0064, m0080); the certified copy of Manoel's will (São João del-Rei, 6 Jun 1793; opened at Barbacena
+    2 Jul 1793) (m0114–m0140); sentence 20 Jun 1807 (m0197); acórdão 26 Feb 1808 (m0204). All persons
+    named are long deceased; no living person, address or identity number. Signatures of officials, notaries
+    and witnesses appear on many pages; they are historical (1714–1808) and not sensitive.
+  - Every file is byte-identical to its producer file; the transfer block records the primary page (m0001).
+    Producer paths for the others follow the same pattern (evidence/images/rec-rodrigues-valle-manoel-valle-herdeiros-habilitacao-1806-antt-mNNNN.jpg).
+    The 12 images of the companion case (ANTT JIM-JJU Terras Diversas mç. 5 n.º 3, 1808; rec-rodrigues-valle-manoel-valle-herdeiros-justificacao-1808-antt-m0001.jpg
+    … -m0012.jpg) were read and NOT promoted (no fact about a modelled person); see PRB-0024's notes.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-manoel-valle-herdeiros-habilitacao-1806-antt-m0001.jpg
+    producer_sha256: f960cdb99d8d73911da0320fbf29c002f4e26944a0e69a88f550cfbd45660311
+    handoff_digest: 70e95afa848c97cdda8ad645059b1583fbf78201cf42de24ba153d0c385f8194
+    resolution: max-res
+    authorisation: 'owner 2026-12-21: ''please do your work'' (drop 70e95afa)'
     transferred_at: '2026-12-21'

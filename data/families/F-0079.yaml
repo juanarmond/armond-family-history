@@ -11,6 +11,7 @@ partner_relationship:
   - PAR-0151
   - PAR-0152
   - PAR-0160
+  - PRB-0024
   notes:
   - text: >-
       Gonçalo Jorge (P-0156) and Maria Gonçalves (P-0157) are named as husband and wife ("e de sua
@@ -30,6 +31,18 @@ partner_relationship:
       Silvestre Gonçalves de Valle × Maria Gonçalves) e de novo — ou outro homem do mesmo nome — a
       28 de julho de 1659 (filha de João Gonçalves [Golespa?] × Madalena Gonçalves); as duas imagens
       foram lidas e ficam como candidatas (triagem reviewed-lead), não promovidas.
+  - text: >-
+      2026-12-21 (drop 70e95afa…): the 1805 Braga certified copy of the 1714 marriage in PRB-0024
+      (m0072) writes the groom's parents in full — "Domingos Rodriguez Valle filho legitimo de
+      Gonçalo Jorge e sua mulher Maria Gonçalvez desta Villa de Ruivaes" — where the original
+      (PAR-0160) abbreviates the forename ("G[.co] george"). It is a copy of the same entry, not
+      independent corroboration, but it is a contemporary expansion of the abbreviation.
+    text_pt: >-
+      2026-12-21 (entrega 70e95afa…): a certidão de Braga de 1805 do casamento de 1714, em PRB-0024
+      (m0072), escreve por extenso os pais do noivo — "Domingos Rodriguez Valle filho legitimo de
+      Gonçalo Jorge e sua mulher Maria Gonçalvez desta Villa de Ruivaes" —, onde o original
+      (PAR-0160) abrevia o nome próprio ("G[.co] george"). É cópia do mesmo assento, não
+      corroboração independente, mas é um desdobramento contemporâneo da abreviatura.
 children:
 - person_id: P-0088
   parent_relationships:
@@ -70,14 +83,43 @@ documented_children:
 - name: Domingos Rodrigues Valle
   source_ids:
   - PAR-0160
-  lifespan: "born Ruivães; married 21 June 1714; deceased by 1793"
+  - PRB-0024
+  lifespan: "of the villa of Ruivães; married 21 June 1714; living July 1756; deceased by 6 June 1793"
   note: >-
     "Domingos Rodrigues Valle f.o legitimo de G.co George [e] sua molher Maria Gonçalves desta villa
     de Ruivais", married Izabel Gonçalves, sister of Joanna Gonçalves (P-0081), at Ruivães on 21
-    June 1714 (PAR-0160). Father of Manoel Rodrigues Valle (buried Barbacena 1793, "filho Legitimo
-    de Domingos Rodrigues Valle, e de Izabel Gonçalves ja defuntos", reported by the retrieval side,
-    not held). A "Domingos Rodrigues Valle" witnessed João Rodrigues Valle's 1728 baptism (PAR-0035)
-    [INFERENCE: the same man].
+    June 1714 (PAR-0160); the 1805 Braga certified copy writes "Domingos Rodriguez Valle filho
+    legitimo de Gonçalo Jorge e sua mulher Maria Gonçalvez desta Villa de Ruivaes" (PRB-0024,
+    m0072). From the certified copies in PRB-0024: father of José (born 9 November 1714), Manoel
+    (born 5 April 1719) and Maria (born 29 May 1724) (m0064, m0080); living at the lugar da Quintã
+    in July 1756, when he witnessed and signed the baptism of his granddaughter Izabel Maria
+    (m0089); dead, with his wife, when his son Manoel made his will on 6 June 1793 ("meus Pais",
+    m0120; the copy leaves out the father's name, m0114) and "fallecidos ha muitos annos" by 1805
+    (m0053). Manoel died single at Barbacena (will opened 2 July 1793; burial reported by the
+    retrieval side, not held). A "Domingos Rodrigues Valle" witnessed João Rodrigues Valle's 1728
+    baptism (PAR-0035) [INFERENCE: the same man].
+- name: Salvador Rodrigues
+  source_ids:
+  - PRB-0023
+  lifespan: "of the villa of Ruivães; unmarried on 14 February 1699"
+  note: >-
+    "Salvador Rodrigues, e Izabel Rodrigues solteiros filhos de Gonçalo Jorge ja defunto, e de sua
+    molher Maria Gonçalves, todos desta Vila, e freguezia" — godparents, both unmarried, at the
+    baptism of Izabel, daughter of Gonçalo Rodrigues (P-0088) × Eusébia Francisca, on 14 February
+    1699 (PRB-0023, m0065, a Braga certified copy of 22 December 1785; read on the image). That this
+    Gonçalo Jorge × Maria Gonçalves is the couple of F-0079 is an identification by name, villa and
+    date, supported by their standing godparents to Gonçalo Rodrigues's child [INFERENCE, strong];
+    no text calls Gonçalo Rodrigues their brother. Added 2026-12-21.
+- name: Izabel Rodrigues
+  source_ids:
+  - PRB-0023
+  lifespan: "of the villa of Ruivães; unmarried on 14 February 1699"
+  note: >-
+    Godmother, unmarried, with her brother Salvador at the baptism of her niece Izabel, daughter of
+    Gonçalo Rodrigues (P-0088), on 14 February 1699: "filhos de Gonçalo Jorge ja defunto, e de sua
+    molher Maria Gonçalves" (PRB-0023, m0065; read on the image). Same identification caveat as
+    Salvador [INFERENCE, strong]. Not the Izabel Rodrigues (b. 1699, daughter of P-0088) who married
+    Domingos Gonçalves Figueira. Added 2026-12-21.
 event_ids: []
 notes:
 - text: >-
@@ -96,3 +138,36 @@ notes:
     Outro filho de um Gonçalo Jorge de Ruivães, Balthesar, foi padrinho em 1691 (PAR-0153); a mãe
     não é nomeada, por isso não entra aqui. [PISTA, não guardada] O lado da recolha relata um
     registo de 1684 que nomeia o casal e Anna, irmã de Gonçalo (casada em 1690).
+- text: >-
+    2026-12-21 (drop 70e95afa…): PRB-0024 (ANTT JIM-JJU mç. 187 n.º 10, the 1805–1808 habilitação of
+    the heirs of Domingos Rodrigues Valle's son Manoel) adds, in certified copies of 1805: the
+    couple's names in full in the copy of the 1714 marriage (m0072), and Domingos's children and his
+    being alive in 1756 (documented child above). It says nothing of Gonçalo Jorge and Maria
+    Gonçalves beyond the 1714 entry; their own marriage remains open between the 1655 and 1659
+    candidates.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa…): PRB-0024 (ANTT JIM-JJU mç. 187 n.º 10, a habilitação de
+    1805–1808 dos herdeiros de Manoel, filho de Domingos Rodrigues Valle) acrescenta, em certidões
+    de 1805: os nomes do casal por extenso na cópia do casamento de 1714 (m0072), e os filhos de
+    Domingos e o facto de estar vivo em 1756 (filho documentado acima). Nada diz de Gonçalo Jorge e
+    Maria Gonçalves além do assento de 1714; o casamento deles continua em aberto entre os
+    candidatos de 1655 e 1659.
+- text: >-
+    2026-12-21 (drop 70e95afa…, PRB-0023, checked on the image m0065): a
+    Braga certified copy (1785) of the Ruivães baptism of 14 February 1699 names "Salvador
+    Rodrigues, e Izabel Rodrigues solteiros filhos de Gonçalo Jorge ja defunto, e de sua molher
+    Maria Gonçalves" as godparents of Izabel, daughter of Gonçalo Rodrigues (P-0088). If, as is
+    likely, the couple is F-0079 [INFERENCE, strong: same names and villa, and godparents to Gonçalo
+    Rodrigues's child], it adds two children (documented above) and places Gonçalo Jorge's death
+    before 14 February 1699 (recorded on P-0156 as a probable bound, not an event). It does not decide the
+    1655/1659 marriage question. The 1691 copy (m0064) repeats "Balthazar filho de Gonçalo Jorge de
+    Reyvaes" (PAR-0153); his mother is still not named, so he stays out.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa…, PRB-0023, conferida na imagem m0065): uma certidão de Braga (1785) do batismo de Ruivães de 14 de fevereiro de 1699 nomeia
+    "Salvador Rodrigues, e Izabel Rodrigues solteiros filhos de Gonçalo Jorge ja defunto, e de sua
+    molher Maria Gonçalves" como padrinhos de Izabel, filha de Gonçalo Rodrigues (P-0088). Se, como
+    é provável, o casal é o de F-0079 [INFERÊNCIA, forte: mesmos nomes e vila, e padrinhos de uma
+    filha de Gonçalo Rodrigues], acrescenta dois filhos (documentados acima) e situa a morte de
+    Gonçalo Jorge antes de 14 de fevereiro de 1699 (registado em P-0156 como limite provável, não como evento). Não decide a
+    questão dos casamentos de 1655/1659. A cópia de 1691 (m0064) repete "Balthazar filho de Gonçalo
+    Jorge de Reyvaes" (PAR-0153); a mãe continua sem nome, por isso ele fica de fora.

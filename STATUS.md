@@ -28,10 +28,10 @@ processes drops as AGENTS.md ("Processing a retrieval drop") sets out and works 
 _Resume checkpoint refreshed 2026-12-21._ Ordered queue; per-record detail lives in
 `data/record-coverage.yaml`, archive replies in `logs/correspondence-log.md`.
 
-0. **Next** (LOG 2026-12-21; drop `dfb7e146…`): the owner's decisions on the drafted requests (Argirita parish: the
-   marriage and Simplício's baptism; ACMRJ: the 1871 dispensation process; AHMPAJS: Ana Quitéria's 1865 inventário) and
-   on the AEAM request (producer's `correspondence/aeam-mariana-toledo-apex.md`), which asks for a Vila Rica baptism and
-   must be re-aimed at São João del-Rei (correction C5; nothing sent). **Free at a FamilySearch Center** (the Argirita
+0. **Next** (LOG 2026-12-21; drops `dfb7e146…`, `70e95afa…`): the owner's decisions on the drafted requests (Argirita
+   parish: the marriage and Simplício's baptism; ACMRJ: the 1871 dispensation process; AHMPAJS: Ana Quitéria's 1865
+   inventário, with her 1854 will) and on the AEAM request (producer's `correspondence/aeam-mariana-toledo-apex.md`; its
+   São João del-Rei correction is drafted, to send only if the archive answers or the FamilySearch read fails; nothing sent). **Free at a FamilySearch Center** (the Argirita
    civil registers are Center-only): DGS 8161440 items 4–5 (births 1889–c.1892 — a child of Simplício × Eliza would name
    the paternal grandparents), DGS 8161442 image 01045 (the 1895 death of a Francisca Leocadia de Toledo, possibly
    Eliza's sister [index lead]) and the Óbitos index (items 4–12), DGS 8161441 items 10–12 (marriages 1889–1914).
@@ -78,13 +78,15 @@ _Resume checkpoint refreshed 2026-12-21._ Ordered queue; per-record detail lives
 6. **Colonial Toledo ancestry (2026-12-21):** Rodrigues Valle on Ruivães registers to generation 13 (P-0001 = 1; the
    producer's "12"); Izabel Ribeira's four grandparents (Machado Pestana of Rosais, São Jorge; Garcia Fontoura × Ribeira
    de Lima); the Toledo apex at São João del-Rei (F-0045, confirmed); the Mello × Cordeira parents via Viana and Manga
-   (blog photographs, capped at strong-evidence). _Next:_ Joaquim José's baptism and Gaspar × Gertrudes's marriage at São
-   João del-Rei first; the per-record queue is in `record-coverage` (P-0057, P-0078, P-0079, P-0092, P-0093).
+   (blog photographs, capped at strong-evidence); the Lisbon cases of the Ruivães heirs of Inácio Rodrigues Guimarães
+   (1783–86, PRB-0023) and of Manoel Rodrigues Valle (1805–08, PRB-0024). _Next:_ Joaquim José's baptism and Gaspar ×
+   Gertrudes's marriage at São João del-Rei first — a paced, page-by-page FamilySearch read (rate warnings 2026-12-20) that
+   the owner starts; the per-record queue is in `record-coverage` (P-0057, P-0078, P-0079, P-0092, P-0093).
 
 ## Current blockers and dependencies
 
-- **Handoff (2026-12-21):** drop `dfb7e146…` (generated 2026-12-20) pinned and value-gated 2026-12-21: 110 producer
-  scans — 105 promoted (PRB-0020–0022, PAR-0151–0180, GOV-0014–0015), 4 reviewed-lead, 1 FAN (LOG 2026-12-21).
+- **Handoff (2026-12-21):** drops `dfb7e146…` and `70e95afa…` value-gated 2026-12-21: 430 producer scans — 413
+  promoted (PRB-0020–0024, PAR-0151–0180, GOV-0014–0015), 12 reviewed, 4 reviewed-lead, 1 FAN (LOG 2026-12-21).
 - **Simplício (P-0016) parentage bridge:** the decisive Simplício × Eliza marriage book is at the Argirita parish
   (C-014), not digitised; access is being pursued by the retrieval side, and any paid search needs the owner's
   authorisation. Juiz de Fora holds the Mar de Espanha and Taruaçu registers (Mar de Espanha 1864–69 queued as

@@ -11,6 +11,7 @@ name_variants:
   - PAR-0034
   - PAR-0036
   - PAR-0158
+  - PRB-0023
 - value: Joana Gonçalues
   type: source
   source_ids:
@@ -19,7 +20,11 @@ name_variants:
   type: source
   source_ids:
   - PAR-0157
-  note: The infant in her own 1686 baptism.
+  - PRB-0024
+  note: >-
+    The infant in her own 1686 baptism (PAR-0157); "Joanna filha d[e] Maria Fernandez viuva do lugar
+    da Quintam", godmother of her nephew José on 25 November 1714 (PRB-0024, m0080, a Braga certified
+    copy of 1805).
 - value: Joanna Gonçalves de Eusébia
   type: alias
   source_ids:
@@ -86,12 +91,59 @@ notes:
     primo-irmão materno de João Valle, não irmão (correção C10). [PISTA, não guardada] Foi madrinha
     a 25 de novembro de 1714 do primeiro filho de Izabel como "Joanna filha [de] Maria Fernandes
     veuva do lugar da Quintam" (cópia certificada da ANTT, relatada pelo lado da recolha).
+- text: >-
+    Superseded 2026-12-21 (drop 70e95afa…): the "[LEAD, not held]" of the previous note is now held.
+    PRB-0024 (ANTT JIM-JJU mç. 187 n.º 10, the 1805–1808 habilitação of the heirs of her nephew
+    Manoel Rodrigues Valle) contains the Braga certified copy (13 December 1805) of the baptism of
+    José, first son of her sister Izabel and Domingos Rodrigues Valle, born 9 November and baptised
+    25 November 1714 at Ruivães: "Foraõ padrinhos Joaõ Baptista Lobraõ [e] Almeida [da] mesma Villa
+    e Joanna filha d[e] Maria Fernandez viuva do lugar da Quintam desta mesma freguezia" (m0080,
+    read on the image). That this godmother is P-0081 rests on her name, her mother's name and
+    lugar, and her being the sister of the baby's mother [INFERENCE, strong]; she was then 28 and
+    unmarried. The same case documents her sister Izabel's children José (1714), Manoel (1719) and
+    Maria (1724); Manoel, who died single at Barbacena in 1793, was her son João Rodrigues Valle's
+    (P-0078) first cousin.
+  text_pt: >-
+    Superado em 2026-12-21 (entrega 70e95afa…): a "[PISTA, não guardada]" da nota anterior está
+    agora guardada. PRB-0024 (ANTT JIM-JJU mç. 187 n.º 10, a habilitação de 1805–1808 dos herdeiros
+    do sobrinho Manoel Rodrigues Valle) contém a certidão de Braga (13 de dezembro de 1805) do
+    batismo de José, primeiro filho da irmã Izabel e de Domingos Rodrigues Valle, nascido a 9 e
+    batizado a 25 de novembro de 1714 em Ruivães: "Foraõ padrinhos Joaõ Baptista Lobraõ [e] Almeida
+    [da] mesma Villa e Joanna filha d[e] Maria Fernandez viuva do lugar da Quintam desta mesma
+    freguezia" (m0080, lido na imagem). Que esta madrinha seja P-0081 assenta no nome, no nome e
+    lugar da mãe e em ser irmã da mãe da criança [INFERÊNCIA, forte]; tinha então 28 anos e era
+    solteira. O mesmo processo documenta os filhos da irmã Izabel, José (1714), Manoel (1719) e
+    Maria (1724); Manoel, que morreu solteiro em Barbacena em 1793, era primo-irmão do filho dela,
+    João Rodrigues Valle (P-0078).
+- text: >-
+    2026-12-21 (drop 70e95afa…, PRB-0023, checked on the images m0032, m0052,
+    m0065): mother of the petitioner Anna Rodrigues, whose certified baptism reads "Anna
+    filha legitima de João Rodrigues, e de sua mulher Joanna Gonçalves desta Villa" (born 28
+    February 1724; m0051–m0052); "filha de João Rodrigues da Euzebia e de sua Mulher Joanna
+    Gonçalves ja defuntos" (witnesses, 26 August 1785, m0032; Ouvidor, 5 September 1785, m0035) —
+    dead by 1785, as her 1762 burial shows (PAR-0158). Anna could not read or write in January 1786
+    and was still unmarried in 1786 (m0084, m0095). The Promotor Fiscal asked on 30 May 1786
+    for the certificates of Joanna's marriage and death (m0097); none was filed.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa…, PRB-0023, conferida nas imagens
+    m0032, m0052, m0065): mãe da justificante Anna Rodrigues, cuja certidão de batismo diz "Anna
+    filha legitima de João Rodrigues, e de sua mulher Joanna Gonçalves desta Villa" (nascida a 28 de
+    fevereiro de 1724; m0051–m0052); "filha de João Rodrigues da Euzebia e de sua Mulher Joanna
+    Gonçalves ja defuntos" (testemunhas, 26 de agosto de 1785, m0032; Ouvidor, 5 de setembro de
+    1785, m0035) — falecida antes de 1785, como mostra o óbito de 1762 (PAR-0158). Anna não sabia
+    ler nem escrever em janeiro de 1786 e continuava solteira em 1786 (m0084, m0095, segundo S1). O
+    Promotor Fiscal pediu a 30 de maio de 1786 as certidões do casamento e do óbito de Joanna
+    (m0097, segundo S1); nenhuma foi junta.
 profile: >-
   ## Interesting facts
 
   - **[PROVEN]** Born on 28 February 1686 in the lugar da Quintã and baptised on 4 March (PAR-0157);
   married at thirty in 1716 (PAR-0036); a widow for seven years after 1755; buried in the churchyard
   on 21 March 1762 (PAR-0158).
+
+  - **[PROVEN]** At twenty-eight, still unmarried, she stood godmother to her sister Izabel's first
+  son José on 25 November 1714, written "Joanna filha d[e] Maria Fernandez viuva do lugar da
+  Quintam" — her father already dead (PRB-0024, m0080, a certified copy of 1805; identity STRONG).
 
   - **[PROVEN]** Before she died she made a deed of dowry to her son Antonio and his wife, and her
   burial entry points to it for her pious bequests (PAR-0158): the house's goods passed by deed to
@@ -126,20 +178,28 @@ profile: >-
 
   ## Family and social network
 
-  - **Parents:** Domingos Gonçalves da Quintã × Maria Fernandes (F-0044) [PROVEN].
+  - **Parents:** Domingos Gonçalves da Quintã × Maria Fernandes (F-0044) [PROVEN]; her mother was a
+  widow by November 1714 (PRB-0024).
 
-  - **Sister:** Izabel Gonçalves, who married Domingos Rodrigues Valle in 1714 (PAR-0160).
+  - **Sister:** Izabel Gonçalves, who married Domingos Rodrigues Valle in 1714 (PAR-0160). Izabel's
+  children, documented in certified copies (PRB-0024): José (b. 1714, her godson), Manoel (b. 1719),
+  who emigrated to Minas and died single at Barbacena in 1793, and Maria (b. 1724) [PROVEN].
 
   - **Husband:** João Rodrigues (P-0080, 1691–1755).
 
-  - **Children held:** João Rodrigues Valle (P-0078, b. 1728), Anna, Antonio (PAR-0035, PAR-0162,
-  PAR-0158).
+  - **Children held:** João Rodrigues Valle (P-0078, b. 1728); Anna (b. 28 February 1724; unmarried
+  in 1786; could not read or write), who claimed her legacy from her uncle Inácio in Lisbon in
+  1785–1786 (PRB-0023); Antonio (PAR-0035, PAR-0162, PAR-0158).
 
   ## What we can extrapolate
 
   - **Two sisters of the Quintã married into one family.** Izabel took the uncle (1714), Joanna the
   nephew (1716). Families of the same parish, already related in the fourth degree, joined twice in
   two years. [INFERRED from PAR-0160, PAR-0036]
+
+  - **Each sister sent a son to the Borda do Campo.** Her son João and Izabel's son Manoel — first
+  cousins — both settled in the Barbacena district; Manoel's will of 1793 left masses and dowries to
+  Ruivães (PRB-0024). [PROVEN for the facts; the shared route INFERRED]
 
   - **No held record brings her emigrant son back.** No record places João Valle in Ruivães after
   his departure; he married in Minas in 1751 and his will was made there. [INFERRED — absence in
@@ -155,7 +215,9 @@ profile: >-
   PAR-0158 (burial 1762) · PAR-0160 (sister Izabel's marriage 1714) · PAR-0162 (brother-in-law
   Inácio's will) · PAR-0163 (son João's will 1781) · PAR-0034 (son's marriage certidão 1751) ·
   PAR-0164 (the original register entry of that marriage, naming her) · PAR-0165, PAR-0049
-  (grandchildren's baptisms of 1751 and 1764 naming her).
+  (grandchildren's baptisms of 1751 and 1764 naming her) · PRB-0024 (1805–1808 habilitação of her
+  nephew Manoel's heirs — the 1714 baptism where she is godmother) · PRB-0023 (the 1783–1786 Lisbon
+  justification of Inácio's heirs: her daughter Anna's baptism).
 
   ## Regional and migration context
 
@@ -182,6 +244,10 @@ profile_pt: >-
   - **[PROVEN]** Nascida a 28 de fevereiro de 1686 no lugar da Quintã e batizada a 4 de março
   (PAR-0157); casada aos trinta anos em 1716 (PAR-0036); viúva sete anos depois de 1755; sepultada
   no adro a 21 de março de 1762 (PAR-0158).
+
+  - **[PROVEN]** Aos vinte e oito anos, ainda solteira, foi madrinha do primeiro filho da irmã
+  Izabel, José, a 25 de novembro de 1714, escrita "Joanna filha d[e] Maria Fernandez viuva do lugar
+  da Quintam" — o pai já morto (PRB-0024, m0080, certidão de 1805; identidade STRONG).
 
   - **[PROVEN]** Antes de morrer fez escritura de dote ao filho Antonio e à mulher dele, e o assento
   de óbito remete para ela quanto aos legados pios (PAR-0158): os bens da casa passaram por
@@ -216,20 +282,28 @@ profile_pt: >-
 
   ## Família e rede social
 
-  - **Pais:** Domingos Gonçalves da Quintã × Maria Fernandes (F-0044) [PROVEN].
+  - **Pais:** Domingos Gonçalves da Quintã × Maria Fernandes (F-0044) [PROVEN]; a mãe era viúva em
+  novembro de 1714 (PRB-0024).
 
-  - **Irmã:** Izabel Gonçalves, que casou com Domingos Rodrigues Valle em 1714 (PAR-0160).
+  - **Irmã:** Izabel Gonçalves, que casou com Domingos Rodrigues Valle em 1714 (PAR-0160). Os filhos
+  de Izabel, documentados em certidões (PRB-0024): José (n. 1714, seu afilhado), Manoel (n. 1719),
+  que emigrou para Minas e morreu solteiro em Barbacena em 1793, e Maria (n. 1724) [PROVEN].
 
   - **Marido:** João Rodrigues (P-0080, 1691–1755).
 
-  - **Filhos guardados:** João Rodrigues Valle (P-0078, n. 1728), Anna, Antonio (PAR-0035, PAR-0162,
-  PAR-0158).
+  - **Filhos guardados:** João Rodrigues Valle (P-0078, n. 1728); Anna (n. 28 de fevereiro de 1724;
+  solteira em 1786; não sabia ler nem escrever), que reclamou em Lisboa em 1785–1786 o legado do tio
+  Inácio (PRB-0023); Antonio (PAR-0035, PAR-0162, PAR-0158).
 
   ## O que podemos extrapolar
 
   - **Duas irmãs da Quintã casaram na mesma família.** Izabel com o tio (1714), Joanna com o
   sobrinho (1716). Famílias da mesma freguesia, já aparentadas em quarto grau, uniram-se duas vezes
   em dois anos. [INFERRED de PAR-0160, PAR-0036]
+
+  - **Cada irmã mandou um filho para a Borda do Campo.** O filho dela, João, e o filho de Izabel,
+  Manoel — primos-irmãos — fixaram-se ambos no distrito de Barbacena; o testamento de Manoel de 1793
+  deixou missas e dotes a Ruivães (PRB-0024). [PROVEN quanto aos factos; o caminho comum é INFERRED]
 
   - **Nenhum registo guardado traz de volta o filho emigrante.** Nenhum registo põe João Valle em
   Ruivães depois da partida; casou em Minas em 1751 e o testamento foi feito lá. [INFERRED — só
@@ -245,7 +319,9 @@ profile_pt: >-
   PAR-0158 (óbito 1762) · PAR-0160 (casamento da irmã Izabel 1714) · PAR-0162 (testamento do cunhado
   Inácio) · PAR-0163 (testamento do filho João 1781) · PAR-0034 (certidão de casamento do filho
   1751) · PAR-0164 (o assento original desse casamento, que a nomeia) · PAR-0165, PAR-0049 (batismos
-  de netos, 1751 e 1764, que a nomeiam).
+  de netos, 1751 e 1764, que a nomeiam) · PRB-0024 (habilitação de 1805–1808 dos herdeiros do
+  sobrinho Manoel — o batismo de 1714 em que é madrinha) · PRB-0023 (a justificação de 1783–1786 em
+  Lisboa dos herdeiros de Inácio: o batismo da filha Anna).
 
   ## Contexto regional e migratório
 

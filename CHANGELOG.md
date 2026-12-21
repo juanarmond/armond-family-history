@@ -5,6 +5,25 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — Two Lisbon cases of the Ruivães heirs; whole-entry re-readings of the colonial records (2026-12-21)
+
+- Retrieval drop `70e95afa…` value-gated (320 producer scans: 308 promoted, 12 reviewed); evidence transfer authorised
+  by the owner ("please do your work"), every copy SHA-256-checked against the producer file.
+- New sources PRB-0023 (ANTT, Juízo da Índia e Mina, Justificações Ultramarinas, mç. 148 n.º 7: the 1783–1786
+  justificação of the Ruivães heirs of Alferes Inácio Rodrigues Guimarães, 102 pages) and PRB-0024 (mç. 187 n.º 10: the
+  1805–1808 habilitação of the heirs of Manoel Rodrigues Valle, d. Barbacena 1793, with his will, 206 pages), each with
+  one page-by-page transcription made from the images. The companion 1808 justificação (Terras Diversas mç. 5 n.º 3) was
+  read and not promoted.
+- From them: João Rodrigues Valle's sister Anna (b. 1724) and four more collaterals as documented children (F-0039,
+  F-0043, F-0079); the name form "João Rodrigues da Euzebia" (P-0080); Domingos Gonçalves's death narrowed to before 25
+  November 1714 (E-0176); Gonçalo Jorge probably dead by 1699 (P-0156, inference).
+- Re-read on the images against the drop's whole-entry readings (22 held records): Eusébia Francisca made a deed to her
+  son and daughter-in-law, not a will (PAR-0155, E-0174, P-0089); Ignacio Rodrigues Valle was born on 22 (not 24)
+  November 1754 (PAR-0166, F-0038); the 1764 Nazaré marriage was licensed by the pároco, at midday (PAR-0174); GOV-0014
+  and GOV-0015 transcribed in full; "Domingos Pires Lima" (P-0168); the 1821 Carolina possibly Carolina Leopoldina
+  Marques (P-0056, P-0027, F-0027, hedged). record-coverage (P-0078, P-0079, P-0016), STATUS, LOG, the family story
+  (EN/PT) and one What's-new entry follow.
+
 ### Changed — The Pages site publishes reduced copies of oversized scans (2026-12-21)
 
 - The built site had grown to about 1.07 GB, past GitHub Pages' 1 GB limit, almost all of it full-resolution scans.

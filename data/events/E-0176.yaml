@@ -4,12 +4,14 @@ event_type: death
 date:
   kind: before
   text: >-
-    Before 13 May 1716 (called "já defunto" at his daughter Joanna's marriage)
-  latest: 1716
+    Before 25 November 1714 (his wife called a widow when their daughter Joanna stood godmother)
+  latest: 1714
   calculation: >-
-    PAR-0036 (13 May 1716): "Domingos gonçalves ia defunto"; his widow Maria Fernandes died "veuva"
-    in 1722 (PAR-0159). The 21 June 1714 marriage of his daughter Izabel (PAR-0160) does not call
-    him deceased.
+    PRB-0024 m0080 (Braga certified copy, 1805, of the Ruivães baptism of 25 November 1714): the
+    godmother is "Joanna filha d[e] Maria Fernandez viuva do lugar da Quintam" — his wife a widow
+    that day; he is not named, so the bound is derived from her widowhood. Earlier held bound:
+    PAR-0036 (13 May 1716), "Domingos gonçalves ia defunto". The 21 June 1714 marriage of his
+    daughter Izabel (PAR-0160) does not call him deceased; his widow died "veuva" in 1722 (PAR-0159).
 place_text: >-
   Not stated; he was of the lugar da Quintã, São Martinho de Ruivães, Arcebispado de Braga, Portugal
 participants:
@@ -19,18 +21,22 @@ status: confirmed
 source_ids:
 - PAR-0036
 - PAR-0159
+- PRB-0024
 notes:
 - text: >-
     Death of Domingos Gonçalves da Quintã (P-0090) before 13 May 1716, stated in his daughter's
-    marriage act (PAR-0036) and consistent with his widow's burial in 1722 (PAR-0159). [LEAD, not
-    held] The retrieval side reports an ANTT certified copy of a baptism of 25 November 1714 at
-    which Joanna stood godmother as "Joanna filha [de] Maria Fernandes veuva do lugar da Quintam",
-    which would narrow the death to between 21 June and 25 November 1714; not catalogued, so the
-    event keeps the held bound.
+    marriage act (PAR-0036) and consistent with his widow's burial in 1722 (PAR-0159). Narrowed
+    2026-12-21 (drop 70e95afa…) to before 25 November 1714: the ANTT certified copy of that day's
+    baptism, formerly a [LEAD, not held], is now catalogued (PRB-0024 m0080) and calls his wife
+    "viuva". Status stays confirmed for "before 1716" (PAR-0036, direct); the 1714 narrowing is
+    derived from her widowhood, and the death falls between 21 June 1714 (PAR-0160, not called
+    deceased — which does not prove he was alive) and 25 November 1714 at the latest.
   text_pt: >-
     Óbito de Domingos Gonçalves da Quintã (P-0090) antes de 13 de maio de 1716, declarado no ato de
-    casamento da filha (PAR-0036) e coerente com o enterro da viúva em 1722 (PAR-0159). [PISTA, não
-    guardada] O lado da recolha relata uma cópia certificada da ANTT de um batismo de 25 de novembro
-    de 1714 em que Joanna foi madrinha como "Joanna filha [de] Maria Fernandes veuva do lugar da
-    Quintam", o que estreitaria a morte para entre 21 de junho e 25 de novembro de 1714; não
-    catalogada, pelo que o evento mantém o limite guardado.
+    casamento da filha (PAR-0036) e coerente com o enterro da viúva em 1722 (PAR-0159). Estreitado
+    em 2026-12-21 (entrega 70e95afa…) para antes de 25 de novembro de 1714: a cópia certificada da
+    ANTT do batismo desse dia, antes uma [PISTA, não guardada], está agora catalogada (PRB-0024
+    m0080) e chama "viuva" à mulher. O estado mantém-se confirmed para "antes de 1716" (PAR-0036,
+    direto); o estreitamento de 1714 deriva da viuvez dela, e a morte fica entre 21 de junho de 1714
+    (PAR-0160, que não o diz defunto — o que não prova que estivesse vivo) e 25 de novembro de 1714,
+    no máximo.

@@ -21,6 +21,13 @@ name_variants:
   source_ids:
   - PAR-0160
   note: As the father in his daughter Izabel's 1714 marriage.
+- value: Domingos Gonçalvez da Quinta
+  type: source
+  source_ids:
+  - PRB-0024
+  note: >-
+    The 1805 Braga certified copy of Izabel's 1714 marriage: "Izabel Gonçalvez filha legitima de
+    Domingos Gonçalvez da Quinta, e de sua mulher Maria Fernandez" (m0072).
 event_ids:
 - E-0072
 - E-0171
@@ -67,6 +74,28 @@ notes:
     guardadas: Joanna (P-0081) e Izabel (documented_children de F-0044). [PISTA, não guardada] Morto
     em 25 de novembro de 1714, quando a viúva é chamada "veuva" numa cópia certificada da ANTT de um
     batismo (relatada pelo lado da recolha); o limite guardado é 13 de maio de 1716.
+- text: >-
+    Superseded 2026-12-21 (drop 70e95afa…): the "[LEAD, not held]" of the previous note is now held.
+    PRB-0024 (ANTT JIM-JJU mç. 187 n.º 10) contains the 1805 Braga certified copy of the baptism of
+    his grandson José, son of Izabel, on 25 November 1714, whose godmother was "Joanna filha d[e]
+    Maria Fernandez viuva do lugar da Quintam" (m0080): his wife was a widow that day, so he died
+    before 25 November 1714. This is derived from her widowhood — the record does not mention him —
+    and it is firmer than the held bound of 13 May 1716 (PAR-0036), which it narrows; E-0176 now
+    carries the narrowed bound. His daughter Izabel's marriage of 21 June 1714 does
+    not call him dead (PAR-0160), so he probably died between June and November 1714 — but the
+    absence of "defunto" in June is not proof that he was alive [INFERENCE]. The same case names him
+    again in a copy of Izabel's marriage (m0072).
+  text_pt: >-
+    Superado em 2026-12-21 (entrega 70e95afa…): a "[PISTA, não guardada]" da nota anterior está
+    agora guardada. PRB-0024 (ANTT JIM-JJU mç. 187 n.º 10) contém a certidão de Braga de 1805 do
+    batismo do neto José, filho de Izabel, a 25 de novembro de 1714, cuja madrinha foi "Joanna filha
+    d[e] Maria Fernandez viuva do lugar da Quintam" (m0080): a mulher dele era viúva nesse dia, pelo
+    que ele morreu antes de 25 de novembro de 1714. Isto deriva da viuvez dela — o registo não o
+    menciona — e é mais firme que o limite guardado de 13 de maio de 1716 (PAR-0036), que estreita;
+    E-0176 tem agora o limite estreitado. O casamento da filha Izabel a 21 de junho de 1714 não
+    o dá por defunto (PAR-0160), pelo que provavelmente morreu entre junho e novembro de 1714 — mas
+    a ausência de "defunto" em junho não prova que estivesse vivo [INFERÊNCIA]. O mesmo processo
+    volta a nomeá-lo numa cópia do casamento de Izabel (m0072).
 deliberate_omissions:
 - field: parents
   reason: >-
@@ -82,9 +111,13 @@ deliberate_omissions:
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** Three records name him, all through his daughters: Joanna's baptism (1686),
-  Izabel's marriage (1714) and Joanna's marriage (1716), by which date he was "ia defunto"
-  (PAR-0157, PAR-0160, PAR-0036).
+  - **[PROVEN]** Three original records name him, all through his daughters: Joanna's baptism
+  (1686), Izabel's marriage (1714) and Joanna's marriage (1716), by which date he was "ia defunto"
+  (PAR-0157, PAR-0160, PAR-0036). A certified copy of 1805 names him a fourth time (PRB-0024).
+
+  - **[PROVEN]** He was dead within months of Izabel's wedding: on 25 November 1714, at the baptism
+  of Izabel's first son, his wife was already "Maria Fernandez viuva do lugar da Quintam", and their
+  daughter Joanna was the godmother (PRB-0024, m0080).
 
   - **[PROVEN]** His two daughters married an uncle and a nephew of the same family in two
   successive years, the first marriage needing a papal dispensation for kinship in the fourth degree
@@ -95,14 +128,16 @@ profile: >-
 
   ## Identity
 
-  **Domingos Gonçalves** "da Quintã", of the lugar da Quintã, São Martinho de Ruivães. Juan's
-  8×-great-grandfather by the modelled chain.
+  **Domingos Gonçalves** "da Quintã" ("Domingos Gonçalvez da Quinta" in the 1805 copy), of the lugar
+  da Quintã, São Martinho de Ruivães. Juan's 8×-great-grandfather by the modelled chain.
 
   - **Marriage:** to Maria Fernandes (P-0091); their own act not found [OPEN]; the union is
   confirmed by three records (F-0044).
 
-  - **Death:** before 13 May 1716 (PAR-0036, "Domingos Gonçalves ia defunto"; E-0176). Not called
-  deceased at Izabel's marriage on 21 June 1714 (PAR-0160). [LEAD] dead by 25 November 1714.
+  - **Death:** before 25 November 1714, when his wife is called a widow (PRB-0024, m0080) — derived
+  from her widowhood, not stated; superseding the bound of 13 May 1716 (PAR-0036, "Domingos
+  Gonçalves ia defunto"; E-0176, narrowing proposed). Not called deceased at Izabel's marriage on 21
+  June 1714 (PAR-0160), so probably dead between June and November 1714 [INFERRED].
 
   - **Birth, parents:** unknown [OPEN].
 
@@ -115,19 +150,26 @@ profile: >-
 
   ## Family and social network
 
-  - **Wife:** Maria Fernandes (P-0091), a widow until 1722.
+  - **Wife:** Maria Fernandes (P-0091), a widow from 1714 until 1722.
 
   - **Daughters held:** **Joanna** (P-0081, b. 1686), who married João Rodrigues in 1716 — our line;
   **Izabel**, who married Domingos Rodrigues Valle in 1714 (PAR-0160).
+
+  - **Grandchildren by Izabel** (certified copies in PRB-0024): José (b. 1714), Manoel (b. 1719) and
+  Maria (b. 1724) [PROVEN]. Izabel's family still held the Quintã house in 1806, when her grandson
+  Domingos lived in "a Caza … aonde nasceo" his uncle Manoel (PRB-0024, m0061) [PROVEN; that it was
+  this Quintã house INFERRED from the lugar].
 
   - **A son** is implied by his widow's deed to "seu filho e nora" in 1722 (PAR-0159), name not
   given. [INFERRED]
 
   ## What we can extrapolate
 
-  - **His grandson Manoel Rodrigues Valle** (Izabel's son) went to Minas like Joanna's son João
-  Valle, and was buried at Barbacena in 1793 (reported by the retrieval side). Both of the Quintã
-  sisters thus sent a son to the same Brazilian parish. [INFERRED]
+  - **Both of his daughters sent a son to the same corner of Minas.** Joanna's son João Rodrigues
+  Valle (P-0078) settled at the Borda do Campo; Izabel's son Manoel Rodrigues Valle died single at
+  Barbacena in 1793, leaving legacies to his kin in Ruivães and dowries for orphan girls of the
+  parish, "preferidas as orfãs que forem conhecidas de gente minhas parentas" (PRB-0024). The two
+  emigrants were first cousins. [PROVEN for the facts; the shared emigration route INFERRED]
 
   ## What changed on 2026-12-21
 
@@ -136,6 +178,9 @@ profile: >-
   Joanna's own baptism (1686), which names him "D.os Glz da quintam", and Izabel's 1714 marriage,
   which proves the second daughter and the kinship with the Rodrigues of the villa. [PROVEN]
 
+  - The 1805–1808 ANTT habilitação of Manoel Rodrigues Valle's heirs (PRB-0024) moved his death back
+  to before 25 November 1714. [PROVEN record; the date derived]
+
   - The fourth-degree consanguinity dispensed in 1714 means that Izabel and Domingos Rodrigues Valle
   shared a great-great-grandparent: the Quintã and the villa families had a common ancestor about
   four generations back, in the early 1600s. Who that was is unknown until the Braga dispensation
@@ -143,13 +188,16 @@ profile: >-
 
   ## Open questions
 
-  - His baptism, marriage and burial; the 1714 Braga dispensation papers, which would name the
-  common ancestors linking his family to Gonçalo Jorge's. [OPEN]
+  - His baptism, marriage and burial (a burial between June and November 1714 in the Ruivães
+  deaths); the 1714 Braga dispensation papers, which would name the common ancestors linking his
+  family to Gonçalo Jorge's. [OPEN]
 
   ## Sources held (this repository)
 
   - PAR-0157 (daughter Joanna's baptism 1686) · PAR-0160 (daughter Izabel's marriage 1714) ·
-  PAR-0036 (daughter Joanna's marriage 1716) · PAR-0159 (his widow's burial 1722).
+  PAR-0036 (daughter Joanna's marriage 1716) · PAR-0159 (his widow's burial 1722) · PRB-0024
+  (1805–1808 habilitação of his grandson Manoel's heirs — certified copies of Izabel's marriage and
+  of the 1714 baptism where his wife is a widow).
 
   ## Regional and migration context
 
@@ -169,9 +217,13 @@ profile: >-
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** Três registos nomeiam-no, todos através das filhas: o batismo de Joanna (1686), o
-  casamento de Izabel (1714) e o casamento de Joanna (1716), data em que já era "ia defunto"
-  (PAR-0157, PAR-0160, PAR-0036).
+  - **[PROVEN]** Três registos originais nomeiam-no, todos através das filhas: o batismo de Joanna
+  (1686), o casamento de Izabel (1714) e o casamento de Joanna (1716), data em que já era "ia
+  defunto" (PAR-0157, PAR-0160, PAR-0036). Uma certidão de 1805 nomeia-o uma quarta vez (PRB-0024).
+
+  - **[PROVEN]** Morreu poucos meses depois do casamento de Izabel: a 25 de novembro de 1714, no
+  batismo do primeiro filho de Izabel, a mulher já era "Maria Fernandez viuva do lugar da Quintam",
+  e a filha Joanna foi a madrinha (PRB-0024, m0080).
 
   - **[PROVEN]** As duas filhas casaram com um tio e um sobrinho da mesma família em dois anos
   seguidos, o primeiro casamento com dispensa papal de parentesco em quarto grau (PAR-0160): a casa
@@ -182,15 +234,17 @@ profile_pt: >-
 
   ## Identidade
 
-  **Domingos Gonçalves** "da Quintã", do lugar da Quintã, São Martinho de Ruivães. Nonavô (8×) de
-  Juan pela cadeia modelada.
+  **Domingos Gonçalves** "da Quintã" ("Domingos Gonçalvez da Quinta" na cópia de 1805), do lugar da
+  Quintã, São Martinho de Ruivães. Nonavô (8×) de Juan pela cadeia modelada.
 
   - **Casamento:** com Maria Fernandes (P-0091); o ato não foi encontrado [OPEN]; a união é
   confirmada por três registos (F-0044).
 
-  - **Óbito:** antes de 13 de maio de 1716 (PAR-0036, "Domingos Gonçalves ia defunto"; E-0176). Não
-  é dado por defunto no casamento de Izabel a 21 de junho de 1714 (PAR-0160). [PISTA] morto em 25 de
-  novembro de 1714.
+  - **Óbito:** antes de 25 de novembro de 1714, quando a mulher é dita viúva (PRB-0024, m0080) —
+  derivado da viuvez dela, não declarado; supera o limite de 13 de maio de 1716 (PAR-0036, "Domingos
+  Gonçalves ia defunto"; E-0176, estreitamento proposto). Não é dado por defunto no casamento de
+  Izabel a 21 de junho de 1714 (PAR-0160), pelo que provavelmente morreu entre junho e novembro de
+  1714 [INFERRED].
 
   - **Nascimento, pais:** desconhecidos [OPEN].
 
@@ -203,19 +257,27 @@ profile_pt: >-
 
   ## Família e rede social
 
-  - **Mulher:** Maria Fernandes (P-0091), viúva até 1722.
+  - **Mulher:** Maria Fernandes (P-0091), viúva de 1714 a 1722.
 
   - **Filhas guardadas:** **Joanna** (P-0081, n. 1686), que casou com João Rodrigues em 1716 — a
   nossa linha; **Izabel**, que casou com Domingos Rodrigues Valle em 1714 (PAR-0160).
+
+  - **Netos por Izabel** (certidões em PRB-0024): José (n. 1714), Manoel (n. 1719) e Maria (n. 1724)
+  [PROVEN]. A família de Izabel ainda tinha a casa da Quintã em 1806, quando o neto dela, Domingos,
+  vivia na "Caza … aonde nasceo" o tio Manoel (PRB-0024, m0061) [PROVEN; que fosse esta casa da
+  Quintã é INFERRED pelo lugar].
 
   - **Um filho** supõe-se pela escritura da viúva a "seu filho e nora" em 1722 (PAR-0159), sem nome.
   [INFERRED]
 
   ## O que podemos extrapolar
 
-  - **O neto Manoel Rodrigues Valle** (filho de Izabel) foi para Minas como João Valle, filho de
-  Joanna, e foi sepultado em Barbacena em 1793 (relatado pelo lado da recolha). As duas irmãs da
-  Quintã mandaram assim um filho cada para a mesma freguesia brasileira. [INFERRED]
+  - **As duas filhas mandaram um filho cada para o mesmo canto de Minas.** O filho de Joanna, João
+  Rodrigues Valle (P-0078), fixou-se na Borda do Campo; o filho de Izabel, Manoel Rodrigues Valle,
+  morreu solteiro em Barbacena em 1793, deixando legados aos parentes de Ruivães e dotes para órfãs
+  da freguesia, "preferidas as orfãs que forem conhecidas de gente minhas parentas" (PRB-0024). Os
+  dois emigrantes eram primos-irmãos. [PROVEN quanto aos factos; o caminho comum de emigração é
+  INFERRED]
 
   ## O que mudou em 2026-12-21
 
@@ -224,6 +286,9 @@ profile_pt: >-
   batismo da própria Joanna (1686), que o nomeia "D.os Glz da quintam", e o casamento de Izabel em
   1714, que prova a segunda filha e o parentesco com os Rodrigues da vila. [PROVEN]
 
+  - A habilitação de 1805–1808 dos herdeiros de Manoel Rodrigues Valle na ANTT (PRB-0024) recuou a
+  morte dele para antes de 25 de novembro de 1714. [PROVEN quanto ao registo; a data derivada]
+
   - A consanguinidade em quarto grau dispensada em 1714 significa que Izabel e Domingos Rodrigues
   Valle partilhavam um trisavô: as famílias da Quintã e da vila tinham um antepassado comum cerca de
   quatro gerações acima, no início do século XVII. Quem era fica desconhecido até se lerem os papéis
@@ -231,13 +296,16 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - Batismo, casamento e óbito; os papéis da dispensa de 1714 em Braga, que nomeariam os
-  antepassados comuns que ligam a família dele à de Gonçalo Jorge. [OPEN]
+  - Batismo, casamento e óbito (um enterro entre junho e novembro de 1714 nos óbitos de Ruivães); os
+  papéis da dispensa de 1714 em Braga, que nomeariam os antepassados comuns que ligam a família dele
+  à de Gonçalo Jorge. [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
   - PAR-0157 (batismo da filha Joanna 1686) · PAR-0160 (casamento da filha Izabel 1714) · PAR-0036
-  (casamento da filha Joanna 1716) · PAR-0159 (óbito da viúva 1722).
+  (casamento da filha Joanna 1716) · PAR-0159 (óbito da viúva 1722) · PRB-0024 (habilitação de
+  1805–1808 dos herdeiros do neto Manoel — certidões do casamento de Izabel e do batismo de 1714 em
+  que a mulher é viúva).
 
   ## Contexto regional e migratório
 

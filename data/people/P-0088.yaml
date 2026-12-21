@@ -22,6 +22,18 @@ name_variants:
   type: source
   source_ids:
   - PAR-0152
+  - PRB-0023
+  note: >-
+    His 1690 marriage (PAR-0152); "filho Legitimo de Gonçalo Roiz, e Euzebia Fran.ca" in Anna
+    Rodrigues's petition of 1785 (PRB-0023, m0063).
+- value: Gonçalo Rodrigues
+  type: source
+  source_ids:
+  - PRB-0023
+  note: >-
+    "Gonçalo Rodrigues e Euzebia Francisca" in the 1785 Braga justification of his son Inácio's
+    baptism and filiation (PRB-0023, m0040–m0049) and in the certified copies of his children's
+    baptisms; "Gonçalo Rodrigues de Reyvaes" in the copy of the 1691 entry (m0064).
 - value: G.co Roiz
   type: source
   source_ids:
@@ -105,6 +117,30 @@ notes:
     Rodrigues Guimarães, Antonio e Izabel (documented_children de F-0043). Irmão: Domingos Rodrigues
     Valle (F-0079, PAR-0160). Os dois casamentos candidatos de um "G.lo Jorge" com uma "M.a Glz"
     (1655, 1659) não são promovidos: qual foi o da mãe dele está em aberto (ver P-0157).
+- text: >-
+    2026-12-21 (drop 70e95afa, PRB-0023). The 1783–1786 justification of the Ruivães heirs of his
+    son Inácio names him and his wife as "Gonçalo Rodrigues e sua molher Euzebia Francisca do lugar
+    da Vila" (the 1785 entry for Inácio, m0064), "moradores nesta Vila" (1699, m0065), and "cazados
+    e moradores que foraõ nesta Villa e freguezia de Saõ Martinho de Ruivaes" (the Reitor, 7
+    December 1785, m0048) — supporting correction C2 (of the villa, not "de Frades"). The witnesses
+    name six children — Inácio, João, José, Izabel, Manoel and Antonio (m0044–m0048); certified
+    copies give João's baptism (22 May 1691) and Izabel's (14 February 1699) (F-0043 documented
+    children). Eusébia was "viuva" on 27 April 1731 (m0072), consistent with his 1708 burial. The
+    1699 godparents Salvador and Izabel Rodrigues, "filhos de Gonçalo Jorge ja defunto, e de sua
+    molher Maria Gonçalves" [INFERENCE: probably his brother and sister], are noted on F-0043; the
+    record does not name his parents.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa, PRB-0023). A justificação de 1783–1786 dos herdeiros de Ruivães do
+    filho Inácio nomeia-o com a mulher como "Gonçalo Rodrigues e sua molher Euzebia Francisca do
+    lugar da Vila" (o assento de 1785 para Inácio, m0064), "moradores nesta Vila" (1699, m0065) e
+    "cazados e moradores que foraõ nesta Villa e freguezia de Saõ Martinho de Ruivaes" (o Reitor, 7
+    de dezembro de 1785, m0048) — o que apoia a correção C2 (da vila, não "de Frades"). As
+    testemunhas nomeiam seis filhos — Inácio, João, José, Izabel, Manoel e Antonio (m0044–m0048); as
+    certidões dão o batismo de João (22 de maio de 1691) e o de Izabel (14 de fevereiro de 1699)
+    (filhos documentados de F-0043). Eusébia era "viuva" a 27 de abril de 1731 (m0072), o que
+    concorda com o óbito dele em 1708. Os padrinhos de 1699, Salvador e Izabel Rodrigues, "filhos de
+    Gonçalo Jorge ja defunto, e de sua molher Maria Gonçalves" [INFERÊNCIA: provavelmente irmão e
+    irmã dele], ficam anotados em F-0043; o registo não nomeia os pais dele.
 profile: >-
   ## Interesting facts
 
@@ -117,14 +153,20 @@ profile: >-
   Roiz e de s.a molher Eurebia Fran.ca" of Ruivães, and left his house and slaves to Gonçalo's
   grandson João Rodrigues Valle (PAR-0162).
 
+  - **[PROVEN]** Seventy-seven years after his death the witnesses of a Lisbon case still named him
+  and his wife as "Gonçalo Rodrigues e Euzebia Francisca cazados e moradores que foraõ nesta Villa",
+  and listed six of their children — Inácio, João, José, Izabel, Manoel and Antonio (PRB-0023,
+  1785).
+
   - **[INFERRED]** Two corrections meet in him. The 2026-08 research placed him in the lugar de
   Frades and his wife outside the parish; both were misreadings. He was of the villa itself, and his
   wife's family was of Santa Leocádia, a lugar of the same parish (PAR-0152).
 
   ## Identity
 
-  **Gonçalo Rodrigues** (Gonçallo Roiz, G.co Roiz), of the villa of Ruivães, São Martinho de
-  Ruivães, Arcebispado de Braga. Juan's 8×-great-grandfather by the modelled chain.
+  **Gonçalo Rodrigues** (Gonçallo Roiz, G.co Roiz, Gonçalo Rodrigues de Reyvaes), of the villa of
+  Ruivães, São Martinho de Ruivães, Arcebispado de Braga. Juan's 8×-great-grandfather by the
+  modelled chain.
 
   - **Birth and baptism:** born and baptised 30 January 1660 at São Martinho de Ruivães, son of
   Gonçalo Jorge (P-0156) and Maria Gonçalves (P-0157); godparents João de Sampayo and Isabel de
@@ -153,13 +195,19 @@ profile: >-
 
   - **Wife:** Eusébia Francisca (P-0089), widow from 1708 to 1746.
 
-  - **Children held in records:** **João** (P-0080, b. 1691), our line; **Inácio Rodrigues
-  Guimarães** (Alferes, d. Borda do Campo 1760); **Antonio** (living in Portugal in 1758);
-  **Izabel** (a widow by 1758) (PAR-0153, PAR-0162). [LEADS, not held] Joseph (1693) and Manoel
-  (1696), and a sister Anna married in 1690 to Eusébia's brother Pedro Francisco.
+  - **Children held in records:** **João** (P-0080, b. 1691), our line; **José** (b. April 1693);
+  **Izabel** (bapt. 14 February 1699; wife of Domingos Gonçalves Figueira of the Quintã, a widow
+  from 1744, d. 1778); **Manoel**; **Antonio** (unmarried in 1731, living in Portugal in 1758);
+  **Inácio Rodrigues Guimarães** (Alferes, d. Borda do Campo 1760) (PAR-0153, PAR-0162, PRB-0023).
+  José's month comes from the 1785 certificate of the register; Manoel is attested only by the 1785
+  witnesses; Inácio's baptism is not in the register. [LEADS, not held] Manoel's baptism in 1696 and
+  Antonio's in 1706 (retrieval side), and a sister of Gonçalo's, Anna, married in 1690 to Eusébia's
+  brother Pedro Francisco.
 
   - **His son João's godfather** in 1691 was a Balthesar "f.o de G.co Jorge de Ruivais" — most
-  likely Gonçalo's own brother [INFERENCE] (PAR-0153).
+  likely Gonçalo's own brother [INFERENCE] (PAR-0153). In 1699 his daughter Izabel's godparents were
+  Salvador and Izabel Rodrigues, "filhos de Gonçalo Jorge ja defunto, e de sua molher Maria
+  Gonçalves" — probably his brother and sister too [INFERENCE] (PRB-0023).
 
   ## What we can extrapolate
 
@@ -179,11 +227,17 @@ profile: >-
 
   - The 1714 Braga dispensation papers would draw the common ancestors of the two families. [OPEN]
 
+  - Inácio's baptism (c. 1692–1700) is not in the Ruivães register: the keeper of the closed books
+  could not find it in 1785, and the entry written in its place records only a justification
+  (PRB-0023). [OPEN — likely lost]
+
   ## Sources held (this repository)
 
   - PAR-0151 (baptism 1660) · PAR-0152 (marriage 1690) · PAR-0153 (son João's baptism 1691) ·
   PAR-0154 (burial 1708) · PAR-0036 (son João's marriage 1716) · PAR-0160 (brother Domingos's
-  marriage 1714) · PAR-0162 (son Inácio's will 1758/1760).
+  marriage 1714) · PAR-0162 (son Inácio's will 1758/1760) · PRB-0023 (the 1783–1786 Lisbon
+  justification of Inácio's Ruivães heirs: the Braga justification of Inácio's filiation and
+  certified copies of the baptisms of João 1691 and Izabel 1699).
 
   ## Regional and migration context
 
@@ -214,14 +268,19 @@ profile_pt: >-
   molher Eurebia Fran.ca", de Ruivães, e deixou casa e escravos ao neto de Gonçalo, João Rodrigues
   Valle (PAR-0162).
 
+  - **[PROVEN]** Setenta e sete anos depois da morte, as testemunhas de um processo de Lisboa ainda
+  o nomeavam com a mulher, "Gonçalo Rodrigues e Euzebia Francisca cazados e moradores que foraõ
+  nesta Villa", e arrolavam seis dos filhos — Inácio, João, José, Izabel, Manoel e Antonio
+  (PRB-0023, 1785).
+
   - **[INFERRED]** Duas correções encontram-se nele. A pesquisa de 2026-08 punha-o no lugar de
   Frades e a mulher fora da freguesia; ambas eram erros de leitura. Era da própria vila, e a família
   da mulher era de Santa Leocádia, lugar da mesma freguesia (PAR-0152).
 
   ## Identidade
 
-  **Gonçalo Rodrigues** (Gonçallo Roiz, G.co Roiz), da vila de Ruivães, São Martinho de Ruivães,
-  Arcebispado de Braga. Nonavô (8×) de Juan pela cadeia modelada.
+  **Gonçalo Rodrigues** (Gonçallo Roiz, G.co Roiz, Gonçalo Rodrigues de Reyvaes), da vila de
+  Ruivães, São Martinho de Ruivães, Arcebispado de Braga. Nonavô (8×) de Juan pela cadeia modelada.
 
   - **Nascimento e batismo:** nascido e batizado a 30 de janeiro de 1660 em São Martinho de Ruivães,
   filho de Gonçalo Jorge (P-0156) e de Maria Gonçalves (P-0157); padrinhos João de Sampayo e Isabel
@@ -250,13 +309,19 @@ profile_pt: >-
 
   - **Mulher:** Eusébia Francisca (P-0089), viúva de 1708 a 1746.
 
-  - **Filhos registados:** **João** (P-0080, n. 1691), a nossa linha; **Inácio Rodrigues Guimarães**
-  (Alferes, m. Borda do Campo 1760); **Antonio** (vivo em Portugal em 1758); **Izabel** (viúva em
-  1758) (PAR-0153, PAR-0162). [PISTAS, não guardadas] Joseph (1693) e Manoel (1696), e uma irmã Anna
-  casada em 1690 com Pedro Francisco, irmão de Eusébia.
+  - **Filhos registados:** **João** (P-0080, n. 1691), a nossa linha; **José** (n. abril de 1693);
+  **Izabel** (bat. 14 de fevereiro de 1699; mulher de Domingos Gonçalves Figueira, da Quintã, viúva
+  desde 1744, m. 1778); **Manoel**; **Antonio** (solteiro em 1731, vivo em Portugal em 1758);
+  **Inácio Rodrigues Guimarães** (Alferes, m. Borda do Campo 1760) (PAR-0153, PAR-0162, PRB-0023). O
+  mês de José vem da certidão do livro de 1785; Manoel só é atestado pelas testemunhas de 1785; o
+  batismo de Inácio não está no livro. [PISTAS, não guardadas] O batismo de Manoel em 1696 e o de
+  Antonio em 1706 (lado da recolha), e uma irmã de Gonçalo, Anna, casada em 1690 com Pedro
+  Francisco, irmão de Eusébia.
 
   - **O padrinho do filho João** em 1691 foi um Balthesar "f.o de G.co Jorge de Ruivais" — muito
-  provavelmente irmão do próprio Gonçalo [INFERÊNCIA] (PAR-0153).
+  provavelmente irmão do próprio Gonçalo [INFERÊNCIA] (PAR-0153). Em 1699 os padrinhos da filha
+  Izabel foram Salvador e Izabel Rodrigues, "filhos de Gonçalo Jorge ja defunto, e de sua molher
+  Maria Gonçalves" — provavelmente também irmãos dele [INFERÊNCIA] (PRB-0023).
 
   ## O que podemos extrapolar
 
@@ -277,11 +342,17 @@ profile_pt: >-
   - Os papéis da dispensa de 1714 em Braga desenhariam os antepassados comuns das duas famílias.
   [OPEN]
 
+  - O batismo de Inácio (c. 1692–1700) não está no livro de Ruivães: o escrivão dos livros findos
+  não o achou em 1785, e o assento escrito em seu lugar regista só uma justificação (PRB-0023).
+  [OPEN — provavelmente perdido]
+
   ## Fontes disponíveis (neste repositório)
 
   - PAR-0151 (batismo 1660) · PAR-0152 (casamento 1690) · PAR-0153 (batismo do filho João 1691) ·
   PAR-0154 (óbito 1708) · PAR-0036 (casamento do filho João 1716) · PAR-0160 (casamento do irmão
-  Domingos 1714) · PAR-0162 (testamento do filho Inácio 1758/1760).
+  Domingos 1714) · PAR-0162 (testamento do filho Inácio 1758/1760) · PRB-0023 (a justificação de
+  Lisboa de 1783–1786 dos herdeiros de Ruivães de Inácio: a justificação de filiação de Inácio feita
+  para Braga e as certidões dos batismos de João 1691 e de Izabel 1699).
 
   ## Contexto regional e migratório
 

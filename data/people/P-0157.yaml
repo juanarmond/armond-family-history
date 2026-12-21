@@ -17,7 +17,18 @@ name_variants:
   type: source
   source_ids:
   - PAR-0160
-  note: Mother of Domingos Rodrigues Valle in the 1714 marriage.
+  - PRB-0023
+  note: >-
+    Mother of Domingos Rodrigues Valle in the 1714 marriage (PAR-0160); "sua molher Maria
+    Gonçalves", mother of the godparents Salvador and Izabel Rodrigues, 14 February 1699 (PRB-0023,
+    m0065) [identification INFERENCE].
+- value: Maria Gonçalvez
+  type: source
+  source_ids:
+  - PRB-0024
+  note: >-
+    The 1805 Braga certified copy of the 1714 marriage: "Gonçalo Jorge e sua mulher Maria Gonçalvez
+    desta Villa de Ruivaes" (m0072).
 event_ids:
 - E-0164
 - E-0165
@@ -51,6 +62,32 @@ notes:
   text_pt: >-
     Nacionalidade portuguesa: nomeada como mulher de um residente da vila da freguesia de São
     Martinho de Ruivães (Braga) nos seus próprios registos; nenhuma origem estrangeira é declarada.
+- text: >-
+    2026-12-21 (drop 70e95afa…): PRB-0024, the 1805–1808 habilitação of the heirs of her grandson
+    Manoel Rodrigues Valle, holds a Braga certified copy (1805) of her son Domingos's 1714 marriage,
+    naming her "Maria Gonçalvez", wife of "Gonçalo Jorge", of the villa of Ruivães (m0072) — a copy
+    of PAR-0160, not an independent record. Through it her grandchildren by Domingos are documented:
+    José (1714), Manoel (1719, died at Barbacena in 1793) and Maria (1724). It does not bear on
+    which of the two candidate brides she was.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa…): PRB-0024, a habilitação de 1805–1808 dos herdeiros do neto
+    Manoel Rodrigues Valle, guarda uma certidão de Braga (1805) do casamento do filho Domingos em
+    1714, que a nomeia "Maria Gonçalvez", mulher de "Gonçalo Jorge", da vila de Ruivães (m0072) —
+    cópia de PAR-0160, não registo independente. Por ela ficam documentados os netos por Domingos:
+    José (1714), Manoel (1719, falecido em Barbacena em 1793) e Maria (1724). Não decide qual das
+    duas noivas candidatas ela foi.
+- text: >-
+    2026-12-21 (drop 70e95afa…, PRB-0023, checked on the image m0065):
+    very probably the "Maria Gonçalves", wife of "Gonçalo Jorge ja defunto", whose unmarried
+    children Salvador and Izabel Rodrigues stood godparents on 14 February 1699 to Izabel, daughter
+    of Gonçalo Rodrigues (P-0088) [INFERENCE, strong: name, villa, date and the family occasion].
+    She is not called a widow; nothing on her own death.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa…, PRB-0023, conferida na imagem
+    m0065): muito provavelmente a "Maria Gonçalves", mulher de "Gonçalo Jorge ja defunto", cujos
+    filhos solteiros Salvador e Izabel Rodrigues foram padrinhos a 14 de fevereiro de 1699 de
+    Izabel, filha de Gonçalo Rodrigues (P-0088) [INFERÊNCIA, forte: nome, vila, data e ocasião
+    familiar]. Não é dita viúva; nada sobre a morte dela.
 deliberate_omissions:
 - field: parents
   reason: >-
@@ -72,13 +109,24 @@ deliberate_omissions:
 profile: >-
   ## Identity
 
-  **Maria Gonçalves** ("M.a Glz"), wife of Gonçalo Jorge of the villa of Ruivães. Juan's
-  9×-great-grandmother by the modelled chain [STRONG].
+  **Maria Gonçalves** ("M.a Glz"; "Maria Gonçalvez" in a certified copy of 1805), wife of Gonçalo
+  Jorge of the villa of Ruivães. Juan's 9×-great-grandmother by the modelled chain [STRONG].
 
   ## In the records
 
-  - Mother of **Gonçalo** (b. 1660; PAR-0151, PAR-0152) and of **Domingos Rodrigues Valle** (m.
-  1714; PAR-0160).
+  - Mother of **Gonçalo** (b. 1660; PAR-0151, PAR-0152) — our line.
+
+  - Mother of **Domingos Rodrigues Valle**, who married Izabel Gonçalves of the Quintã in 1714
+  (PAR-0160); the 1805 Braga certified copy names her "Maria Gonçalvez", wife of "Gonçalo Jorge"
+  (PRB-0024) [PROVEN].
+
+  - **Grandchildren by Domingos** (certified copies in PRB-0024): José (b. 1714), Manoel (b. 1719),
+  who emigrated to Minas and died single at Barbacena in 1793 leaving legacies to his kin in
+  Ruivães, and Maria (b. 1724) [PROVEN]. Domingos was still alive in 1756 [PROVEN].
+
+  - Very probably the mother of **Salvador** and **Izabel Rodrigues**, unmarried godparents in 1699
+  as "filhos de Gonçalo Jorge ja defunto, e de sua molher Maria Gonçalves" (PRB-0023)
+  [identification INFERRED].
 
   ## Open questions
 
@@ -86,21 +134,34 @@ profile: >-
   daughter of Silvestre Gonçalves de Valle × Maria Gonçalves) and 1659 (bride daughter of João
   Gonçalves [Golespa?] × Madalena Gonçalves). Her son was born six months after the 1659 wedding.
   The Ruivães baptisms of 1656–59 (a child of the first couple, or none) and the deaths of 1637–63
-  (a burial of the first wife) would decide it. [OPEN]
+  (a burial of the first wife) would decide it. The 1805–1808 case does not bear on it. [OPEN]
 
   ## Sources held (this repository)
 
-  - PAR-0151 · PAR-0152 · PAR-0160.
+  - PAR-0151 · PAR-0152 · PAR-0160 · PRB-0024 (1805–1808 habilitação of her grandson Manoel's heirs,
+  with a certified copy of the 1714 marriage) · PRB-0023 (1783–1786 justification of Inácio's heirs,
+  with a certified copy of the 1699 baptism naming her children Salvador and Izabel).
 profile_pt: >-
   ## Identidade
 
-  **Maria Gonçalves** ("M.a Glz"), mulher de Gonçalo Jorge, da vila de Ruivães. Decavó (9×) de Juan
-  pela cadeia modelada [STRONG].
+  **Maria Gonçalves** ("M.a Glz"; "Maria Gonçalvez" numa certidão de 1805), mulher de Gonçalo Jorge,
+  da vila de Ruivães. Decavó (9×) de Juan pela cadeia modelada [STRONG].
 
   ## Nos registos
 
-  - Mãe de **Gonçalo** (n. 1660; PAR-0151, PAR-0152) e de **Domingos Rodrigues Valle** (c. 1714;
-  PAR-0160).
+  - Mãe de **Gonçalo** (n. 1660; PAR-0151, PAR-0152) — a nossa linha.
+
+  - Mãe de **Domingos Rodrigues Valle**, que casou com Izabel Gonçalves, da Quintã, em 1714
+  (PAR-0160); a certidão de Braga de 1805 nomeia-a "Maria Gonçalvez", mulher de "Gonçalo Jorge"
+  (PRB-0024) [PROVEN].
+
+  - **Netos por Domingos** (certidões em PRB-0024): José (n. 1714), Manoel (n. 1719), que emigrou
+  para Minas e morreu solteiro em Barbacena em 1793, deixando legados aos parentes de Ruivães, e
+  Maria (n. 1724) [PROVEN]. Domingos ainda vivia em 1756 [PROVEN].
+
+  - Muito provavelmente mãe de **Salvador** e **Izabel Rodrigues**, padrinhos solteiros em 1699 como
+  "filhos de Gonçalo Jorge ja defunto, e de sua molher Maria Gonçalves" (PRB-0023) [identificação
+  INFERRED].
 
   ## Questões em aberto
 
@@ -108,8 +169,10 @@ profile_pt: >-
   (noiva filha de Silvestre Gonçalves de Valle × Maria Gonçalves) e 1659 (noiva filha de João
   Gonçalves [Golespa?] × Madalena Gonçalves). O filho nasceu seis meses depois do casamento de 1659.
   Os batismos de Ruivães de 1656–59 (um filho do primeiro casal, ou nenhum) e os óbitos de 1637–63
-  (o enterro da primeira mulher) decidiriam. [OPEN]
+  (o enterro da primeira mulher) decidiriam. O processo de 1805–1808 não o resolve. [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
-  - PAR-0151 · PAR-0152 · PAR-0160.
+  - PAR-0151 · PAR-0152 · PAR-0160 · PRB-0024 (habilitação de 1805–1808 dos herdeiros do neto
+  Manoel, com certidão do casamento de 1714) · PRB-0023 (justificação de 1783–1786 dos herdeiros de
+  Inácio, com certidão do batismo de 1699 que nomeia os filhos Salvador e Izabel).

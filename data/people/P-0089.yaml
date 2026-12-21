@@ -10,9 +10,19 @@ name_variants:
   source_ids:
   - PAR-0036
   - PAR-0154
+  - PRB-0023
   note: >-
     As the groom's mother in the 1716 marriage (PAR-0036, re-read 2026-12-21) and as Gonçalo's wife
-    in his 1708 burial (PAR-0154).
+    in his 1708 burial (PAR-0154); "Euzebia Francisca" throughout the 1785 justification of her son
+    Inácio's heirs and its certified baptisms of 1691, 1699 and 1731 (PRB-0023, m0041–m0048,
+    m0064–m0065, m0072), "Euzebia Fran.ca" in Anna Rodrigues's petition (m0063).
+- value: Eusebia Francisca
+  type: source
+  source_ids:
+  - PRB-0023
+  note: >-
+    In Domingos Gonçalves Figueira's 1785 petition for the justification of Inácio's baptism
+    ("filho legitimo de Gonçalo Rodrigues e Eusebia Francisca", PRB-0023, m0040).
 - value: Eusebia F.ca
   type: source
   source_ids:
@@ -101,6 +111,29 @@ notes:
     (esperado c. 1661–1672, provavelmente em Ruivães) ainda não foi encontrado; sem evento de
     nascimento. O nome dela tornou-se apelido do filho e da nora: "João Rodrigues de Eusébia"
     (PAR-0156, PAR-0163) e "Joanna Gonçalves de Eusébia" (PAR-0158).
+- text: >-
+    2026-12-21 (drop 70e95afa, PRB-0023). The 1783–1786 justification of the Ruivães heirs of her
+    son Inácio names her as "Euzebia Francisca", wife of Gonçalo Rodrigues, "do lugar da Vila"
+    (m0064), and the mother of Inácio, João, José, Izabel, Manoel and Antonio (m0041–m0048); on 27
+    April 1731 her son Antonio stood godfather as "filho de Euzebia Francisca viuva" (certified
+    copy, m0072) — a widow then, as from Gonçalo's burial in 1708 (PAR-0154). In 1785 her son was
+    still called "João Rodrigues da Euzebia" after her (m0029–m0035). The Promotor Fiscal's demand
+    for her marriage and burial certificates (m0097) shows that neither was filed in that case. Also
+    2026-12-21 (PAR-0155 re-read on the image): her burial
+    records "fes escriptura a seu filho e [nora] na qual deyxou" her Masses — a deed to her son and
+    daughter-in-law, not a will; the profile is corrected accordingly, and "will" there is
+    superseded.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa, PRB-0023). A justificação de 1783–1786 dos herdeiros de Ruivães do
+    filho Inácio nomeia-a "Euzebia Francisca", mulher de Gonçalo Rodrigues, "do lugar da Vila"
+    (m0064), e mãe de Inácio, João, José, Izabel, Manoel e Antonio (m0041–m0048); a 27 de abril de
+    1731 o filho Antonio foi padrinho como "filho de Euzebia Francisca viuva" (certidão, m0072) —
+    viúva então, como desde o óbito de Gonçalo em 1708 (PAR-0154). Em 1785 o filho ainda era chamado
+    "João Rodrigues da Euzebia" por ela (m0029–m0035). O pedido do Promotor Fiscal das certidões de
+    casamento e de óbito dela (m0097) mostra que nenhuma foi junta a esse processo. Também
+    2026-12-21 (PAR-0155 relido na imagem): o óbito regista "fes
+    escriptura a seu filho e [nora] na qual deyxou" as missas — uma escritura ao filho e à nora, não
+    um testamento; o perfil corrige-se em conformidade, e "testamento" fica aí superado.
 deliberate_omissions:
 - field: birth
   reason: >-
@@ -121,7 +154,8 @@ profile: >-
 
   - **[PROVEN]** Her name passed to her son as a byname: in 1755 he was buried as "João Rodriguez de
   Eusevia", and in 1781 his son in Minas still called him "João Roiz de Euzebia" (PAR-0156,
-  PAR-0163). A widow's name marking the household is a sign of who held it. [INFERRED]
+  PAR-0163); in 1785 the witnesses of a Lisbon case still called him "João Rodrigues da Euzebia"
+  (PRB-0023). A widow's name marking the household is a sign of who held it. [INFERRED]
 
   ## Identity
 
@@ -135,16 +169,21 @@ profile: >-
   [PROVEN].
 
   - **Death:** 9 December 1746 at Ruivães, a widow, buried inside the church by the main door; she
-  made a will leaving Masses for her own intention and for her husband's soul (PAR-0155; E-0174)
-  [PROVEN record; identity STRONG].
+  had made a deed (escritura) to her son and [daughter-in-law], in which she left Masses for her own
+  intention and for her husband's soul (PAR-0155, re-read 2026-12-21 — formerly read as a will;
+  E-0174) [PROVEN record; identity STRONG].
+
+  - **Widowhood:** a widow from 1708; "Euzebia Francisca viuva" on 27 April 1731, when her son
+  Antonio stood godfather to her grandson Domingos Gonçalves Figueira (certified copy, PRB-0023)
+  [PROVEN].
 
   - **Birth:** not found [OPEN].
 
   ## Standing and profession
 
-  - **No occupation recorded.** A widow who made a will with Masses in Braga and at the Senhora da
-  Abadia shrine, buried inside the church: a woman with property of her own to dispose of. [INFERRED
-  from PAR-0155]
+  - **No occupation recorded.** A widow who disposed of Masses in Braga and at the Senhora da Abadia
+  shrine by a deed to her son and daughter-in-law, buried inside the church: a woman with property
+  of her own to dispose of. [INFERRED from PAR-0155]
 
   - **Literacy — [UNCLASSIFIABLE].**
 
@@ -152,8 +191,10 @@ profile: >-
 
   - **Husband:** Gonçalo Rodrigues (P-0088, 1660–1708).
 
-  - **Children:** João (P-0080, 1691–1755), Inácio Rodrigues Guimarães (d. Minas 1760), Antonio and
-  Izabel (PAR-0153, PAR-0162). [LEADS] Joseph (1693), Manoel (1696).
+  - **Children:** João (P-0080, 1691–1755); José (b. April 1693); Izabel (bapt. 14 February 1699; d.
+  a widow 1778); Manoel; Antonio; Inácio Rodrigues Guimarães (d. Minas 1760) — the six named in 1785
+  as "filhos dos ditos Gonçalo Rodrigues e Euzebia Francisca" (PAR-0153, PAR-0162, PRB-0023).
+  [LEADS, not held] Manoel's baptism in 1696 and Antonio's in 1706 (retrieval side).
 
   - **Her brother** Pedro Francisco married Gonçalo's sister Anna on the same day in 1690, a double
   wedding of the two families (reported by the retrieval side; the entry is not on the held image).
@@ -172,13 +213,16 @@ profile: >-
 
   - Her baptism (c. 1661–1672). [OPEN]
 
-  - Her will, made before her death in 1746 (not searched). [OPEN]
+  - The deed (escritura) she made to her son and daughter-in-law before 1746 (notarial books; not
+  searched). [OPEN]
 
   ## Sources held (this repository)
 
   - PAR-0152 (marriage 1690) · PAR-0153 (son João's baptism 1691) · PAR-0154 (husband's burial 1708)
   · PAR-0155 (her burial 1746) · PAR-0036 (son João's marriage 1716) · PAR-0162 (son Inácio's will)
-  · PAR-0161 (her parents' marriage 1650).
+  · PAR-0161 (her parents' marriage 1650) · PRB-0023 (the 1783–1786 Lisbon justification of her son
+  Inácio's heirs: her children, her widowhood in 1731, certified copies of the baptisms of João 1691
+  and Izabel 1699).
 
   ## Regional and migration context
 
@@ -207,7 +251,9 @@ profile_pt: >-
 
   - **[PROVEN]** O nome dela passou ao filho como apelido: em 1755 foi sepultado como "João
   Rodriguez de Eusevia", e em 1781 o filho dele, em Minas, ainda o chamava "João Roiz de Euzebia"
-  (PAR-0156, PAR-0163). O nome de uma viúva a marcar a casa é sinal de quem a governava. [INFERRED]
+  (PAR-0156, PAR-0163); em 1785 as testemunhas de um processo de Lisboa ainda o chamavam "João
+  Rodrigues da Euzebia" (PRB-0023). O nome de uma viúva a marcar a casa é sinal de quem a governava.
+  [INFERRED]
 
   ## Identidade
 
@@ -222,16 +268,20 @@ profile_pt: >-
   E-0166) [PROVEN].
 
   - **Óbito:** 9 de dezembro de 1746 em Ruivães, viúva, sepultada dentro da igreja junto à porta
-  principal; fez testamento com missas por sua intenção e pela alma do marido (PAR-0155; E-0174)
-  [PROVEN quanto ao registo; identidade STRONG].
+  principal; fizera escritura ao filho e à [nora], na qual deixou missas por sua intenção e pela
+  alma do marido (PAR-0155, relido em 2026-12-21 — antes lido como testamento; E-0174) [PROVEN
+  quanto ao registo; identidade STRONG].
+
+  - **Viuvez:** viúva desde 1708; "Euzebia Francisca viuva" a 27 de abril de 1731, quando o filho
+  Antonio foi padrinho do neto Domingos Gonçalves Figueira (certidão, PRB-0023) [PROVEN].
 
   - **Nascimento:** não encontrado [OPEN].
 
   ## Posição social e profissão
 
-  - **Nenhuma ocupação registada.** Viúva que fez testamento com missas em Braga e na Senhora da
-  Abadia, sepultada dentro da igreja: uma mulher com bens próprios de que dispor. [INFERRED de
-  PAR-0155]
+  - **Nenhuma ocupação registada.** Viúva que dispôs de missas em Braga e na Senhora da Abadia por
+  escritura ao filho e à nora, sepultada dentro da igreja: uma mulher com bens próprios de que
+  dispor. [INFERRED de PAR-0155]
 
   - **Alfabetização — [UNCLASSIFIABLE].**
 
@@ -239,8 +289,11 @@ profile_pt: >-
 
   - **Marido:** Gonçalo Rodrigues (P-0088, 1660–1708).
 
-  - **Filhos:** João (P-0080, 1691–1755), Inácio Rodrigues Guimarães (m. Minas 1760), Antonio e
-  Izabel (PAR-0153, PAR-0162). [PISTAS] Joseph (1693), Manoel (1696).
+  - **Filhos:** João (P-0080, 1691–1755); José (n. abril de 1693); Izabel (bat. 14 de fevereiro de
+  1699; m. viúva em 1778); Manoel; Antonio; Inácio Rodrigues Guimarães (m. Minas 1760) — os seis
+  nomeados em 1785 como "filhos dos ditos Gonçalo Rodrigues e Euzebia Francisca" (PAR-0153,
+  PAR-0162, PRB-0023). [PISTAS, não guardadas] O batismo de Manoel em 1696 e o de Antonio em 1706
+  (lado da recolha).
 
   - **O irmão** Pedro Francisco casou com Anna, irmã de Gonçalo, no mesmo dia de 1690, um casamento
   duplo das duas famílias (relatado pelo lado da recolha; o assento não está na imagem guardada).
@@ -259,13 +312,15 @@ profile_pt: >-
 
   - O batismo dela (c. 1661–1672). [OPEN]
 
-  - O testamento, feito antes da morte em 1746 (não procurado). [OPEN]
+  - A escritura feita ao filho e à nora antes de 1746 (livros de notas; não procurada). [OPEN]
 
   ## Fontes disponíveis (neste repositório)
 
   - PAR-0152 (casamento 1690) · PAR-0153 (batismo do filho João 1691) · PAR-0154 (óbito do marido
   1708) · PAR-0155 (óbito dela 1746) · PAR-0036 (casamento do filho João 1716) · PAR-0162
-  (testamento do filho Inácio) · PAR-0161 (casamento dos pais 1650).
+  (testamento do filho Inácio) · PAR-0161 (casamento dos pais 1650) · PRB-0023 (a justificação de
+  Lisboa de 1783–1786 dos herdeiros do filho Inácio: os filhos, a viuvez em 1731, as certidões dos
+  batismos de João 1691 e de Izabel 1699).
 
   ## Contexto regional e migratório
 

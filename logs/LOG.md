@@ -6,6 +6,47 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-21 — Drop 70e95afa: the Lisbon cases of the Ruivães heirs (PRB-0023, PRB-0024) and whole-entry re-readings
+
+Question: process the retrieval drop of 2026-12-21 (`70e95afa…`; findings/armond-toledo.md §"★★ 2026-12-21"): three ANTT
+court cases filed by the producer (320 images) and its whole-entry readings of records already held here. Owner: "please do
+your work"; transfer authorised as "owner 2026-12-21: 'please do your work' (drop 70e95afa)". Six parallel reader passes
+transcribed the 308 pages of the two promoted cases page by page from the images; one agent re-read the 22 held records;
+two assembled and integrated the sources; the decisive pages (PRB-0023 m0052, PRB-0024 m0080) were checked here.
+
+- **PRB-0023** (new, 102 pages) — ANTT JIM-JJU mç. 148 n.º 7, Lisbon 1783 – 8 Jun 1786: Domingos Gonçalves Figueira and
+  Anna Rodrigues, "naturais de Ruivães", claim the legacies of their uncle Alferes Inácio Rodrigues Guimarães. Ruivães
+  inquiry (Aug–Dec 1785), the Braga keeper's certificate that Inácio's baptism is not in the register (his entry of 22 Dec
+  1785 is a justification-based insertion), certified copies of P-0080's 1691 baptism (fl. "129", "Sebastião Pires";
+  the original PAR-0153 reads "[2]29", "Sebastião Roiz" — unresolved), of the 1699 baptism of Izabel (godparents
+  "Salvador Rodrigues, e Izabel Rodrigues solteiros filhos de Gonçalo Jorge ja defunto, e de sua molher Maria Gonçalves"),
+  of Anna's 1724 baptism ("filha legitima de João Rodrigues, e de sua mulher Joanna Gonçalves") and of the burials of
+  Izabel's household (1744, 1778, 1781). No will copy and no sentence.
+- **PRB-0024** (new, 206 pages) — ANTT JIM-JJU mç. 187 n.º 10, 1805–1808: the habilitação of the heirs of Manoel Rodrigues
+  Valle (b. Ruivães 5 Apr 1719; will São João del-Rei 6 Jun 1793, opened Barbacena 2 Jul 1793): his will ("Falta o nome do
+  Pay"; executors "meus sobrinhos" Francisco, a Coadjutor, and Antonio Rodrigues Valle, parents not stated), the 1801 São
+  João del-Rei Provedoria inventory, Braga copies of the 1714 marriage (PAR-0160) and of the baptism of 25 Nov 1714 with
+  "Joanna filha d[e] Maria Fernandez viuva do lugar da Quintam" (E-0176 narrowed to before that day), procurações of 21
+  Mar 1806, sentence 20 Jun 1807, acórdão of the Mesa da Consciência e Ordens 26 Feb 1808. The producer's page manifest was
+  wrong in places; the corrected structure is in PRB-0024's notes.
+- **Reviewed, not promoted:** the 1808 justificação of the heirs' procurator (Terras Diversas mç. 5 n.º 3, 12 images): only
+  the heirs' ages, occupations and homes.
+- **Integration:** documented children Anna (F-0039), José and Manoel (F-0043), Salvador and Izabel Rodrigues (F-0079;
+  identification of the 1699 couple with F-0079 an inference, noted); "João Rodrigues da Euzebia" (P-0080); profiles
+  (EN/PT) of P-0078, P-0080, P-0081, P-0088–P-0091, P-0156, P-0157.
+- **Whole-entry re-readings** (22 held records, each compared on our image): PAR-0155 records a deed (escritura) to
+  Eusébia's son and daughter-in-law, not a will; PAR-0166 born 22 (not 24) Nov 1754, celebrant Coelho; PAR-0174 licence
+  of the pároco Dr. Mathias Antonio, "pello meyo dia"; GOV-0014 (Thomas Gomes; Fazenda da Caveira) and GOV-0015 (four
+  witnesses, the fourth José Ribeiro Teixeira, 70) in full; PAR-0180 "Domingos Pires Lima". Our readings kept against the
+  producer's: PAR-0160 21 (not 22) June 1714; PAR-0168 "Rosa" Coutinho; PAR-0175's bride "natural da freguezia dos Prados".
+  The 1821 "Carolina, 21 Oct" correction was already right here (PAR-0017); the hedged inference that she is Carolina
+  Leopoldina Marques added (P-0056, P-0027, F-0027).
+- **Open / unresolved:** the PAR-0153 folio and signer against the 1785 copy; the 1785 tutela witness Manoel Rodrigues
+  Valle aged 57 (b. c.1728) against the 1719 Manoel — two men possible; the executors' parents; "Joaquim de tal morador
+  no Contramestre" (weak lead). The elder Simplício's suicide rests on the Senra / Além Paraíba blog alone, not Lacerda.
+- **Advisories:** triage-audit 0 untriaged; ancestors-audit only declared omissions; drop-pages-audit lists the 1808 case
+  (reviewed, not promoted) beside the older entries; profiles-audit hits for P-0080 and P-0157 are name collisions.
+
 ## 2026-12-21 — Drop dfb7e146: the colonial ancestors above Ladisláo × Mathilde, Júlia's 1903 inventário, STATUS conflict 15 resolved
 
 Question: process the retrieval drop of 2026-12-20 (`dfb7e146…`; findings/armond-toledo.md §"★★ 2026-12-20" and its

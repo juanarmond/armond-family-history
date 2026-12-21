@@ -16,6 +16,14 @@ name_variants:
   source_ids:
   - PAR-0157
   note: As the mother in her daughter Joanna's 1686 baptism.
+- value: Maria Fernandez
+  type: source
+  source_ids:
+  - PRB-0024
+  note: >-
+    In the 1805 Braga certified copies: the mother of the bride in Izabel's 1714 marriage (m0072) and
+    "Maria Fernandez viuva do lugar da Quintam", mother of the godmother Joanna, 25 November 1714
+    (m0080).
 event_ids:
 - E-0072
 - E-0171
@@ -52,6 +60,23 @@ notes:
   text_pt: >-
     Parentesco: nonavó (8×) de Juan pela cadeia modelada (P-0091 → P-0081 → P-0078 → …). Filhas
     guardadas: Joanna (P-0081) e Izabel (documented_children de F-0044).
+- text: >-
+    2026-12-21 (drop 70e95afa…): a widow by 25 November 1714. PRB-0024 (ANTT JIM-JJU mç. 187 n.º 10)
+    holds the 1805 Braga certified copy of the baptism of her grandson José, Izabel's first son, on
+    that day: the godmother was "Joanna filha d[e] Maria Fernandez viuva do lugar da Quintam desta
+    mesma freguezia" (m0080). This is the earliest statement of her widowhood (the held one was 13
+    May 1716, PAR-0036) and it is consistent with her burial as a widow of the Quintã in 1722
+    (PAR-0159). The same case names her as the bride's mother in a copy of Izabel's 1714 marriage
+    (m0072). Her grandchildren by Izabel — José (1714), Manoel (1719) and Maria (1724) — are
+    documented there.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa…): viúva a 25 de novembro de 1714. PRB-0024 (ANTT JIM-JJU mç. 187
+    n.º 10) guarda a certidão de Braga de 1805 do batismo do neto José, primeiro filho de Izabel,
+    nesse dia: a madrinha foi "Joanna filha d[e] Maria Fernandez viuva do lugar da Quintam desta
+    mesma freguezia" (m0080). É a declaração mais antiga da viuvez dela (a guardada era de 13 de
+    maio de 1716, PAR-0036) e é coerente com o enterro como viúva, da Quintã, em 1722 (PAR-0159). O
+    mesmo processo nomeia-a como mãe da noiva numa cópia do casamento de Izabel em 1714 (m0072). Os
+    netos por Izabel — José (1714), Manoel (1719) e Maria (1724) — ficam documentados ali.
 deliberate_omissions:
 - field: parents
   reason: >-
@@ -68,6 +93,10 @@ profile: >-
   at the corner of the sun-side door; her will was in the deed she had made to her son and
   daughter-in-law (PAR-0159).
 
+  - **[PROVEN]** She was already a widow on 25 November 1714, when her daughter Joanna stood
+  godmother to Izabel's first son as "Joanna filha d[e] Maria Fernandez viuva do lugar da Quintam"
+  (PRB-0024, m0080) — five months after Izabel's wedding.
+
   - **[PROVEN]** Both her daughters married into the Rodrigues family of the villa within two years
   — Izabel in 1714 (with a papal dispensation for kinship) and Joanna in 1716 (PAR-0160, PAR-0036).
 
@@ -76,11 +105,13 @@ profile: >-
 
   ## Identity
 
-  **Maria Fernandes** (M.a Frz), of the lugar da Quintã, São Martinho de Ruivães. Juan's
-  8×-great-grandmother by the modelled chain.
+  **Maria Fernandes** (M.a Frz; "Maria Fernandez" in the 1805 copies), of the lugar da Quintã, São
+  Martinho de Ruivães. Juan's 8×-great-grandmother by the modelled chain.
 
   - **Marriage:** to Domingos Gonçalves da Quintã (P-0090); the act not found [OPEN]; the union is
   confirmed by three records (F-0044).
+
+  - **Widowhood:** from before 25 November 1714 (PRB-0024, m0080) [PROVEN].
 
   - **Death:** 16 July 1722 at Ruivães, a widow (PAR-0159; E-0175) [PROVEN record; identity STRONG —
   husband not named].
@@ -96,21 +127,26 @@ profile: >-
 
   ## Family and social network
 
-  - **Husband:** Domingos Gonçalves (P-0090), dead before 1716.
+  - **Husband:** Domingos Gonçalves (P-0090), dead before 25 November 1714.
 
   - **Daughters held:** Joanna (P-0081, b. 1686) — our line; Izabel, who married Domingos Rodrigues
   Valle in 1714.
+
+  - **Grandchildren by Izabel** (certified copies in PRB-0024): José (b. 1714), whose godmother was
+  her daughter Joanna; Manoel (b. 1719), who died single at Barbacena in 1793; and Maria (b. 1724)
+  [PROVEN].
 
   - **A son and daughter-in-law** received her deed (PAR-0159); not named. [INFERRED]
 
   ## What we can extrapolate
 
-  - **A widow who arranged her children's marriages.** Her husband was dead by 1716 and possibly by
-  late 1714; Joanna's marriage at least was made in her widowhood. [INFERRED]
+  - **A widow who saw her daughters married.** Her husband was dead by November 1714; Joanna's
+  marriage in 1716 at least was made in her widowhood, and possibly Izabel's (June 1714) was
+  arranged in his last months. [INFERRED]
 
   - **Her descendants reached the Borda do Campo twice:** through Joanna's son João Valle and
-  Izabel's son Manoel Rodrigues Valle (buried at Barbacena in 1793, reported by the retrieval side).
-  [INFERRED]
+  Izabel's son Manoel Rodrigues Valle, who died at Barbacena in 1793 (PRB-0024: will opened there on
+  2 July 1793). [PROVEN for the facts; the pattern INFERRED]
 
   ## Open questions
 
@@ -119,7 +155,9 @@ profile: >-
   ## Sources held (this repository)
 
   - PAR-0157 (daughter Joanna's baptism 1686) · PAR-0160 (daughter Izabel's marriage 1714) ·
-  PAR-0036 (daughter Joanna's marriage 1716) · PAR-0159 (her burial 1722).
+  PAR-0036 (daughter Joanna's marriage 1716) · PAR-0159 (her burial 1722) · PRB-0024 (1805–1808
+  habilitação of her grandson Manoel's heirs — certified copies naming her as Izabel's mother and as
+  a widow in November 1714).
 
   ## Regional and migration context
 
@@ -145,6 +183,10 @@ profile_pt: >-
   igreja, na esquina da porta do sol; o testamento estava na escritura que fizera ao filho e à nora
   (PAR-0159).
 
+  - **[PROVEN]** Já era viúva a 25 de novembro de 1714, quando a filha Joanna foi madrinha do
+  primeiro filho de Izabel como "Joanna filha d[e] Maria Fernandez viuva do lugar da Quintam"
+  (PRB-0024, m0080) — cinco meses depois do casamento de Izabel.
+
   - **[PROVEN]** As duas filhas casaram na família Rodrigues da vila em dois anos — Izabel em 1714
   (com dispensa papal de parentesco) e Joanna em 1716 (PAR-0160, PAR-0036).
 
@@ -153,11 +195,13 @@ profile_pt: >-
 
   ## Identidade
 
-  **Maria Fernandes** (M.a Frz), do lugar da Quintã, São Martinho de Ruivães. Nonavó (8×) de Juan
-  pela cadeia modelada.
+  **Maria Fernandes** (M.a Frz; "Maria Fernandez" nas cópias de 1805), do lugar da Quintã, São
+  Martinho de Ruivães. Nonavó (8×) de Juan pela cadeia modelada.
 
   - **Casamento:** com Domingos Gonçalves da Quintã (P-0090); o ato não foi encontrado [OPEN]; a
   união é confirmada por três registos (F-0044).
+
+  - **Viuvez:** desde antes de 25 de novembro de 1714 (PRB-0024, m0080) [PROVEN].
 
   - **Óbito:** 16 de julho de 1722 em Ruivães, viúva (PAR-0159; E-0175) [PROVEN quanto ao registo;
   identidade STRONG — marido não nomeado].
@@ -173,21 +217,25 @@ profile_pt: >-
 
   ## Família e rede social
 
-  - **Marido:** Domingos Gonçalves (P-0090), morto antes de 1716.
+  - **Marido:** Domingos Gonçalves (P-0090), morto antes de 25 de novembro de 1714.
 
   - **Filhas guardadas:** Joanna (P-0081, n. 1686) — a nossa linha; Izabel, que casou com Domingos
   Rodrigues Valle em 1714.
+
+  - **Netos por Izabel** (certidões em PRB-0024): José (n. 1714), cuja madrinha foi a filha Joanna;
+  Manoel (n. 1719), que morreu solteiro em Barbacena em 1793; e Maria (n. 1724) [PROVEN].
 
   - **Um filho e uma nora** receberam a escritura (PAR-0159); não nomeados. [INFERRED]
 
   ## O que podemos extrapolar
 
-  - **Uma viúva que arranjou os casamentos dos filhos.** O marido estava morto em 1716 e
-  possivelmente no fim de 1714; pelo menos o casamento de Joanna fez-se na viuvez dela. [INFERRED]
+  - **Uma viúva que viu as filhas casadas.** O marido estava morto em novembro de 1714; pelo menos o
+  casamento de Joanna em 1716 fez-se na viuvez dela, e o de Izabel (junho de 1714) talvez se tenha
+  ajustado nos últimos meses dele. [INFERRED]
 
   - **Os descendentes chegaram duas vezes à Borda do Campo:** pelo filho de Joanna, João Valle, e
-  pelo filho de Izabel, Manoel Rodrigues Valle (sepultado em Barbacena em 1793, relatado pelo lado
-  da recolha). [INFERRED]
+  pelo filho de Izabel, Manoel Rodrigues Valle, que morreu em Barbacena em 1793 (PRB-0024:
+  testamento aberto ali a 2 de julho de 1793). [PROVEN quanto aos factos; o padrão é INFERRED]
 
   ## Questões em aberto
 
@@ -196,7 +244,8 @@ profile_pt: >-
   ## Fontes disponíveis (neste repositório)
 
   - PAR-0157 (batismo da filha Joanna 1686) · PAR-0160 (casamento da filha Izabel 1714) · PAR-0036
-  (casamento da filha Joanna 1716) · PAR-0159 (óbito dela 1722).
+  (casamento da filha Joanna 1716) · PAR-0159 (óbito dela 1722) · PRB-0024 (habilitação de 1805–1808
+  dos herdeiros do neto Manoel — certidões que a nomeiam mãe de Izabel e viúva em novembro de 1714).
 
   ## Contexto regional e migratório
 

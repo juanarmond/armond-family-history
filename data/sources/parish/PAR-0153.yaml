@@ -29,7 +29,7 @@ repository:
     held by the Arquivo Distrital de Braga
   collection: Registos paroquiais de São Martinho de Ruivães (PT/UM-ADB/PRQ/PVRM14)
   book: >-
-    Baptisms, book 0003; third entry of the right-hand page (numbered [uncertain: 29])
+    Baptisms, book 0003; third entry of the right-hand page (folio number read "[uncertain: 2]29"; the 1785 certified copy cites "fl. 129" — see notes)
   image: Digital frame 00133
   catalogue_reference: >-
     PT/UM-ADB/PRQ/PVRM14/001/0003 (ADB description id 1015506), digital frame 00133. Delivered
@@ -40,22 +40,15 @@ repository:
 access_date: "2026-12-21"
 language: pt-PT
 transcription: >-
-  [São Martinho de Ruivães, livro de batismos (PVRM14/001/0003), terceira entrada da página da
-  direita; frame 00133. Read on the image 2026-12-21 with enlarged crops. " / " marks a line break.]
+  [São Martinho de Ruivães, livro de batismos (PVRM14/001/0003), terceira entrada da página da direita; frame 00133. Read on the image 2026-12-21 with enlarged crops; margin note and folio re-read 2026-12-21 against the retrieval side's whole-entry reading (drop 70e95afa…). " / " marks a line break.]
 
-  [Margin:] "R / João" — and, in a later hand: "P.ou se certidão a Anna Roiz desta freg.a a 22 de
-  Dez.o de 1785 e se [fez] a averbação" [uncertain wording]
+  [Folio, top right:] "9 Riz [uncertain: 2]29." — the first digit of the folio number is crossed by a looped stroke; the last two digits, "29", are clear.
 
-  "Aos vinte, e dous de Mayo de mil, e seis.tos e Noventa e / hu bautizei a João f.o de G.co Roiz de
-  Ruivais, e de sua / m.er Eusevia F.ca e naceo aos quatorze do mesmo mes / forão padrinhos
-  Balthesar f.o de G.co Jorge de Ruivais / e M.a dos R[uncertain: eis] m.er de João de [uncertain:
-  Azevedo] de Gimarais dia ut / s.a / Sebastião Roiz"
+  [Margin:] "R / João" — and, below, in a later hand: "[uncertain: P.ou se] / [uncertain: certidão] / [uncertain] a Anna / Roiz desta freg.a / a 22 de Dez.o / de 1785 e he a 1.a / averbação" [the first two lines are crossed by the entry's own strokes and only partly legible]
 
-  [Expansions: G.co Roiz = Gonçalo Rodrigues; Eusevia F.ca = Eusébia Francisca (the middle letters
-  of the forename are blotted but legible as "Eusevia"); Gimarais = Guimarães. The marginal note of
-  22 December 1785 records a certified copy issued to an Anna Rodrigues of the parish — the period
-  of the Lisbon justification of the Ruivães heirs of Inácio Rodrigues Guimarães (ANTT, Juízo da
-  Índia e Mina, mç. 148 n.º 7, read by the retrieval side, not held).]
+  "Aos vinte, e dous de Mayo de mil, e seis.tos e Noventa e / hu bautizei a João f.o de G.co Roiz de Ruivais, e de sua / m.er Eusevia F.ca e naceo aos quatorze do mesmo mes / forão padrinhos Balthesar f.o de G.co Jorge de Ruivais / e M.a dos R[uncertain: eis] m.er de João de [uncertain: Azevedo] de Gimarais dia ut / s.a / Sebastião Roiz"
+
+  [Expansions: G.co Roiz = Gonçalo Rodrigues; Eusevia F.ca = Eusébia Francisca (the middle letters of the forename are blotted but legible as "Eusevia"); Gimarais = Guimarães. The marginal note of 22 December 1785 records a certified copy issued to an Anna Rodrigues of the parish, "the first averbação" (annotation) of the entry — the period of the Lisbon justification of the Ruivães heirs of Inácio Rodrigues Guimarães (ANTT, Juízo da Índia e Mina, mç. 148 n.º 7; PRB-0023).]
 abstract: >-
   Original Ruivães baptism entry: on 22 May 1691 Sebastião Rodrigues baptised João, son of Gonçalo
   Rodrigues of Ruivães and his wife Eusébia Francisca, born on the 14th; godparents Balthesar, son
@@ -77,10 +70,7 @@ reliability:
     his widow's 1762 burial carry the byname "de Eusébia", his mother's name (PAR-0156, PAR-0158).
   informant: Sebastião Rodrigues, priest of São Martinho de Ruivães (1691).
   limitations: >-
-    The godmother's surname and her husband's surname are uncertain. [LEAD, not held] The Ruivães
-    priest's certificate of 1785 in the ANTT justification of Inácio's heirs (read by the retrieval
-    side) lists João (May 1691), Jozé (April 1693) and Izabel (February 1699) as the children of
-    Gonçalo and Eusébia found in the register.
+    The godmother's surname and her husband's surname are uncertain; the first digit of the folio number is uncertain and disagrees with the 1785 copy's "fl. 129" (see notes). The Ruivães priest's certificate of 1785 in the ANTT justification of Inácio's heirs (PRB-0023, catalogued from drop 70e95afa…; earlier read only by the retrieval side) lists João (May 1691), Jozé (April 1693) and Izabel (February 1699) as the children of Gonçalo and Eusébia found in the register.
 digital_file:
   path: evidence/parish/PAR-0153-joao-rodrigues-baptism-1691-ruivaes.jpg
   sha256: "89fc5a58a99fa9a27572dad22e91f999a8fe56e219f8c9248d7ce35bedcc6268"
@@ -119,3 +109,31 @@ notes:
     na imagem aqui e promovido a 2026-12-21 por instrução do proprietário (owner 2026-12-21: 'please
     do your work' (drop dfb7e146)). O ficheiro guardado é idêntico byte a byte ao do produtor
     (SHA-256 verificado).
+- text: >-
+    2026-12-21 (drop 70e95afa…, whole-entry readings) — Re-read on the held image against the retrieval side's full reading. (1) The later marginal note, formerly read "P.ou se certidão … e se [fez] a averbação", ends "de 1785 e he a 1.a / averbação" — the certificate of 22 December 1785 was the entry's first annotation; its opening words remain only partly legible. (2) Folio: the image reads "[uncertain: 2]29" (first digit crossed by a stroke; formerly given as "[uncertain: 29]"), while the certified copy of this entry made in 1785 for the ANTT justification of Inácio Rodrigues Guimarães's heirs (PRB-0023) cites it at "fl. 129". One of the two folio numbers is misread or miswritten; the entry itself (date, child, parents, godparents) agrees with the copy. No conclusion changes.
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa…, leituras de assento inteiro) — Relido na imagem guardada contra a leitura completa do lado da recolha. (1) A nota marginal posterior, antes lida "P.ou se certidão … e se [fez] a averbação", termina "de 1785 e he a 1.a / averbação" — a certidão de 22 de dezembro de 1785 foi a primeira averbação do assento; as palavras iniciais continuam só em parte legíveis. (2) Folha: a imagem lê "[incerto: 2]29" (primeiro algarismo cortado por um traço; antes dado como "[incerto: 29]"), ao passo que a cópia certificada deste assento feita em 1785 para a justificação dos herdeiros de Inácio Rodrigues Guimarães na ANTT (PRB-0023) o cita a "fl. 129". Um dos dois números de folha está mal lido ou mal escrito; o assento em si (data, criança, pais, padrinhos) concorda com a cópia. Nenhuma conclusão muda.
+- text: >-
+    2026-12-21 (drop 70e95afa…, PRB-0023 catalogued) — The 1785 certified copy of this entry (PRB-0023
+    m0064–m0065) agrees on the date, the child, the parents and the godparents, and confirms the
+    uncertain godmother: "Maria dos Reys molher de João de Azevedo, de Guimaraes". Two details differ
+    from our image: the copy cites "fl. 129" and closes "= Sebastião Pires", while the original reads
+    "[uncertain: 2]29" and is signed "Sebastião Roiz" (the "Riz" that closes every entry on the
+    opening). [INFERENCE] The copy's foliation is internally consistent (this entry at fl. 129, the
+    February 1699 baptism of Izabel at fl. 146v, the 1785 insertion for Inácio at fl. 148v), which
+    favours 129 over 229 for this leaf; unresolved. The margin note's "Anna Roiz desta freg.a" is the
+    petitioner Anna Rodrigues, daughter of João (P-0080): she asked for the certificates "e q' as d.as
+    Certidoens fiquem averbadas", and the Braga certificate of 22 December 1785 says this was "a
+    primr.a averbação a requerim.to da Supp.te" (PRB-0023 m0063, m0065).
+  text_pt: >-
+    2026-12-21 (entrega 70e95afa…, PRB-0023 catalogado) — A certidão de 1785 deste assento (PRB-0023
+    m0064–m0065) concorda na data, na criança, nos pais e nos padrinhos, e confirma a madrinha
+    incerta: "Maria dos Reys molher de João de Azevedo, de Guimaraes". Dois pormenores diferem da
+    nossa imagem: a certidão cita "fl. 129" e fecha "= Sebastião Pires", ao passo que o original lê
+    "[incerto: 2]29" e está assinado "Sebastião Roiz" (o "Riz" que fecha todos os assentos da
+    abertura). [INFERÊNCIA] A foliação da certidão é coerente (este assento no fl. 129, o batismo de
+    Izabel de fevereiro de 1699 no fl. 146v, a inserção de 1785 para Inácio no fl. 148v), o que favorece
+    129 sobre 229 para esta folha; em aberto. O "Anna Roiz desta freg.a" da nota marginal é a
+    peticionária Anna Rodrigues, filha de João (P-0080): pediu as certidões "e q' as d.as Certidoens
+    fiquem averbadas", e a certidão de Braga de 22 de dezembro de 1785 diz que esta foi "a primr.a
+    averbação a requerim.to da Supp.te" (PRB-0023 m0063, m0065).
