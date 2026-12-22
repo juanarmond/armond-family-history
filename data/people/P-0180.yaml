@@ -1,0 +1,121 @@
+schema_version: 1
+id: P-0180
+preferred_name: Silvestre José dos Reis
+privacy: deceased
+sex: male
+name_variants:
+  - value: Silvestre Joze do Reiz
+    type: source
+    source_ids:
+      - PAR-0199
+    note: Maternal grandfather in Justino's 1806 baptism, "da Frg.a de Vilar de Pinheiro".
+  - value: Silvestre Joze dos Reis
+    type: source
+    source_ids:
+      - PAR-0186
+      - PAR-0201
+    note: In Justino's 1824 marriage, "da freguezia de São Gonçalo da Lameira".
+  - value: Sylvestre Joze dos Reis
+    type: source
+    source_ids:
+      - PAR-0219
+    note: Father in his daughter Quitéria's 1782 baptism at Mosteiró.
+event_ids:
+  - E-0206
+  - E-0207
+family_ids:
+  - F-0091
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: parents
+    reason: >-
+      Unknown by record: his daughter's 1782 baptism gives her paternal grandparents as "Avos incognitos".
+    reason_pt: >-
+      Desconhecidos por registo: o batismo da filha em 1782 dá os avós paternos dela como "Avos incognitos".
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Quitéria Domingas do Reiz (P-0175): named in her 1782
+      baptism at São Gonçalo de Mosteiró (PAR-0219), and as maternal grandfather in Justino's 1806 baptism
+      (of Vilar de Pinheiro, PAR-0199) and 1824 marriage (of "São Gonçalo da Lameira" = Mosteiró [INFERRED],
+      PAR-0186). Wife Custodia Domingues (P-0181, F-0091). The retrieval side counts five Mosteiró children
+      of the couple, 1768–1784 (only Quitéria held). Their marriage was not found at Vilar de Pinheiro
+      (1767–1789) or Mosteiró (1763–1807).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Quitéria Domingas do Reiz (P-0175): nomeado no batismo
+      dela em São Gonçalo de Mosteiró em 1782 (PAR-0219), e como avô materno no batismo de Justino em
+      1806 (de Vilar de Pinheiro, PAR-0199) e no casamento de 1824 (de "São Gonçalo da Lameira" = Mosteiró
+      [INFERRED], PAR-0186). Mulher Custodia Domingues (P-0181, F-0091). O lado da recolha conta cinco
+      filhos do casal em Mosteiró, 1768–1784 (só Quitéria guardada). O casamento deles não foi encontrado
+      em Vilar de Pinheiro (1767–1789) nem em Mosteiró (1763–1807).
+profile: >-
+  ## Identity
+
+
+  **Silvestre José dos Reis** — father of Quitéria; of the Aldeia de [Cazello/Carello], São Gonçalo de
+  Mosteiró (Vila do Conde), later of Vilar de Pinheiro. [PROVEN as named]
+
+
+  - **Relationship:** father of Quitéria Domingas do Reiz (P-0175); Juan's 6×-great-grandfather [derived
+  from families F-0091, F-0088, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer
+  (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Justino (P-0111)
+  < Quitéria (P-0175)].
+
+
+  - **Wife:** Custodia Domingues (P-0181), F-0091. [PROVEN as named]
+
+
+  - **Parents:** unknown ("Avos incognitos", 1782).
+
+
+  ## Open questions
+
+
+  - His marriage to Custódia (Mosteiró or Vilar de Pinheiro, before 1768) and his death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0219 (his daughter's 1782 baptism) · PAR-0199, PAR-0186, PAR-0201 (his grandchildren's records).
+profile_pt: >-
+  ## Identidade
+
+
+  **Silvestre José dos Reis** — pai de Quitéria; da Aldeia de [Cazello/Carello], São Gonçalo de Mosteiró
+  (Vila do Conde), depois de Vilar de Pinheiro. [PROVEN como nomeado]
+
+
+  - **Parentesco:** pai de Quitéria Domingas do Reiz (P-0175); heptavô de Juan [derivado das famílias
+  F-0091, F-0088, F-0055 and onward; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Justino (P-0111) < Quitéria
+  (P-0175)].
+
+
+  - **Mulher:** Custodia Domingues (P-0181), F-0091. [PROVEN como nomeada]
+
+
+  - **Pais:** incógnitos ("Avos incognitos", 1782).
+
+
+  ## Questões em aberto
+
+
+  - O casamento com Custódia (Mosteiró ou Vilar de Pinheiro, antes de 1768) e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0219 (batismo da filha, 1782) · PAR-0199, PAR-0186, PAR-0201 (registos dos netos).

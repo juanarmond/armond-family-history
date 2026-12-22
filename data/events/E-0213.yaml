@@ -1,0 +1,24 @@
+schema_version: 1
+id: E-0213
+event_type: birth
+date:
+  kind: exact
+  value: '1742-09-20'
+place_text: São Faustino de Gueifães (concelho da Maia, distrito do Porto), Portugal
+participants:
+  - person_id: P-0182
+    role: principal
+  - person_id: P-0186
+    role: parent
+  - person_id: P-0187
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0217
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Birth date stated in the baptism of "Hyronimo" (PAR-0217). Strong-evidence
+      (identification with P-0182).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Data de nascimento declarada no batismo de "Hyronimo" (PAR-0217).
+      Strong-evidence (identificação com P-0182).

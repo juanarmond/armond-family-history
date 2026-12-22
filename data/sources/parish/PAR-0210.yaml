@@ -1,0 +1,110 @@
+schema_version: 1
+id: PAR-0210
+title: >-
+  Death of Thereza, a minor, daughter of Rafael Francisco and Roza Maria Angélica — São Faustino de Gueifães
+  (Maia), 5 January 1809
+title_pt: >-
+  Óbito de Thereza, menor, filha de Rafael Francisco e Roza Maria Angélica — São Faustino de Gueifães
+  (Maia), 5 de janeiro de 1809
+record_type: Parish death register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: exact
+  value: '1809-01-05'
+event_place_text: >-
+  Paróquia de São Faustino de Gueifães (concelho da Maia, distrito do Porto), Portugal
+repository:
+  name: Arquivo Distrital do Porto (DigitArq)
+  archive_or_registry: >-
+    Paróquia de São Faustino de Gueifães (concelho da Maia, distrito do Porto) — parish registers held
+    by the Arquivo Distrital do Porto
+  collection: >-
+    PT/ADPRT/PRQ/PMAI06/003/0002 — "Registos de óbitos", Paróquia de Gueifães (deaths of the 1790s–1810s)
+  page: right page, third entry (opening lines); then left page, top
+  image: >-
+    DigitArq viewer idx 31, frame m00167, fileId 61483907; viewer idx 32, frame m00168, fileId 61483908
+  catalogue_reference: >-
+    Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/003/0002, viewer idx 31, frame m00167, fileId 61483907;
+    viewer idx 32, frame m00168, fileId 61483908. Filed by the retrieval agent in its 2026-12-21/22 (lineD2)
+    stream and synced on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-bohrer-francisco-thereza-filha-rafael-roza-obito-1809-gueifaes-p1.jpg,
+    evidence/images/rec-bohrer-francisco-thereza-filha-rafael-roza-obito-1809-gueifaes-p2.jpg and copied
+    byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued 2026-12-22.
+  repository_path: evidence/parish/PAR-0210-thereza-francisco-death-1809-gueifaes-p1.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-francisco-thereza-filha-rafael-roza-obito-1809-gueifaes.md),
+  read on the retrieval side by a range reader only and not re-read on screen there; not re-read here.
+  " / " marks a line break; [uncertain: …] and [illegible] are the reader's marks.]
+
+
+  [page 1]
+
+
+  "Thereza filha Legitima de Raphael Fran- / cisco e de sua mulher Roza Maria Angelica, / do Lugar de
+  Monixe desta freguezia de São / Faustino de Gueifaens falesceo da vida prezente / sendo de menor idade
+  aos sinco dias do Mêz / de Janeiro, e anno de mil e oito centos e nove / [illegible] esta sepultada
+  dentro desta Igreja de / Gueifaens, e de que para constar fiz este / asento que asinei dia, mêz, e anno
+  era / ut supra. / O Abb.e Fr. Manoel da S.a Neves" (the page break falls inside the entry; the range
+  reader did not mark the exact line).
+transcription_pt: >-
+  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-francisco-thereza-filha-rafael-roza-obito-1809-gueifaes.md),
+  lida do lado da recolha só por um leitor de intervalo e não relida no ecrã ali; não relida aqui. " /
+  " marca mudança de linha; [uncertain: …] e [illegible] são marcas do leitor.]
+
+
+  [page 1]
+
+
+  "Thereza filha Legitima de Raphael Fran- / cisco e de sua mulher Roza Maria Angelica, / do Lugar de
+  Monixe desta freguezia de São / Faustino de Gueifaens falesceo da vida prezente / sendo de menor idade
+  aos sinco dias do Mêz / de Janeiro, e anno de mil e oito centos e nove / [ilegível] esta sepultada dentro
+  desta Igreja de / Gueifaens, e de que para constar fiz este / asento que asinei dia, mêz, e anno era
+  / ut supra. / O Abb.e Fr. Manoel da S.a Neves" (the page break falls inside the entry; the range reader
+  did not mark the exact line).
+reading_reliability: complete
+abstract: >-
+  Thereza, a minor, daughter of Rafael Francisco and Roza Maria Angélica, of the Lugar de Monixe, died
+  5 January 1809 and was buried in the church of Gueifães. The twin born 16 July 1805 (PAR-0208); the
+  entry runs over two pages and names the mother, who had died in June 1808 (PAR-0211). A sibling of Maria
+  Angélica (P-0112); documented child of F-0089.
+abstract_pt: >-
+  Thereza, menor, filha de Rafael Francisco e Roza Maria Angélica, do Lugar de Monixe, faleceu a 5 de
+  janeiro de 1809 e foi sepultada na igreja de Gueifães. A gémea nascida a 16 de julho de 1805 (PAR-0208);
+  o assento corre por duas páginas e nomeia a mãe, falecida em junho de 1808 (PAR-0211). Irmão/irmã de
+  Maria Angélica (P-0112); filho(a) documentado(a) de F-0089.
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the death and the parents named. Read on the retrieval
+    side by a range reader only.
+  informant: Not named; the family declaring to the priest.
+  limitations: >-
+    Read on the retrieval side by a range reader only; not re-read on screen there or here. The entry
+    runs over two images, both held.
+digital_file:
+  path: evidence/parish/PAR-0210-thereza-francisco-death-1809-gueifaes-p1.jpg
+  sha256: c7092048e3568b22c334c7d6b87cb73200ff2cd7d639e7752bf72fde9045391c
+additional_pages:
+  - path: evidence/parish/PAR-0210-thereza-francisco-death-1809-gueifaes-p2.jpg
+    sha256: 52d4f85c93bd2098a27ab24777a6fd72aeb4a94a85a6fa6808d2a148d849f4e0
+linked_people:
+  - P-0176
+  - P-0177
+linked_families:
+  - F-0089
+linked_events: []
+linked_places: []
+private: false
+notes:
+  - text: No event is modelled (documented collateral child).
+    text_pt: Nenhum evento é modelado (filho colateral documentado).
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

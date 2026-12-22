@@ -1,0 +1,25 @@
+schema_version: 1
+id: E-0206
+event_type: birth
+date:
+  kind: exact
+  value: '1782-05-15'
+place_text: >-
+  Aldeia de [Cazello/Carello], São Gonçalo de Mosteiró (Vila do Conde, Porto), Portugal
+participants:
+  - person_id: P-0175
+    role: principal
+  - person_id: P-0180
+    role: parent
+  - person_id: P-0181
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0219
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Birth date stated in the baptism of "Guiteria" (PAR-0219). Strong-evidence
+      (identification with P-0175).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Data de nascimento declarada no batismo de "Guiteria" (PAR-0219).
+      Strong-evidence (identificação com P-0175).

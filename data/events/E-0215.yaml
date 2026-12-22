@@ -1,0 +1,30 @@
+schema_version: 1
+id: E-0215
+event_type: marriage
+date:
+  kind: exact
+  value: '1770-11-28'
+place_text: Igreja de São Faustino de Gueifães (Maia, Porto), Portugal
+participants:
+  - person_id: P-0182
+    role: principal
+  - person_id: P-0183
+    role: principal
+  - person_id: P-0186
+    role: parent
+  - person_id: P-0187
+    role: parent
+  - person_id: P-0188
+    role: parent
+  - person_id: P-0189
+    role: parent
+status: confirmed
+source_ids:
+  - PAR-0213
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Marriage of Jeronimo Martins Pereira and Maria da Silva before
+      the abbot Joze da Costa Guimarães, naming both parent couples and four grandparent couples (PAR-0213).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Casamento de Jeronimo Martins Pereira e Maria da Silva
+      perante o abade Joze da Costa Guimarães, com os dois casais de pais e quatro casais de avós (PAR-0213).

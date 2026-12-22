@@ -1,0 +1,113 @@
+schema_version: 1
+id: P-0181
+preferred_name: Custódia Domingas do Reiz
+privacy: deceased
+sex: female
+name_variants:
+  - value: Custodia Domingas do Reiz
+    type: source
+    source_ids:
+      - PAR-0199
+    note: In Justino's 1806 baptism.
+  - value: Custodia Domingas
+    type: source
+    source_ids:
+      - PAR-0186
+      - PAR-0201
+    note: In Justino's 1824 marriage and his sister's 1804 baptism.
+  - value: Custodia Domingues
+    type: source
+    source_ids:
+      - PAR-0219
+    note: Mother in her daughter Quitéria's 1782 baptism.
+event_ids:
+  - E-0206
+  - E-0207
+family_ids:
+  - F-0093
+  - F-0091
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Quitéria Domingas do Reiz (P-0175), named in her 1782
+      baptism at Mosteiró (PAR-0219) with her own parents Manoel da Costa × Anna Domingues "desta freguezia"
+      (F-0093), and as maternal grandmother of Justino da Silva (PAR-0199, PAR-0186). Wife of Silvestre
+      José dos Reis (P-0180).
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Quitéria Domingas do Reiz (P-0175), nomeada no batismo
+      dela em Mosteiró em 1782 (PAR-0219) com os seus próprios pais, Manoel da Costa × Anna Domingues,
+      "desta freguezia" (F-0093), e como avó materna de Justino da Silva (PAR-0199, PAR-0186). Mulher
+      de Silvestre José dos Reis (P-0180).
+profile: >-
+  ## Identity
+
+
+  **Custódia Domingas do Reiz** — mother of Quitéria; of São Gonçalo de Mosteiró (Vila do Conde). [PROVEN
+  as named]
+
+
+  - **Relationship:** mother of Quitéria Domingas do Reiz (P-0175); Juan's 6×-great-grandmother [derived
+  from families F-0091, F-0088, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer
+  (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Justino (P-0111)
+  < Quitéria (P-0175)].
+
+
+  - **Husband:** Silvestre José dos Reis (P-0180), F-0091. [PROVEN as named]
+
+
+  - **Parents:** Manoel da Costa × Anna Domingues, of Mosteiró (F-0093). [PROVEN as named in 1782]
+
+
+  ## Open questions
+
+
+  - Her baptism (Mosteiró, before about 1750), marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0219 · PAR-0199, PAR-0186, PAR-0201.
+profile_pt: >-
+  ## Identidade
+
+
+  **Custódia Domingas do Reiz** — mãe de Quitéria; de São Gonçalo de Mosteiró (Vila do Conde). [PROVEN
+  como nomeada]
+
+
+  - **Parentesco:** mãe de Quitéria Domingas do Reiz (P-0175); heptavó de Juan [derivado das famílias
+  F-0091, F-0088, F-0055 and onward; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Justino (P-0111) < Quitéria
+  (P-0175)].
+
+
+  - **Marido:** Silvestre José dos Reis (P-0180), F-0091. [PROVEN como nomeado]
+
+
+  - **Pais:** Manoel da Costa × Anna Domingues, de Mosteiró (F-0093). [PROVEN como nomeados em 1782]
+
+
+  ## Questões em aberto
+
+
+  - O batismo (Mosteiró, antes de c.1750), o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0219 · PAR-0199, PAR-0186, PAR-0201.

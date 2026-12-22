@@ -1,0 +1,31 @@
+schema_version: 1
+id: E-0200
+event_type: baptism
+date:
+  kind: exact
+  value: '1828-08-31'
+place_text: >-
+  Igreja de São Faustino de Gueifães (Maia, Porto), Portugal; the family of the Lugar de Monixe
+participants:
+  - person_id: P-0036
+    role: principal
+  - person_id: P-0111
+    role: parent
+  - person_id: P-0112
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0185
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Baptism of Antonio, born the same day, legitimate son of Justino
+      da Silva and Maria Angélica of the Lugar de Monixe, by the abbot Frei Manoel da Silva Neves (PAR-0185).
+      Strong-evidence: the record is primary, but its identification with Antonio da Silva Ferreira of
+      Nova Friburgo (P-0036) rests on the parents' names and the parish written "Guenfães" in his 1859
+      marriage.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Batismo de Antonio, nascido no mesmo dia, filho legítimo
+      de Justino da Silva e Maria Angélica, do Lugar de Monixe, pelo abade Frei Manoel da Silva Neves
+      (PAR-0185). Strong-evidence: o registo é primário, mas a identificação com Antonio da Silva Ferreira,
+      de Nova Friburgo (P-0036), assenta nos nomes dos pais e na freguesia escrita "Guenfães" no casamento
+      dele de 1859.

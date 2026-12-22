@@ -1,0 +1,54 @@
+schema_version: 1
+id: F-0094
+partners:
+  - person_id: P-0186
+    role: spouse
+  - person_id: P-0187
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0217
+    - PAR-0213
+    - PAR-0216
+  notes:
+    - text: >-
+        Named together as husband and wife in their son Hyronimo's 1742 baptism (PAR-0217), in his 1770
+        marriage (PAR-0213) and as grandparents in 1773 (PAR-0216); marriage not located.
+      text_pt: >-
+        Nomeados juntos como marido e mulher no batismo do filho Hyronimo em 1742 (PAR-0217), no casamento
+        dele em 1770 (PAR-0213) e como avós em 1773 (PAR-0216); casamento não localizado.
+children:
+  - person_id: P-0182
+    parent_relationships:
+      - parent_id: P-0186
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0217
+          - PAR-0213
+        notes:
+          - text: >-
+              Stated in Jerónimo's own baptism (PAR-0217; identification strong-evidence) and marriage
+              (PAR-0213).
+            text_pt: >-
+              Declarado no próprio batismo de Jerónimo (PAR-0217; identificação strong-evidence) e no
+              casamento (PAR-0213).
+      - parent_id: P-0187
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0217
+          - PAR-0213
+        notes:
+          - text: As for the paternal link (PAR-0217, PAR-0213).
+            text_pt: Como para o vínculo paterno (PAR-0217, PAR-0213).
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Jerónimo Martins Pereira (P-0182), of Gueifães; Juan's
+      7×-great-grandparents.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Jerónimo Martins Pereira (P-0182), de Gueifães;
+      octavós de Juan.

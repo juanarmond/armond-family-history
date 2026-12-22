@@ -1,0 +1,94 @@
+schema_version: 1
+id: P-0184
+preferred_name: Manoel da Costa
+privacy: deceased
+sex: male
+name_variants:
+  - value: Manoel da Costa
+    type: source
+    source_ids:
+      - PAR-0219
+event_ids: []
+family_ids:
+  - F-0093
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: parents
+    reason: Not named in any held record.
+    reason_pt: Não nomeados em nenhum registo guardado.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Custódia Domingas do Reiz (P-0181), named in Quitéria's
+      1782 baptism at Mosteiró as her maternal grandparents, "desta freguezia" (PAR-0219). Husband of
+      Anna Domingues (P-0185, F-0093). Nationality deliberately unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Custódia Domingas do Reiz (P-0181), nomeado em no
+      batismo de Quitéria em Mosteiró em 1782 como avós maternos dela, "desta freguezia" (PAR-0219). Marido
+      de Anna Domingues (P-0185, F-0093). Nacionalidade deixada em branco de propósito; nada se infere
+      do apelido.
+profile: >-
+  ## Identity
+
+
+  **Manoel da Costa** — father of Custódia Domingas; of São Gonçalo de Mosteiró (Vila do Conde). [PROVEN
+  as named]
+
+
+  - **Relationship:** father of Custódia Domingas do Reiz (P-0181); Juan's 7×-great-grandfather [derived
+  from families F-0093, F-0091, F-0088, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina
+  Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Justino
+  (P-0111) < Quitéria (P-0175) < Custódia (P-0181)].
+
+
+  - **Wife:** Anna Domingues (P-0185), F-0093. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0219.
+profile_pt: >-
+  ## Identidade
+
+
+  **Manoel da Costa** — pai de Custódia Domingas; de São Gonçalo de Mosteiró (Vila do Conde). [PROVEN
+  como nomeado]
+
+
+  - **Parentesco:** pai de Custódia Domingas do Reiz (P-0181); octavô de Juan [derivado das famílias F-0093,
+  F-0091, F-0088, F-0055 and onward; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Justino (P-0111) < Quitéria
+  (P-0175) < Custódia (P-0181)].
+
+
+  - **Mulher:** Anna Domingues (P-0185), F-0093. [PROVEN como nomeada]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0219.

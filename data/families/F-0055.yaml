@@ -9,6 +9,7 @@ partner_relationship:
   status: strong-evidence
   source_ids:
   - PAR-0070
+  - PAR-0186
   notes:
   - text: >-
       Justino da Silva × Maria Angelica, Portuguese, parents of Antonio da Silva Ferreira (P-0036);
@@ -22,13 +23,101 @@ children:
     status: strong-evidence
     source_ids:
     - PAR-0070
+    - PAR-0185
     notes: []
   - parent_id: P-0112
     relationship_type: biological
     status: strong-evidence
     source_ids:
     - PAR-0070
+    - PAR-0185
     notes: []
   notes: []
-event_ids: []
-notes: []
+documented_children:
+- name: Anna
+  source_ids:
+    - PAR-0187
+    - PAR-0194
+  lifespan: b. 22 May 1827; d. 4 March 1829
+  note: >-
+    Born 22 and baptised 23 May 1827 at Gueifães (PAR-0187); very probably the Anna, minor, daughter of
+    the couple, who died on 4 March 1829 (PAR-0194).
+- name: Maria
+  source_ids:
+    - PAR-0188
+  lifespan: b. 26 January 1830
+  note: >-
+    Born 26 and baptised 27 January 1830 (PAR-0188); probably the "Maria Irmã" godmother of 1843 and 1847
+    (read on the retrieval side).
+- name: Anna Roza
+  source_ids:
+    - PAR-0189
+  lifespan: b. 28 May 1831
+  note: Born 28 and baptised 29 May 1831 (PAR-0189).
+- name: Jozé
+  source_ids:
+    - PAR-0190
+  lifespan: b. 2 [March or May] 1833
+  note: >-
+    Born on the 2nd and baptised on the 4th of a month read as March or May 1833 (PAR-0190).
+- name: Antonia
+  source_ids:
+    - PAR-0191
+    - PAR-0195
+  lifespan: b. 15 February 1835; d. 25 October 1836
+  note: >-
+    Born and baptised 15 February 1835 (PAR-0191); very probably the Antonia, minor, who died on 25 October
+    1836 (PAR-0195).
+- name: Joaquina
+  source_ids:
+    - PAR-0192
+  lifespan: b. 4 September 1836
+  note: >-
+    Born and baptised 4 September 1836, the last entry of the 1807–1836 book (PAR-0192).
+- name: Manoel
+  source_ids:
+    - PAR-0196
+  lifespan: d. 28 [March] 1840
+  note: >-
+    Son of "Justino [blotted] e Maria Angelica" of Monixe, died 28 [March] 1840, entered in 1859 (PAR-0196);
+    the retrieval side reads his baptism, born 5 March 1840, in the 1836–1849 book (not held).
+- name: Joaquim
+  source_ids:
+    - PAR-0197
+  lifespan: d. [3] February 1842
+  note: >-
+    A minor, son of the couple, of the Aldeya de Monixe, died [3] and was buried 4 February 1842 (PAR-0197).
+    CONFLICT with the Joaquim da Silva who died aged 23 in 1860 (PAR-0198): two sons of the name, or one
+    act misread.
+- name: Rita
+  source_ids:
+    - PAR-0193
+  lifespan: b. [22] June 1847
+  note: >-
+    Born [22] and baptised 24 June 1847, of the Aldeya de Monixe; godparents "Antonio Irmão do Baptizado"
+    and Maria, her sister (PAR-0193).
+- name: Joaquim da Silva
+  source_ids:
+    - PAR-0198
+  lifespan: d. 28 April 1860, aged 23
+  note: >-
+    Single, aged 23, of Monixe, died 28 April 1860; the margin says his mother had an office said for
+    him (PAR-0198). The retrieval side reads his baptism, born 22 April 1838 (not held). See the conflict
+    noted on the 1842 Joaquim.
+event_ids:
+- E-0201
+notes:
+- text: >-
+    2026-12-22 (drop fe29857b) — The couple's marriage is held: São Faustino de Gueifães (Maia, Porto),
+    10 June 1824 (PAR-0186, E-0201), naming both parent couples (F-0088, F-0089). Eleven children are
+    held in the Gueifães registers, 1827–1860, all "do Lugar de Monixe" and all naming the same four grandparents;
+    Antonio (P-0036) is the second, born 31 August 1828 (PAR-0185). The other ten are documented children
+    below; most died young. Identification of the Gueifães couple with the parents named in PAR-0070 is
+    strong-evidence (names; "Guenfães" = Gueifães; one Antonio), the owner to rule.
+  text_pt: >-
+    2026-12-22 (entrega fe29857b) — O casamento do casal está guardado: São Faustino de Gueifães (Maia,
+    Porto), 10 de junho de 1824 (PAR-0186, E-0201), com os dois casais de pais (F-0088, F-0089). Guardam-se
+    onze filhos nos livros de Gueifães, 1827–1860, todos "do Lugar de Monixe" e todos com os mesmos quatro
+    avós; Antonio (P-0036) é o segundo, nascido a 31 de agosto de 1828 (PAR-0185). Os outros dez são filhos
+    documentados abaixo; a maioria morreu cedo. A identificação do casal de Gueifães com os pais nomeados
+    em PAR-0070 é strong-evidence (nomes; "Guenfães" = Gueifães; um só Antonio), decide o proprietário.

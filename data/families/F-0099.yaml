@@ -1,0 +1,50 @@
+schema_version: 1
+id: F-0099
+partners:
+  - person_id: P-0196
+    role: spouse
+  - person_id: P-0197
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0213
+  notes:
+    - text: >-
+        Named together in the 1770 marriage of their grandchild (PAR-0213), as the parents of Thereza
+        da Silva de Jesus; their marriage is not located.
+      text_pt: >-
+        Nomeados juntos no casamento do neto/neta em 1770 (PAR-0213), como pais de Thereza da Silva de
+        Jesus; o casamento deles não está localizado.
+children:
+  - person_id: P-0189
+    parent_relationships:
+      - parent_id: P-0196
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0213
+        notes:
+          - text: >-
+              Stated once, as grandparents in a marriage (PAR-0213): informant-reported, strong-evidence
+              by the repository's rule for a single act.
+            text_pt: >-
+              Declarado uma vez, como avós num casamento (PAR-0213): de declarante, strong-evidence pela
+              regra do repositório para um só assento.
+      - parent_id: P-0197
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0213
+        notes:
+          - text: As for the paternal link (PAR-0213).
+            text_pt: Como para o vínculo paterno (PAR-0213).
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Thereza da Silva de Jesus (P-0189); Juan's 8×-great-grandparents.
+      Known only from the 1770 Gueifães marriage.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Thereza da Silva de Jesus (P-0189); eneavós de
+      Juan. Conhecidos só pelo casamento de Gueifães de 1770.

@@ -1,0 +1,49 @@
+schema_version: 1
+id: F-0093
+partners:
+  - person_id: P-0184
+    role: spouse
+  - person_id: P-0185
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0219
+  notes:
+    - text: >-
+        Named together as "Manoel da Costa e de sua mulher Anna Domingues desta freguezia", maternal grandparents
+        in Quitéria's 1782 Mosteiró baptism (PAR-0219); marriage not located.
+      text_pt: >-
+        Nomeados juntos como "Manoel da Costa e de sua mulher Anna Domingues desta freguezia", avós maternos
+        no batismo de Quitéria em Mosteiró em 1782 (PAR-0219); casamento não localizado.
+children:
+  - person_id: P-0181
+    parent_relationships:
+      - parent_id: P-0184
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0219
+        notes:
+          - text: >-
+              Stated as Quitéria's maternal grandparents in one baptism (PAR-0219): informant-reported,
+              strong-evidence.
+            text_pt: >-
+              Declarados como avós maternos de Quitéria num batismo (PAR-0219): de declarante, strong-evidence.
+      - parent_id: P-0185
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0219
+        notes:
+          - text: As for the paternal link (PAR-0219).
+            text_pt: Como para o vínculo paterno (PAR-0219).
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Custódia Domingas do Reiz (P-0181), of São Gonçalo
+      de Mosteiró; Juan's 7×-great-grandparents.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Custódia Domingas do Reiz (P-0181), de São Gonçalo
+      de Mosteiró; octavós de Juan.

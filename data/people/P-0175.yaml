@@ -1,0 +1,165 @@
+schema_version: 1
+id: P-0175
+preferred_name: Quitéria Domingas do Reiz
+privacy: deceased
+sex: female
+name_variants:
+  - value: Quiteria Domingas do Reiz
+    type: source
+    source_ids:
+      - PAR-0199
+    note: In her son Justino's 1806 baptism.
+  - value: Guiteria
+    type: source
+    source_ids:
+      - PAR-0219
+    note: Her own baptism at Mosteiró, 1782.
+  - value: Guiteria Domingues
+    type: source
+    source_ids:
+      - PAR-0206
+    note: Her death, 1812.
+  - value: Quiteria de Jezus
+    type: source
+    source_ids:
+      - PAR-0186
+      - PAR-0191
+      - PAR-0198
+    note: >-
+      At her son's 1824 marriage and as a grandmother; the abbot also writes "Guiteria de Jezus" (PAR-0185,
+      PAR-0187–PAR-0190) and one entry "Quiteria [da Silva]" (PAR-0192).
+  - value: Guiteria de Jezus
+    type: source
+    source_ids:
+      - PAR-0185
+      - PAR-0187
+      - PAR-0188
+      - PAR-0189
+      - PAR-0190
+      - PAR-0193
+  - value: Quiteria Domingues
+    type: source
+    source_ids:
+      - PAR-0205
+  - value: Guiteria Domingas dos [Reis]
+    type: source
+    source_ids:
+      - PAR-0204
+event_ids:
+  - E-0201
+  - E-0202
+  - E-0203
+  - E-0206
+  - E-0207
+  - E-0208
+family_ids:
+  - F-0091
+  - F-0088
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Justino da Silva (P-0111). Born 15 May 1782 and baptised
+      the next day at São Gonçalo de Mosteiró (Vila do Conde), daughter of Sylvestre Joze dos Reis × Custodia
+      Domingues (PAR-0219; identification strong-evidence — the same parents as in her children's Gueifães
+      baptisms, and "São Gonçalo da Lameira" in 1824 = Mosteiró). Wife of José da Silva (P-0174) of the
+      Lugar da Costela, Gueifães; died there on 1 September 1812, aged thirty, without a will (PAR-0206).
+      Her name is written in seven forms; "Quitéria" and "Guiteria" are the same name.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Justino da Silva (P-0111). Nascida a 15 de maio
+      de 1782 e batizada no dia seguinte em São Gonçalo de Mosteiró (Vila do Conde), filha de Sylvestre
+      Joze dos Reis × Custodia Domingues (PAR-0219; identificação strong-evidence — os mesmos pais dos
+      batismos dos filhos em Gueifães, e "São Gonçalo da Lameira" em 1824 = Mosteiró). Mulher de José
+      da Silva (P-0174), do Lugar da Costela, Gueifães; ali faleceu a 1 de setembro de 1812, aos trinta
+      anos, sem testamento (PAR-0206). O nome aparece em sete formas; "Quitéria" e "Guiteria" são o mesmo
+      nome.
+profile: >-
+  ## Identity
+
+
+  **Quitéria Domingas do Reiz** — mother of Justino da Silva; born at Mosteiró (Vila do Conde) in 1782,
+  died at Gueifães in 1812. [PROVEN records; identification STRONG]
+
+
+  - **Relationship:** mother of Justino da Silva (P-0111) and paternal grandmother of Antonio da Silva
+  Ferreira (P-0036); Juan's 5×-great-grandmother [derived from families F-0088, F-0055, F-0017 and onward;
+  chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031)
+  < Antonio da Silva Ferreira (P-0036) < Justino da Silva (P-0111)].
+
+
+  - **Birth:** 15 May 1782, Aldeia de [Cazello/Carello], São Gonçalo de Mosteiró; baptised 16 May (PAR-0219,
+  E-0206/E-0207). [PROVEN record; STRONG]
+
+
+  - **Parents:** Sylvestre Joze dos Reis × Custodia Domingues (F-0091); maternal grandparents Manoel da
+  Costa × Anna Domingues of Mosteiró; paternal grandparents unknown ("Avos incognitos"). [PROVEN as named]
+
+
+  - **Death:** 1 September 1812, Lugar da Costela, Gueifães; buried by the main door; no will (PAR-0206,
+  E-0208). [PROVEN]
+
+
+  - **Children held:** Anna (1804–1805), Justino (b. 1806), Antonio (1808–1817), Maria (1811–1812). [PROVEN
+  records]
+
+
+  ## Open questions
+
+
+  - Her marriage to José da Silva (c.1797–1803): not at Gueifães 1789–1814, Vilar de Pinheiro 1783–1805
+  or Mosteiró 1763–1807; Leça do Balio is the lead. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0219 (her baptism, 1782) · PAR-0206 (her death, 1812) · PAR-0199, PAR-0186 (Justino's baptism
+  and marriage) · PAR-0201–PAR-0205 (her other children) · PAR-0185, PAR-0187–PAR-0198 (her grandchildren).
+profile_pt: >-
+  ## Identidade
+
+
+  **Quitéria Domingas do Reiz** — mãe de Justino da Silva; nascida em Mosteiró (Vila do Conde) em 1782,
+  falecida em Gueifães em 1812. [PROVEN; identificação STRONG]
+
+
+  - **Parentesco:** mãe de Justino da Silva (P-0111) e avó paterna de Antonio da Silva Ferreira (P-0036);
+  hexavó de Juan [derivado das famílias F-0088, F-0055, F-0017 and onward; cadeia Juan < Iris Bohrer Muniz
+  (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036)
+  < Justino da Silva (P-0111)].
+
+
+  - **Nascimento:** 15 de maio de 1782, Aldeia de [Cazello/Carello], São Gonçalo de Mosteiró; batizada
+  a 16 de maio (PAR-0219, E-0206/E-0207). [PROVEN; STRONG]
+
+
+  - **Pais:** Sylvestre Joze dos Reis × Custodia Domingues (F-0091); avós maternos Manoel da Costa × Anna
+  Domingues, de Mosteiró; avós paternos incógnitos. [PROVEN como nomeados]
+
+
+  - **Morte:** 1 de setembro de 1812, Lugar da Costela, Gueifães; sepultada junto à porta principal; sem
+  testamento (PAR-0206, E-0208). [PROVEN]
+
+
+  - **Filhos guardados:** Anna (1804–1805), Justino (n. 1806), Antonio (1808–1817), Maria (1811–1812).
+  [PROVEN]
+
+
+  ## Questões em aberto
+
+
+  - O casamento com José da Silva (c.1797–1803): não está em Gueifães 1789–1814, Vilar de Pinheiro 1783–1805
+  nem Mosteiró 1763–1807; Leça do Balio é a pista. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0219 (batismo, 1782) · PAR-0206 (óbito, 1812) · PAR-0199, PAR-0186 (batismo e casamento de Justino)
+  · PAR-0201–PAR-0205 (os outros filhos) · PAR-0185, PAR-0187–PAR-0198 (os netos).

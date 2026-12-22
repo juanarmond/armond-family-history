@@ -1,0 +1,151 @@
+schema_version: 1
+id: P-0176
+preferred_name: Rafael Francisco
+privacy: deceased
+sex: male
+name_variants:
+  - value: Raphael Francisco
+    type: source
+    source_ids:
+      - PAR-0186
+      - PAR-0211
+      - PAR-0212
+      - PAR-0193
+    note: So written in 1808, 1824, 1825 and 1847.
+  - value: Rafael Francisco
+    type: source
+    source_ids:
+      - PAR-0185
+      - PAR-0198
+    note: So written in 1828 and 1860.
+  - value: Ra[fael] Fran.co
+    type: source
+    source_ids:
+      - PAR-0200
+    note: In his daughter Maria's 1802 baptism (an ink blot over the forename).
+event_ids:
+  - E-0201
+  - E-0204
+  - E-0205
+  - E-0209
+  - E-0212
+family_ids:
+  - F-0089
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: parents
+    reason: >-
+      Unknown by record: his daughter's 1802 baptism gives her paternal grandparents as "Avos incognitos",
+      and the 1824 marriage corrects itself to "paterna d'Avós incognitos".
+    reason_pt: >-
+      Desconhecidos por registo: o batismo da filha em 1802 dá os avós paternos dela como "Avos incognitos",
+      e o casamento de 1824 corrige-se para "paterna d'Avós incognitos".
+  - field: birth
+    reason: >-
+      Not found; he married about 1800 [INFERRED from his children's births from 1802].
+    reason_pt: >-
+      Não encontrado; casou por volta de 1800 [INFERRED pelos nascimentos dos filhos desde 1802].
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Maria Angélica (P-0112), of the Lugar de Monixe, Gueifães.
+      Named in her 1802 baptism (PAR-0200), her 1824 marriage (PAR-0186) and as the maternal grandfather
+      of her children (PAR-0185 and others). Husband of Roza Maria Angélica (P-0177), who died in June
+      1808 leaving him her executor (PAR-0211); very probably the "Genro" of Jeronimo Martins who paid
+      for his father-in-law's funeral office in January 1808 (PAR-0215) [INFERRED]. He died on 25 December
+      1825; the abbot, not finding the entry, wrote it from the opening of his will (PAR-0212). His own
+      parents were unknown — "Avos incognitos".
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Maria Angélica (P-0112), do Lugar de Monixe, Gueifães.
+      Nomeado no batismo dela em 1802 (PAR-0200), no casamento de 1824 (PAR-0186) e como avô materno dos
+      filhos dela (PAR-0185 e outros). Marido de Roza Maria Angélica (P-0177), que morreu em junho de
+      1808 deixando-o testamenteiro (PAR-0211); muito provavelmente o "Genro" de Jeronimo Martins que
+      pagou o ofício fúnebre do sogro em janeiro de 1808 (PAR-0215) [INFERRED]. Faleceu a 25 de dezembro
+      de 1825; o abade, não achando o assento, lançou-o pela abertura do testamento (PAR-0212). Os pais
+      dele eram incógnitos — "Avos incognitos".
+profile: >-
+  ## Identity
+
+
+  **Rafael Francisco** — father of Maria Angélica; of the Lugar de Monixe, Gueifães (Maia); died 1825.
+  [PROVEN records]
+
+
+  - **Relationship:** father of Maria Angélica (P-0112) and maternal grandfather of Antonio da Silva Ferreira
+  (P-0036); Juan's 5×-great-grandfather [derived from families F-0089, F-0055, F-0017 and onward; chain
+  Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio
+  da Silva Ferreira (P-0036) < Maria Angélica (P-0112)].
+
+
+  - **Wife:** Roza Maria Angélica (P-0177), family F-0089; widowed 22 June 1808 (PAR-0211). [PROVEN]
+
+
+  - **Children held:** Maria (Angélica, b. 1802, our line), Anna (b. 1804), the twins Thereza (1805–1809)
+  and Joze (d. 1805). [PROVEN records]
+
+
+  - **Death:** 25 December 1825, Monixe; he left a will (PAR-0212, E-0209). [PROVEN]
+
+
+  - **Parents:** unknown — "Avos incognitos" in his daughter's records; he may have been a foundling [INFERRED
+  — not stated].
+
+
+  ## Open questions
+
+
+  - His marriage to Roza (c.1800) and his will. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0200 (Maria's 1802 baptism) · PAR-0186 (her 1824 marriage) · PAR-0207–PAR-0211 (his other children
+  and his wife's death) · PAR-0212 (his death, 1825) · PAR-0215 (his father-in-law's death, the "Genro")
+  · PAR-0185 and others (his grandchildren).
+profile_pt: >-
+  ## Identidade
+
+
+  **Rafael Francisco** — pai de Maria Angélica; do Lugar de Monixe, Gueifães (Maia); falecido em 1825.
+  [PROVEN]
+
+
+  - **Parentesco:** pai de Maria Angélica (P-0112) e avô materno de Antonio da Silva Ferreira (P-0036);
+  hexavô de Juan [derivado das famílias F-0089, F-0055, F-0017 and onward; cadeia Juan < Iris Bohrer Muniz
+  (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036)
+  < Maria Angélica (P-0112)].
+
+
+  - **Mulher:** Roza Maria Angélica (P-0177), família F-0089; enviuvou a 22 de junho de 1808 (PAR-0211).
+  [PROVEN]
+
+
+  - **Filhos guardados:** Maria (Angélica, n. 1802, a nossa linha), Anna (n. 1804), os gémeos Thereza
+  (1805–1809) e Joze (f. 1805). [PROVEN]
+
+
+  - **Morte:** 25 de dezembro de 1825, Monixe; deixou testamento (PAR-0212, E-0209). [PROVEN]
+
+
+  - **Pais:** desconhecidos — "Avos incognitos" nos registos da filha; pode ter sido exposto [INFERRED
+  — não declarado].
+
+
+  ## Questões em aberto
+
+
+  - O casamento com Roza (c.1800) e o testamento. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0200 (batismo de Maria, 1802) · PAR-0186 (casamento dela, 1824) · PAR-0207–PAR-0211 (os outros
+  filhos e a morte da mulher) · PAR-0212 (o óbito dele, 1825) · PAR-0215 (o óbito do sogro, o "Genro")
+  · PAR-0185 e outros (os netos).

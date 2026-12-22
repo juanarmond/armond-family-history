@@ -1,0 +1,103 @@
+schema_version: 1
+id: PAR-0217
+title: >-
+  Baptism of Hyronimo (Jerónimo), legitimate son of Antonio Martins and Anna Maria de Jezus — São Faustino
+  de Gueifães (Maia), 3 October 1742
+title_pt: >-
+  Batismo de Hyronimo (Jerónimo), filho legítimo de Antonio Martins e Anna Maria de Jezus — São Faustino
+  de Gueifães (Maia), 3 de outubro de 1742
+record_type: Parish baptism register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: exact
+  value: '1742-10-03'
+  original_text: >-
+    naceo em vinte / de Setembro de mil e sete sentos e corenta e dous, / foy baptizado … em tres de Outubro
+event_place_text: >-
+  Paróquia de São Faustino de Gueifães (concelho da Maia, distrito do Porto), Portugal
+repository:
+  name: Arquivo Distrital do Porto (DigitArq)
+  archive_or_registry: >-
+    Paróquia de São Faustino de Gueifães (concelho da Maia, distrito do Porto) — parish registers held
+    by the Arquivo Distrital do Porto
+  collection: >-
+    PT/ADPRT/PRQ/PMAI06/001/0001 — "Registos de batismos", Paróquia de Gueifães, 1737–1789
+  page: right page, fol. 10r, second entry
+  image: DigitArq viewer idx 128, frame m0011, fileId 61483193
+  catalogue_reference: >-
+    Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/001/0001, viewer idx 128, frame m0011, fileId 61483193.
+    Filed by the retrieval agent in its 2026-12-21/22 (deepD) stream and synced on 2026-12-22 (handoff
+    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-martins-jeronimo-baptism-1742-gueifaes.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0217-jeronimo-martins-baptism-1742-gueifaes.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-martins-jeronimo-baptism-1742-gueifaes.md),
+  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
+  [uncertain: …] and [illegible] are the reader's marks.]
+
+
+  "Hyronimo filho legitimo de Antonio M.rz e de sua / molher Anna Maria de Jezus naceo em vinte / de Setembro
+  de mil e sete sentos e corenta e dous, / foy baptizado por mim Parocho em tres de Outubro / do mesmo
+  anno foraõ Padrinhos Antonio Afonso / da Aldeya do Arco, e Maria solt.ra f.a de Domingos / Fr.co da
+  quinta de [uncertain: Lageas] t.as Bazillio da Sylva / Joseph da Sylva Joaõ Ant.o todos desta freg.a
+  / e por verd.e fiz este t.o de asento q. asigney / Fr. Fellicio P.ra de Carv.o / Bazilio + da Silva
+  / Joseph + da Sylva / Joaõ + Ant.o"
+transcription_pt: >-
+  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-martins-jeronimo-baptism-1742-gueifaes.md),
+  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
+  [uncertain: …] e [illegible] são marcas do leitor.]
+
+
+  "Hyronimo filho legitimo de Antonio M.rz e de sua / molher Anna Maria de Jezus naceo em vinte / de Setembro
+  de mil e sete sentos e corenta e dous, / foy baptizado por mim Parocho em tres de Outubro / do mesmo
+  anno foraõ Padrinhos Antonio Afonso / da Aldeya do Arco, e Maria solt.ra f.a de Domingos / Fr.co da
+  quinta de [incerto: Lageas] t.as Bazillio da Sylva / Joseph da Sylva Joaõ Ant.o todos desta freg.a /
+  e por verd.e fiz este t.o de asento q. asigney / Fr. Fellicio P.ra de Carv.o / Bazilio + da Silva /
+  Joseph + da Sylva / Joaõ + Ant.o"
+reading_reliability: complete
+abstract: >-
+  On 3 October 1742 the parish priest Frei Fellicio Pereira de Carvalho baptised at Gueifães Hyronimo,
+  born 20 September 1742, legitimate son of Antonio Martins and his wife Anna Maria de Jezus; godparents
+  Antonio Afonso of the Aldeia do Arco and Maria, single, daughter of Domingos Francisco. Very probably
+  the baptism of Jeronimo Martins Pereira (P-0182) [strong-evidence: the parents named in his 1770 marriage,
+  PAR-0213].
+abstract_pt: >-
+  A 3 de outubro de 1742 o pároco Frei Fellicio Pereira de Carvalho batizou em Gueifães Hyronimo, nascido
+  a 20 de setembro de 1742, filho legítimo de Antonio Martins e de sua mulher Anna Maria de Jezus; padrinhos
+  Antonio Afonso, da Aldeia do Arco, e Maria, solteira, filha de Domingos Francisco. Muito provavelmente
+  o batismo de Jeronimo Martins Pereira (P-0182) [strong-evidence: os pais nomeados no casamento dele
+  em 1770, PAR-0213].
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the birth, the baptism and the parents named. Identification
+    with P-0182 strong-evidence.
+  informant: Not named; the parents or godparents declaring to the priest.
+  limitations: None beyond the marks in the transcription.
+digital_file:
+  path: evidence/parish/PAR-0217-jeronimo-martins-baptism-1742-gueifaes.jpg
+  sha256: 0d61837d21071ba6b8b2dae7d1dd38b8a75ea2c852d55cc25318c5b7d4fd35c4
+linked_people:
+  - P-0182
+  - P-0186
+  - P-0187
+linked_families:
+  - F-0094
+linked_events:
+  - E-0213
+  - E-0214
+linked_places: []
+private: false
+notes:
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

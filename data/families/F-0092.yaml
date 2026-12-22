@@ -1,0 +1,59 @@
+schema_version: 1
+id: F-0092
+partners:
+  - person_id: P-0182
+    role: spouse
+  - person_id: P-0183
+    role: spouse
+partner_relationship:
+  status: confirmed
+  source_ids:
+    - PAR-0213
+  notes:
+    - text: >-
+        Married at Gueifães on 28 November 1770 (PAR-0213, event E-0215), the act read on the image; she
+        died his wife in 1794 (PAR-0214).
+      text_pt: >-
+        Casaram em Gueifães a 28 de novembro de 1770 (PAR-0213, evento E-0215), assento lido na imagem;
+        ela morreu mulher dele em 1794 (PAR-0214).
+children:
+  - person_id: P-0177
+    parent_relationships:
+      - parent_id: P-0182
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0216
+          - PAR-0200
+          - PAR-0186
+        notes:
+          - text: >-
+              Roza's 1773 baptism names these parents (PAR-0216); that she is Roza Maria Angélica is strong-evidence
+              (the couple's only Roza 1770–1789), and her daughter's 1802 baptism and 1824 marriage name
+              Jeronimo Martins × Maria da Silva as the maternal grandparents (PAR-0200, PAR-0186).
+            text_pt: >-
+              O batismo de Roza em 1773 nomeia estes pais (PAR-0216); que seja Roza Maria Angélica é strong-evidence
+              (a única Roza do casal 1770–1789), e o batismo da filha em 1802 e o casamento em 1824 nomeiam
+              Jeronimo Martins × Maria da Silva como avós maternos (PAR-0200, PAR-0186).
+      - parent_id: P-0183
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0216
+          - PAR-0200
+          - PAR-0186
+        notes:
+          - text: As for the paternal link (PAR-0216, PAR-0200, PAR-0186).
+            text_pt: Como para o vínculo paterno (PAR-0216, PAR-0200, PAR-0186).
+    notes: []
+event_ids:
+  - E-0215
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Roza Maria Angélica (P-0177), of the Lugar de Monixe,
+      Gueifães; Juan's 6×-great-grandparents. The 1802 godfather "Joaquim Solteiro tio da bautizada" may
+      be a son of this couple [not established].
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Roza Maria Angélica (P-0177), do Lugar de Monixe,
+      Gueifães; heptavós de Juan. O padrinho de 1802, "Joaquim Solteiro tio da bautizada", pode ser filho
+      deste casal [não estabelecido].

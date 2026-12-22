@@ -1,0 +1,96 @@
+schema_version: 1
+id: PAR-0211
+title: >-
+  Death of Roza Maria Angélica, wife of Raphael Francisco, of the Lugar de Monixe — São Faustino de Gueifães
+  (Maia), 22 June 1808
+title_pt: >-
+  Óbito de Roza Maria Angélica, mulher de Raphael Francisco, do Lugar de Monixe — São Faustino de Gueifães
+  (Maia), 22 de junho de 1808
+record_type: Parish death register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: exact
+  value: '1808-06-22'
+  original_text: aos vinte / e dous dias do mez de Junho, e anno de mil e / oito centos oito
+event_place_text: >-
+  Paróquia de São Faustino de Gueifães (concelho da Maia, distrito do Porto), Portugal
+repository:
+  name: Arquivo Distrital do Porto (DigitArq)
+  archive_or_registry: >-
+    Paróquia de São Faustino de Gueifães (concelho da Maia, distrito do Porto) — parish registers held
+    by the Arquivo Distrital do Porto
+  collection: >-
+    PT/ADPRT/PRQ/PMAI06/003/0002 — "Registos de óbitos", Paróquia de Gueifães (deaths of the 1790s–1810s)
+  page: left page, third entry → right page, top
+  image: DigitArq viewer idx 30, frame m00166, fileId 61483906
+  catalogue_reference: >-
+    Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/003/0002, viewer idx 30, frame m00166, fileId 61483906.
+    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
+    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-francisco-roza-maria-angelica-obito-1808-gueifaes.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0211-roza-maria-angelica-death-1808-gueifaes.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-francisco-roza-maria-angelica-obito-1808-gueifaes.md),
+  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
+  [uncertain: …] and [illegible] are the reader's marks.]
+
+
+  [margin: "Fes Testamento / Seo Testamenteiro / e marido lhe man- / dou fazer hum / officio de 5 P.P.
+  / 2.o de 6 P.P. / 3.o de 5 P.P."] "Roza Maria Angelica mulher de Raphael / Francisco do Lugar de Monixe
+  desta freguezia / de São Faustino de Gueifaens faleceo da vida / prezente com todos os Sacramentos aos
+  vinte / e dous dias do mez de Junho, e anno de mil e / oito centos oito e foi sepultada dentro desta
+  / Igreja de São Faustino de Gueifaens junto / [right page] ás grades, e de que para constar fiz este
+  termo / de asento que asignei dia mez e anno era / ut supra. / O Abb.e Fr. Manoel da S.a Neves"
+transcription_pt: >-
+  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-francisco-roza-maria-angelica-obito-1808-gueifaes.md),
+  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
+  [uncertain: …] e [illegible] são marcas do leitor.]
+
+
+  [margin: "Fes Testamento / Seo Testamenteiro / e marido lhe man- / dou fazer hum / officio de 5 P.P.
+  / 2.o de 6 P.P. / 3.o de 5 P.P."] "Roza Maria Angelica mulher de Raphael / Francisco do Lugar de Monixe
+  desta freguezia / de São Faustino de Gueifaens faleceo da vida / prezente com todos os Sacramentos aos
+  vinte / e dous dias do mez de Junho, e anno de mil e / oito centos oito e foi sepultada dentro desta
+  / Igreja de São Faustino de Gueifaens junto / [right page] ás grades, e de que para constar fiz este
+  termo / de asento que asignei dia mez e anno era / ut supra. / O Abb.e Fr. Manoel da S.a Neves"
+reading_reliability: complete
+abstract: >-
+  Roza Maria Angélica, wife of Raphael Francisco of the Lugar de Monixe, died with all the sacraments
+  on 22 June 1808 and was buried in the church of Gueifães by the grilles; she made a will, and her husband,
+  as her executor, had three offices of five and six priests said. The death of the mother of Maria Angélica
+  (P-0112), at thirty-four [from her 1773 baptism, PAR-0216].
+abstract_pt: >-
+  Roza Maria Angélica, mulher de Raphael Francisco, do Lugar de Monixe, faleceu com todos os sacramentos
+  a 22 de junho de 1808 e foi sepultada na igreja de Gueifães junto às grades; fez testamento, e o marido,
+  como testamenteiro, mandou dizer três ofícios de cinco e seis padres. A morte da mãe de Maria Angélica
+  (P-0112), aos trinta e quatro anos [pelo batismo de 1773, PAR-0216].
+reliability:
+  assessment: Original register entry; primary and direct for the death and the husband named.
+  informant: Not named; the family declaring to the priest.
+  limitations: None beyond the marks in the transcription.
+digital_file:
+  path: evidence/parish/PAR-0211-roza-maria-angelica-death-1808-gueifaes.jpg
+  sha256: 27c02e9751398b74534758494bf947fd21cf231bba985e800b30ea317ae84aa0
+linked_people:
+  - P-0177
+  - P-0176
+linked_families:
+  - F-0089
+linked_events:
+  - E-0212
+linked_places: []
+private: false
+notes:
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

@@ -1,0 +1,24 @@
+schema_version: 1
+id: E-0214
+event_type: baptism
+date:
+  kind: exact
+  value: '1742-10-03'
+place_text: Igreja de São Faustino de Gueifães (Maia, Porto), Portugal
+participants:
+  - person_id: P-0182
+    role: principal
+  - person_id: P-0186
+    role: parent
+  - person_id: P-0187
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0217
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Baptism by the parish priest Frei Fellicio Pereira de Carvalho
+      (PAR-0217). Strong-evidence (identification with P-0182).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Batismo pelo pároco Frei Fellicio Pereira de Carvalho (PAR-0217).
+      Strong-evidence (identificação com P-0182).

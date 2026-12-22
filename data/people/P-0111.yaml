@@ -9,156 +9,118 @@ name_variants:
   type: source
   source_ids:
   - PAR-0070
-event_ids: []
+  - PAR-0186
+- value: Justino
+  type: source
+  source_ids:
+    - PAR-0199
+  note: >-
+    Forename only, in his 1806 baptism; "Justino da Silva" in his 1824 marriage (PAR-0186) and his children's
+    records.
+event_ids:
+- E-0201
+- E-0202
+- E-0203
+- E-0200
 family_ids:
 - F-0055
+- F-0088
 notes:
 - text: >-
     Father of Antonio da Silva Ferreira (P-0036); named with his wife Maria Angelica in Antonio's
     1859 Nova Friburgo marriage (PAR-0070), which records Antonio as "natural e baptizado na
     Freguezia de [Guenfães? — uncertain], em Portugal". So the Silva Ferreira line is Portuguese
     (record-attested origin), not Swiss-colony. Modelled per the stated-ancestor rule.
+- text: >-
+    2026-12-22 — DROP fe29857b. His Portuguese records are found at São Faustino de Gueifães (Maia, Porto):
+    his baptism, born 29 January 1806, son of Joze da Silva × Quiteria Domingas do Reiz (PAR-0199, E-0202/E-0203);
+    his marriage to Maria Angélica, 10 June 1824 (PAR-0186, E-0201); the baptisms and deaths of eleven
+    children, 1827–1860 (PAR-0185, PAR-0187–PAR-0198). Identity strong-evidence (names and parish; the
+    1859 "Guenfães" = Gueifães), the owner to rule. His parents (F-0088) and grandparents (F-0090, F-0091)
+    are now modelled. He was living in late 1846 (his daughter Rita, b. June 1847); not found among the
+    Gueifães deaths of 1860–1870. Supersedes "parish unidentified" in the earlier notes and profile.
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Os registos portugueses foram encontrados em São Faustino de Gueifães
+    (Maia, Porto): o batismo, nascido a 29 de janeiro de 1806, filho de Joze da Silva × Quiteria Domingas
+    do Reiz (PAR-0199, E-0202/E-0203); o casamento com Maria Angélica, 10 de junho de 1824 (PAR-0186,
+    E-0201); os batismos e óbitos de onze filhos, 1827–1860 (PAR-0185, PAR-0187–PAR-0198). Identidade
+    strong-evidence (nomes e freguesia; o "Guenfães" de 1859 = Gueifães), decide o proprietário. Os pais
+    (F-0088) e os avós (F-0090, F-0091) estão agora modelados. Vivia no fim de 1846 (a filha Rita, n.
+    junho de 1847); não está entre os óbitos de Gueifães de 1860–1870. Supera "freguesia não identificada"
+    nas notas e no perfil anteriores.
 profile: >-
   ## Interesting facts
 
-  - **[PROVEN]** He is known to us entirely because Nova Friburgo's 19th-century Catholic marriage acts required a groom to name both parents regardless of where they lived — a formality that preserved a Portuguese father's name in a Brazilian register across the Atlantic (PAR-0070).
+  - **[PROVEN]** He married at eighteen, in June 1824, and had at least eleven children in twenty-three years in one lugar, Monixe; seven of them died as children (PAR-0186, PAR-0187–PAR-0198).
 
-  - **[PROVEN]** In that 1859 act the bride's age is given as 18 and **the groom's age is left blank**. Ages in a parish act came from the contracting parties' own declaration, so the blank means his son could not state his own age with confidence — the position of an emigrant with no baptismal certificate to hand and no family in Brazil to supply one. It is the sharpest single indication of how far Justino was from his son's new life.
-
-  - **[INFERRED]** He never appears in any Brazilian record. He remained in Portugal while his son Antonio emigrated, settled in Nova Friburgo and married into the Swiss-colony Rutschmann family.
-
-  - **[CONTEXTUAL]** Antonio's stated birthplace — a parish tentatively read as [Guenfães], Portugal — is the only pointer to where Justino's own records would be. Until that parish name is confirmed, his dates and parentage are beyond the reach of any held source.
-
-  - **[PROVEN]** No title, rank or honorific attaches to him in the act, and his wife is entered without a surname. Nineteenth-century clerks wrote out the styles that mattered; the plainness of this entry is itself the only status information it carries.
+  - **[PROVEN]** He is known in Brazil only because Nova Friburgo's 1859 marriage act named the groom's parents; the groom's age was left blank (PAR-0070).
 
   ## Identity
 
-  **Justino da Silva** — a Portuguese man, known solely from his son Antonio da Silva Ferreira's 1859 Nova Friburgo marriage record as the father of the son who emigrated to Brazil. [PROVEN (named in PAR-0070)] Father of Antonio da Silva Ferreira (P-0036) and so 2nd-great-grandfather of Iris Bohrer Muniz on the Silva Ferreira line (chain: Iris < Celina Bohrer < Lucinda Ferreira da Silva < Antonio < Justino).
+  **Justino da Silva** — father of Antonio da Silva Ferreira; of Gueifães (Maia, Porto), born 1806, living in 1846. [PROVEN records; identification of the Gueifães man with the father named in 1859 STRONG]
 
-  - **Role:** husband of Maria Angelica (P-0112); family F-0055. [PROVEN — PAR-0070]
+  - **Relationship:** father of Antonio da Silva Ferreira (P-0036); Iris Bohrer Muniz's 2nd-great-grandfather and Juan's 4×-great-grandfather [derived from families F-0055, F-0017 and onward; chain Iris < Celina Bohrer < Lucinda Ferreira da Silva < Antonio < Justino].
 
-  - **Origin:** Portuguese, inferred from his son Antonio's record-attested birthplace in Portugal. No held document names Justino's own parish. [INFERRED/CONTEXTUAL — PAR-0070 states the son's origin as Portugal; Justino's own origin is unrecorded]
+  - **Birth:** 29 January 1806, Lugar da Costela, São Faustino de Gueifães; baptised 30 January, "Justino f.o Legitimo de Joze da S.a e de sua M.er Quiteria Domingas do Reiz", godparents his cousins Justino and Anna, children of Domingos da Silva of Leça (PAR-0199, E-0202/E-0203). [PROVEN record; identity STRONG]
 
-  - **Birth and death:** not established. [OPEN]
+  - **Parents:** José da Silva × Quitéria Domingas do Reiz (F-0088); his mother died when he was six (1812). Grandparents João da Silva × Roza Maria da Silva of Gueifães and Silvestre José dos Reis × Custódia Domingas of Mosteiró / Vilar de Pinheiro. [PROVEN as named]
 
-  ## Standing and profession
+  - **Marriage:** Maria Angélica (P-0112), at Gueifães, 10 June 1824 — he was eighteen (PAR-0186, E-0201). [PROVEN record; identity STRONG]
 
-  - **No occupation, rank or title is recorded for him** in the only act that names him. [OPEN]
+  - **Residence:** the Lugar de Monixe, Gueifães, 1827–1860 (his children's baptisms and deaths). [PROVEN]
 
-  - **Literacy — [UNCLASSIFIABLE]:** he was not a party to any held record and cannot have signed one.
+  - **Children held:** Anna (1827–1829), Antonio (b. 1828, our line, emigrated to Brazil), Maria (b. 1830), Anna Roza (b. 1831), Jozé (b. 1833), Antonia (1835–1836), Joaquina (b. 1836), Manoel (d. 1840), Joaquim (d. 1842), Rita (b. 1847) and Joaquim da Silva (d. 1860 aged 23) — documented children of F-0055. [PROVEN records]
 
-  - **What the act does say, by omission, is that nobody in Nova Friburgo needed to describe him.** He is a name required by a form, supplied by a son who was marrying two thousand leagues from where his father lived. [INFERRED]
+  - **Living in 1846:** his daughter Rita was born in June 1847 (PAR-0193). The Justino da Silva of the Calvário buried in 1839 is another man (the retrieval side). His death was not found in Gueifães 1860–1870. [PROVEN / bounded]
 
-  ## Family and social network
-
-  - He is named alongside his wife Maria Angelica (P-0112) in the 1859 Nova Friburgo marriage entry of their son Antonio — "filho legitimo de Justino da Silva e de Maria Angelica, natural e baptizado na Frequezia de [Guenfães? — uncertain] em Portugal" (PAR-0070, E-0094). [PROVEN — PAR-0070]
-
-  - **Son:** Antonio da Silva Ferreira (P-0036), who emigrated to Brazil and married Maria Joanna Rocheman (Rutschmann, P-0037) at Nova Friburgo on 3 March 1859, connecting this Portuguese line to the Swiss-colony Rutschmann trunk. No record places Justino himself outside Portugal. [INFERRED/CONTEXTUAL]
-
-  - **The witnesses at his son's wedding** — Domingos Baptista Bittencourt and Luiz Mathias Pinheiro — carry Luso-Brazilian, not Swiss-colony, names, and the priest who assisted was of the colony's clergy (Vigário Jacob Joye). So the groom's supporters came from the Portuguese-Brazilian side of Nova Friburgo, not from his bride's community. [PROVEN for the names; the reading INFERRED]
-
-  ## What we can extrapolate
-
-  - **A blank age is a document telling us a family was out of reach** [PROVEN datum / INFERRED reading]. The parish clerk recorded the bride's eighteen years because her parents were there to say so, and left her husband's blank because nobody present could. Whatever Justino's household was, it did not send its emigrant son away with papers, and it could not be consulted. That is the ordinary condition of a modest emigrant family, and it is the most concrete thing the archive says about him.
-
-  - **Emigration disinherited his son in practice, whatever the law said** [CONTEXTUAL]. Portuguese succession divided an estate among all children, but a share in a smallholding in a northern freguesia is unrealisable from Brazil: it cannot be worked, it cannot easily be sold, and pursuing it requires the very documents the blank age suggests his son did not have. A son who crosses the Atlantic converts a legal entitlement into nothing. That, rather than any dispute, is usually why an emigrant line keeps the surname and none of the property.
-
-  - **The marriage his son made was lateral, not upward** [CONTEXTUAL / INFERRED]. Nova Friburgo's Swiss colony, founded 1819, was by the 1850s a community of smallholding farmers and artisans, not a landed elite. A Portuguese immigrant marrying a colonist's daughter is one migrant population joining another — a match between equals in precarity. Nothing in the act suggests either family brought property to it: there is no dowry clause, no styling, no honorific on either side.
-
-  - **Two surnames and only one of them explained** [PROVEN / OPEN]. The act gives the father as "Justino **da Silva**" and the son as "Antonio **da Silva Ferreira**"; his mother is entered with no surname at all. The "da Silva" element therefore descends from Justino and survives two further generations, into his granddaughter Lucinda's documented "Ferreira da Silva". Where the "Ferreira" came from, no held record says.
-
-  - **Education cannot be assessed and probably did not exist** [CONTEXTUAL]. Mid-19th-century rural northern Portugal had very limited schooling, and it was a purchased, class-linked good. Nothing about this household — no title, no trade, no property, a son emigrating young without papers — suggests it was bought here.
+  - **In Brazil:** named only as the father in his son Antonio's 1859 Nova Friburgo marriage, the groom's age left blank (PAR-0070). He never appears in a Brazilian record of his own. [PROVEN]
 
   ## Open questions
 
-  - His Portuguese parish of origin. The 1859 act records Antonio's birthplace as [Guenfães? — uncertain], Portugal; confirming that parish name and locating its registers is the only path to Justino's own dates and parents. [OPEN]
+  - His death (after 1846; not in Gueifães 1860–1870). [OPEN]
 
-  - Any direct record naming him — a birth, a marriage, a death. [OPEN]
+  - The owner's ruling on the identification of the Gueifães family with the parents named in 1859. [OPEN]
 
-  - Whether he was still alive in 1859. The act names him without the "já falecido" formula that a Brazilian clerk would often add, but Portuguese-parentage clauses in these registers are not reliable on that point. [OPEN]
+  - Conflict: a Joaquim of the couple died a minor in February 1842 (PAR-0197), and a Joaquim da Silva, 23, in 1860 (PAR-0198) — two sons of the name, or one act misread. [OPEN]
 
   ## Sources held (this repository)
 
-  - PAR-0070 (his son's 1859 Nova Friburgo marriage — names him and his wife Maria Angelica as Antonio's parents; attests Antonio's Portuguese origin, records the blank groom's age and the two witnesses).
-
-  ## Regional and migration context
-
-  No record places him anywhere but Portugal, in the unconfirmed parish his son was baptised in. [CONTEXTUAL] His son's destination is the documented half of the story: Nova Friburgo, in the Rio de Janeiro highlands, a town founded in 1819 as a Swiss colony and by the 1850s a mixed community of colonist smallholders and Luso-Brazilian settlers, which drew continuing Portuguese immigration through the mid-19th century. Portuguese emigration to Brazil in that period was overwhelmingly young, male and economically driven; nothing in the record states his son's motive. [CONTEXTUAL]
-
-  ## Where to go today
-
-  - **His son's marriage (3 March 1859):** Matriz de São João Batista, Nova Friburgo, RJ [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Matriz%20de%20S%C3%A3o%20Jo%C3%A3o%20Batista%2C%20Nova%20Friburgo%2C%20RJ)
-
-  - **His own parish:** unidentified — the act's "[Guenfães]" is an uncertain read and has not been matched to a Portuguese freguesia. [OPEN]
+  - PAR-0070 (his son's 1859 Nova Friburgo marriage) · PAR-0199 (his baptism, 1806) · PAR-0186 (his marriage, 1824) · PAR-0185, PAR-0187–PAR-0198 (his children, 1827–1860) · PAR-0201–PAR-0206 (his brothers and sisters and his mother's death).
 profile_pt: >-
   ## Fatos interessantes
 
-  - **[PROVEN]** Ele nos é conhecido inteiramente porque os atos de casamento católicos de Nova Friburgo, no século XIX, exigiam que o noivo nomeasse ambos os pais, vivessem onde vivessem — formalidade que preservou o nome de um pai português num registro brasileiro, do outro lado do Atlântico (PAR-0070).
+  - **[PROVEN]** Casou aos dezoito anos, em junho de 1824, e teve pelo menos onze filhos em vinte e três anos num só lugar, Monixe; sete morreram em criança (PAR-0186, PAR-0187–PAR-0198).
 
-  - **[PROVEN]** Nesse ato de 1859, a idade da noiva é dada como 18 anos e **a idade do noivo fica em branco**. As idades, num ato paroquial, vinham da declaração dos próprios contraentes, de modo que o branco significa que seu filho não pôde declarar a própria idade com segurança — a posição de um emigrante sem certidão de batismo à mão e sem família no Brasil que a fornecesse. É a indicação mais nítida de quão distante Justino estava da nova vida do filho.
-
-  - **[INFERRED]** Ele nunca aparece em registro brasileiro algum. Permaneceu em Portugal enquanto seu filho Antonio emigrava, fixava-se em Nova Friburgo e se casava com a família Rutschmann, da colônia suíça.
-
-  - **[CONTEXTUAL]** O local de nascimento declarado de Antonio — freguesia lida tentativamente como [Guenfães], em Portugal — é o único indício de onde estariam os registros do próprio Justino. Até que esse nome de freguesia seja confirmado, suas datas e sua filiação ficam fora do alcance de qualquer fonte disponível.
-
-  - **[PROVEN]** Nenhum título, patente ou tratamento honorífico lhe é atribuído no ato, e sua esposa é lançada sem sobrenome. Os escrivães oitocentistas escreviam por extenso os tratamentos que importavam; a simplicidade desta entrada é, ela própria, a única informação de condição que ela carrega.
+  - **[PROVEN]** É conhecido no Brasil só porque o assento de casamento de Nova Friburgo de 1859 nomeou os pais do noivo; a idade do noivo ficou em branco (PAR-0070).
 
   ## Identidade
 
-  **Justino da Silva** — homem português, conhecido unicamente pelo registro de casamento de 1859, em Nova Friburgo, de seu filho Antonio da Silva Ferreira, como pai do filho que emigrou para o Brasil. [PROVEN (nomeado em PAR-0070)] Pai de Antonio da Silva Ferreira (P-0036) e, portanto, trisavô de Iris Bohrer Muniz na linha Silva Ferreira (cadeia: Iris < Celina Bohrer < Lucinda Ferreira da Silva < Antonio < Justino).
+  **Justino da Silva** — pai de Antonio da Silva Ferreira; de Gueifães (Maia, Porto), nascido em 1806, vivo em 1846. [PROVEN; identificação do homem de Gueifães com o pai nomeado em 1859 STRONG]
 
-  - **Papel:** marido de Maria Angelica (P-0112); família F-0055. [PROVEN — PAR-0070]
+  - **Parentesco:** pai de Antonio da Silva Ferreira (P-0036); trisavô de Iris Bohrer Muniz e pentavô de Juan [derivado das famílias F-0055, F-0017 e seguintes; cadeia Iris < Celina Bohrer < Lucinda Ferreira da Silva < Antonio < Justino].
 
-  - **Origem:** português, inferida do local de nascimento de seu filho Antonio, atestado em registro como sendo em Portugal. Nenhum documento disponível nomeia a freguesia do próprio Justino. [INFERRED/CONTEXTUAL — PAR-0070 declara a origem do filho como Portugal; a origem de Justino não está registrada]
+  - **Nascimento:** 29 de janeiro de 1806, Lugar da Costela, São Faustino de Gueifães; batizado a 30 de janeiro, "Justino f.o Legitimo de Joze da S.a e de sua M.er Quiteria Domingas do Reiz", padrinhos os primos Justino e Anna, filhos de Domingos da Silva de Leça (PAR-0199, E-0202/E-0203). [PROVEN; identidade STRONG]
 
-  - **Nascimento e óbito:** não estabelecidos. [OPEN]
+  - **Pais:** José da Silva × Quitéria Domingas do Reiz (F-0088); a mãe morreu quando ele tinha seis anos (1812). Avós João da Silva × Roza Maria da Silva, de Gueifães, e Silvestre José dos Reis × Custódia Domingas, de Mosteiró / Vilar de Pinheiro. [PROVEN como nomeados]
 
-  ## Posição social e profissão
+  - **Casamento:** Maria Angélica (P-0112), em Gueifães, 10 de junho de 1824 — tinha dezoito anos (PAR-0186, E-0201). [PROVEN; identidade STRONG]
 
-  - **Nenhuma ocupação, patente ou título lhe é registrado** no único ato que o nomeia. [OPEN]
+  - **Morada:** o Lugar de Monixe, Gueifães, 1827–1860 (batismos e óbitos dos filhos). [PROVEN]
 
-  - **Alfabetização — [UNCLASSIFIABLE]:** ele não foi parte em nenhum registro disponível e não poderia tê-lo assinado.
+  - **Filhos guardados:** Anna (1827–1829), Antonio (n. 1828, a nossa linha, emigrou para o Brasil), Maria (n. 1830), Anna Roza (n. 1831), Jozé (n. 1833), Antonia (1835–1836), Joaquina (n. 1836), Manoel (f. 1840), Joaquim (f. 1842), Rita (n. 1847) e Joaquim da Silva (f. 1860 aos 23 anos) — filhos documentados de F-0055. [PROVEN]
 
-  - **O que o ato diz, por omissão, é que ninguém em Nova Friburgo precisava descrevê-lo.** É um nome exigido por um formulário, fornecido por um filho que se casava a duas mil léguas de onde o pai vivia. [INFERRED]
+  - **Vivo em 1846:** a filha Rita nasceu em junho de 1847 (PAR-0193). O Justino da Silva do Calvário sepultado em 1839 é outro homem (lado da recolha). O seu óbito não foi encontrado em Gueifães 1860–1870. [PROVEN / limitado]
 
-  ## Família e rede social
-
-  - Ele é nomeado ao lado de sua esposa Maria Angelica (P-0112) no assento de casamento de 1859, em Nova Friburgo, de seu filho Antonio — "filho legitimo de Justino da Silva e de Maria Angelica, natural e baptizado na Frequezia de [Guenfães? — incerto] em Portugal" (PAR-0070, E-0094). [PROVEN — PAR-0070]
-
-  - **Filho:** Antonio da Silva Ferreira (P-0036), que emigrou para o Brasil e se casou com Maria Joanna Rocheman (Rutschmann, P-0037) em Nova Friburgo, em 3 de março de 1859, conectando esta linha portuguesa ao tronco Rutschmann da colônia suíça. Nenhum registro situa Justino fora de Portugal. [INFERRED/CONTEXTUAL]
-
-  - **As testemunhas do casamento de seu filho** — Domingos Baptista Bittencourt e Luiz Mathias Pinheiro — têm nomes luso-brasileiros, não da colônia suíça, e o padre que assistiu era do clero da colônia (Vigário Jacob Joye). Assim, os apoiadores do noivo vinham do lado luso-brasileiro de Nova Friburgo, e não da comunidade da noiva. [PROVEN quanto aos nomes; a leitura é INFERRED]
-
-  ## O que podemos extrapolar
-
-  - **Uma idade em branco é um documento nos dizendo que uma família estava fora de alcance** [dado PROVEN / leitura INFERRED]. O escrivão registrou os dezoito anos da noiva porque os pais dela estavam ali para dizê-lo, e deixou em branco a do marido porque ninguém presente podia. Fosse o que fosse a casa de Justino, ela não despachou seu filho emigrante com papéis e não podia ser consultada. Essa é a condição comum de uma família emigrante modesta, e é a coisa mais concreta que o arquivo diz sobre ele.
-
-  - **A emigração deserdou seu filho na prática, dissesse o que dissesse a lei** [CONTEXTUAL]. A sucessão portuguesa dividia o espólio entre todos os filhos, mas uma cota numa pequena propriedade de freguesia do norte é irrealizável a partir do Brasil: não pode ser lavrada, não se vende com facilidade, e persegui-la exige justamente os documentos que a idade em branco sugere que o filho não tinha. Um filho que atravessa o Atlântico converte um direito legal em nada. É isso, e não qualquer disputa, que em geral explica por que uma linha emigrante conserva o sobrenome e nenhuma propriedade.
-
-  - **O casamento que seu filho fez foi lateral, não ascendente** [CONTEXTUAL / INFERRED]. A colônia suíça de Nova Friburgo, fundada em 1819, era nos anos 1850 uma comunidade de pequenos lavradores e artesãos, não uma elite proprietária. Um imigrante português casando-se com a filha de um colono é uma população migrante unindo-se a outra — um par entre iguais na precariedade. Nada no ato sugere que qualquer das famílias tenha trazido propriedade: não há cláusula de dote, tratamento nem honorífico de nenhum dos lados.
-
-  - **Dois sobrenomes e só um deles explicado** [PROVEN / OPEN]. O ato dá o pai como "Justino **da Silva**" e o filho como "Antonio **da Silva Ferreira**"; a mãe é lançada sem sobrenome algum. O elemento "da Silva" desce, portanto, de Justino e sobrevive mais duas gerações, até o "Ferreira da Silva" documentado de sua neta Lucinda. De onde veio o "Ferreira", nenhum registro disponível diz.
-
-  - **A educação não pode ser avaliada e provavelmente não existiu** [CONTEXTUAL]. O norte rural de Portugal em meados do século XIX tinha escolarização muito limitada, e era bem comprado e ligado à classe. Nada nesta casa — nenhum título, ofício ou propriedade, e um filho que emigra jovem e sem papéis — sugere que ela tenha sido comprada aqui.
+  - **No Brasil:** nomeado só como pai no casamento do filho Antonio em Nova Friburgo em 1859, com a idade do noivo em branco (PAR-0070). Nunca aparece num registo brasileiro próprio. [PROVEN]
 
   ## Questões em aberto
 
-  - Sua freguesia portuguesa de origem. O ato de 1859 registra o local de nascimento de Antonio como [Guenfães? — incerto], em Portugal; confirmar esse nome de freguesia e localizar seus registros é o único caminho para as datas e os pais do próprio Justino. [OPEN]
+  - A morte (depois de 1846; não em Gueifães 1860–1870). [OPEN]
 
-  - Qualquer registro direto que o nomeie — nascimento, casamento ou óbito. [OPEN]
+  - A decisão do proprietário sobre a identificação da família de Gueifães com os pais nomeados em 1859. [OPEN]
 
-  - Se ele ainda estava vivo em 1859. O ato o nomeia sem a fórmula "já falecido" que um escrivão brasileiro muitas vezes acrescentaria, mas as cláusulas de filiação portuguesa nesses registros não são confiáveis nesse ponto. [OPEN]
+  - Conflito: um Joaquim do casal morreu menor em fevereiro de 1842 (PAR-0197), e um Joaquim da Silva, de 23 anos, em 1860 (PAR-0198) — dois filhos do nome, ou um assento mal lido. [OPEN]
 
-  ## Fontes disponíveis (neste repositório)
+  ## Fontes guardadas (neste repositório)
 
-  - PAR-0070 (casamento de 1859 em Nova Friburgo de seu filho — nomeia-o e à esposa Maria Angelica como pais de Antonio; atesta a origem portuguesa de Antonio, registra a idade em branco do noivo e as duas testemunhas).
-
-  ## Contexto regional e migratório
-
-  Nenhum registro o situa em outro lugar que não Portugal, na freguesia não confirmada em que seu filho foi batizado. [CONTEXTUAL] O destino do filho é a metade documentada da história: Nova Friburgo, na serra fluminense, vila fundada em 1819 como colônia suíça e, nos anos 1850, comunidade mista de pequenos proprietários colonos e povoadores luso-brasileiros, que atraiu imigração portuguesa contínua em meados do século XIX. A emigração portuguesa para o Brasil naquele período era esmagadoramente jovem, masculina e de motivação econômica; nada no registro declara o motivo de seu filho. [CONTEXTUAL]
-
-  ## Onde ir hoje
-
-  - **Casamento de seu filho (3 de março de 1859):** Matriz de São João Batista, Nova Friburgo, RJ [RESOLVED] · [Maps](https://www.google.com/maps/search/?api=1&query=Matriz%20de%20S%C3%A3o%20Jo%C3%A3o%20Batista%2C%20Nova%20Friburgo%2C%20RJ)
-
-  - **Sua própria freguesia:** não identificada — o "[Guenfães]" do ato é leitura incerta e não foi correspondido a nenhuma freguesia portuguesa. [OPEN]
+  - PAR-0070 (casamento do filho em Nova Friburgo, 1859) · PAR-0199 (batismo, 1806) · PAR-0186 (casamento, 1824) · PAR-0185, PAR-0187–PAR-0198 (os filhos, 1827–1860) · PAR-0201–PAR-0206 (os irmãos e a morte da mãe).

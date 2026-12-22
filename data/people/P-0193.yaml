@@ -1,0 +1,93 @@
+schema_version: 1
+id: P-0193
+preferred_name: Maria Francisca
+privacy: deceased
+sex: female
+name_variants:
+  - value: Maria Fran.ca
+    type: source
+    source_ids:
+      - PAR-0213
+event_ids: []
+family_ids:
+  - F-0097
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: parents
+    reason: Not named in any held record.
+    reason_pt: Não nomeados em nenhum registo guardado.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Anna Maria de Jesus (P-0187), named in the 1770 marriage
+      of their grandchild Jerónimo Martins Pereira as the maternal grandparents (PAR-0213). Wife of Antonio
+      João (P-0192, F-0097). The marriage gives them as deceased by 1770, of Gueifães. Nationality deliberately
+      unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Anna Maria de Jesus (P-0187), nomeada em no casamento
+      do neto/neta Jerónimo Martins Pereira em 1770 como avós maternos (PAR-0213). Mulher de Antonio João
+      (P-0192, F-0097). O casamento dá-os como já falecidos em 1770, de Gueifães. Nacionalidade deixada
+      em branco de propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Maria Francisca** — mother of Anna Maria de Jesus. [PROVEN as named]
+
+
+  - **Relationship:** mother of Anna Maria de Jesus (P-0187); Juan's 8×-great-grandmother [derived from
+  families F-0097 and the families below it to F-0055; chain Juan < Iris Bohrer Muniz (P-0007) < Celina
+  Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica
+  (P-0112) < Roza Maria Angélica (P-0177) < Jerónimo (P-0182) < Anna Maria de Jesus (P-0187)].
+
+
+  - **Husband:** Antonio João (P-0192), F-0097. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0213.
+profile_pt: >-
+  ## Identidade
+
+
+  **Maria Francisca** — mãe de Anna Maria de Jesus. [PROVEN como nomeada]
+
+
+  - **Parentesco:** mãe de Anna Maria de Jesus (P-0187); eneavó de Juan [derivado das famílias F-0097
+  and the families below it to F-0055; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112)
+  < Roza Maria Angélica (P-0177) < Jerónimo (P-0182) < Anna Maria de Jesus (P-0187)].
+
+
+  - **Marido:** Antonio João (P-0192), F-0097. [PROVEN como nomeado]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0213.

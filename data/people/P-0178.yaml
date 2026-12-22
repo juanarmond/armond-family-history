@@ -1,0 +1,109 @@
+schema_version: 1
+id: P-0178
+preferred_name: João da Silva
+privacy: deceased
+sex: male
+name_variants:
+  - value: João da S.a
+    type: source
+    source_ids:
+      - PAR-0199
+    note: Paternal grandfather in Justino's 1806 baptism.
+  - value: João da Silva
+    type: source
+    source_ids:
+      - PAR-0186
+      - PAR-0201
+    note: In Justino's 1824 marriage and his sister Anna's 1804 baptism.
+event_ids: []
+family_ids:
+  - F-0090
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: parents
+    reason: >-
+      Not modelled: no held record names them. The retrieval side reads a "Manoel da Silva × Brizida Duarte"
+      of Espinhaens as the parents of the João da Silva whose son Joze was born in 1781 — a lead tied
+      to the favoured but unproven candidate.
+    reason_pt: >-
+      Não modelados: nenhum registo guardado os nomeia. O lado da recolha lê "Manoel da Silva × Brizida
+      Duarte", de Espinhaens, como pais do João da Silva cujo filho Joze nasceu em 1781 — pista ligada
+      ao candidato preferido mas não provado.
+  - field: birth
+    reason: >-
+      Not found; not in the Gueifães baptisms of 1737–1766 (bounded on the retrieval side).
+    reason_pt: >-
+      Não encontrado; não está nos batismos de Gueifães de 1737–1766 (limite do lado da recolha).
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of José da Silva (P-0174), named as the paternal grandfather
+      of Justino da Silva in Justino's 1806 baptism (PAR-0199) and 1824 marriage (PAR-0186) and of Justino's
+      sister Anna in 1804 (PAR-0201). Wife Roza Maria da Silva (P-0179, F-0090). Two João da Silvas lived
+      in the Aldeia da Costela in 1780; which he was rests on his wife's name ("Roza Maria"), which fits
+      the husband of Roza Maria de Jezus rather than of Maria Roza [INFERENCE].
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de José da Silva (P-0174), nomeado como avô paterno
+      de Justino da Silva no batismo de Justino em 1806 (PAR-0199) e no casamento de 1824 (PAR-0186),
+      e da irmã Anna em 1804 (PAR-0201). Mulher Roza Maria da Silva (P-0179, F-0090). Dois João da Silva
+      viviam na Aldeia da Costela em 1780; qual era ele assenta no nome da mulher ("Roza Maria"), que
+      condiz com o marido de Roza Maria de Jezus e não com o de Maria Roza [INFERÊNCIA].
+profile: >-
+  ## Identity
+
+
+  **João da Silva** — paternal grandfather of Justino da Silva, of Gueifães. [PROVEN as named]
+
+
+  - **Relationship:** father of José da Silva (P-0174); Juan's 6×-great-grandfather [derived from families
+  F-0090, F-0088, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Justino (P-0111) < José
+  da Silva (P-0174)].
+
+
+  - **Wife:** Roza Maria da Silva (P-0179), F-0090. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Which of the two João da Silvas of the Costela he was; his own baptism (before 1737) and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0199, PAR-0186, PAR-0201 (his grandchildren's records, naming him).
+profile_pt: >-
+  ## Identidade
+
+
+  **João da Silva** — avô paterno de Justino da Silva, de Gueifães. [PROVEN como nomeado]
+
+
+  - **Parentesco:** pai de José da Silva (P-0174); heptavô de Juan [derivado das famílias F-0090, F-0088,
+  F-0055 and onward; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira
+  da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Justino (P-0111) < José da Silva (P-0174)].
+
+
+  - **Mulher:** Roza Maria da Silva (P-0179), F-0090. [PROVEN como nomeada]
+
+
+  ## Questões em aberto
+
+
+  - Qual dos dois João da Silva da Costela ele era; o batismo (antes de 1737) e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0199, PAR-0186, PAR-0201 (registos dos netos, que o nomeiam).

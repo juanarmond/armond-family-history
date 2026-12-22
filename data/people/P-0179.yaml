@@ -1,0 +1,107 @@
+schema_version: 1
+id: P-0179
+preferred_name: Roza Maria da Silva
+privacy: deceased
+sex: female
+name_variants:
+  - value: Roza Maria da S.a
+    type: source
+    source_ids:
+      - PAR-0199
+    note: In Justino's 1806 baptism.
+  - value: Roza Maria de Jezus
+    type: source
+    source_ids:
+      - PAR-0201
+    note: In the 1804 baptism of Justino's sister Anna.
+  - value: Roza de Jezus
+    type: source
+    source_ids:
+      - PAR-0186
+    note: In Justino's 1824 marriage.
+event_ids: []
+family_ids:
+  - F-0090
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: parents
+    reason: >-
+      Not modelled: no held record names them; the 1781 baptism the retrieval side favours for her son
+      calls her "filha de pais incognitos" (lead only).
+    reason_pt: >-
+      Não modelados: nenhum registo guardado os nomeia; o batismo de 1781 que o lado da recolha prefere
+      para o filho chama-a "filha de pais incognitos" (só pista).
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of José da Silva (P-0174), named as the paternal grandmother
+      of Justino da Silva in 1806 ("Roza Maria da S.a", PAR-0199), 1824 ("Roza de Jezus", PAR-0186) and
+      in the 1804 baptism of his sister ("Roza Maria de Jezus", PAR-0201). Wife of João da Silva (P-0178,
+      F-0090).
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de José da Silva (P-0174), nomeada como avó paterna
+      de Justino da Silva em 1806 ("Roza Maria da S.a", PAR-0199), em 1824 ("Roza de Jezus", PAR-0186)
+      e no batismo da irmã em 1804 ("Roza Maria de Jezus", PAR-0201). Mulher de João da Silva (P-0178,
+      F-0090).
+profile: >-
+  ## Identity
+
+
+  **Roza Maria da Silva** — paternal grandmother of Justino da Silva, of Gueifães. [PROVEN as named]
+
+
+  - **Relationship:** mother of José da Silva (P-0174); Juan's 6×-great-grandmother [derived from families
+  F-0090, F-0088, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Justino (P-0111) < José
+  da Silva (P-0174)].
+
+
+  - **Husband:** João da Silva (P-0178), F-0090. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Her baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0199, PAR-0186, PAR-0201.
+profile_pt: >-
+  ## Identidade
+
+
+  **Roza Maria da Silva** — avó paterna de Justino da Silva, de Gueifães. [PROVEN como nomeada]
+
+
+  - **Parentesco:** mãe de José da Silva (P-0174); heptavó de Juan [derivado das famílias F-0090, F-0088,
+  F-0055 and onward; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira
+  da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Justino (P-0111) < José da Silva (P-0174)].
+
+
+  - **Marido:** João da Silva (P-0178), F-0090. [PROVEN como nomeado]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0199, PAR-0186, PAR-0201.

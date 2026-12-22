@@ -1,0 +1,59 @@
+schema_version: 1
+id: F-0090
+partners:
+  - person_id: P-0178
+    role: spouse
+  - person_id: P-0179
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0199
+    - PAR-0186
+    - PAR-0201
+  notes:
+    - text: >-
+        Named together as "João da S.a e de sua M.er Roza Maria da S.a" (1806, PAR-0199), "João da Silva,
+        e de sua mulher Roza de Jezus" (1824, PAR-0186) and "Roza Maria de Jezus" (1804, PAR-0201), as
+        Justino's paternal grandparents. Their marriage is not located (not in Gueifães 1739–1789 on the
+        retrieval side's full read).
+      text_pt: >-
+        Nomeados juntos como "João da S.a e de sua M.er Roza Maria da S.a" (1806, PAR-0199), "João da
+        Silva, e de sua mulher Roza de Jezus" (1824, PAR-0186) e "Roza Maria de Jezus" (1804, PAR-0201),
+        como avós paternos de Justino. O casamento deles não está localizado (não está em Gueifães 1739–1789
+        na leitura completa do lado da recolha).
+children:
+  - person_id: P-0174
+    parent_relationships:
+      - parent_id: P-0178
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0199
+          - PAR-0186
+          - PAR-0201
+        notes:
+          - text: >-
+              Grandparentage stated in three records of José's children (1804, 1806, 1824), informant-reported
+              and agreeing; José's own baptism is not promoted (two candidates, the 1781 one favoured).
+            text_pt: >-
+              Avós declarados em três registos dos filhos de José (1804, 1806, 1824), de declarante e
+              concordantes; o batismo do próprio José não é promovido (dois candidatos, o de 1781 preferido).
+      - parent_id: P-0179
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0199
+          - PAR-0186
+          - PAR-0201
+        notes:
+          - text: As for the paternal link (PAR-0199, PAR-0186, PAR-0201).
+            text_pt: Como para o vínculo paterno (PAR-0199, PAR-0186, PAR-0201).
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of José da Silva (P-0174), of Gueifães; Juan's 6×-great-grandparents.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de José da Silva (P-0174), de Gueifães; heptavós de
+      Juan.

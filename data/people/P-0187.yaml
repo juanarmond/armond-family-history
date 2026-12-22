@@ -1,0 +1,102 @@
+schema_version: 1
+id: P-0187
+preferred_name: Anna Maria de Jesus
+privacy: deceased
+sex: female
+name_variants:
+  - value: Anna Maria de Jezus
+    type: source
+    source_ids:
+      - PAR-0217
+      - PAR-0213
+  - value: Anna Maria
+    type: source
+    source_ids:
+      - PAR-0216
+    note: Her granddaughter Roza's 1773 baptism.
+event_ids:
+  - E-0213
+  - E-0214
+  - E-0215
+family_ids:
+  - F-0097
+  - F-0094
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Jerónimo Martins Pereira (P-0182), named in Jerónimo's
+      1742 baptism (PAR-0217), his 1770 marriage (PAR-0213) and his daughter Roza's 1773 baptism (PAR-0216).
+      Wife of Antonio Martins Pereira (P-0186, F-0094). Her parents Antonio João × Maria Francisca are
+      named in the 1770 marriage (F-0097). Nationality deliberately unset; nothing is inferred from the
+      surname.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Jerónimo Martins Pereira (P-0182), nomeada em no
+      batismo de Jerónimo em 1742 (PAR-0217), no casamento dele em 1770 (PAR-0213) e no batismo da filha
+      Roza em 1773 (PAR-0216). Mulher de Antonio Martins Pereira (P-0186, F-0094). Os pais, Antonio João
+      × Maria Francisca, são nomeados no casamento de 1770 (F-0097). Nacionalidade deixada em branco de
+      propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Anna Maria de Jesus** — mother of Jerónimo Martins Pereira; of Monixe, Gueifães. [PROVEN as named]
+
+
+  - **Relationship:** mother of Jerónimo Martins Pereira (P-0182); Juan's 7×-great-grandmother [derived
+  from families F-0094, F-0092, F-0089, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina
+  Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica
+  (P-0112) < Roza Maria Angélica (P-0177) < Jerónimo (P-0182)].
+
+
+  - **Husband:** Antonio Martins Pereira (P-0186), F-0094. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0217, PAR-0213, PAR-0216.
+profile_pt: >-
+  ## Identidade
+
+
+  **Anna Maria de Jesus** — mãe de Jerónimo Martins Pereira; de Monixe, Gueifães. [PROVEN como nomeada]
+
+
+  - **Parentesco:** mãe de Jerónimo Martins Pereira (P-0182); octavó de Juan [derivado das famílias F-0094,
+  F-0092, F-0089, F-0055 and onward; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112)
+  < Roza Maria Angélica (P-0177) < Jerónimo (P-0182)].
+
+
+  - **Marido:** Antonio Martins Pereira (P-0186), F-0094. [PROVEN como nomeado]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0217, PAR-0213, PAR-0216.

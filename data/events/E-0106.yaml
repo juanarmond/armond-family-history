@@ -2,17 +2,30 @@ schema_version: 1
 id: E-0106
 event_type: birth
 date:
-  kind: unknown
-  text: >-
-    Age left blank in the marriage act; no birth date derivable.
+  kind: exact
+  value: "1828-08-31"
+  original_text: >-
+    Nasceo aos trinta e hum dias do mez d'Agosto, e anno de mil oito Sentos vinte e oito (PAR-0185)
 place_text: >-
-  Portugal (freguesia de [Guenfães — uncertain])
+  Lugar de Monixe, São Faustino de Gueifães (concelho da Maia, distrito do Porto), Portugal — "Guenfães" in PAR-0070
 participants:
 - person_id: P-0036
   role: principal
 status: strong-evidence
 source_ids:
 - PAR-0070
+- PAR-0185
 notes:
 - text: >-
     Birthplace from his own 1859 Nova Friburgo marriage (PAR-0070): "natural e baptizado na Freguezia de [Guenfães — uncertain] em Portugal". The country (Portugal) is firm; the parish read is [uncertain]. Read from the record, not inferred from the surname.
+- text: >-
+    2026-12-22 (drop fe29857b) — Dated: his baptism at São Faustino de Gueifães says he was born on 31
+    August 1828 ("Nasceo aos trinta e hum dias do mez d'Agosto, e anno de mil oito Sentos vinte e oito",
+    PAR-0185), in the Lugar de Monixe; the 1859 "Guenfães" is Gueifães. Strong-evidence (identification
+    of the baptised Antonio with P-0036). Supersedes the date "unknown" and the parish read "[Guenfães
+    — uncertain]".
+  text_pt: >-
+    2026-12-22 (entrega fe29857b) — Datado: o batismo em São Faustino de Gueifães diz que nasceu a 31
+    de agosto de 1828 ("Nasceo aos trinta e hum dias do mez d'Agosto, e anno de mil oito Sentos vinte
+    e oito", PAR-0185), no Lugar de Monixe; o "Guenfães" de 1859 é Gueifães. Strong-evidence (identificação
+    do Antonio batizado com P-0036). Supera a data "desconhecida" e a freguesia lida "[Guenfães — incerto]".

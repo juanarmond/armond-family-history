@@ -1,0 +1,98 @@
+schema_version: 1
+id: PAR-0196
+title: >-
+  Death of Manoel, a child, son of Justino [blotted] and Maria Angélica — São Faustino de Gueifães (Maia),
+  28 [March] 1840 (entered late, in 1859)
+title_pt: >-
+  Óbito de Manoel, criança, filho de Justino [borrão] e Maria Angélica — São Faustino de Gueifães (Maia),
+  28 de [março] de 1840 (lançado tarde, em 1859)
+record_type: Parish death register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: year
+  year: 1840
+  original_text: 'died 28 [uncertain: Mar] 1840; entered among the acts of September–October 1859'
+event_place_text: >-
+  Paróquia de São Faustino de Gueifães (concelho da Maia, distrito do Porto), Portugal
+repository:
+  name: Arquivo Distrital do Porto (DigitArq)
+  archive_or_registry: >-
+    Paróquia de São Faustino de Gueifães (concelho da Maia, distrito do Porto) — parish registers held
+    by the Arquivo Distrital do Porto
+  collection: >-
+    PT/ADPRT/PRQ/PMAI06/003/0001O — "Registos de óbitos", Paróquia de Gueifães (deaths of the 1820s–1850s)
+  page: right page (folio number top right reads 97), fourth entry
+  image: DigitArq viewer idx 98, frame m0214, fileId 61485720
+  catalogue_reference: >-
+    Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/003/0001O, viewer idx 98, frame m0214, fileId 61485720.
+    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
+    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-silva-manoel-filho-justino-obito-1840-gueifaes.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0196-manoel-silva-death-1840-gueifaes.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-silva-manoel-filho-justino-obito-1840-gueifaes.md),
+  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
+  [uncertain: …] and [illegible] are the reader's marks.]
+
+
+  [left margin, about 12 lines: illegible] "Manoel filho legitimo de Justino [illegible: ink blot] e mulher
+  / Maria Angelica do Lugar de Monixe desta freguezia de / Gueifaens falleceo aos vinte oito dias do mez
+  de [uncertain: Março] [illegible] / o anno de mil oito [uncertain: oito] centos e quarenta foi sepultado
+  den- / tro do Adro desta freguezia aos vinte [uncertain: nove] dias do dito mez e anno / para constar
+  fiz este assento que assignei dia mez e anno / era ut supra / O Abb.e Antonio da Silva Neves"
+transcription_pt: >-
+  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-silva-manoel-filho-justino-obito-1840-gueifaes.md),
+  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
+  [uncertain: …] e [illegible] são marcas do leitor.]
+
+
+  [left margin, about 12 lines: illegible] "Manoel filho legitimo de Justino [ilegível: ink blot] e mulher
+  / Maria Angelica do Lugar de Monixe desta freguezia de / Gueifaens falleceo aos vinte oito dias do mez
+  de [incerto: Março] [ilegível] / o anno de mil oito [incerto: oito] centos e quarenta foi sepultado
+  den- / tro do Adro desta freguezia aos vinte [incerto: nove] dias do dito mez e anno / para constar
+  fiz este assento que assignei dia mez e anno / era ut supra / O Abb.e Antonio da Silva Neves"
+reading_reliability: partial
+abstract: >-
+  Manoel, a child, son of Justino [blotted] and Maria Angélica, of the Lugar de Monixe, died 28 [March]
+  1840 (entered late, in 1859) and was buried in the church of Gueifães. The father's surname is under
+  an ink blot; the retrieval side reads a baptism of a Manoel of the couple, born 5 March 1840, in the
+  1836–1849 book (not held). A sibling of Antonio da Silva Ferreira (P-0036); documented child of F-0055.
+abstract_pt: >-
+  Manoel, criança, filho de Justino [borrão] e Maria Angélica, do Lugar de Monixe, faleceu a 28 de [março]
+  de 1840 (lançado tarde, em 1859) e foi sepultado na igreja de Gueifães. O apelido do pai está sob um
+  borrão; o lado da recolha lê um batismo de um Manoel do casal, nascido a 5 de março de 1840, no livro
+  de 1836–1849 (não guardado). Irmão/irmã de Antonio da Silva Ferreira (P-0036); filho(a) documentado(a)
+  de F-0055.
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the death and the parents named. Entered nineteen
+    years after the death; the month and the father's surname are uncertain.
+  informant: Not named; the family declaring to the priest.
+  limitations: None beyond the marks in the transcription.
+digital_file:
+  path: evidence/parish/PAR-0196-manoel-silva-death-1840-gueifaes.jpg
+  sha256: 838f6e8109557d1f03ef826992ffdc88bd357d36aac48c5afdf491bbd4c82811
+linked_people:
+  - P-0111
+  - P-0112
+linked_families:
+  - F-0055
+linked_events: []
+linked_places: []
+private: false
+notes:
+  - text: No event is modelled (documented collateral child).
+    text_pt: Nenhum evento é modelado (filho colateral documentado).
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

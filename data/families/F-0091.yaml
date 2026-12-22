@@ -1,0 +1,60 @@
+schema_version: 1
+id: F-0091
+partners:
+  - person_id: P-0180
+    role: spouse
+  - person_id: P-0181
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0219
+    - PAR-0199
+    - PAR-0186
+  notes:
+    - text: >-
+        Named together as husband and wife in their daughter Quitéria's 1782 baptism (PAR-0219) and as
+        Justino's maternal grandparents in 1806 and 1824 (PAR-0199, PAR-0186). Their marriage is not located
+        (Vilar de Pinheiro 1767–1789, Mosteiró 1763–1807 searched on the retrieval side).
+      text_pt: >-
+        Nomeados juntos como marido e mulher no batismo da filha Quitéria em 1782 (PAR-0219) e como avós
+        maternos de Justino em 1806 e 1824 (PAR-0199, PAR-0186). O casamento deles não está localizado
+        (Vilar de Pinheiro 1767–1789 e Mosteiró 1763–1807 pesquisados do lado da recolha).
+children:
+  - person_id: P-0175
+    parent_relationships:
+      - parent_id: P-0180
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0219
+          - PAR-0199
+        notes:
+          - text: >-
+              Stated in Quitéria's own 1782 baptism (PAR-0219; identification strong-evidence) and in
+              her son Justino's 1806 baptism (PAR-0199).
+            text_pt: >-
+              Declarado no próprio batismo de Quitéria em 1782 (PAR-0219; identificação strong-evidence)
+              e no batismo do filho Justino em 1806 (PAR-0199).
+      - parent_id: P-0181
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0219
+          - PAR-0199
+        notes:
+          - text: As for the paternal link (PAR-0219, PAR-0199).
+            text_pt: Como para o vínculo paterno (PAR-0219, PAR-0199).
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Quitéria Domingas do Reiz (P-0175), of São Gonçalo
+      de Mosteiró (Vila do Conde) in 1782 and of Vilar de Pinheiro by 1806; Juan's 6×-great-grandparents.
+      The retrieval side lists five Mosteiró children (Maria 1768, Anna 1771, Custodia 1775, Guiteria
+      1782, Manoel 1784); only Quitéria is held.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Quitéria Domingas do Reiz (P-0175), de São Gonçalo
+      de Mosteiró (Vila do Conde) em 1782 e de Vilar de Pinheiro em 1806; heptavós de Juan. O lado da
+      recolha lista cinco filhos em Mosteiró (Maria 1768, Anna 1771, Custodia 1775, Guiteria 1782, Manoel
+      1784); só Quitéria está guardada.

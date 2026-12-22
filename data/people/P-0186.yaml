@@ -1,0 +1,107 @@
+schema_version: 1
+id: P-0186
+preferred_name: Antonio Martins Pereira
+privacy: deceased
+sex: male
+name_variants:
+  - value: Antonio M.rz
+    type: source
+    source_ids:
+      - PAR-0217
+    note: His son's 1742 baptism.
+  - value: Antonio Martins P.a
+    type: source
+    source_ids:
+      - PAR-0213
+    note: His son's 1770 marriage.
+  - value: Antonio Martins
+    type: source
+    source_ids:
+      - PAR-0216
+    note: His granddaughter Roza's 1773 baptism.
+event_ids:
+  - E-0213
+  - E-0214
+  - E-0215
+family_ids:
+  - F-0096
+  - F-0094
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Jerónimo Martins Pereira (P-0182), named in Jerónimo's
+      1742 baptism (PAR-0217), his 1770 marriage (PAR-0213) and his daughter Roza's 1773 baptism (PAR-0216).
+      Husband of Anna Maria de Jesus (P-0187, F-0094). His parents Lourenço Martins × Maria [Alves] are
+      named in the 1770 marriage (F-0096). Nationality deliberately unset; nothing is inferred from the
+      surname.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Jerónimo Martins Pereira (P-0182), nomeado em no
+      batismo de Jerónimo em 1742 (PAR-0217), no casamento dele em 1770 (PAR-0213) e no batismo da filha
+      Roza em 1773 (PAR-0216). Marido de Anna Maria de Jesus (P-0187, F-0094). Os pais, Lourenço Martins
+      × Maria [Alves], são nomeados no casamento de 1770 (F-0096). Nacionalidade deixada em branco de
+      propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Antonio Martins Pereira** — father of Jerónimo Martins Pereira; of Monixe, Gueifães. [PROVEN as named]
+
+
+  - **Relationship:** father of Jerónimo Martins Pereira (P-0182); Juan's 7×-great-grandfather [derived
+  from families F-0094, F-0092, F-0089, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina
+  Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica
+  (P-0112) < Roza Maria Angélica (P-0177) < Jerónimo (P-0182)].
+
+
+  - **Wife:** Anna Maria de Jesus (P-0187), F-0094. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0217, PAR-0213, PAR-0216.
+profile_pt: >-
+  ## Identidade
+
+
+  **Antonio Martins Pereira** — pai de Jerónimo Martins Pereira; de Monixe, Gueifães. [PROVEN como nomeado]
+
+
+  - **Parentesco:** pai de Jerónimo Martins Pereira (P-0182); octavô de Juan [derivado das famílias F-0094,
+  F-0092, F-0089, F-0055 and onward; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112)
+  < Roza Maria Angélica (P-0177) < Jerónimo (P-0182)].
+
+
+  - **Mulher:** Anna Maria de Jesus (P-0187), F-0094. [PROVEN como nomeada]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0217, PAR-0213, PAR-0216.

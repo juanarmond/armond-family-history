@@ -1,0 +1,88 @@
+schema_version: 1
+id: F-0089
+partners:
+  - person_id: P-0176
+    role: spouse
+  - person_id: P-0177
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0200
+    - PAR-0186
+    - PAR-0207
+    - PAR-0211
+  notes:
+    - text: >-
+        Rafael Francisco and Roza Maria Angélica are named together as husband and wife in the baptisms
+        of their children (1802–1805, PAR-0200, PAR-0207, PAR-0208), in Maria Angélica's 1824 marriage
+        (PAR-0186) and in Roza's death (1808, "mulher de Raphael Francisco", PAR-0211). Their own marriage
+        (c.1800) is not located.
+      text_pt: >-
+        Rafael Francisco e Roza Maria Angélica são nomeados juntos como marido e mulher nos batismos dos
+        filhos (1802–1805, PAR-0200, PAR-0207, PAR-0208), no casamento de Maria Angélica em 1824 (PAR-0186)
+        e no óbito de Roza (1808, "mulher de Raphael Francisco", PAR-0211). O casamento deles (c.1800)
+        não está localizado.
+children:
+  - person_id: P-0112
+    parent_relationships:
+      - parent_id: P-0176
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0200
+          - PAR-0186
+        notes:
+          - text: >-
+              Stated in Maria's own 1802 baptism (PAR-0200) and in her 1824 marriage ("Maria Angelica
+              filha Legitima de Raphael Francisco, e de sua mulher Roza Angelica", PAR-0186). Strong-evidence:
+              the identification with P-0112 (known from PAR-0070) rests on names and parish.
+            text_pt: >-
+              Declarado no próprio batismo de Maria em 1802 (PAR-0200) e no casamento de 1824 ("Maria
+              Angelica filha Legitima de Raphael Francisco, e de sua mulher Roza Angelica", PAR-0186).
+              Strong-evidence: a identificação com P-0112 (conhecida por PAR-0070) assenta nos nomes e
+              na freguesia.
+      - parent_id: P-0177
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0200
+          - PAR-0186
+        notes:
+          - text: As for the paternal link (PAR-0200, PAR-0186).
+            text_pt: Como para o vínculo paterno (PAR-0200, PAR-0186).
+    notes: []
+documented_children:
+  - name: Anna
+    source_ids:
+      - PAR-0207
+    lifespan: bapt. 6 January 1804
+    note: >-
+      Born [3] and baptised 6 January 1804 at Gueifães, daughter of Rafael Francisco and Roza Maria Angélica
+      of Monixe (PAR-0207).
+  - name: Thereza (twin)
+    source_ids:
+      - PAR-0208
+      - PAR-0210
+    lifespan: b. 16 July 1805; d. 5 January 1809
+    note: >-
+      Twin, born 16 and baptised 17 July 1805 (PAR-0208); died a minor on 5 January 1809 (PAR-0210; range
+      reader only).
+  - name: Joze (twin)
+    source_ids:
+      - PAR-0208
+      - PAR-0209
+    lifespan: b. 16 July 1805; d. 19 July 1805
+    note: >-
+      Twin, born 16 and baptised 17 July 1805 (PAR-0208); died three days old on 19 July 1805 (PAR-0209;
+      range reader only).
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Maria Angélica (P-0112), of the Lugar de Monixe,
+      Gueifães (Maia). Juan's 5×-great-grandparents [derived from F-0089 → F-0055 → F-0017 → …]. Rafael's
+      parents were unknown ("Avos incognitos"); Roza's were Jerónimo Martins × Maria da Silva (F-0092).
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Maria Angélica (P-0112), do Lugar de Monixe, Gueifães
+      (Maia). Hexavós de Juan [derivado de F-0089 → F-0055 → F-0017 → …]. Os pais de Rafael eram incógnitos
+      ("Avos incognitos"); os de Roza eram Jerónimo Martins × Maria da Silva (F-0092).

@@ -1,0 +1,94 @@
+schema_version: 1
+id: P-0191
+preferred_name: Maria [Alves]
+privacy: deceased
+sex: female
+name_variants:
+  - value: Maria [Alves]
+    type: source
+    source_ids:
+      - PAR-0213
+    note: 'The surname is uncertain ("Maria [uncertain: Alves]").'
+event_ids: []
+family_ids:
+  - F-0096
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: parents
+    reason: Not named in any held record.
+    reason_pt: Não nomeados em nenhum registo guardado.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Antonio Martins Pereira (P-0186), named in the 1770
+      marriage of their grandchild Jerónimo Martins Pereira as the paternal grandparents (PAR-0213). Wife
+      of Lourenço Martins (P-0190, F-0096). The marriage gives them as deceased by 1770, of Gueifães.
+      Nationality deliberately unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Antonio Martins Pereira (P-0186), nomeada em no
+      casamento do neto/neta Jerónimo Martins Pereira em 1770 como avós paternos (PAR-0213). Mulher de
+      Lourenço Martins (P-0190, F-0096). O casamento dá-os como já falecidos em 1770, de Gueifães. Nacionalidade
+      deixada em branco de propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Maria [Alves]** — mother of Antonio Martins Pereira. [PROVEN as named]
+
+
+  - **Relationship:** mother of Antonio Martins Pereira (P-0186); Juan's 8×-great-grandmother [derived
+  from families F-0096 and the families below it to F-0055; chain Juan < Iris Bohrer Muniz (P-0007) <
+  Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria
+  Angélica (P-0112) < Roza Maria Angélica (P-0177) < Jerónimo (P-0182) < Antonio Martins (P-0186)].
+
+
+  - **Husband:** Lourenço Martins (P-0190), F-0096. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0213.
+profile_pt: >-
+  ## Identidade
+
+
+  **Maria [Alves]** — mãe de Antonio Martins Pereira. [PROVEN como nomeada]
+
+
+  - **Parentesco:** mãe de Antonio Martins Pereira (P-0186); eneavó de Juan [derivado das famílias F-0096
+  and the families below it to F-0055; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112)
+  < Roza Maria Angélica (P-0177) < Jerónimo (P-0182) < Antonio Martins (P-0186)].
+
+
+  - **Marido:** Lourenço Martins (P-0190), F-0096. [PROVEN como nomeado]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0213.

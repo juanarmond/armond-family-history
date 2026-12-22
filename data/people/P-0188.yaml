@@ -1,0 +1,104 @@
+schema_version: 1
+id: P-0188
+preferred_name: João da Silva (of Gueifães de Baixo)
+privacy: deceased
+sex: male
+name_variants:
+  - value: Joaõ da Sylva
+    type: source
+    source_ids:
+      - PAR-0218
+    note: His daughter Maria's 1749 baptism, of the Aldeia de Gueifães de Baixo.
+  - value: João da S.a
+    type: source
+    source_ids:
+      - PAR-0213
+      - PAR-0216
+event_ids:
+  - E-0215
+  - E-0217
+  - E-0218
+family_ids:
+  - F-0098
+  - F-0095
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Maria da Silva (P-0183), named in Maria's 1749 baptism
+      (PAR-0218), her 1770 marriage (PAR-0213) and her daughter Roza's 1773 baptism (PAR-0216). Husband
+      of Thereza da Silva de Jesus (P-0189, F-0095). His parents Manoel Dias × Natalia [Jorge] "da freg.a
+      de Oliveyra de Azemeis termo da Villa da Feyra" are named in the 1770 marriage (F-0098). Not the
+      João da Silva of the Costela (P-0178). Nationality deliberately unset; nothing is inferred from
+      the surname.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Maria da Silva (P-0183), nomeado em no batismo de
+      Maria em 1749 (PAR-0218), no casamento dela em 1770 (PAR-0213) e no batismo da filha Roza em 1773
+      (PAR-0216). Marido de Thereza da Silva de Jesus (P-0189, F-0095). Os pais, Manoel Dias × Natalia
+      [Jorge], "da freg.a de Oliveyra de Azemeis termo da Villa da Feyra", são nomeados no casamento de
+      1770 (F-0098). Não é o João da Silva da Costela (P-0178). Nacionalidade deixada em branco de propósito;
+      nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **João da Silva** — father of Maria da Silva; of Gueifães de Baixo. [PROVEN as named]
+
+
+  - **Relationship:** father of Maria da Silva (P-0183); Juan's 7×-great-grandfather [derived from families
+  F-0095, F-0092, F-0089, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112)
+  < Roza Maria Angélica (P-0177) < Maria da Silva (P-0183)].
+
+
+  - **Wife:** Thereza da Silva de Jesus (P-0189), F-0095. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0218, PAR-0213, PAR-0216.
+profile_pt: >-
+  ## Identidade
+
+
+  **João da Silva** — pai de Maria da Silva; de Gueifães de Baixo. [PROVEN como nomeado]
+
+
+  - **Parentesco:** pai de Maria da Silva (P-0183); octavô de Juan [derivado das famílias F-0095, F-0092,
+  F-0089, F-0055 and onward; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda
+  Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112) < Roza Maria
+  Angélica (P-0177) < Maria da Silva (P-0183)].
+
+
+  - **Mulher:** Thereza da Silva de Jesus (P-0189), F-0095. [PROVEN como nomeada]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0218, PAR-0213, PAR-0216.

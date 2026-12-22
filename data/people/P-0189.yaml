@@ -1,0 +1,101 @@
+schema_version: 1
+id: P-0189
+preferred_name: Thereza da Silva de Jesus
+privacy: deceased
+sex: female
+name_variants:
+  - value: Thereza da Sylva de Jezus
+    type: source
+    source_ids:
+      - PAR-0218
+  - value: Thereza da S.a
+    type: source
+    source_ids:
+      - PAR-0213
+      - PAR-0216
+event_ids:
+  - E-0215
+  - E-0217
+  - E-0218
+family_ids:
+  - F-0099
+  - F-0095
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Maria da Silva (P-0183), named in Maria's 1749 baptism
+      (PAR-0218), her 1770 marriage (PAR-0213) and her daughter Roza's 1773 baptism (PAR-0216). Wife of
+      João da Silva (P-0188, F-0095). Her parents Domingos Antonio × Andreza Fernandes, deceased by 1770,
+      of Gueifães, are named in the 1770 marriage (F-0099). Nationality deliberately unset; nothing is
+      inferred from the surname.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Maria da Silva (P-0183), nomeada em no batismo de
+      Maria em 1749 (PAR-0218), no casamento dela em 1770 (PAR-0213) e no batismo da filha Roza em 1773
+      (PAR-0216). Mulher de João da Silva (P-0188, F-0095). Os pais, Domingos Antonio × Andreza Fernandes,
+      já falecidos em 1770, de Gueifães, são nomeados no casamento de 1770 (F-0099). Nacionalidade deixada
+      em branco de propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Thereza da Silva de Jesus** — mother of Maria da Silva; of Gueifães de Baixo. [PROVEN as named]
+
+
+  - **Relationship:** mother of Maria da Silva (P-0183); Juan's 7×-great-grandmother [derived from families
+  F-0095, F-0092, F-0089, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112)
+  < Roza Maria Angélica (P-0177) < Maria da Silva (P-0183)].
+
+
+  - **Husband:** João da Silva (P-0188), F-0095. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0218, PAR-0213, PAR-0216.
+profile_pt: >-
+  ## Identidade
+
+
+  **Thereza da Silva de Jesus** — mãe de Maria da Silva; de Gueifães de Baixo. [PROVEN como nomeada]
+
+
+  - **Parentesco:** mãe de Maria da Silva (P-0183); octavó de Juan [derivado das famílias F-0095, F-0092,
+  F-0089, F-0055 and onward; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda
+  Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112) < Roza Maria
+  Angélica (P-0177) < Maria da Silva (P-0183)].
+
+
+  - **Marido:** João da Silva (P-0188), F-0095. [PROVEN como nomeado]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0218, PAR-0213, PAR-0216.

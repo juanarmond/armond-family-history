@@ -1,0 +1,129 @@
+schema_version: 1
+id: P-0183
+preferred_name: Maria da Silva
+privacy: deceased
+sex: female
+name_variants:
+  - value: Maria da S.a
+    type: source
+    source_ids:
+      - PAR-0213
+      - PAR-0216
+      - PAR-0214
+      - PAR-0200
+    note: >-
+      Her marriage (1770), her daughter's baptism (1773), her death (1794), and as a grandmother (1802).
+  - value: Maria
+    type: source
+    source_ids:
+      - PAR-0218
+    note: Her own baptism, 1749.
+  - value: Maria da Silva
+    type: source
+    source_ids:
+      - PAR-0186
+      - PAR-0207
+event_ids:
+  - E-0210
+  - E-0211
+  - E-0215
+  - E-0217
+  - E-0218
+  - E-0219
+family_ids:
+  - F-0095
+  - F-0092
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Roza Maria Angélica (P-0177). Born 16 November 1749
+      at Gueifães de Baixo, daughter of João da Sylva × Thereza da Sylva de Jezus (PAR-0218; identification
+      strong-evidence). Married Jerónimo Martins Pereira on 28 November 1770 (PAR-0213); died 20 March
+      1794, aged forty-four (PAR-0214).
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Roza Maria Angélica (P-0177). Nascida a 16 de novembro
+      de 1749 em Gueifães de Baixo, filha de João da Sylva × Thereza da Sylva de Jezus (PAR-0218; identificação
+      strong-evidence). Casou com Jerónimo Martins Pereira a 28 de novembro de 1770 (PAR-0213); faleceu
+      a 20 de março de 1794, aos quarenta e quatro anos (PAR-0214).
+profile: >-
+  ## Identity
+
+
+  **Maria da Silva** — mother of Roza Maria Angélica; of Gueifães, 1749–1794. [PROVEN records; identification
+  of the baptism STRONG]
+
+
+  - **Relationship:** mother of Roza Maria Angélica (P-0177); Juan's 6×-great-grandmother [derived from
+  families F-0092, F-0089, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer
+  (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica
+  (P-0112) < Roza Maria Angélica (P-0177)].
+
+
+  - **Birth:** 16 November 1749, Gueifães de Baixo; baptised 20 November (PAR-0218). [PROVEN record; STRONG]
+
+
+  - **Marriage:** Jerónimo Martins Pereira (P-0182), 28 November 1770 (PAR-0213). [PROVEN]
+
+
+  - **Death:** 20 March 1794 (PAR-0214). [PROVEN]
+
+
+  - **Parents:** João da Silva × Thereza da Silva de Jesus (F-0095); grandparents Manoel Dias × Natalia
+  [Jorge] of Oliveira de Azeméis and Domingos Antonio × Andreza Fernandes of Gueifães. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Nothing pressing. [—]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0218 · PAR-0213 · PAR-0214 · PAR-0216 · PAR-0200, PAR-0186, PAR-0207.
+profile_pt: >-
+  ## Identidade
+
+
+  **Maria da Silva** — mãe de Roza Maria Angélica; de Gueifães, 1749–1794. [PROVEN; identificação do batismo
+  STRONG]
+
+
+  - **Parentesco:** mãe de Roza Maria Angélica (P-0177); heptavó de Juan [derivado das famílias F-0092,
+  F-0089, F-0055 and onward; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda
+  Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112) < Roza Maria
+  Angélica (P-0177)].
+
+
+  - **Nascimento:** 16 de novembro de 1749, Gueifães de Baixo; batizada a 20 de novembro (PAR-0218). [PROVEN;
+  STRONG]
+
+
+  - **Casamento:** Jerónimo Martins Pereira (P-0182), 28 de novembro de 1770 (PAR-0213). [PROVEN]
+
+
+  - **Morte:** 20 de março de 1794 (PAR-0214). [PROVEN]
+
+
+  - **Pais:** João da Silva × Thereza da Silva de Jesus (F-0095); avós Manoel Dias × Natalia [Jorge],
+  de Oliveira de Azeméis, e Domingos Antonio × Andreza Fernandes, de Gueifães. [PROVEN como nomeados]
+
+
+  ## Questões em aberto
+
+
+  - Nada de urgente. [—]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0218 · PAR-0213 · PAR-0214 · PAR-0216 · PAR-0200, PAR-0186, PAR-0207.

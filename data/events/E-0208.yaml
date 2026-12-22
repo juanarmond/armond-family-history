@@ -1,0 +1,26 @@
+schema_version: 1
+id: E-0208
+event_type: death
+date:
+  kind: exact
+  value: '1812-09-01'
+place_text: >-
+  Lugar da Costela, São Faustino de Gueifães (concelho da Maia, distrito do Porto), Portugal; buried in
+  the church by the main door
+participants:
+  - person_id: P-0175
+    role: principal
+  - person_id: P-0174
+    role: spouse
+status: strong-evidence
+source_ids:
+  - PAR-0206
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Death of "Guiteria Domingues mulher de Joze da Silva do Lugar
+      da Costella", without a will (PAR-0206). Strong-evidence (identification with P-0175 by husband
+      and lugar).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Óbito de "Guiteria Domingues mulher de Joze da Silva do
+      Lugar da Costella", sem testamento (PAR-0206). Strong-evidence (identificação com P-0175 pelo marido
+      e pelo lugar).

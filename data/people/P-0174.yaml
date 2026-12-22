@@ -1,0 +1,166 @@
+schema_version: 1
+id: P-0174
+preferred_name: José da Silva
+privacy: deceased
+sex: male
+name_variants:
+  - value: Joze da Silva
+    type: source
+    source_ids:
+      - PAR-0186
+      - PAR-0199
+      - PAR-0201
+      - PAR-0202
+      - PAR-0203
+      - PAR-0204
+      - PAR-0205
+      - PAR-0206
+      - PAR-0198
+    note: >-
+      Written "Joze da Silva", "Jozé da Silva" or "Joze da S.a" in the Gueifães registers of 1804–1860.
+  - value: Jozé da Silva
+    type: source
+    source_ids:
+      - PAR-0185
+      - PAR-0187
+      - PAR-0188
+      - PAR-0189
+      - PAR-0190
+      - PAR-0191
+      - PAR-0192
+      - PAR-0193
+event_ids:
+  - E-0201
+  - E-0202
+  - E-0203
+  - E-0208
+family_ids:
+  - F-0090
+  - F-0088
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: birth
+    reason: >-
+      Not modelled: two Josés were born in the Aldeia da Costela to two João da Silvas — 3 October 1769
+      (son of João da Silva × Maria Roza, read on the retrieval side, not held) and 23 May 1781 (son of
+      João da Silva × Roza Maria de Jezus, held only as a reviewed lead). The second fits the grandmother's
+      name in his children's baptisms and is favoured [INFERENCE]; neither is promoted.
+    reason_pt: >-
+      Não modelado: nasceram na Aldeia da Costela dois Josés de dois João da Silva — 3 de outubro de 1769
+      (filho de João da Silva × Maria Roza, lido do lado da recolha, não guardado) e 23 de maio de 1781
+      (filho de João da Silva × Roza Maria de Jezus, guardado só como pista revista). O segundo condiz
+      com o nome da avó nos batismos dos filhos e é o preferido [INFERÊNCIA]; nenhum é promovido.
+  - field: death
+    reason: >-
+      Not found. He was a widower on 24 September 1812 (PAR-0206) and is not called deceased at his son's
+      marriage in 1824 (PAR-0186).
+    reason_pt: >-
+      Não encontrado. Era viúvo a 24 de setembro de 1812 (PAR-0206) e não é dito defunto no casamento
+      do filho em 1824 (PAR-0186).
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Justino da Silva (P-0111), named in Justino's 1806
+      baptism ("Joze da S.a", PAR-0199) and 1824 marriage (PAR-0186), and as the paternal grandfather
+      in the baptisms of Justino's children 1827–1847, among them Antonio da Silva Ferreira (PAR-0185).
+      Husband of Quitéria Domingas do Reiz (P-0175, F-0088), with whom he lived in the Lugar da Costela,
+      Gueifães, 1804–1817; widowed 1 September 1812. Their own marriage (c.1797–1803) was not found at
+      Gueifães, Vilar de Pinheiro or Mosteiró; a 1838 baptism places his wife's and his origin "da Freguezia
+      de Leça do Ballio" [LEAD]. His parents João da Silva × Roza Maria da Silva (F-0090) are named in
+      Justino's baptism and marriage.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Justino da Silva (P-0111), nomeado no batismo de
+      Justino em 1806 ("Joze da S.a", PAR-0199) e no casamento de 1824 (PAR-0186), e como avô paterno
+      nos batismos dos filhos de Justino de 1827–1847, entre eles Antonio da Silva Ferreira (PAR-0185).
+      Marido de Quitéria Domingas do Reiz (P-0175, F-0088), com quem viveu no Lugar da Costela, Gueifães,
+      de 1804 a 1817; enviuvou a 1 de setembro de 1812. O casamento deles (c.1797–1803) não foi encontrado
+      em Gueifães, Vilar de Pinheiro nem Mosteiró; um batismo de 1838 diz o casal "da Freguezia de Leça
+      do Ballio" [PISTA]. Os pais, João da Silva × Roza Maria da Silva (F-0090), são nomeados no batismo
+      e no casamento de Justino.
+profile: >-
+  ## Identity
+
+
+  **José da Silva** — father of Justino da Silva; of the Lugar da Costela, Gueifães (Maia). [PROVEN as
+  named; identification of the family STRONG]
+
+
+  - **Relationship:** father of Justino da Silva (P-0111) and paternal grandfather of Antonio da Silva
+  Ferreira (P-0036); Juan's 5×-great-grandfather [derived from families F-0088, F-0055, F-0017 and onward;
+  chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031)
+  < Antonio da Silva Ferreira (P-0036) < Justino da Silva (P-0111)].
+
+
+  - **Wife:** Quitéria Domingas do Reiz (P-0175), family F-0088; widowed 1 September 1812 (PAR-0206).
+  [PROVEN]
+
+
+  - **Children held:** Anna (bapt. 1804, d. 1805), Justino (b. 29 January 1806, our line), Antonio (b.
+  1808, d. 1817) and Maria (b. 1811, d. 1812). [PROVEN records]
+
+
+  - **Parents:** João da Silva × Roza Maria da Silva ("Roza de Jezus" in 1824), of Gueifães (F-0090).
+  [STRONG — named as grandparents in two of his son's records]
+
+
+  ## Open questions
+
+
+  - Which of the two Josés of the Costela he was (b. 1769 or b. 1781; the 1781 one favoured) — his marriage
+  to Quitéria (c.1797–1803; perhaps Leça do Balio) would settle it. [OPEN]
+
+
+  - His death (after 1824). [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0199 (Justino's 1806 baptism) · PAR-0186 (Justino's 1824 marriage) · PAR-0201–PAR-0206 (his other
+  children and his wife's death) · PAR-0185, PAR-0187–PAR-0198 (his grandchildren, naming him).
+profile_pt: >-
+  ## Identidade
+
+
+  **José da Silva** — pai de Justino da Silva; do Lugar da Costela, Gueifães (Maia). [PROVEN como nomeado;
+  identificação da família STRONG]
+
+
+  - **Parentesco:** pai de Justino da Silva (P-0111) e avô paterno de Antonio da Silva Ferreira (P-0036);
+  hexavô de Juan [derivado das famílias F-0088, F-0055, F-0017 and onward; cadeia Juan < Iris Bohrer Muniz
+  (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036)
+  < Justino da Silva (P-0111)].
+
+
+  - **Mulher:** Quitéria Domingas do Reiz (P-0175), família F-0088; enviuvou a 1 de setembro de 1812 (PAR-0206).
+  [PROVEN]
+
+
+  - **Filhos guardados:** Anna (bat. 1804, f. 1805), Justino (n. 29 de janeiro de 1806, a nossa linha),
+  Antonio (n. 1808, f. 1817) e Maria (n. 1811, f. 1812). [PROVEN]
+
+
+  - **Pais:** João da Silva × Roza Maria da Silva ("Roza de Jezus" em 1824), de Gueifães (F-0090). [STRONG
+  — nomeados como avós em dois registos do filho]
+
+
+  ## Questões em aberto
+
+
+  - Qual dos dois Josés da Costela ele era (n. 1769 ou n. 1781; o de 1781 preferido) — o casamento com
+  Quitéria (c.1797–1803; talvez Leça do Balio) decidiria. [OPEN]
+
+
+  - A morte (depois de 1824). [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0199 (batismo de Justino, 1806) · PAR-0186 (casamento de Justino, 1824) · PAR-0201–PAR-0206 (os
+  outros filhos e a morte da mulher) · PAR-0185, PAR-0187–PAR-0198 (os netos, que o nomeiam).

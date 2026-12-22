@@ -1,0 +1,53 @@
+schema_version: 1
+id: F-0095
+partners:
+  - person_id: P-0188
+    role: spouse
+  - person_id: P-0189
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0218
+    - PAR-0213
+    - PAR-0216
+  notes:
+    - text: >-
+        Named together as husband and wife in their daughter Maria's 1749 baptism (PAR-0218), in her 1770
+        marriage (PAR-0213) and as grandparents in 1773 (PAR-0216); marriage not located.
+      text_pt: >-
+        Nomeados juntos como marido e mulher no batismo da filha Maria em 1749 (PAR-0218), no casamento
+        dela em 1770 (PAR-0213) e como avós em 1773 (PAR-0216); casamento não localizado.
+children:
+  - person_id: P-0183
+    parent_relationships:
+      - parent_id: P-0188
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0218
+          - PAR-0213
+        notes:
+          - text: >-
+              Stated in Maria's own baptism (PAR-0218; identification strong-evidence) and marriage (PAR-0213).
+            text_pt: >-
+              Declarado no próprio batismo de Maria (PAR-0218; identificação strong-evidence) e no casamento
+              (PAR-0213).
+      - parent_id: P-0189
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0218
+          - PAR-0213
+        notes:
+          - text: As for the paternal link (PAR-0218, PAR-0213).
+            text_pt: Como para o vínculo paterno (PAR-0218, PAR-0213).
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Maria da Silva (P-0183), of Gueifães de Baixo; Juan's
+      7×-great-grandparents.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Maria da Silva (P-0183), de Gueifães de Baixo;
+      octavós de Juan.

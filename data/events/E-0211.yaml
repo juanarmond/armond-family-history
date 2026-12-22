@@ -1,0 +1,24 @@
+schema_version: 1
+id: E-0211
+event_type: baptism
+date:
+  kind: exact
+  value: '1773-12-23'
+place_text: Igreja de São Faustino de Gueifães (Maia, Porto), Portugal
+participants:
+  - person_id: P-0177
+    role: principal
+  - person_id: P-0182
+    role: parent
+  - person_id: P-0183
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0216
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Baptism by the abbot Joze da Costa Guimarães (PAR-0216). Strong-evidence
+      (identification with P-0177).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Batismo pelo abade Joze da Costa Guimarães (PAR-0216).
+      Strong-evidence (identificação com P-0177).

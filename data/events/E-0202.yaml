@@ -1,0 +1,25 @@
+schema_version: 1
+id: E-0202
+event_type: birth
+date:
+  kind: exact
+  value: '1806-01-29'
+place_text: >-
+  Lugar da Costela, São Faustino de Gueifães (concelho da Maia, distrito do Porto), Portugal
+participants:
+  - person_id: P-0111
+    role: principal
+  - person_id: P-0174
+    role: parent
+  - person_id: P-0175
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0199
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Birth date stated in the baptism (PAR-0199). Strong-evidence
+      (identification with P-0111).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Data de nascimento declarada no batismo (PAR-0199). Strong-evidence
+      (identificação com P-0111).

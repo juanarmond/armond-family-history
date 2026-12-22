@@ -1,0 +1,93 @@
+schema_version: 1
+id: P-0196
+preferred_name: Domingos Antonio
+privacy: deceased
+sex: male
+name_variants:
+  - value: Domingos Ant.o
+    type: source
+    source_ids:
+      - PAR-0213
+event_ids: []
+family_ids:
+  - F-0099
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+  - field: parents
+    reason: Not named in any held record.
+    reason_pt: Não nomeados em nenhum registo guardado.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Thereza da Silva de Jesus (P-0189), named in the 1770
+      marriage of their grandchild Maria da Silva as the maternal grandparents (PAR-0213). Husband of
+      Andreza Fernandes (P-0197, F-0099). The marriage gives them as deceased by 1770, of Gueifães. Nationality
+      deliberately unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Thereza da Silva de Jesus (P-0189), nomeado em no
+      casamento do neto/neta Maria da Silva em 1770 como avós maternos (PAR-0213). Marido de Andreza Fernandes
+      (P-0197, F-0099). O casamento dá-os como já falecidos em 1770, de Gueifães. Nacionalidade deixada
+      em branco de propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Domingos Antonio** — father of Thereza da Silva de Jesus. [PROVEN as named]
+
+
+  - **Relationship:** father of Thereza da Silva de Jesus (P-0189); Juan's 8×-great-grandfather [derived
+  from families F-0099 and the families below it to F-0055; chain Juan < Iris Bohrer Muniz (P-0007) <
+  Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria
+  Angélica (P-0112) < Roza Maria Angélica (P-0177) < Maria da Silva (P-0183) < Thereza (P-0189)].
+
+
+  - **Wife:** Andreza Fernandes (P-0197), F-0099. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0213.
+profile_pt: >-
+  ## Identidade
+
+
+  **Domingos Antonio** — pai de Thereza da Silva de Jesus. [PROVEN como nomeado]
+
+
+  - **Parentesco:** pai de Thereza da Silva de Jesus (P-0189); eneavô de Juan [derivado das famílias F-0099
+  and the families below it to F-0055; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015)
+  < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112)
+  < Roza Maria Angélica (P-0177) < Maria da Silva (P-0183) < Thereza (P-0189)].
+
+
+  - **Mulher:** Andreza Fernandes (P-0197), F-0099. [PROVEN como nomeada]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0213.

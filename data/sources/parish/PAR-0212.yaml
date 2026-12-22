@@ -1,0 +1,94 @@
+schema_version: 1
+id: PAR-0212
+title: >-
+  Death of Raphael Francisco, of the Lugar de Monixe — São Faustino de Gueifães (Maia), 25 December 1825
+  (late entry)
+title_pt: >-
+  Óbito de Raphael Francisco, do Lugar de Monixe — São Faustino de Gueifães (Maia), 25 de dezembro de
+  1825 (assento tardio)
+record_type: Parish death register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: exact
+  value: '1825-12-25'
+  original_text: >-
+    Aos Vinte e Sinco dias do mez de Dezembro, e / anno de mil oito Sentos e Vinte e Sinco
+event_place_text: >-
+  Paróquia de São Faustino de Gueifães (concelho da Maia, distrito do Porto), Portugal
+repository:
+  name: Arquivo Distrital do Porto (DigitArq)
+  archive_or_registry: >-
+    Paróquia de São Faustino de Gueifães (concelho da Maia, distrito do Porto) — parish registers held
+    by the Arquivo Distrital do Porto
+  collection: >-
+    PT/ADPRT/PRQ/PMAI06/003/0001O — "Registos de óbitos", Paróquia de Gueifães (deaths of the 1820s–1850s)
+  page: right page (folio number top right reads 18), third (last) entry
+  image: DigitArq viewer idx 19, frame m0135, fileId 61485641
+  catalogue_reference: >-
+    Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/003/0001O, viewer idx 19, frame m0135, fileId 61485641.
+    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
+    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-francisco-rafael-obito-1825-gueifaes.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0212-raphael-francisco-death-1825-gueifaes.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-francisco-rafael-obito-1825-gueifaes.md),
+  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
+  [uncertain: …] and [illegible] are the reader's marks.]
+
+
+  [margin "x"] "Aos Vinte e Sinco dias do mez de Dezembro, e / anno de mil oito Sentos e Vinte e Sinco
+  faleceo / da Vida prezente com todos os Sacramentos Ra- / phael Francisco do Lugar de Monixe e por não
+  / achar seo assento, governeime pela abertura / do seo Testamento, e por tudo ser verdade fiz este /
+  assento, e foi sepultado dentro desta Igreja / de Gueifaens era ut Supra / O Abb.e Fr. Manoel da S.a
+  Neves"
+transcription_pt: >-
+  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-francisco-rafael-obito-1825-gueifaes.md),
+  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
+  [uncertain: …] e [illegible] são marcas do leitor.]
+
+
+  [margin "x"] "Aos Vinte e Sinco dias do mez de Dezembro, e / anno de mil oito Sentos e Vinte e Sinco
+  faleceo / da Vida prezente com todos os Sacramentos Ra- / phael Francisco do Lugar de Monixe e por não
+  / achar seo assento, governeime pela abertura / do seo Testamento, e por tudo ser verdade fiz este /
+  assento, e foi sepultado dentro desta Igreja / de Gueifaens era ut Supra / O Abb.e Fr. Manoel da S.a
+  Neves"
+reading_reliability: complete
+abstract: >-
+  Raphael Francisco of the Lugar de Monixe died with all the sacraments on 25 December 1825 and was buried
+  in the church of Gueifães. The abbot, "por não achar seo assento", wrote the entry from the opening
+  of his will. The death of the father of Maria Angélica (P-0112), eighteen months after her marriage.
+abstract_pt: >-
+  Raphael Francisco, do Lugar de Monixe, faleceu com todos os sacramentos a 25 de dezembro de 1825 e foi
+  sepultado na igreja de Gueifães. O abade, "por não achar seo assento", lançou o assento pela abertura
+  do testamento. A morte do pai de Maria Angélica (P-0112), dezoito meses depois do casamento dela.
+reliability:
+  assessment: >-
+    Original register entry, written late from the opening of his will; primary and direct for the death.
+    It names no wife or children; identification with P-0176 strong-evidence (name and lugar).
+  informant: Not named; the family declaring to the priest.
+  limitations: None beyond the marks in the transcription.
+digital_file:
+  path: evidence/parish/PAR-0212-raphael-francisco-death-1825-gueifaes.jpg
+  sha256: afa53441dfe4368df4617bcefdc32e2f1a5dc7a4f250342c3ec9e484487f53e7
+linked_people:
+  - P-0176
+linked_families:
+  - F-0089
+linked_events:
+  - E-0209
+linked_places: []
+private: false
+notes:
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

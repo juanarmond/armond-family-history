@@ -1,0 +1,24 @@
+schema_version: 1
+id: E-0207
+event_type: baptism
+date:
+  kind: exact
+  value: '1782-05-16'
+place_text: Igreja de São Gonçalo de Mosteiró (Vila do Conde, Porto), Portugal
+participants:
+  - person_id: P-0175
+    role: principal
+  - person_id: P-0180
+    role: parent
+  - person_id: P-0181
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0219
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Baptism by the abbot Manoel Francisco Martins (PAR-0219). Strong-evidence
+      (identification with P-0175).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Batismo pelo abade Manoel Francisco Martins (PAR-0219).
+      Strong-evidence (identificação com P-0175).

@@ -5,6 +5,21 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — Antonio da Silva Ferreira's Gueifães family, 1742–1860 (2026-12-22)
+
+- Drop `fe29857b…`, Gueifães streams (lineD, lineD2, deepD): 41 producer scans value-gated, 38 promoted and 3 reviewed-lead
+  (the two baptisms of the favoured but unproven candidate for Justino's father); evidence transfer authorised by the
+  owner, every copy SHA-256-checked.
+- PAR-0185–PAR-0219 (Arquivo Distrital do Porto, parishes of São Faustino de Gueifães and São Gonçalo de Mosteiró):
+  Antonio's baptism, 31 August 1828 (P-0036; strong-evidence; birth E-0106 dated, baptism E-0200); his parents' 1824
+  marriage (E-0201); Justino's (1806) and Maria Angélica's (1802) baptisms; ten siblings of Antonio, three of Justino and
+  three of Maria Angélica as documented children; the 1770 marriage of Jerónimo Martins Pereira × Maria da Silva with all
+  four grandparent couples; baptisms and burials of the generation above.
+- New ancestors P-0174–P-0197 (24) and families F-0088–F-0099 (12), events E-0200–E-0219. All new links strong-evidence
+  except the 1770 marriage (confirmed). Corrections from the retrieval side: Justino's mother is Quitéria (Guiteria), not
+  "Victoria"; Maria Angélica's paternal grandparents are unknown and Jerónimo × Maria da Silva her maternal ones.
+- Profiles P-0036 (targeted), P-0111 and P-0112 (rewritten, EN/PT); family story (EN/PT); one What's-new entry.
+
 ### Added — Joaquim José Ferreira de Toledo's baptism, 8 January 1753 (2026-12-22)
 
 - Retrieval drop `fe29857b…` (generated 2026-12-22) pinned; its São João del-Rei stream (fs2) value-gated: 5 producer

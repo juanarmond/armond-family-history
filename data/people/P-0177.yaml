@@ -1,0 +1,148 @@
+schema_version: 1
+id: P-0177
+preferred_name: Roza Maria Angélica
+privacy: deceased
+sex: female
+name_variants:
+  - value: Roza
+    type: source
+    source_ids:
+      - PAR-0216
+    note: Her own baptism, 1773.
+  - value: Roza [de] Maria Angelica
+    type: source
+    source_ids:
+      - PAR-0200
+    note: In her daughter Maria's 1802 baptism.
+  - value: Roza Maria Angelica
+    type: source
+    source_ids:
+      - PAR-0211
+      - PAR-0207
+      - PAR-0208
+      - PAR-0209
+      - PAR-0210
+    note: Her death, 1808, and her other children's records.
+  - value: Roza Angelica
+    type: source
+    source_ids:
+      - PAR-0186
+      - PAR-0185
+      - PAR-0193
+      - PAR-0198
+    note: In her daughter's 1824 marriage and as a grandmother.
+event_ids:
+  - E-0201
+  - E-0204
+  - E-0205
+  - E-0210
+  - E-0211
+  - E-0212
+family_ids:
+  - F-0092
+  - F-0089
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
+      but no nacionalidade or naturalidade abroad; nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
+      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Maria Angélica (P-0112). Born 22 December 1773 at
+      Monixe, Gueifães, and baptised the next day as "Roza", daughter of Jeronimo Martins × Maria da Silva
+      (PAR-0216; identification strong-evidence — the couple's only Roza baptised 1770–1789, and the 1802
+      and 1824 records name Jeronimo Martins × Maria da Silva as Maria Angélica's maternal grandparents).
+      Wife of Rafael Francisco (P-0176). She died on 22 June 1808, aged thirty-four, having made a will
+      (PAR-0211).
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Maria Angélica (P-0112). Nascida a 22 de dezembro
+      de 1773 em Monixe, Gueifães, e batizada no dia seguinte como "Roza", filha de Jeronimo Martins ×
+      Maria da Silva (PAR-0216; identificação strong-evidence — a única Roza do casal batizada em 1770–1789,
+      e os registos de 1802 e 1824 nomeiam Jeronimo Martins × Maria da Silva como avós maternos de Maria
+      Angélica). Mulher de Rafael Francisco (P-0176). Faleceu a 22 de junho de 1808, aos trinta e quatro
+      anos, com testamento (PAR-0211).
+profile: >-
+  ## Identity
+
+
+  **Roza Maria Angélica** — mother of Maria Angélica; of the Lugar de Monixe, Gueifães (Maia), 1773–1808.
+  [PROVEN records; identification STRONG]
+
+
+  - **Relationship:** mother of Maria Angélica (P-0112) and maternal grandmother of Antonio da Silva Ferreira
+  (P-0036); Juan's 5×-great-grandmother [derived from families F-0089, F-0055, F-0017 and onward; chain
+  Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio
+  da Silva Ferreira (P-0036) < Maria Angélica (P-0112)].
+
+
+  - **Birth:** 22 December 1773, Monixe; baptised 23 December (PAR-0216, E-0210/E-0211). [PROVEN record;
+  STRONG]
+
+
+  - **Parents:** Jeronimo Martins (Pereira) × Maria da Silva (F-0092), married at Gueifães in 1770 (PAR-0213).
+  [PROVEN]
+
+
+  - **Death:** 22 June 1808, Monixe; buried by the grilles; she left a will, her husband its executor
+  (PAR-0211, E-0212). [PROVEN]
+
+
+  - **Children held:** Maria (Angélica, b. 1802), Anna (b. 1804), the twins Thereza and Joze (b. 1805).
+  [PROVEN records]
+
+
+  ## Open questions
+
+
+  - Her marriage to Rafael Francisco (c.1800) and her will. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0216 (her baptism, 1773) · PAR-0211 (her death, 1808) · PAR-0200, PAR-0186 (Maria Angélica's baptism
+  and marriage) · PAR-0207–PAR-0210 (her other children) · PAR-0185 and others (her grandchildren).
+profile_pt: >-
+  ## Identidade
+
+
+  **Roza Maria Angélica** — mãe de Maria Angélica; do Lugar de Monixe, Gueifães (Maia), 1773–1808. [PROVEN;
+  identificação STRONG]
+
+
+  - **Parentesco:** mãe de Maria Angélica (P-0112) e avó materna de Antonio da Silva Ferreira (P-0036);
+  hexavó de Juan [derivado das famílias F-0089, F-0055, F-0017 and onward; cadeia Juan < Iris Bohrer Muniz
+  (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036)
+  < Maria Angélica (P-0112)].
+
+
+  - **Nascimento:** 22 de dezembro de 1773, Monixe; batizada a 23 de dezembro (PAR-0216, E-0210/E-0211).
+  [PROVEN; STRONG]
+
+
+  - **Pais:** Jeronimo Martins (Pereira) × Maria da Silva (F-0092), casados em Gueifães em 1770 (PAR-0213).
+  [PROVEN]
+
+
+  - **Morte:** 22 de junho de 1808, Monixe; sepultada junto às grades; deixou testamento, sendo o marido
+  testamenteiro (PAR-0211, E-0212). [PROVEN]
+
+
+  - **Filhos guardados:** Maria (Angélica, n. 1802), Anna (n. 1804), os gémeos Thereza e Joze (n. 1805).
+  [PROVEN]
+
+
+  ## Questões em aberto
+
+
+  - O casamento com Rafael Francisco (c.1800) e o testamento. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0216 (batismo, 1773) · PAR-0211 (óbito, 1808) · PAR-0200, PAR-0186 (batismo e casamento de Maria
+  Angélica) · PAR-0207–PAR-0210 (os outros filhos) · PAR-0185 e outros (os netos).

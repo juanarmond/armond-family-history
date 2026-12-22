@@ -1,0 +1,24 @@
+schema_version: 1
+id: E-0203
+event_type: baptism
+date:
+  kind: exact
+  value: '1806-01-30'
+place_text: Igreja de São Faustino de Gueifães (Maia, Porto), Portugal
+participants:
+  - person_id: P-0111
+    role: principal
+  - person_id: P-0174
+    role: parent
+  - person_id: P-0175
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0199
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Baptism of Justino by Antonio Luiz dos Santos for the abbot
+      (PAR-0199). Strong-evidence (identification with P-0111).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Batismo de Justino por Antonio Luiz dos Santos, pelo abade
+      (PAR-0199). Strong-evidence (identificação com P-0111).
