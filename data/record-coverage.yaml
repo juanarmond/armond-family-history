@@ -2705,13 +2705,17 @@ people:
       Gertrudes Maria de Toledo would name his parents and parish — search it first.
     notes: []
   - record_type: marriage
-    status: unsearched
+    status: inaccessible
     source_ids: []
-    last_reviewed: "2026-12-21"
+    last_reviewed: "2026-12-22"
     next_action: >-
       Before January 1739 (first known child, PAR-0171): São João del-Rei (Pilar and filial chapels)
       or São Paulo, where his wife was born. The union is confirmed indirectly (PAR-0018, PAR-0170,
-      PRB-0022; F-0045).
+      PRB-0022; F-0045). BOUNDED NEGATIVE 2026-12-22 (drop fe29857b, retrieval side): not found in the
+      São João del-Rei marriages of c.1734/1735 – November 1742. Inaccessible: the marriages of
+      1729–c.1734 (DGS 004644154 imgs 514–548) are restricted to a FamilySearch centre or affiliate
+      library, and the faded 1738 pages (imgs 579–585) need the original at the Arquivo Diocesano de
+      São João del-Rei. São Paulo: no search recorded.
     notes: []
   - record_type: death
     status: unsearched
@@ -2740,11 +2744,13 @@ people:
       "Natural da Cid.e de S. Paulo" (PAR-0170; E-0192): São Paulo (Sé) baptisms, before c.1720.
     notes: []
   - record_type: marriage
-    status: unsearched
+    status: inaccessible
     source_ids: []
-    last_reviewed: "2026-12-21"
+    last_reviewed: "2026-12-22"
     next_action: >-
-      As for P-0092 (before January 1739; São João del-Rei or São Paulo).
+      As for P-0092 (before January 1739; São João del-Rei or São Paulo): bounded negative in the São
+      João del-Rei marriages of c.1734/1735 – November 1742; the 1729–c.1734 pages are restricted and
+      the faded 1738 pages need the original (2026-12-22).
     notes: []
   - record_type: death
     status: unsearched
