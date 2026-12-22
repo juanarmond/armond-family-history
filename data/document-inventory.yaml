@@ -16328,3 +16328,205 @@ documents:
     resolution: max-res
     authorisation: 'owner 2026-12-21: ''please do your work'' (drop 70e95afa)'
     transferred_at: '2026-12-21'
+- inventory_id: DOC-0231
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry — Capela de Nazaré (São João del-Rei), 8 January
+    1753 — FamilySearch film image
+  apparent_people:
+  - Joaquim (P-0057, strong-evidence identification)
+  - Gaspar Francisco Ferreira (P-0092)
+  - Getrudes Maria de Tolledo (P-0093)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: FamilySearch DGS 004644144, image 200; left-hand page (fl. 187v), first full entry. Filed
+    by the retrieval agent (2026-12-21/22, stream fs2) and synced on 2026-12-22 (handoff fe29857b…, pinned
+    snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-toledo-joaquimjose-baptism-1753-saojoaodelrei.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0181-joaquim-toledo-baptism-1753-saojoaodelrei.jpg
+    sha256: 6d8d961cfb01cd95c757ad33f9a10f8a8a1f7c7c01a0e1fce6e6f28448267648
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4488
+      pixel_height: 2792
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0181
+  notes:
+  - Baptism of Joaquim, son of Gaspar Francisco Ferreira × Getrudes Maria de Tolledo — very probably Joaquim
+    José Ferreira de Toledo (P-0057). All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-joaquimjose-baptism-1753-saojoaodelrei.jpg
+    producer_sha256: 6d8d961cfb01cd95c757ad33f9a10f8a8a1f7c7c01a0e1fce6e6f28448267648
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0232
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry — Capela de N.S. da Conceição (São João del-Rei),
+    5 April 1741 — FamilySearch film image
+  apparent_people:
+  - Gaspar Ferreira (P-0092)
+  - Getrudes Maria de Tol[eda] (P-0093)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: FamilySearch DGS 004644143, image 400; left-hand page (fl. 144v), third entry. Filed by
+    the retrieval agent (2026-12-21/22, stream fs2) and synced on 2026-12-22 (handoff fe29857b…, pinned
+    snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-toledo-maria-baptism-1741-saojoaodelrei.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0182-maria-toledo-baptism-1741-saojoaodelrei.jpg
+    sha256: 4d58210097c8e8c5104e47d84fb06afe76dad1c388754900fa12c2907455d0f5
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4964
+      pixel_height: 3220
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0182
+  notes:
+  - Baptism of Maria, daughter of Gaspar Ferreira × Getrudes Maria de Toleda — documented collateral of
+    F-0045. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-maria-baptism-1741-saojoaodelrei.jpg
+    producer_sha256: 4d58210097c8e8c5104e47d84fb06afe76dad1c388754900fa12c2907455d0f5
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0233
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (photograph of the original page) — Capela de N.S.
+    de Nazareth (São João del-Rei), 14 August 1743 — FamilySearch film image
+  apparent_people:
+  - Gaspar Ferreira (P-0092)
+  - Getr[udes] (P-0093)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: FamilySearch DGS 004644143, image 524; left-hand page, second entry (photograph of the original
+    page). Filed by the retrieval agent (2026-12-21/22, stream fs2) and synced on 2026-12-22 (handoff
+    fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-toledo-manoel-baptism-1743-saojoaodelrei.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0183-manoel-toledo-baptism-1743-saojoaodelrei.jpg
+    sha256: 2d86bfdc51ff5120f16eb750a80cebef001d6788eabbcc7ca9f8de7ffcb2135d
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4558
+      pixel_height: 2484
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0183
+  notes:
+  - Baptism of Manoel, son of Gaspar Ferreira × Getr[udes] — documented collateral of F-0045, probably
+    Manoel Francisco de Tolledo (m. 1767). All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-manoel-baptism-1743-saojoaodelrei.jpg
+    producer_sha256: 2d86bfdc51ff5120f16eb750a80cebef001d6788eabbcc7ca9f8de7ffcb2135d
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0234
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry — Capela de Nazaré (São João del-Rei), 16 October
+    1750 — FamilySearch film image
+  apparent_people:
+  - Gaspar Francisco Ferreira (P-0092)
+  - Getru[des] de [Toledo] (P-0093)
+  apparent_event: baptism
+  image_quality: partly-illegible
+  provenance: FamilySearch DGS 004644144, image 84; left-hand page (fl. 75v), third entry. Filed by the
+    retrieval agent (2026-12-21/22, stream fs2) and synced on 2026-12-22 (handoff fe29857b…, pinned snapshot
+    research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf). Read
+    in place at the producer's research/evidence/images/rec-toledo-jose-baptism-1750-saojoaodelrei.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0184-inocente-jose-toledo-baptism-1750-saojoaodelrei.jpg
+    sha256: fba36749431d64b7ad57e0870ddbf168770779708f43dc4a6770369fd5666097
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4360
+      pixel_height: 2808
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0184
+  notes:
+  - Baptism of Inocente José, son of Gaspar Francisco Ferreira × Getrudes [de Toledo] — documented collateral
+    of F-0045. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-jose-baptism-1750-saojoaodelrei.jpg
+    producer_sha256: fba36749431d64b7ad57e0870ddbf168770779708f43dc4a6770369fd5666097
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0235
+  status: reviewed
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry — Capela de Nazareth (São João del-Rei), 29 September
+    1749 — an enslaved child; the family as owner — FamilySearch film image
+  apparent_people:
+  - Lucas (child; not modelled)
+  - Ignacia crioula (mother; not modelled)
+  - Gaspar Francisco Ferreyra (owner; P-0092)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: FamilySearch DGS 004644144, image 29; left-hand page, first entry. Filed by the retrieval
+    agent (2026-12-21, stream fs2) and synced on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-toledo-gaspar-ferreira-escravo-lucas-baptism-1749-saojoaodelrei.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/references/FAN-0026.jpg
+    sha256: eac86edb98a304edf7ce765cc1e145150664241ef3ffb447351b135e5933206e
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4168
+      pixel_height: 2792
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: null
+  notes:
+  - Catalogued as the FAN entity FAN-0026 (usage context, never evidence); FAN entities carry no source
+    ID, so proposed_source_id is null and the status is reviewed (DOC-0228 precedent). All persons long
+    deceased.
+  transfer:
+    producer_path: evidence/images/rec-toledo-gaspar-ferreira-escravo-lucas-baptism-1749-saojoaodelrei.jpg
+    producer_sha256: eac86edb98a304edf7ce765cc1e145150664241ef3ffb447351b135e5933206e
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'

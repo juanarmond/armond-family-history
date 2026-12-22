@@ -1,0 +1,37 @@
+schema_version: 1
+id: E-0199
+event_type: baptism
+date:
+  kind: exact
+  value: '1753-01-08'
+  original_text: Aos oito de Janeiro de mil e sette Centos e Sincoenta e tres annos
+place_text: >-
+  Capela de Nossa Senhora de Nazaré, filial of the parish of Nossa Senhora do Pilar of São João del-Rei,
+  Minas Gerais, Brazil
+participants:
+  - person_id: P-0057
+    role: principal
+  - person_id: P-0092
+    role: parent
+  - person_id: P-0093
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0181
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b…). Baptism of "Joaquim filho legitimo de Gaspar Francisco Ferreira
+      e de Getrudes Maria de Tolledo" at the Capela de Nazaré by the Reverend Francisco Fernandes, godparents
+      João Caetano de Abreu and Izabel de Mendonça (PAR-0181). The record is primary and was read on the
+      image; the event is strong-evidence rather than confirmed because the entry gives only the forename
+      "Joaquim": the identification with Joaquim José Ferreira de Toledo (P-0057) rests on the same parents'
+      names, his own statement that he was born and baptised in the São João del-Rei parish (PAR-0018),
+      and his being the couple's only Joaquim in the books of 1739–1753.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b…). Batismo de "Joaquim filho legitimo de Gaspar Francisco
+      Ferreira e de Getrudes Maria de Tolledo" na Capela de Nazaré pelo Reverendo Francisco Fernandes,
+      padrinhos João Caetano de Abreu e Izabel de Mendonça (PAR-0181). O registo é primário e foi lido
+      na imagem; o evento é strong-evidence e não confirmed porque o assento dá só o prenome "Joaquim":
+      a identificação com Joaquim José Ferreira de Toledo (P-0057) assenta nos mesmos nomes dos pais,
+      na sua própria declaração de ter nascido e sido batizado na freguesia de São João del-Rei (PAR-0018)
+      e em ser o único Joaquim do casal nos livros de 1739–1753.

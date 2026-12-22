@@ -5,6 +5,21 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — Joaquim José Ferreira de Toledo's baptism, 8 January 1753 (2026-12-22)
+
+- Retrieval drop `fe29857b…` (generated 2026-12-22) pinned; its São João del-Rei stream (fs2) value-gated: 5 producer
+  scans, 4 promoted and 1 FAN; evidence transfer authorised by the owner ("please do your work"), every copy
+  SHA-256-checked against the producer file.
+- PAR-0181: "Joaquim filho legitimo de Gaspar Francisco Ferreira e de Getrudes Maria de Tolledo", Capela de Nazaré, 8
+  January 1753 — very probably P-0057's own baptism (strong-evidence: forename only). New baptism event E-0199; birth
+  window E-0189 narrowed from c.1739–1765 to late 1752 / early January 1753.
+- PAR-0182–PAR-0184: the baptisms of Maria (1741), Manoel (1743, probably Manoel Francisco de Tolledo) and Inocente José
+  (1750), documented children of F-0045 — seven children of the couple are now held.
+- FAN-0026: the 1749 baptism of Lucas, son of Ignacia crioula "[de] Gaspar Francisco Ferreyra" — the household's
+  enslaved woman and child, context only.
+- Profiles (P-0057, P-0092, P-0093, EN/PT), F-0045, record-coverage (P-0057), the family story (EN/PT) and one What's-new
+  entry follow.
+
 ### Added — Two Lisbon cases of the Ruivães heirs; whole-entry re-readings of the colonial records (2026-12-21)
 
 - Retrieval drop `70e95afa…` value-gated (320 producer scans: 308 promoted, 12 reviewed); evidence transfer authorised

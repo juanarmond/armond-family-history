@@ -18,6 +18,12 @@ name_variants:
   source_ids:
   - PAR-0020
   - PAR-0021
+- value: Joaquim
+  type: source
+  source_ids:
+    - PAR-0181
+  note: >-
+    Forename only, in his baptism at the Capela de Nazaré, 8 January 1753 (marginal "Joaq.m").
 occupations:
 - value: Capitão
   source_ids:
@@ -32,6 +38,7 @@ event_ids:
 - E-0188
 - E-0189
 - E-0190
+- E-0199
 family_ids:
 - F-0028
 - F-0045
@@ -60,6 +67,32 @@ notes:
     2026-12-21 (drop 70e95afa…, whole-entry readings) — Checked against the retrieval side's full readings; nothing new to fold. The 1837 inventário page (PRB-0022) agrees word for word on the heirs and their ages — Ladisláu 50, Joaquim Neuterio 48, Francisco Januario 45, José Anastacio 44 — already recorded above and on F-0028. The 1785 tutela (GOV-0015) is now transcribed in full: he was named interim tutor by the juiz de órfãos, cited "em sua propria pessoa" and sworn on 14 June 1785; his name stands under the oath in the escrivão's copy (not an autograph). His son Francisco's 1792 baptism (PAR-0170) had as godparents Francisco Rodriguez Vale and Quitéria Justina, "todos da Freguesia de Barbacena".
   text_pt: >-
     2026-12-21 (entrega 70e95afa…, leituras de assento inteiro) — Conferido com as leituras completas do lado da recolha; nada de novo a integrar. A página do inventário de 1837 (PRB-0022) concorda palavra a palavra quanto aos herdeiros e às idades — Ladisláu 50, Joaquim Neuterio 48, Francisco Januario 45, José Anastacio 44 — já registados acima e em F-0028. A tutela de 1785 (GOV-0015) está agora transcrita por inteiro: foi nomeado tutor interino pelo juiz de órfãos, citado "em sua propria pessoa" e juramentado a 14 de junho de 1785; o seu nome figura sob o juramento na cópia do escrivão (não é autógrafo). O batismo do filho Francisco em 1792 (PAR-0170) teve por padrinhos Francisco Rodriguez Vale e Quitéria Justina, "todos da Freguesia de Barbacena".
+- text: >-
+    2026-12-22 — DROP fe29857b. His baptism is found: "Aos oito de Janeiro de mil e sette Centos e Sincoenta
+    e tres annos na Capella de Nazare … a Joaquim filho legitimo de Gaspar Francisco Ferreira e de Getrudes
+    Maria de Tolledo", godparents João Caetano de Abreu and Izabel de Mendonça (PAR-0181, event E-0199).
+    Record primary and read on the image; identity strong-evidence, not proven, because the entry gives
+    the forename "Joaquim" only — but the parents' names, his own statement that he was born and baptised
+    in the São João del-Rei parish (PAR-0018), the Nazaré chapel by the Rio Grande (his son's "natural
+    do Rio Grande da Campanha", PRB-0022) and the absence of any other Joaquim of the couple in the books
+    of January 1739 – October 1753 all point to him. Birth window E-0189 narrowed to late 1752 / early
+    January 1753 (correction C14 on the retrieval side). Three more siblings are documented on F-0045:
+    Maria (bapt. 1741, PAR-0182), Manoel (bapt. 1743, PAR-0183, probably Manoel Francisco de Tolledo)
+    and Inocente José (bapt. 1750, PAR-0184). The AEAM request for his baptism is no longer needed for
+    that purpose.
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. O batismo foi encontrado: "Aos oito de Janeiro de mil e sette Centos
+    e Sincoenta e tres annos na Capella de Nazare … a Joaquim filho legitimo de Gaspar Francisco Ferreira
+    e de Getrudes Maria de Tolledo", padrinhos João Caetano de Abreu e Izabel de Mendonça (PAR-0181, evento
+    E-0199). Registo primário e lido na imagem; identidade strong-evidence, não provada, porque o assento
+    dá só o prenome "Joaquim" — mas os nomes dos pais, a sua própria declaração de ter nascido e sido
+    batizado na freguesia de São João del-Rei (PAR-0018), a capela de Nazaré junto ao Rio Grande ("natural
+    do Rio Grande da Campanha", na declaração do filho, PRB-0022) e a ausência de outro Joaquim do casal
+    nos livros de janeiro de 1739 a outubro de 1753 apontam todos para ele. Janela de nascimento E-0189
+    estreitada para o fim de 1752 / início de janeiro de 1753 (correção C14 do lado da recolha). Mais
+    três irmãos ficam documentados em F-0045: Maria (bat. 1741, PAR-0182), Manoel (bat. 1743, PAR-0183,
+    provavelmente Manoel Francisco de Tolledo) e Inocente José (bat. 1750, PAR-0184). O pedido ao AEAM
+    para o seu batismo deixa de ser necessário para esse fim.
 profile: >-
   ## Interesting facts
 
@@ -79,7 +112,7 @@ profile: >-
 
   - **[PROVEN]** He was not from Vila Rica. Re-read on 2026-12-21, his own marriage act says he was "n.al e batiz.do na freg.a da Villa de S. João del Rey" (PAR-0018); his father was a Portuguese immigrant, "Gaspar Francisco Ferreira natural do Reino", and his mother a paulista, "Gertrudes Maria de Toledo natural da Cid.e de S. Paulo" (PAR-0170).
 
-  - **[PROVEN record; identity STRONG]** He had at least four brothers and sisters, baptised or married in the São João del-Rei parish between 1739 and 1767 — one of whom, Manoel Francisco, was already "de Tolledo" in 1767.
+  - **[PROVEN record; identity STRONG]** He was the youngest held child of a large family: six brothers and sisters were baptised or married in the São João del-Rei parish between 1739 and 1767, and he was baptised last, at the Capela de Nazaré on 8 January 1753 (PAR-0181) — one of his brothers, Manoel Francisco, was already "de Tolledo" in 1767.
 
   ## Identity
 
@@ -87,7 +120,7 @@ profile: >-
 
   - He is the father of Ladisláo Egídio Ferreira de Toledo (P-0056), hence Eliza Balbina de Toledo's (P-0017) great-grandfather, Aristão Ferreira Armond's (P-0008) 2×-great-grandfather on both his father's and his mother's side, and Juan's 5×-great-grandfather twice over — through Ladisláo's sons José Cezário (P-0054) and Francisco Leocádio (P-0061), whose children Simplício (P-0016) and Eliza (P-0017) married. [derived from families F-0028, F-0027, F-0026/F-0030, F-0006, F-0003, F-0002, F-0011; corrected 2026-12-21 from "Aristão's maternal 2×-great-grandfather"]
 
-  - **Marriage:** ⚭ Ritta Angélica Rodrigues (P-0058) at the Capela de N.S. da Glória, filial of the Barbacena matriz, 15 January 1783 (PAR-0018, event E-0190), family F-0028. His parents' children were being baptised from 1739, so he was born between about 1739 and 1765 [INFERRED — E-0189]; he was at least in his late sixties when he swore the 1833 oath.
+  - **Marriage:** ⚭ Ritta Angélica Rodrigues (P-0058) at the Capela de N.S. da Glória, filial of the Barbacena matriz, 15 January 1783 (PAR-0018, event E-0190), family F-0028. He was baptised at the Capela de Nazaré, São João del-Rei, on 8 January 1753 — "Joaquim filho legitimo de Gaspar Francisco Ferreira e de Getrudes Maria de Tolledo" (PAR-0181, E-0199) [PROVEN record; identity STRONG] — so he was born in late 1752 or the first days of January 1753 [INFERRED — E-0189]; he was about eighty when he swore the 1833 oath and eighty-four at his death. [Superseded: "born between about 1739 and 1765".]
 
   - **Origin:** PAR-0018 records the groom as "*n.al e batiz.do na freg.a da Villa de S. João del Rey*" — born and baptised in the parish of N.S. do Pilar de São João del-Rei [PROVEN — PAR-0018, re-read on the image 2026-12-21; correction C5]. His son's 1837 declaration has him "natural do Rio Grande da Campanha" (PRB-0022); the São João del-Rei parish then took in chapelries on the Rio Grande, so this is probably the same place named at a finer scale [INFERRED]. [Superseded: the 2026-10-08 reading "n.al e batiz.do na freg.a de Villa Rica", and before it "morador na Villa Rica" — the image has "da Villa de S. João del Rey".]
 
@@ -105,7 +138,7 @@ profile: >-
 
   ## Family and social network
 
-  - **Parents and siblings:** Gaspar Francisco Ferreira × Gertrudes Maria de Toledo (P-0092 × P-0093, F-0045). Documented siblings (São João del-Rei parish; the couple's identity there is strong-evidence): Anna (bapt. 7 January 1739), Brízida Angélica (bapt. 8 December 1745; m. 13 February 1764 Manoel Pereira de Carvalho), a brother baptised 19 March 1748 (forename blotted, probably Francisco), and Manoel Francisco de Tolledo (m. 10 November 1767 at Carrancas Dona Anna Felicia da Fonceca). [PROVEN records]
+  - **Parents and siblings:** Gaspar Francisco Ferreira × Gertrudes Maria de Toledo (P-0092 × P-0093, F-0045). Documented siblings (São João del-Rei parish; the couple's identity there is strong-evidence): Anna (bapt. 7 January 1739), Maria (bapt. 5 April 1741), Manoel (bapt. 14 August 1743 — probably Manoel Francisco de Tolledo, m. 10 November 1767 at Carrancas Dona Anna Felicia da Fonceca), Brízida Angélica (bapt. 8 December 1745; m. 13 February 1764 Manoel Pereira de Carvalho), a brother baptised 19 March 1748 (forename blotted, probably Francisco) and Inocente José (bapt. 16 October 1750); he was the youngest held child, baptised in 1753. [PROVEN records]
 
   - Wife: Ritta Angélica Rodrigues (P-0058), who died 9 February 1832 intestate. Confirmed son: Ladisláo (P-0056, via his 1787 baptism PAR-0019 and as child #1 of the 1833 inventory). Documented daughters: Anna Belizaria (m.1812, PAR-0020) and Carolina Francelina (⚭ Vicente José da Cunha, m.1816, PAR-0021).
 
@@ -135,11 +168,11 @@ profile: >-
 
   - **Migration — a short move inside the comarca, made by him** [INFERRED / CONTEXTUAL]. He was born and baptised in the São João del-Rei parish (PAR-0018), the son of a Portuguese immigrant and a paulista woman settled there by 1739; he married at Barbacena in 1783 and settled on a Barbacena fazenda. The move from the old gold parish of São João del-Rei to the farming Campo das Vertentes of Barbacena — both in the comarca do Rio das Mortes — is the local form of the shift of Minas families from mining toward agriculture in the later 18th century. No record states his reason. [Corrected 2026-12-21: this paragraph used to describe a Villa Rica → Barbacena move, resting on the misread birthplace.]
 
-  - **The arc, from here** [INFERRED]. Above him stand a Portuguese immigrant father and a São Paulo-born mother, and four brothers and sisters in the São João del-Rei parish [corrected 2026-12-21 from "only two names and his own Villa Rica birthplace"]. Below him the line rises for two more generations — Ladisláo onto the coffee frontier, José Cezário to a nineteen-conto slaveholding fazenda — and then falls: the Concórdia reportedly sold in 1879–80 [LEAD], abolition in 1888, and his great-granddaughter Eliza marrying a man whose standing was unpaid office. The peak sits two generations after him; the mechanism that undoes it starts in his own household, with thirteen children and a partible law.
+  - **The arc, from here** [INFERRED]. Above him stand a Portuguese immigrant father and a São Paulo-born mother, and six brothers and sisters in the São João del-Rei parish [corrected 2026-12-21 from "only two names and his own Villa Rica birthplace"]. Below him the line rises for two more generations — Ladisláo onto the coffee frontier, José Cezário to a nineteen-conto slaveholding fazenda — and then falls: the Concórdia reportedly sold in 1879–80 [LEAD], abolition in 1888, and his great-granddaughter Eliza marrying a man whose standing was unpaid office. The peak sits two generations after him; the mechanism that undoes it starts in his own household, with thirteen children and a partible law.
 
   ## Open questions
 
-  - His own baptism entry, now to be sought in the São João del-Rei parish registers (about 1739–1765; FamilySearch DGS 004644143 covers the Nazaré chapel 1738–1753), which would name his parents' origins in a primary entry. [OPEN — next record] [Corrected 2026-12-21: formerly "in the Villa Rica parish register"; the AEAM request aimed at Villa Rica should be re-aimed — owner decides.]
+  - ~~His own baptism entry~~ — [RESOLVED 2026-12-22: baptised 8 January 1753 at the Capela de Nazaré, São João del-Rei (PAR-0181, E-0199); identity STRONG, the entry giving the forename "Joaquim" only.] Next: his parents' marriage (before January 1739; the São João del-Rei marriages of 1729–c.1734 are access-restricted on FamilySearch and some 1738 pages are faded) and his mother's São Paulo baptism. [OPEN]
 
   - His death place and burial, and the rest of his 1837 inventário — the heading (inventariante, court), the remaining heirs and the monte-mór (FamilySearch DGS 108441674, images 106 and 108 onward). [OPEN] [Updated 2026-12-21: the death date is now known — 11 May 1837, PRB-0022.]
 
@@ -149,7 +182,7 @@ profile: >-
 
   ## Sources held (this repository)
 
-  - PAR-0018 (his 1783 Barbacena marriage — names both parent couples and his birth and baptism parish, São João del-Rei — re-read 2026-12-21; formerly read "Villa Rica") · PAR-0019 (1787 baptism of his son Ladisláo) · PAR-0020 (1812 marriage of daughter Anna Belizaria) · PAR-0021 (1816 marriage of daughter Carolina Francelina — "Capitão João José") · PAR-0023 (1810 Ladisláo × Mathilde marriage — records him "Capitão Joaquim José") · PRB-0010 (1833 Barbacena inventory of his wife's estate — he is the widower and inventariante, signs his own name, declares her death and all thirteen children, and the estate is seated at the Fazenda Cascalhaes) · PAR-0170 (1792 baptism of his son Francisco at the Capela da Ressaca — names his parents with their origins) · PRB-0022 (one page of his 1837 inventário — his death, intestacy, birthplace, parents and the first six heirs with ages) · PAR-0171–PAR-0175 (baptisms and marriages of his siblings in the São João del-Rei parish, 1739–1767) · GOV-0015 (the 1785 AHU tutela petition — he is the interim tutor).
+  - PAR-0018 (his 1783 Barbacena marriage — names both parent couples and his birth and baptism parish, São João del-Rei — re-read 2026-12-21; formerly read "Villa Rica") · PAR-0019 (1787 baptism of his son Ladisláo) · PAR-0020 (1812 marriage of daughter Anna Belizaria) · PAR-0021 (1816 marriage of daughter Carolina Francelina — "Capitão João José") · PAR-0023 (1810 Ladisláo × Mathilde marriage — records him "Capitão Joaquim José") · PRB-0010 (1833 Barbacena inventory of his wife's estate — he is the widower and inventariante, signs his own name, declares her death and all thirteen children, and the estate is seated at the Fazenda Cascalhaes) · PAR-0170 (1792 baptism of his son Francisco at the Capela da Ressaca — names his parents with their origins) · PRB-0022 (one page of his 1837 inventário — his death, intestacy, birthplace, parents and the first six heirs with ages) · PAR-0181 (his own baptism, Capela de Nazaré, 8 January 1753) · PAR-0171–PAR-0175, PAR-0182–PAR-0184 (baptisms and marriages of his siblings in the São João del-Rei parish, 1739–1767) · GOV-0015 (the 1785 AHU tutela petition — he is the interim tutor).
 
   ## Regional and migration context
 
@@ -181,7 +214,7 @@ profile_pt: >-
 
   - **[PROVEN]** Não era de Vila Rica. Relido em 2026-12-21, o seu próprio assento de casamento diz que era "n.al e batiz.do na freg.a da Villa de S. João del Rey" (PAR-0018); o pai era imigrante português, "Gaspar Francisco Ferreira natural do Reino", e a mãe paulista, "Gertrudes Maria de Toledo natural da Cid.e de S. Paulo" (PAR-0170).
 
-  - **[PROVEN record; identidade STRONG]** Teve pelo menos quatro irmãos, batizados ou casados na freguesia de São João del-Rei entre 1739 e 1767 — um dos quais, Manoel Francisco, já era "de Tolledo" em 1767.
+  - **[PROVEN record; identidade STRONG]** Era o filho mais novo guardado de uma família numerosa: seis irmãos foram batizados ou casaram na freguesia de São João del-Rei entre 1739 e 1767, e ele foi batizado por último, na Capela de Nazaré a 8 de janeiro de 1753 (PAR-0181) — um dos irmãos, Manoel Francisco, já era "de Tolledo" em 1767.
 
   ## Identidade
 
@@ -189,7 +222,7 @@ profile_pt: >-
 
   - É o pai de Ladisláo Egídio Ferreira de Toledo (P-0056), portanto bisavô de Eliza Balbina de Toledo (P-0017), trisavô de Aristão Ferreira Armond (P-0008) tanto do lado do pai como do da mãe, e pentavô de Juan por dois caminhos — pelos filhos de Ladisláo, José Cezário (P-0054) e Francisco Leocádio (P-0061), cujos filhos Simplício (P-0016) e Eliza (P-0017) casaram entre si. [derivado das famílias F-0028, F-0027, F-0026/F-0030, F-0006, F-0003, F-0002, F-0011; corrigido em 2026-12-21 de "trisavô materno de Aristão"]
 
-  - **Casamento:** ⚭ Ritta Angélica Rodrigues (P-0058) na Capela de N.S. da Glória, filial da matriz de Barbacena, 15 de janeiro de 1783 (PAR-0018, evento E-0190), família F-0028. Os filhos dos pais dele eram batizados desde 1739, pelo que nasceu entre c.1739 e 1765 [INFERRED — E-0189]; tinha pelo menos sessenta e muitos anos quando prestou o juramento de 1833.
+  - **Casamento:** ⚭ Ritta Angélica Rodrigues (P-0058) na Capela de N.S. da Glória, filial da matriz de Barbacena, 15 de janeiro de 1783 (PAR-0018, evento E-0190), família F-0028. Foi batizado na Capela de Nazaré, São João del-Rei, a 8 de janeiro de 1753 — "Joaquim filho legitimo de Gaspar Francisco Ferreira e de Getrudes Maria de Tolledo" (PAR-0181, E-0199) [PROVEN o registo; identidade STRONG] — pelo que nasceu no fim de 1752 ou nos primeiros dias de janeiro de 1753 [INFERRED — E-0189]; tinha cerca de oitenta anos quando prestou o juramento de 1833 e oitenta e quatro ao morrer. [Superado: "nasceu entre c.1739 e 1765".]
 
   - **Origem:** PAR-0018 registra o noivo como "*n.al e batiz.do na freg.a da Villa de S. João del Rey*" — nascido e batizado na freguesia de N.S. do Pilar de São João del-Rei [PROVEN — PAR-0018, relido na imagem em 2026-12-21; correção C5]. A declaração do filho em 1837 dá-o "natural do Rio Grande da Campanha" (PRB-0022); a freguesia de São João del-Rei incluía então capelas no Rio Grande, pelo que é provavelmente o mesmo lugar nomeado a uma escala mais fina [INFERRED]. [Superado: a leitura de 2026-10-08 "n.al e batiz.do na freg.a de Villa Rica", e antes dela "morador na Villa Rica" — a imagem tem "da Villa de S. João del Rey".]
 
@@ -207,7 +240,7 @@ profile_pt: >-
 
   ## Família e rede social
 
-  - **Pais e irmãos:** Gaspar Francisco Ferreira × Gertrudes Maria de Toledo (P-0092 × P-0093, F-0045). Irmãos documentados (freguesia de São João del-Rei; a identidade do casal ali é strong-evidence): Anna (bat. 7 de janeiro de 1739), Brízida Angélica (bat. 8 de dezembro de 1745; c. 13 de fevereiro de 1764 com Manoel Pereira de Carvalho), um irmão batizado a 19 de março de 1748 (prenome borrado, provavelmente Francisco) e Manoel Francisco de Tolledo (c. 10 de novembro de 1767 em Carrancas com Dona Anna Felicia da Fonceca). [PROVEN]
+  - **Pais e irmãos:** Gaspar Francisco Ferreira × Gertrudes Maria de Toledo (P-0092 × P-0093, F-0045). Irmãos documentados (freguesia de São João del-Rei; a identidade do casal ali é strong-evidence): Anna (bat. 7 de janeiro de 1739), Maria (bat. 5 de abril de 1741), Manoel (bat. 14 de agosto de 1743 — provavelmente Manoel Francisco de Tolledo, c. 10 de novembro de 1767 em Carrancas com Dona Anna Felicia da Fonceca), Brízida Angélica (bat. 8 de dezembro de 1745; c. 13 de fevereiro de 1764 com Manoel Pereira de Carvalho), um irmão batizado a 19 de março de 1748 (prenome borrado, provavelmente Francisco) e Inocente José (bat. 16 de outubro de 1750); ele é o filho mais novo guardado, batizado em 1753. [PROVEN]
 
   - Esposa: Ritta Angélica Rodrigues (P-0058), falecida em 9 de fevereiro de 1832, intestada. Filho confirmado: Ladisláo (P-0056, por seu batismo de 1787, PAR-0019, e como filho nº 1 do inventário de 1833). Filhas documentadas: Anna Belizaria (c.1812, PAR-0020) e Carolina Francelina (⚭ Vicente José da Cunha, c.1816, PAR-0021).
 
@@ -237,11 +270,11 @@ profile_pt: >-
 
   - **Migração — uma mudança curta dentro da comarca, feita por ele** [INFERRED / CONTEXTUAL]. Nasceu e foi batizado na freguesia de São João del-Rei (PAR-0018), filho de um imigrante português e de uma paulista ali estabelecidos por volta de 1739; casou em Barbacena em 1783 e fixou-se numa fazenda de Barbacena. A passagem da velha freguesia aurífera de São João del-Rei para o Campo das Vertentes agrícola de Barbacena — ambas na comarca do Rio das Mortes — é a forma local da deslocação das famílias mineiras da mineração para a lavoura no fim do século XVIII. Nenhum registo declara o motivo. [Corrigido em 2026-12-21: este parágrafo descrevia uma mudança Villa Rica → Barbacena, assente na naturalidade mal lida.]
 
-  - **O arco, a partir daqui** [INFERRED]. Acima dele estão um pai imigrante português e uma mãe nascida em São Paulo, e quatro irmãos na freguesia de São João del-Rei [corrigido em 2026-12-21 de "apenas dois nomes e seu próprio local de nascimento, Villa Rica"]. Abaixo, a linha sobe por mais duas gerações — Ladisláo até a fronteira cafeeira, José Cezário até uma fazenda escravista de dezenove contos — e então cai: a Concórdia, segundo a pesquisa, vendida em 1879–80 [LEAD], a abolição em 1888, e sua bisneta Eliza casando-se com um homem cuja posição eram cargos não remunerados. O ápice fica duas gerações depois dele; o mecanismo que o desfaz começa em sua própria casa, com treze filhos e uma lei partível.
+  - **O arco, a partir daqui** [INFERRED]. Acima dele estão um pai imigrante português e uma mãe nascida em São Paulo, e seis irmãos na freguesia de São João del-Rei [corrigido em 2026-12-21 de "apenas dois nomes e seu próprio local de nascimento, Villa Rica"]. Abaixo, a linha sobe por mais duas gerações — Ladisláo até a fronteira cafeeira, José Cezário até uma fazenda escravista de dezenove contos — e então cai: a Concórdia, segundo a pesquisa, vendida em 1879–80 [LEAD], a abolição em 1888, e sua bisneta Eliza casando-se com um homem cuja posição eram cargos não remunerados. O ápice fica duas gerações depois dele; o mecanismo que o desfaz começa em sua própria casa, com treze filhos e uma lei partível.
 
   ## Questões em aberto
 
-  - O seu próprio assento de batismo, a procurar agora nos livros da freguesia de São João del-Rei (c.1739–1765; o DGS 004644143 do FamilySearch cobre a capela de Nazaré, 1738–1753), que daria as origens dos pais num assento primário. [OPEN — próximo registo] [Corrigido em 2026-12-21: antes "no livro da freguesia de Villa Rica"; o pedido ao AEAM dirigido a Villa Rica deve ser redirigido — decide o proprietário.]
+  - ~~O seu próprio assento de batismo~~ — [RESOLVIDO em 2026-12-22: batizado a 8 de janeiro de 1753 na Capela de Nazaré, São João del-Rei (PAR-0181, E-0199); identidade STRONG, dando o assento só o prenome "Joaquim".] Próximo: o casamento dos pais (antes de janeiro de 1739; os casamentos de São João del-Rei de 1729–c.1734 têm acesso restrito no FamilySearch e algumas páginas de 1738 estão desbotadas) e o batismo da mãe em São Paulo. [OPEN]
 
   - O lugar de óbito e a sepultura, e o resto do inventário de 1837 — o cabeçalho (inventariante, juízo), os restantes herdeiros e o monte-mor (DGS 108441674 do FamilySearch, imagens 106 e 108 em diante). [OPEN] [Atualizado em 2026-12-21: a data de óbito já é conhecida — 11 de maio de 1837, PRB-0022.]
 
@@ -251,7 +284,7 @@ profile_pt: >-
 
   ## Fontes disponíveis (neste repositório)
 
-  - PAR-0018 (seu casamento de 1783 em Barbacena — nomeia os dois casais de pais e sua freguesia de nascimento e batismo, São João del-Rei — relido em 2026-12-21; antes lido "Villa Rica") · PAR-0019 (batismo de 1787 de seu filho Ladisláo) · PAR-0020 (casamento de 1812 da filha Anna Belizaria) · PAR-0021 (casamento de 1816 da filha Carolina Francelina — "Capitão João José") · PAR-0023 (casamento de 1810 de Ladisláo × Mathilde — registra-o como "Capitão Joaquim José") · PRB-0010 (inventário de 1833, em Barbacena, do espólio de sua esposa — ele é o viúvo e inventariante, assina o próprio nome, declara a morte dela e os treze filhos, e o espólio tem sede na Fazenda Cascalhaes) · PAR-0170 (batismo do filho Francisco na Capela da Ressaca em 1792 — nomeia os pais dele com as naturalidades) · PRB-0022 (uma página do inventário de 1837 — morte, falta de testamento, naturalidade, pais e os seis primeiros herdeiros com idades) · PAR-0171–PAR-0175 (batismos e casamentos dos irmãos na freguesia de São João del-Rei, 1739–1767) · GOV-0015 (o pedido de tutela de 1785 no AHU — ele é o tutor interino).
+  - PAR-0018 (seu casamento de 1783 em Barbacena — nomeia os dois casais de pais e sua freguesia de nascimento e batismo, São João del-Rei — relido em 2026-12-21; antes lido "Villa Rica") · PAR-0019 (batismo de 1787 de seu filho Ladisláo) · PAR-0020 (casamento de 1812 da filha Anna Belizaria) · PAR-0021 (casamento de 1816 da filha Carolina Francelina — "Capitão João José") · PAR-0023 (casamento de 1810 de Ladisláo × Mathilde — registra-o como "Capitão Joaquim José") · PRB-0010 (inventário de 1833, em Barbacena, do espólio de sua esposa — ele é o viúvo e inventariante, assina o próprio nome, declara a morte dela e os treze filhos, e o espólio tem sede na Fazenda Cascalhaes) · PAR-0170 (batismo do filho Francisco na Capela da Ressaca em 1792 — nomeia os pais dele com as naturalidades) · PRB-0022 (uma página do inventário de 1837 — morte, falta de testamento, naturalidade, pais e os seis primeiros herdeiros com idades) · PAR-0181 (o seu próprio batismo, Capela de Nazaré, 8 de janeiro de 1753) · PAR-0171–PAR-0175, PAR-0182–PAR-0184 (batismos e casamentos dos irmãos na freguesia de São João del-Rei, 1739–1767) · GOV-0015 (o pedido de tutela de 1785 no AHU — ele é o tutor interino).
 
   ## Contexto regional e migratório
 

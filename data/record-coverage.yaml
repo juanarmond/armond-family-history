@@ -2585,21 +2585,21 @@ people:
   external_profiles: []
   records:
   - record_type: birth
-    status: unsearched
-    source_ids: []
-    last_reviewed: "2026-12-21"
+    status: catalogued
+    source_ids:
+    - PAR-0181
+    last_reviewed: "2026-12-22"
     next_action: >-
-      UPDATE 2026-12-21 (correction C5): born and baptised in the parish of the Villa de São João
-      del-Rei — "n.al e batiz.do na freg.a da Villa de S. João del Rey" (PAR-0018, re-read on the
-      image) — not Vila Rica; his son's 1837 declaration adds "natural do Rio Grande da Campanha"
-      (PRB-0022), probably the Rio Grande chapelries of the same parish [INFERRED]. Birth event E-0189
-      (place stated, date window c.1739–1765 inferred). Search the São João del-Rei registers
-      c.1739–1765 — FamilySearch DGS 004644143 (Nazaré chapel, 1738–1753) first, then the other filial
-      chapels (Santo Antônio do Rio das Mortes Pequeno, the Rio Grande chapelries). The AEAM request
-      aimed at a Vila Rica baptism is mis-aimed: re-aim it at São João del-Rei (owner decides; nothing
-      sent). SUPERSEDED next action (2026-08-07, kept as history): "No birth or baptism record located
-      … search Barbacena Piedade baptism books for his own record" — and the 2026-10-08 reading of
-      PAR-0018 as Vila Rica.
+      FOUND 2026-12-22 (drop fe29857b): baptised 8 January 1753 at the Capela de Nazaré, São João
+      del-Rei — "Joaquim filho legitimo de Gaspar Francisco Ferreira e de Getrudes Maria de Tolledo"
+      (PAR-0181, event E-0199; birth window E-0189 narrowed to late 1752 / early January 1753). Record
+      primary; identity strong-evidence (forename only; same parents; the couple's only Joaquim in the
+      books of January 1739 – October 1753). The AEAM request for his baptism is no longer needed for
+      it. Next: his parents' marriage (before January 1739) — the São João del-Rei marriages of
+      1729–c.1734 (DGS 004644154 imgs 514–548) are access-restricted on FamilySearch (a FamilySearch
+      centre or affiliate library), and the faded 1738 pages (imgs 579–585) need the original at the
+      Arquivo Diocesano de São João del-Rei. SUPERSEDED next action (2026-12-21): "Search the São João
+      del-Rei registers c.1739–1765 — FamilySearch DGS 004644143 (Nazaré chapel, 1738–1753) first".
     notes: []
   - record_type: marriage
     status: catalogued

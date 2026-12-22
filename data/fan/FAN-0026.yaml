@@ -1,0 +1,110 @@
+schema_version: 1
+id: FAN-0026
+title: >-
+  29 September 1749 Nazaré (São João del-Rei) baptism of Lucas, son of Ignacia crioula, enslaved by Gaspar
+  Francisco Ferreyra
+title_pt: >-
+  Batismo de Lucas, filho de Ignacia crioula, escravizada por Gaspar Francisco Ferreyra — Nazaré (São
+  João del-Rei), 29 de setembro de 1749
+record_type: Parish baptism register entry (original) — enslaved child; the family as owner
+record_category: other
+usage: context
+event_date:
+  kind: exact
+  value: '1749-09-29'
+  original_text: Aos vinte e nove de Setembro de mil e Sete centos e quarenta e nove an[nos]
+event_place_text: >-
+  Capela de Nossa Senhora de Nazareth, filial of the parish of Nossa Senhora do Pilar of São João del-Rei,
+  Minas Gerais, Brazil
+repository:
+  name: FamilySearch
+  archive_or_registry: >-
+    Matriz de Nossa Senhora do Pilar, São João del-Rei, Minas Gerais (parish registers, including its
+    filial chapels)
+  collection: Brasil, Minas Gerais, Registros da Igreja Católica (FamilySearch digital film)
+  page: left-hand page, first entry
+  image: FamilySearch DGS 004644144, image 29 (DAS TH-1-15067-5513-9)
+  catalogue_reference: >-
+    FamilySearch DGS 004644144, image 29; left-hand page, first entry. Filed by the retrieval agent in
+    its 2026-12-21 (fs2) stream and synced on 2026-12-22 (handoff fe29857b…) as rec-toledo-gaspar-ferreira-escravo-lucas-baptism-1749-saojoaodelrei.jpg;
+    value-gated and catalogued here 2026-12-22.
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Left-hand page, first entry. Read 2026-12-22 on the image with an enlarged crop; it agrees with the
+  retrieval side's whole reading. " / " marks a line break.]
+
+
+  [margin:] "Lucas"
+
+
+  "Aos vinte e nove de Setembro de mil e / Sete centos e quarenta e nove an[nos na] / Capella de Nossa
+  Senhora de Nazareth fili[al] / desta Parochial Baptizou e pos os San-/tos oleos de licença do Reverendo
+  vig[ari]o / Manoel Pinto Ribeyro o Padre Fran-/cisco Fernandes mendes a Lucas filho de / Ignacia crioula
+  [uncertain: de] Gaspar Fran-/cisco Ferreyra foram Padrinhos Domingos / Martins do Prado e Brizida de
+  Oliveyra / todos desta freguezia de nossa Senhora / do Pilar [illegible]"
+
+
+  [Signature:] "Coadj.or M.el da Fon.ca"
+transcription_pt: >-
+  [Página esquerda, primeiro assento. Lido em 2026-12-22 na imagem, com recorte ampliado; concorda com
+  a leitura integral do lado da recolha. " / " marca mudança de linha.]
+
+
+  [margem:] "Lucas"
+
+
+  "Aos vinte e nove de Setembro de mil e / Sete centos e quarenta e nove an[nos na] / Capella de Nossa
+  Senhora de Nazareth fili[al] / desta Parochial Baptizou e pos os San-/tos oleos de licença do Reverendo
+  vig[ari]o / Manoel Pinto Ribeyro o Padre Fran-/cisco Fernandes mendes a Lucas filho de / Ignacia crioula
+  [incerto: de] Gaspar Fran-/cisco Ferreyra foram Padrinhos Domingos / Martins do Prado e Brizida de Oliveyra
+  / todos desta freguezia de nossa Senhora / do Pilar [ilegível]"
+
+
+  [Assinatura:] "Coadj.or M.el da Fon.ca"
+abstract: >-
+  On 29 September 1749 Padre Francisco Fernandes Mendes, with the licence of the vicar Manoel Pinto Ribeyro,
+  baptised at the Capela de Nazareth (São João del-Rei) Lucas, son of Ignacia crioula "[de] Gaspar Francisco
+  Ferreyra" — by the formula, an enslaved woman owned by Gaspar Francisco Ferreira (P-0092) [INFERRED:
+  the link word is faint]; godparents Domingos Martins do Prado and Brizida de Oliveyra, all of the parish
+  of N.S. do Pilar. The household of Joaquim José's parents held at least one enslaved woman and her child
+  in 1749. FAN context.
+abstract_pt: >-
+  A 29 de setembro de 1749 o Padre Francisco Fernandes Mendes, com licença do vigário Manoel Pinto Ribeyro,
+  batizou na Capela de Nazareth (São João del-Rei) Lucas, filho de Ignacia crioula "[de] Gaspar Francisco
+  Ferreyra" — pela fórmula, uma mulher escravizada pertencente a Gaspar Francisco Ferreira (P-0092) [INFERRED:
+  a palavra de ligação está apagada]; padrinhos Domingos Martins do Prado e Brizida de Oliveyra, todos
+  da freguesia de N.S. do Pilar. A casa dos pais de Joaquim José tinha pelo menos uma mulher escravizada
+  e o seu filho em 1749. Contexto FAN.
+digital_file:
+  path: evidence/references/FAN-0026.jpg
+  sha256: eac86edb98a304edf7ce765cc1e145150664241ef3ffb447351b135e5933206e
+participants:
+  - person_id: P-0092
+    role: senhor (slave-owner) of the child's mother
+    note: >-
+      "Gaspar Francisco Ferreyra", owner of Ignacia crioula, mother of Lucas, 29 September 1749, Nazaré
+      [identification with P-0092 strong-evidence: full name, chapel and years of his children's baptisms
+      there].
+linked_places: []
+private: false
+notes:
+  - text: >-
+      FAN context only, never evidence for a genealogical conclusion (record_category "other"). The family
+      appears only as the mother's owner — hence a FAN entity, not a source. Ignacia and Lucas are recorded
+      here by name; they are not modelled as persons. The retrieval side notes a second Nazaré entry of
+      [October?] 1749 naming "[Remazia?] preta escrava de Gaspar Fran.co Ferreira" with the same godparents
+      (DGS 004644144 img 45), probably the same baptism entered twice [INFERRED]; not held.
+    text_pt: >-
+      Contexto FAN apenas, nunca evidência para uma conclusão genealógica (record_category "other"). A
+      família aparece só como dona da mãe — por isso uma entidade FAN, não uma fonte. Ignacia e Lucas
+      ficam aqui registados pelo nome; não são modelados como pessoas. O lado da recolha assinala um segundo
+      assento de Nazaré de [outubro?] de 1749 que nomeia "[Remazia?] preta escrava de Gaspar Fran.co Ferreira"
+      com os mesmos padrinhos (DGS 004644144 img 45), provavelmente o mesmo batismo lançado duas vezes
+      [INFERRED]; não guardado.
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
