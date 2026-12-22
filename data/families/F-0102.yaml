@@ -1,0 +1,53 @@
+schema_version: 1
+id: F-0102
+partners:
+  - person_id: P-0201
+    role: spouse
+  - person_id: P-0202
+    role: spouse
+partner_relationship:
+  status: confirmed
+  source_ids:
+    - PAR-0237
+  notes:
+    - text: >-
+        Married at Mãe de Deus in August 1734 (PAR-0237, E-0235); named together in their son's 1735 baptism
+        (PAR-0236).
+      text_pt: >-
+        Casaram em Mãe de Deus em agosto de 1734 (PAR-0237, E-0235); nomeados juntos no batismo do filho
+        em 1735 (PAR-0236).
+children:
+  - person_id: P-0154
+    parent_relationships:
+      - parent_id: P-0201
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0236
+          - PAR-0233
+        notes:
+          - text: >-
+              Stated in Manoel's 1735 baptism (PAR-0236; identification strong-evidence) and, as Manoel
+              [Botelho/Rabello] × Maria do Amaral, in his 1758 marriage (PAR-0233).
+            text_pt: >-
+              Declarado no batismo de Manoel em 1735 (PAR-0236; identificação strong-evidence) e, como
+              Manoel [Botelho/Rabello] × Maria do Amaral, no casamento de 1758 (PAR-0233).
+      - parent_id: P-0202
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0236
+          - PAR-0233
+        notes:
+          - text: As for the paternal link (PAR-0236, PAR-0233).
+            text_pt: Como para o vínculo paterno (PAR-0236, PAR-0233).
+    notes: []
+event_ids:
+  - E-0235
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Manoel do Amaral (P-0154), of Mãe de Deus; Juan's
+      7×-great-grandparents.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Manoel do Amaral (P-0154), de Mãe de Deus; octavós
+      de Juan.

@@ -1,0 +1,109 @@
+schema_version: 1
+id: P-0203
+preferred_name: Mattheus de Medeiros
+privacy: deceased
+sex: male
+name_variants:
+  - value: Mattheus de Medeiros
+    type: source
+    source_ids:
+      - PAR-0239
+      - PAR-0238
+      - PAR-0240
+  - value: Mattheus de Medeyros
+    type: source
+    source_ids:
+      - PAR-0233
+event_ids:
+  - E-0228
+  - E-0233
+  - E-0234
+  - E-0236
+family_ids:
+  - F-0107
+  - F-0103
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give the parish but no nacionalidade or foreign naturalidade;
+      nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia mas nenhuma nacionalidade nem naturalidade
+      estrangeira; nada se infere.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Maria de Medeiros (P-0155). Married Antonia Furtada
+      on 8 December 1726 (PAR-0239), as son of the late Joam [Velho?] and [Margarida?] de Medeiros (F-0107);
+      their daughter Maria was baptised in April 1728 (PAR-0238). Widowed by October 1730, when he married
+      Barbara Cabral Pimentel (PAR-0240; she is not modelled). Living at his daughter's marriage in 1758
+      (PAR-0233). Nationality deliberately unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Maria de Medeiros (P-0155). Casou com Antonia Furtada
+      a 8 de dezembro de 1726 (PAR-0239), como filho dos falecidos Joam [Velho?] e [Margarida?] de Medeiros
+      (F-0107); a filha Maria foi batizada em abril de 1728 (PAR-0238). Viúvo em outubro de 1730, quando
+      casou com Barbara Cabral Pimentel (PAR-0240; não modelada). Vivo no casamento da filha em 1758 (PAR-0233).
+      Nacionalidade deixada em branco de propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Mattheus de Medeiros** — father of Maria de Medeiros; of Mãe de Deus (Povoação). [PROVEN as named]
+
+
+  - **Relationship:** father of Maria de Medeiros (P-0155), wife of Manoel do Amaral; Juan's 7×-great-grandfather
+  [derived from families F-0103, F-0078, F-0040 and onward; chain Juan < … < João Monis Bittencourt (P-0019)
+  < Manoel Muniz Bytancourt (P-0042) < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082)
+  < Tereza do Amaral (P-0083) < Maria de Medeiros (P-0155)].
+
+
+  - **Wife:** Antonia Furtada (P-0204), F-0103. [PROVEN as named]
+
+
+  - **Second marriage:** Barbara Cabral Pimentel, October 1730 (PAR-0240; not modelled).
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0239, PAR-0238, PAR-0240, PAR-0233.
+profile_pt: >-
+  ## Identidade
+
+
+  **Mattheus de Medeiros** — pai de Maria de Medeiros; de Mãe de Deus (Povoação). [PROVEN como nomeado]
+
+
+  - **Parentesco:** pai de Maria de Medeiros (P-0155), wife of Manoel do Amaral; octavô de Juan [derivado
+  das famílias F-0103, F-0078, F-0040 and onward; cadeia Juan < … < João Monis Bittencourt (P-0019) <
+  Manoel Muniz Bytancourt (P-0042) < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082)
+  < Tereza do Amaral (P-0083) < Maria de Medeiros (P-0155)].
+
+
+  - **Mulher:** Antonia Furtada (P-0204), F-0103. [PROVEN como nomeada]
+
+
+  - **Segundo casamento:** Barbara Cabral Pimentel, outubro de 1730 (PAR-0240; não modelada).
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0239, PAR-0238, PAR-0240, PAR-0233.

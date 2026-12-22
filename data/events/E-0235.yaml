@@ -1,0 +1,33 @@
+schema_version: 1
+id: E-0235
+event_type: marriage
+date:
+  kind: month
+  year: 1734
+  month: 8
+  original_text: '[uncertain: 12] Aug 1734'
+place_text: >-
+  Igreja de Nossa Senhora Mãe de Deus, lugar da Povoação, Ilha de São Miguel, Açores, Portugal
+participants:
+  - person_id: P-0201
+    role: principal
+  - person_id: P-0202
+    role: principal
+  - person_id: P-0205
+    role: parent
+  - person_id: P-0206
+    role: parent
+  - person_id: P-0207
+    role: parent
+  - person_id: P-0208
+    role: parent
+status: confirmed
+source_ids:
+  - PAR-0237
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Marriage of Manoel Rabello Pimentel and Maria do Amaral, the
+      day uncertain (PAR-0237).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Casamento de Manoel Rabello Pimentel e Maria do Amaral,
+      o dia incerto (PAR-0237).

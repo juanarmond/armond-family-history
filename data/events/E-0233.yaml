@@ -1,0 +1,27 @@
+schema_version: 1
+id: E-0233
+event_type: birth
+date:
+  kind: month
+  year: 1728
+  month: 3
+  original_text: 'born [uncertain: 20] Mar 1728'
+place_text: >-
+  Paróquia de Nossa Senhora Mãe de Deus, lugar da Povoação, Ilha de São Miguel, Açores, Portugal
+participants:
+  - person_id: P-0155
+    role: principal
+  - person_id: P-0203
+    role: parent
+  - person_id: P-0204
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0238
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Birth in March 1728, the day uncertain (PAR-0238). Strong-evidence
+      (identification with P-0155).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Nascimento em março de 1728, o dia incerto (PAR-0238).
+      Strong-evidence (identificação com P-0155).

@@ -10,6 +10,7 @@ partner_relationship:
   source_ids:
   - PAR-0109
   - PAR-0112
+  - PAR-0243
   notes:
   - text: >-
       Named together as Bento's paternal grandparents (PAR-0109) and as "Roza Maria sua mulher"
@@ -25,6 +26,7 @@ children:
     status: strong-evidence
     source_ids:
     - PAR-0109
+    - PAR-0241
     notes:
     - text: >-
         Strong evidence, from Bento's probable baptism (PAR-0109), which names them as his paternal
@@ -39,11 +41,13 @@ children:
     status: strong-evidence
     source_ids:
     - PAR-0109
+    - PAR-0241
     notes:
     - text: As for the paternal link.
       text_pt: Como para o vínculo paterno.
   notes: []
-event_ids: []
+event_ids:
+- E-0240
 notes:
 - text: >-
     Constantino Fernandes (de Oliveira) and Roza Maria, of Quintam, São Romão da Ucha: parents
@@ -57,3 +61,9 @@ notes:
     Fernandes × Maria de Oliveira, de Santa Marinha de Oleiros; Antonio José Ferreira × Mariana
     Lopes, de Santa Eulália de Oliveira); não são modelados enquanto o Manoel de 1771 for apenas
     hipoteticamente P-0143.
+- text: >-
+    2026-12-22 (drop fe29857b) — The couple's marriage is held: Santa Eulália de Oliveira, 21 September
+    1770 (PAR-0243, E-0240); both partners' parents are modelled (F-0109, F-0110).
+  text_pt: >-
+    2026-12-22 (entrega fe29857b) — O casamento do casal está guardado: Santa Eulália de Oliveira, 21
+    de setembro de 1770 (PAR-0243, E-0240); os pais de ambos estão modelados (F-0109, F-0110).

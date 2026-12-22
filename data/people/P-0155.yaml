@@ -9,15 +9,57 @@ name_variants:
   type: source
   source_ids:
   - PAR-0144
+- value: Maria de Medeyros
+  type: source
+  source_ids:
+    - PAR-0233
+    - PAR-0221
+    - PAR-0222
+    - PAR-0224
+  note: Her 1758 marriage and her children's baptisms.
+- value: Maria
+  type: source
+  source_ids:
+    - PAR-0238
+  note: Her baptism, 1728.
+- value: Maria de Medeiros
+  type: source
+  source_ids:
+    - PAR-0234
+    - PAR-0223
+  note: >-
+    Her burial, 1790, as "mulher de Manoel de Amaral Carreiro" (identification strong-evidence with a
+    caution).
 event_ids:
 - E-0156
+- E-0222
+- E-0223
+- E-0228
+- E-0229
+- E-0233
+- E-0234
 family_ids:
 - F-0078
+- F-0103
 notes:
 - text: >-
     Mother of Thereza do Amaral — Tereza do Amaral (P-0083) — and wife of Manoel do Amaral (P-0154), family F-0078; hence the paternal 2×-great-grandmother of the emigrant João Muniz Bittencourt (P-0019). Named in her daughter's 21 September 1796 Mãe de Deus marriage (PAR-0144) as already dead ("Maria de Medeiros ja defuncta"). Identity strong, not proven (see E-0156). NAMESAKE: the groom's mother in the same act, Maria de Medeiros (P-0153, F-0077, living in 1796), is a different woman — never merge. No death event is modelled; the 1796 bound is recorded here.
   text_pt: >-
     Mãe de Thereza do Amaral — Tereza do Amaral (P-0083) — e mulher de Manoel do Amaral (P-0154), família F-0078; portanto, a trisavó paterna do emigrante João Muniz Bittencourt (P-0019). Nomeada no casamento da filha em Mãe de Deus a 21 de setembro de 1796 (PAR-0144) como já falecida ("Maria de Medeiros ja defuncta"). Identidade forte, não provada (ver E-0156). HOMONÍMIA: a mãe do noivo no mesmo assento, Maria de Medeiros (P-0153, F-0077, viva em 1796), é outra mulher — nunca fundir. Não se modela evento de óbito; o limite de 1796 fica registado aqui.
+- text: >-
+    2026-12-22 — DROP fe29857b. Born [20] March 1728 and baptised 3 April 1728 at Mãe de Deus, daughter
+    of Mattheus de Medeiros and Antonia Furtada (PAR-0238, E-0233/E-0234); her mother died before she
+    was two (PAR-0240). Married Manoel do Amaral on 10 May 1758 (PAR-0233). Probably buried 14 February
+    1790 as "Maria de Medeiros mulher de Manoel de Amaral Carreiro", aged about seventy (PAR-0234, E-0229)
+    — strong-evidence with a caution, the age being eight years too high; her husband remarried that November
+    as her widower (PAR-0235).
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Nascida a [20] de março de 1728 e batizada a 3 de abril de 1728 em
+    Mãe de Deus, filha de Mattheus de Medeiros e Antonia Furtada (PAR-0238, E-0233/E-0234); a mãe morreu
+    antes de ela fazer dois anos (PAR-0240). Casou com Manoel do Amaral a 10 de maio de 1758 (PAR-0233).
+    Provavelmente sepultada a 14 de fevereiro de 1790 como "Maria de Medeiros mulher de Manoel de Amaral
+    Carreiro", de cerca de setenta anos (PAR-0234, E-0229) — strong-evidence com cautela, sendo a idade
+    oito anos alta demais; o marido casou de novo em novembro como viúvo dela (PAR-0235).
 profile: >-
   ## Identity
 
@@ -43,9 +85,9 @@ profile: >-
 
   ## Open questions
 
-  - Her own baptism, marriage and death (before September 1796) — in the Mãe de Deus books (FamilySearch Óbitos 1770–1784 and 1784–1811). [OPEN]
+  - Her own baptism, marriage and death (before September 1796) — in the Mãe de Deus books (FamilySearch Óbitos 1770–1784 and 1784–1811). [OPEN] [RESOLVED 2026-12-22: baptism 1728 (PAR-0238), marriage 1758 (PAR-0233), probable burial 14 February 1790 (PAR-0234).]
 
-  - Does any baptism of the couple's children name her as a grandparent? That would close the identification of the 1796 couple with P-0082 × P-0083 (requested of the retrieval agent, 2026-12-18). [OPEN]
+  - Does any baptism of the couple's children name her as a grandparent? That would close the identification of the 1796 couple with P-0082 × P-0083 (requested of the retrieval agent, 2026-12-18). [OPEN] [Answered in part 2026-12-22: Tereza's own baptism names her as mother (PAR-0221).]
 
   ## Sources held (this repository)
 
@@ -75,9 +117,9 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - O seu batismo, casamento e óbito (antes de setembro de 1796) — nos livros de Mãe de Deus (FamilySearch Óbitos 1770–1784 e 1784–1811). [OPEN]
+  - O seu batismo, casamento e óbito (antes de setembro de 1796) — nos livros de Mãe de Deus (FamilySearch Óbitos 1770–1784 e 1784–1811). [OPEN] [RESOLVIDO em 2026-12-22: batismo 1728 (PAR-0238), casamento 1758 (PAR-0233), provável enterro a 14 de fevereiro de 1790 (PAR-0234).]
 
-  - Algum batismo dos filhos do casal nomeia-a como avô ou avó? Isso fecharia a identificação do casal de 1796 com P-0082 × P-0083 (pedido ao agente de recolha, 2026-12-18). [OPEN]
+  - Algum batismo dos filhos do casal nomeia-a como avô ou avó? Isso fecharia a identificação do casal de 1796 com P-0082 × P-0083 (pedido ao agente de recolha, 2026-12-18). [OPEN] [Respondido em parte em 2026-12-22: o próprio batismo de Tereza nomeia-a como mãe (PAR-0221).]
 
   ## Fontes disponíveis (neste repositório)
 

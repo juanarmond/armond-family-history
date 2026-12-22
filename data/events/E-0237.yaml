@@ -1,0 +1,30 @@
+schema_version: 1
+id: E-0237
+event_type: marriage
+date:
+  kind: exact
+  value: '1804-11-30'
+place_text: Igreja do Salvador da Lama (Couto de Azevedo, Barcelos), Portugal
+participants:
+  - person_id: P-0143
+    role: principal
+  - person_id: P-0144
+    role: principal
+  - person_id: P-0147
+    role: parent
+  - person_id: P-0148
+    role: parent
+  - person_id: P-0149
+    role: parent
+  - person_id: P-0150
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0241
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Marriage of Manoel Fernandes and Jozefa Maria (PAR-0241). Strong-evidence
+      (identification with P-0143 × P-0144).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Casamento de Manoel Fernandes e Jozefa Maria (PAR-0241).
+      Strong-evidence (identificação com P-0143 × P-0144).

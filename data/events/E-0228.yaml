@@ -1,0 +1,31 @@
+schema_version: 1
+id: E-0228
+event_type: marriage
+date:
+  kind: exact
+  value: '1758-05-10'
+place_text: >-
+  Igreja de Nossa Senhora Mãe de Deus, lugar da Povoação, Ilha de São Miguel, Açores, Portugal
+participants:
+  - person_id: P-0154
+    role: principal
+  - person_id: P-0155
+    role: principal
+  - person_id: P-0201
+    role: parent
+  - person_id: P-0202
+    role: parent
+  - person_id: P-0203
+    role: parent
+  - person_id: P-0204
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0233
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Marriage of Manoel do Amaral and Maria de Medeyros before the
+      vicar Manoel do Rego Lima (PAR-0233). Strong-evidence (identification with P-0154 × P-0155).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Casamento de Manoel do Amaral e Maria de Medeyros perante
+      o vigário Manoel do Rego Lima (PAR-0233). Strong-evidence (identificação com P-0154 × P-0155).

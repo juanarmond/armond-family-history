@@ -5,6 +5,21 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — The Azorean Muniz/Amaral and Minho Fernandes lines, 1726–1804 (2026-12-22)
+
+- Drop `fe29857b…`, streams lineC, lineC2, deepAz and deepADB: 32 producer scans value-gated — 29 promoted, 1 FAN
+  (FAN-0027, the 1773 baptism where João Moniz de Bitancurt and Maria de Medeyros stood godparents), 1 duplicate (the
+  Culturaçores master of the 1796 marriage, PAR-0144); evidence transfer authorised by the owner, copies SHA-256-checked.
+- PAR-0220–PAR-0240 (Culturaçores / BPARPD; Mãe de Deus and Maia, São Miguel): the elder Manoel's baptism (1776) and
+  Tereza do Amaral's (1764); their parents' marriages (1761, 1758), baptisms (1738, 1735, 1728) and burials (1790); the
+  1790 remarriage of his widowed mother to her widowed father (F-0104); the grandparents' marriages (1734, 1726, and
+  Mattheus de Medeiros's second, 1730); seven siblings as documented children (F-0077, F-0078).
+- PAR-0241–PAR-0246 (Arquivo Distrital de Braga; Salvador da Lama and Santa Eulália de Oliveira, Barcelos): the 1804
+  marriage of Manoel Fernandes × Jozefa Maria, her 1780 baptism, the 1770 and 1773 marriages of both parent couples,
+  two sisters' marriages.
+- New ancestors P-0198–P-0220 (23), families F-0100–F-0112 (13), events E-0220–E-0241; record-coverage P-0082/P-0083;
+  profile open questions marked resolved; family story (EN/PT); one What's-new entry.
+
 ### Added — Antonio da Silva Ferreira's Gueifães family, 1742–1860 (2026-12-22)
 
 - Drop `fe29857b…`, Gueifães streams (lineD, lineD2, deepD): 41 producer scans value-gated, 38 promoted and 3 reviewed-lead

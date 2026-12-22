@@ -1,0 +1,28 @@
+schema_version: 1
+id: E-0221
+event_type: baptism
+date:
+  kind: exact
+  value: '1776-10-16'
+  original_text: >-
+    baptizado em os dezaseis dias … em caza pella Parteyra … e os Santos Oleos em os vinte e seis
+place_text: >-
+  At home, by the parish midwife Joseffa Affonço; the holy oils given in the church of Mãe de Deus on
+  26 October 1776
+participants:
+  - person_id: P-0082
+    role: principal
+  - person_id: P-0152
+    role: parent
+  - person_id: P-0153
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0220
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Emergency baptism at home by the midwife, the ceremonies completed
+      in church ten days later (PAR-0220). Strong-evidence (identification with P-0082).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Batismo de necessidade em casa pela parteira, completadas
+      as cerimónias na igreja dez dias depois (PAR-0220). Strong-evidence (identificação com P-0082).

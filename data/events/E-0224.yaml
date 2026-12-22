@@ -1,0 +1,29 @@
+schema_version: 1
+id: E-0224
+event_type: marriage
+date:
+  kind: exact
+  value: '1761-09-10'
+place_text: >-
+  Igreja do Divino Espírito Santo, lugar da Maia, Ilha de São Miguel, Açores, Portugal
+participants:
+  - person_id: P-0152
+    role: principal
+  - person_id: P-0153
+    role: principal
+  - person_id: P-0198
+    role: parent
+  - person_id: P-0199
+    role: parent
+  - person_id: P-0200
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0225
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Marriage of João Muniz Bittancurt and Dona Maria de Medeyros
+      (PAR-0225). Strong-evidence (identification with P-0152 × P-0153).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Casamento de João Muniz Bittancurt e Dona Maria de Medeyros
+      (PAR-0225). Strong-evidence (identificação com P-0152 × P-0153).

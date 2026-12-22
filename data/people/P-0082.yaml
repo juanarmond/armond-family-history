@@ -37,12 +37,19 @@ name_variants:
   type: source
   source_ids:
   - PAR-0150
+- value: Manoel
+  type: source
+  source_ids:
+    - PAR-0220
+  note: His baptism, 1776, son of "Joam Monis de Bitancourt".
 event_ids:
 - E-0156
 - E-0157
 - E-0158
 - E-0159
 - E-0160
+- E-0220
+- E-0221
 family_ids:
 - F-0040
 - F-0077
@@ -71,6 +78,22 @@ notes:
     2026-12-18 (second drop) — Death found. "Manoel Muniz Bitancurt viuvo de Tereza do Amaral", aged fifty, died intestate on 23 December 1819 and was buried in the parish church of Mãe de Deus (PAR-0149, event E-0160, confirmed) — so born about 1769, and dead ten weeks after his son João Francisco's marriage. His wife had died on 6 October 1818 (PAR-0148, E-0159). The burial writes the "Bitancurt" the 1796 marriage lacks, joining "Manoel Munis" (PAR-0144) to the "Manoel Muniz Bitancourt" of 1819 (PAR-0037). A third child, Roza, born 14 December 1802 (PAR-0150), is a documented child of F-0040. The retrieval agent's walk of every Mãe de Deus baptism January 1796 – December 1818 found no second João or Maria of the couple and no other Manoel Muniz married to a Tereza do Amaral. This supersedes the notes above that his death is not located.
   text_pt: >-
     2026-12-18 (segunda entrega) — Encontrado o óbito. "Manoel Muniz Bitancurt viuvo de Tereza do Amaral", com cinquenta anos, faleceu sem testamento a 23 de dezembro de 1819 e foi sepultado na igreja paroquial de Mãe de Deus (PAR-0149, evento E-0160, confirmado) — portanto nascido por volta de 1769, e morto dez semanas depois do casamento do filho João Francisco. A mulher morrera a 6 de outubro de 1818 (PAR-0148, E-0159). O óbito escreve o "Bitancurt" que falta ao casamento de 1796, ligando "Manoel Munis" (PAR-0144) ao "Manoel Muniz Bitancourt" de 1819 (PAR-0037). Uma terceira filha, Roza, nascida a 14 de dezembro de 1802 (PAR-0150), é filha documentada de F-0040. O levantamento, pelo agente de recolha, de todos os batismos de Mãe de Deus de janeiro de 1796 a dezembro de 1818 não encontrou segundo João nem segunda Maria do casal, nem outro Manoel Muniz casado com uma Tereza do Amaral. Isto substitui as notas acima de que o óbito não está localizado.
+- text: >-
+    2026-12-22 — DROP fe29857b. His baptism is found: born 15 October 1776 at the Lomba do Botão, baptised
+    at home by the midwife on the 16th, "Manoel filho de Joam Monis de Bitancourt natural … da Maya, e
+    de sua mulher Maria de Medeyros natural desta Igreja" (PAR-0220, E-0220/E-0221). Identity strong-evidence
+    (same parents as his 1796 marriage; the couple's only Manoel 1760–1790). He was about 43, not 50,
+    at his burial in 1819. His father's baptism (Maia, 1738), his parents' marriage (Maia, 1761) and his
+    father's burial (1790) are held, and four of his sisters and brothers are documented on F-0077. In
+    November 1790 his widowed mother married Tereza do Amaral's widowed father (F-0104).
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. O batismo foi encontrado: nascido a 15 de outubro de 1776 na Lomba
+    do Botão, batizado em casa pela parteira no dia 16, "Manoel filho de Joam Monis de Bitancourt natural
+    … da Maya, e de sua mulher Maria de Medeyros natural desta Igreja" (PAR-0220, E-0220/E-0221). Identidade
+    strong-evidence (os mesmos pais do casamento de 1796; o único Manoel do casal 1760–1790). Tinha cerca
+    de 43 anos, e não 50, ao ser sepultado em 1819. O batismo do pai (Maia, 1738), o casamento dos pais
+    (Maia, 1761) e o enterro do pai (1790) estão guardados, e quatro irmãos ficam documentados em F-0077.
+    Em novembro de 1790 a mãe viúva casou com o pai viúvo de Tereza do Amaral (F-0104).
 profile: >-
   ## Interesting facts
 
@@ -216,7 +239,7 @@ profile: >-
   - His death — found: 23 December 1819 (PAR-0149). [CLOSED 2026-12-18]
 
   - His own baptism (Mãe de Deus, about 1769; FamilySearch Batismos before 1770, DGS 5228521, and
-  1770–1790, DGS 5228522). [OPEN]
+  1770–1790, DGS 5228522). [OPEN] [RESOLVED 2026-12-22: baptised 16 October 1776 at Mãe de Deus, born the 15th at the Lomba do Botão (PAR-0220); his father's baptism and his parents' marriage are at Maia (PAR-0227, PAR-0225).]
 
   ## Sources held (this repository)
 
@@ -394,7 +417,7 @@ profile_pt: >-
   - O seu óbito — encontrado: 23 de dezembro de 1819 (PAR-0149). [FECHADO 2026-12-18]
 
   - O seu batismo (Mãe de Deus, por volta de 1769; FamilySearch Batismos anteriores a 1770, DGS
-  5228521, e 1770–1790, DGS 5228522). [OPEN]
+  5228521, e 1770–1790, DGS 5228522). [OPEN] [RESOLVIDO em 2026-12-22: batizado a 16 de outubro de 1776 em Mãe de Deus, nascido a 15 na Lomba do Botão (PAR-0220); o batismo do pai e o casamento dos pais estão na Maia (PAR-0227, PAR-0225).]
 
   ## Fontes disponíveis (neste repositório)
 

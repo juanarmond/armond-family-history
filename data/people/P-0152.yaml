@@ -9,15 +9,61 @@ name_variants:
   type: source
   source_ids:
   - PAR-0144
+- value: João Muniz Bittancurt
+  type: source
+  source_ids:
+    - PAR-0225
+    - PAR-0228
+  note: His 1761 marriage and his daughter Joanna's 1762 baptism at Maia.
+- value: João Muniz de Bitancor
+  type: source
+  source_ids:
+    - PAR-0226
+  note: His burial, 1790.
+- value: Joam
+  type: source
+  source_ids:
+    - PAR-0227
+  note: His baptism, 1738.
+- value: Joam Monis de Bitancourt
+  type: source
+  source_ids:
+    - PAR-0220
+    - PAR-0230
+    - PAR-0232
+  note: >-
+    Father in his children's Mãe de Deus baptisms (1765–1776); "Joam Moni[z] Bitancurt" 1765, "Joam Moniz"
+    1773, "João [Mais] de Betancourt" 1771 (PAR-0231).
 event_ids:
 - E-0156
+- E-0220
+- E-0221
+- E-0224
+- E-0225
+- E-0226
+- E-0227
 family_ids:
 - F-0077
+- F-0100
 notes:
 - text: >-
     Father of Manoel Munis — Manoel Muniz Bitancourt the elder (P-0082) — and husband of Maria de Medeiros (P-0153), family F-0077; hence the paternal 2×-great-grandfather of the emigrant João Muniz Bittencourt (P-0019). Named only in his son's 21 September 1796 Mãe de Deus marriage (PAR-0144), as already dead ("João Munis ja defuncto"). Identity strong, not proven: the act writes the groom "Manoel Munis", without "Bitancourt" (see E-0156). No birth, marriage or death event is modelled: none is held, and his death before September 1796 is recorded here rather than as an event, as for Tereza do Amaral (P-0083).
   text_pt: >-
     Pai de Manoel Munis — Manoel Muniz Bitancourt, o velho (P-0082) — e marido de Maria de Medeiros (P-0153), família F-0077; portanto, o trisavô paterno do emigrante João Muniz Bittencourt (P-0019). Nomeado apenas no casamento do filho em Mãe de Deus a 21 de setembro de 1796 (PAR-0144), já falecido ("João Munis ja defuncto"). Identidade forte, não provada: o assento escreve o noivo "Manoel Munis", sem "Bitancourt" (ver E-0156). Não se modela evento de nascimento, casamento ou óbito: nenhum está guardado, e a morte antes de setembro de 1796 fica registada aqui e não como evento, como para Tereza do Amaral (P-0083).
+- text: >-
+    2026-12-22 — DROP fe29857b. Born 18 September 1738 at Maia, son of Manoel Moniz de Bettancurt and
+    Maria Dutra (PAR-0227, E-0226/E-0227); married Dona Maria de Medeyros at Maia on 10 September 1761
+    (PAR-0225, E-0224); lived at the Lomba do Botão, Mãe de Deus, where his children were baptised 1765–1776;
+    buried 26 January 1790, aged about fifty, without a will (PAR-0226, E-0225). Identity strong-evidence
+    throughout. His widow married Manoel do Amaral in November 1790 (PAR-0235). Parents F-0100 now modelled;
+    supersedes the earlier "parents unknown".
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Nascido a 18 de setembro de 1738 na Maia, filho de Manoel Moniz de
+    Bettancurt e Maria Dutra (PAR-0227, E-0226/E-0227); casou com Dona Maria de Medeyros na Maia a 10
+    de setembro de 1761 (PAR-0225, E-0224); viveu na Lomba do Botão, Mãe de Deus, onde os filhos foram
+    batizados 1765–1776; sepultado a 26 de janeiro de 1790, de cerca de cinquenta anos, sem testamento
+    (PAR-0226, E-0225). Identidade strong-evidence em tudo. A viúva casou com Manoel do Amaral em novembro
+    de 1790 (PAR-0235). Pais F-0100 agora modelados; supera os "pais desconhecidos" anteriores.
 profile: >-
   ## Identity
 
@@ -43,9 +89,9 @@ profile: >-
 
   ## Open questions
 
-  - His own baptism, marriage and death — in the Mãe de Deus books before 1796 (FamilySearch Batismos 1770–1790, DGS 5228522; Óbitos 1770–1784 and 1784–1811). [OPEN]
+  - His own baptism, marriage and death — in the Mãe de Deus books before 1796 (FamilySearch Batismos 1770–1790, DGS 5228522; Óbitos 1770–1784 and 1784–1811). [OPEN] [RESOLVED 2026-12-22: baptism Maia 1738 (PAR-0227), marriage Maia 1761 (PAR-0225), burial Mãe de Deus 1790 (PAR-0226).]
 
-  - Does any baptism of the couple's children name him as a grandparent? That would close the identification of the 1796 couple with P-0082 × P-0083 (requested of the retrieval agent, 2026-12-18). [OPEN]
+  - Does any baptism of the couple's children name him as a grandparent? That would close the identification of the 1796 couple with P-0082 × P-0083 (requested of the retrieval agent, 2026-12-18). [OPEN] [Answered in part 2026-12-22: the elder Manoel's own baptism names him as father (PAR-0220), and the 1790 remarriage of the two widowed parents closes the circle (PAR-0235).]
 
   ## Sources held (this repository)
 
@@ -75,9 +121,9 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - O seu batismo, casamento e óbito — nos livros de Mãe de Deus anteriores a 1796 (FamilySearch Batismos 1770–1790, DGS 5228522; Óbitos 1770–1784 e 1784–1811). [OPEN]
+  - O seu batismo, casamento e óbito — nos livros de Mãe de Deus anteriores a 1796 (FamilySearch Batismos 1770–1790, DGS 5228522; Óbitos 1770–1784 e 1784–1811). [OPEN] [RESOLVIDO em 2026-12-22: batismo Maia 1738 (PAR-0227), casamento Maia 1761 (PAR-0225), enterro Mãe de Deus 1790 (PAR-0226).]
 
-  - Algum batismo dos filhos do casal nomeia-o como avô ou avó? Isso fecharia a identificação do casal de 1796 com P-0082 × P-0083 (pedido ao agente de recolha, 2026-12-18). [OPEN]
+  - Algum batismo dos filhos do casal nomeia-o como avô ou avó? Isso fecharia a identificação do casal de 1796 com P-0082 × P-0083 (pedido ao agente de recolha, 2026-12-18). [OPEN] [Respondido em parte em 2026-12-22: o próprio batismo do velho Manoel nomeia-o como pai (PAR-0220), e o segundo casamento dos dois pais viúvos em 1790 fecha o círculo (PAR-0235).]
 
   ## Fontes disponíveis (neste repositório)
 

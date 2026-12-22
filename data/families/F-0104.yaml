@@ -1,0 +1,36 @@
+schema_version: 1
+id: F-0104
+partners:
+  - person_id: P-0154
+    role: spouse
+  - person_id: P-0153
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0235
+  notes:
+    - text: >-
+        Married at Mãe de Deus on 24 November 1790, he as widower of Maria de Medeiros (P-0155), she as
+        widow of João Munis de Bitancurt (P-0152) (PAR-0235, E-0230). Strong-evidence: identification
+        of the parties rests on names and the two widowhoods, which match the 1796 marriage.
+      text_pt: >-
+        Casaram em Mãe de Deus a 24 de novembro de 1790, ele viúvo de Maria de Medeiros (P-0155), ela
+        viúva de João Munis de Bitancurt (P-0152) (PAR-0235, E-0230). Strong-evidence: a identificação
+        das partes assenta nos nomes e nas duas viuvezes, que condizem com o casamento de 1796.
+children: []
+event_ids:
+  - E-0230
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). The second marriage of Tereza do Amaral's father to the elder
+      Manoel Muniz's mother, six years before their children married each other (1796). No children of
+      this marriage are recorded. A "Manoel Carreiro do Amaral casado com Maria de Medeiros", about 70,
+      buried 1 February 1801, and a "Maria de Medeiros Viuva de Manoel Carreiro", 75, buried 1815 with
+      "seu filho M.el Muniz", are leads on the retrieval side (not held).
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). O segundo casamento do pai de Tereza do Amaral com a mãe
+      do velho Manoel Muniz, seis anos antes de os filhos casarem um com o outro (1796). Não se registam
+      filhos deste casamento. Um "Manoel Carreiro do Amaral casado com Maria de Medeiros", de c. 70 anos,
+      sepultado a 1 de fevereiro de 1801, e uma "Maria de Medeiros Viuva de Manoel Carreiro", de 75, sepultada
+      em 1815 com "seu filho M.el Muniz", são pistas do lado da recolha (não guardadas).

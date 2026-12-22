@@ -1,0 +1,27 @@
+schema_version: 1
+id: E-0229
+event_type: death
+date:
+  kind: exact
+  value: '1790-02-14'
+place_text: >-
+  Paróquia de Nossa Senhora Mãe de Deus, lugar da Povoação, Ilha de São Miguel, Açores, Portugal; buried
+  in the parish church
+participants:
+  - person_id: P-0155
+    role: principal
+  - person_id: P-0154
+    role: spouse
+status: strong-evidence
+source_ids:
+  - PAR-0234
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Death of "Maria de Medeiros mulher de Manoel de Amaral Carreiro",
+      aged about seventy, without a will (PAR-0234). Strong-evidence with a caution: the stated age is
+      eight years too high for her 1728 baptism, and the retrieval side rates the identification probable.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Óbito de "Maria de Medeiros mulher de Manoel de Amaral
+      Carreiro", de cerca de setenta anos, sem testamento (PAR-0234). Strong-evidence com cautela: a idade
+      declarada é oito anos alta demais para o batismo de 1728, e o lado da recolha dá a identificação
+      como provável.

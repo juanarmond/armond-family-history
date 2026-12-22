@@ -17,9 +17,15 @@ name_variants:
   - PAR-0118
   - PAR-0119
   - PAR-0120
+- value: Manoel Fernandes
+  type: source
+  source_ids:
+    - PAR-0241
+  note: Groom in his 1804 marriage at Salvador da Lama.
 event_ids:
 - E-0146
 - E-0147
+- E-0237
 family_ids:
 - F-0074
 - F-0072
@@ -81,6 +87,16 @@ notes:
     enquanto a mãe de Bento é "Jozefa Maria Domingues" (PAR-0114). Isso aponta para um casal homônimo
     em Quintão [inferência], mas não está provado. Próximo passo: um óbito na Ucha de um Manoel
     Fernandes nas décadas de 1830–1840 (o lado da recuperação varreu os óbitos da Ucha de 1766–1885).
+- text: >-
+    2026-12-22 — DROP fe29857b. His marriage to Jozefa Maria is found: Salvador da Lama, 30 November 1804,
+    "Manoel Fernandes filho de Constantino Fernandes e de Roza Maria, de São Romão da Ucha" (PAR-0241,
+    E-0237). Identity strong-evidence. His parents' own marriage (Santa Eulália de Oliveira, 1770) is
+    held too (PAR-0243).
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. O casamento com Jozefa Maria foi encontrado: Salvador da Lama, 30 de
+    novembro de 1804, "Manoel Fernandes filho de Constantino Fernandes e de Roza Maria, de São Romão da
+    Ucha" (PAR-0241, E-0237). Identidade strong-evidence. O casamento dos pais dele (Santa Eulália de
+    Oliveira, 1770) também está guardado (PAR-0243).
 profile: >-
   ## Interesting facts
 
@@ -140,7 +156,7 @@ profile: >-
 
   - **His marriage to Jozefa Maria** (before c. 1806, at Ucha or at her parish of Salvador da
   Lama). The retrieval side has not specifically searched for it. It is the record that would
-  confirm or reject the 1771 baptism. [OPEN]
+  confirm or reject the 1771 baptism. [OPEN] [Partly resolved 2026-12-22: his own 1804 marriage names his parents Constantino Fernandes × Roza Maria (PAR-0241), and their 1770 marriage names Constantino's parents Manoel Fernandes × Maria de Oliveira of Oleiros (PAR-0243) — the grandparents of the 1771 baptism.]
 
   - **His death entry** (before March 1837). It has not been identified in the Ucha death book.
   [OPEN]
@@ -219,7 +235,7 @@ profile_pt: >-
 
   - **Seu casamento com Jozefa Maria** (antes de c. 1806, em Ucha ou na freguesia dela, Salvador
   da Lama). A pesquisa de recuperação ainda não o procurou especificamente. É o registro que confirmaria
-  ou rejeitaria o batismo de 1771. [OPEN]
+  ou rejeitaria o batismo de 1771. [OPEN] [Resolvido em parte em 2026-12-22: o seu próprio casamento de 1804 nomeia os pais Constantino Fernandes × Roza Maria (PAR-0241), e o casamento deles em 1770 nomeia os pais de Constantino, Manoel Fernandes × Maria de Oliveira, de Oleiros (PAR-0243) — os avós do batismo de 1771.]
 
   - **Seu assento de óbito** (antes de março de 1837). Não foi identificado no livro de óbitos
   de Ucha. [OPEN]

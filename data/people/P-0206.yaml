@@ -1,0 +1,92 @@
+schema_version: 1
+id: P-0206
+preferred_name: Maria Rabella
+privacy: deceased
+sex: female
+name_variants:
+  - value: Maria Rabella
+    type: source
+    source_ids:
+      - PAR-0237
+event_ids:
+  - E-0235
+family_ids:
+  - F-0105
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give the parish but no nacionalidade or foreign naturalidade;
+      nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia mas nenhuma nacionalidade nem naturalidade
+      estrangeira; nada se infere.
+  - field: parents
+    reason: Not named in any held record.
+    reason_pt: Não nomeados em nenhum registo guardado.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Manoel Rabello Pimentel (P-0201), named in Manoel
+      Rabello Pimentel's own marriage at Mãe de Deus (PAR-0237), living in 1734. Nationality deliberately
+      unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Manoel Rabello Pimentel (P-0201), nomeada no próprio
+      casamento de Manoel Rabello Pimentel em Mãe de Deus (PAR-0237), viva em 1734. Nacionalidade deixada
+      em branco de propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Maria Rabella** — mother of Manoel Rabello Pimentel. [PROVEN as named]
+
+
+  - **Relationship:** mother of Manoel Rabello Pimentel (P-0201); Juan's 8×-great-grandmother [derived
+  from families F-0105, the families below it, F-0078 and onward; chain Juan < … < João Monis Bittencourt
+  (P-0019) < Manoel Muniz Bytancourt (P-0042) < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt
+  (P-0082) < Tereza do Amaral (P-0083) < Manoel do Amaral (P-0154) < Manoel Rabello Pimentel (P-0201)].
+
+
+  - **Husband:** Manoel Alvres Bottelho (P-0205), F-0105. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0237.
+profile_pt: >-
+  ## Identidade
+
+
+  **Maria Rabella** — mãe de Manoel Rabello Pimentel. [PROVEN como nomeada]
+
+
+  - **Parentesco:** mãe de Manoel Rabello Pimentel (P-0201); eneavó de Juan [derivado das famílias F-0105,
+  the families below it, F-0078 and onward; cadeia Juan < … < João Monis Bittencourt (P-0019) < Manoel
+  Muniz Bytancourt (P-0042) < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082) < Tereza
+  do Amaral (P-0083) < Manoel do Amaral (P-0154) < Manoel Rabello Pimentel (P-0201)].
+
+
+  - **Marido:** Manoel Alvres Bottelho (P-0205), F-0105. [PROVEN como nomeado]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0237.

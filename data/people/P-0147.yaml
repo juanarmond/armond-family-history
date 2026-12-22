@@ -16,9 +16,19 @@ name_variants:
   note: >-
     The 1771 baptism of a son Manoel; the initial may also read T. That this Manoel is P-0143
     is only a hypothesis.
-event_ids: []
+- value: Constantino de Oliveira
+  type: source
+  source_ids:
+    - PAR-0243
+  note: >-
+    Groom in his 1770 marriage at Santa Eulália de Oliveira; "Constantino Fernandes" in his son's 1804
+    marriage (PAR-0241).
+event_ids:
+- E-0237
+- E-0240
 family_ids:
 - F-0074
+- F-0109
 notes:
 - text: >-
     Antenor Muniz's 4×-great-grandfather: named with Roza Maria as Bento's paternal grandparents,
@@ -38,6 +48,16 @@ notes:
     Nacionalidade dada como portuguesa apenas pela residência: todos os registros descrevem ele
     como de the lugar de Quintam, São Romão da Ucha, em Barcelos, Portugal; nenhum registro declara
     local de nascimento nem nacionalidade.
+- text: >-
+    2026-12-22 — DROP fe29857b. Married Roza Maria at Santa Eulália de Oliveira on 21 September 1770 as
+    "Constantino de Oliveira", son of the late Manoel Fernandes and Maria de Oliveira of Santa Marinha
+    de Oleiros (PAR-0243, E-0240); parents modelled (F-0109) — formerly a lead from the 1771 baptism of
+    his son Manoel. Named as the groom's father in his son's 1804 marriage (PAR-0241).
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Casou com Roza Maria em Santa Eulália de Oliveira a 21 de setembro
+    de 1770 como "Constantino de Oliveira", filho dos falecidos Manoel Fernandes e Maria de Oliveira,
+    de Santa Marinha de Oleiros (PAR-0243, E-0240); pais modelados (F-0109) — antes pista pelo batismo
+    do filho Manoel em 1771. Nomeado como pai do noivo no casamento do filho em 1804 (PAR-0241).
 profile: >-
   ## Interesting facts
 
@@ -95,7 +115,7 @@ profile: >-
   (1777), Antonio José (1779) and Anna Maria (1781) to the same couple. None is filed. [LEAD]
 
   - **Testing the 1771 hypothesis.** The marriage of Manoel Fernandes × Jozefa Maria (before c.
-  1806) should name the groom's parents. [OPEN]
+  1806) should name the groom's parents. [OPEN] [RESOLVED 2026-12-22: the 1804 marriage (PAR-0241) names Constantino Fernandes × Roza Maria; Constantino's own 1770 marriage names his parents (PAR-0243).]
 
   - **His own marriage and death.** If PAR-0112 is theirs, the marriage was before October 1771.
   [OPEN]
@@ -169,7 +189,7 @@ profile_pt: >-
   [LEAD]
 
   - **Pôr à prova a hipótese de 1771.** O casamento de Manoel Fernandes × Jozefa Maria (antes
-  de c. 1806) deveria nomear os pais do noivo. [OPEN]
+  de c. 1806) deveria nomear os pais do noivo. [OPEN] [RESOLVIDO em 2026-12-22: o casamento de 1804 (PAR-0241) nomeia Constantino Fernandes × Roza Maria; o próprio casamento de Constantino em 1770 nomeia os pais dele (PAR-0243).]
 
   - **Seu próprio casamento e óbito.** Se PAR-0112 é deles, o casamento foi antes de outubro de
   1771. [OPEN]

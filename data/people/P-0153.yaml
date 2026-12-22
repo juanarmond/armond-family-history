@@ -9,15 +9,55 @@ name_variants:
   type: source
   source_ids:
   - PAR-0144
+- value: Dona Maria de Medeyros
+  type: source
+  source_ids:
+    - PAR-0225
+    - PAR-0229
+  note: Her 1761 marriage and her daughter Joanna Maria's 1780 marriage.
+- value: Maria de Medeiros
+  type: source
+  source_ids:
+    - PAR-0226
+    - PAR-0235
+    - PAR-0220
+    - PAR-0228
+    - PAR-0230
+    - PAR-0231
+    - PAR-0232
+  note: As wife (1762–1790) and as the widow of João Munis de Bitancurt (1790).
 event_ids:
 - E-0156
+- E-0220
+- E-0221
+- E-0224
+- E-0225
+- E-0230
 family_ids:
 - F-0077
+- F-0101
+- F-0104
 notes:
 - text: >-
     Mother of Manoel Munis — Manoel Muniz Bitancourt the elder (P-0082) — and wife of João Munis (P-0152), family F-0077; hence the paternal 2×-great-grandmother of the emigrant João Muniz Bittencourt (P-0019). Named only in her son's 21 September 1796 Mãe de Deus marriage (PAR-0144), where she is living and her husband dead. Identity strong, not proven (see E-0156). NAMESAKE: the bride's mother in the same act, Maria de Medeiros (P-0155, F-0078, already dead in 1796), is a different woman — never merge.
   text_pt: >-
     Mãe de Manoel Munis — Manoel Muniz Bitancourt, o velho (P-0082) — e mulher de João Munis (P-0152), família F-0077; portanto, a trisavó paterna do emigrante João Muniz Bittencourt (P-0019). Nomeada apenas no casamento do filho em Mãe de Deus a 21 de setembro de 1796 (PAR-0144), viva, com o marido já falecido. Identidade forte, não provada (ver E-0156). HOMONÍMIA: a mãe da noiva no mesmo assento, Maria de Medeiros (P-0155, F-0078, já falecida em 1796), é outra mulher — nunca fundir.
+- text: >-
+    2026-12-22 — DROP fe29857b. Daughter of Roza de Medeyros and an unknown father ("Pay não sabido"),
+    baptised at Mãe de Deus; married João Muniz Bittancurt at Maia on 10 September 1761 (PAR-0225); widowed
+    26 January 1790 (PAR-0226); married secondly Manoel do Amaral, widower, on 24 November 1790 (PAR-0235,
+    F-0104) — the father of her future daughter-in-law Tereza. Children documented on F-0077: Joanna (1762,
+    m. 1780), Maria (1765), Joze (1771), Maria (1773) and Manoel (1776, our line). A "Maria de Medeiros
+    Viuva de Manoel Carreiro", 75, buried 1815, "seu filho M.el Muniz", is a strong lead for her death
+    (not held).
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Filha de Roza de Medeyros e de pai incógnito ("Pay não sabido"), batizada
+    em Mãe de Deus; casou com João Muniz Bittancurt na Maia a 10 de setembro de 1761 (PAR-0225); enviuvou
+    a 26 de janeiro de 1790 (PAR-0226); casou em segundas núpcias com Manoel do Amaral, viúvo, a 24 de
+    novembro de 1790 (PAR-0235, F-0104) — o pai da futura nora Tereza. Filhos documentados em F-0077:
+    Joanna (1762, c. 1780), Maria (1765), Joze (1771), Maria (1773) e Manoel (1776, a nossa linha). Uma
+    "Maria de Medeiros Viuva de Manoel Carreiro", de 75 anos, sepultada em 1815, "seu filho M.el Muniz",
+    é pista forte para a sua morte (não guardada).
 profile: >-
   ## Identity
 
@@ -43,9 +83,9 @@ profile: >-
 
   ## Open questions
 
-  - Her own baptism, marriage and death, and her family — in the Mãe de Deus books (FamilySearch). [OPEN]
+  - Her own baptism, marriage and death, and her family — in the Mãe de Deus books (FamilySearch). [OPEN] [Partly resolved 2026-12-22: marriages 1761 (PAR-0225) and 1790 (PAR-0235); her mother Roza de Medeyros, father unknown (F-0101). Her baptism and death remain open.]
 
-  - Does any baptism of the couple's children name her as a grandparent? That would close the identification of the 1796 couple with P-0082 × P-0083 (requested of the retrieval agent, 2026-12-18). [OPEN]
+  - Does any baptism of the couple's children name her as a grandparent? That would close the identification of the 1796 couple with P-0082 × P-0083 (requested of the retrieval agent, 2026-12-18). [OPEN] [Answered in part 2026-12-22: the elder Manoel's baptism names her as mother (PAR-0220).]
 
   ## Sources held (this repository)
 
@@ -75,9 +115,9 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - O seu batismo, casamento e óbito, e a sua família — nos livros de Mãe de Deus (FamilySearch). [OPEN]
+  - O seu batismo, casamento e óbito, e a sua família — nos livros de Mãe de Deus (FamilySearch). [OPEN] [Resolvido em parte em 2026-12-22: casamentos de 1761 (PAR-0225) e 1790 (PAR-0235); a mãe Roza de Medeyros, pai incógnito (F-0101). O batismo e a morte continuam em aberto.]
 
-  - Algum batismo dos filhos do casal nomeia-a como avô ou avó? Isso fecharia a identificação do casal de 1796 com P-0082 × P-0083 (pedido ao agente de recolha, 2026-12-18). [OPEN]
+  - Algum batismo dos filhos do casal nomeia-a como avô ou avó? Isso fecharia a identificação do casal de 1796 com P-0082 × P-0083 (pedido ao agente de recolha, 2026-12-18). [OPEN] [Respondido em parte em 2026-12-22: o batismo do velho Manoel nomeia-a como mãe (PAR-0220).]
 
   ## Fontes disponíveis (neste repositório)
 

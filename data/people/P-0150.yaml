@@ -9,9 +9,23 @@ name_variants:
   type: source
   source_ids:
   - PAR-0109
-event_ids: []
+- value: Maria Luiza
+  type: source
+  source_ids:
+    - PAR-0244
+    - PAR-0242
+    - PAR-0241
+    - PAR-0245
+    - PAR-0246
+  note: Her 1773 marriage and her daughters' records 1780–1804.
+event_ids:
+- E-0237
+- E-0238
+- E-0239
+- E-0241
 family_ids:
 - F-0075
+- F-0112
 notes:
 - text: >-
     Antenor Muniz's 4×-great-grandmother: wife of André Domingues, of Salvador da Lama, named
@@ -28,6 +42,12 @@ notes:
     Nacionalidade dada como portuguesa apenas pela residência: todos os registros descrevem ela
     como de Salvador da Lama, em Barcelos, Portugal; nenhum registro declara local de nascimento
     nem nacionalidade.
+- text: >-
+    2026-12-22 — DROP fe29857b. Married André Domingues on 17 February 1773, daughter of Antonio Gonçalves
+    and Maria Loureira of São Vicente de Areias (PAR-0244, E-0241; parents F-0112).
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Casou com André Domingues a 17 de fevereiro de 1773, filha de Antonio
+    Gonçalves e Maria Loureira, de São Vicente de Areias (PAR-0244, E-0241; pais F-0112).
 profile: >-
   ## Interesting facts
 
@@ -70,7 +90,7 @@ profile: >-
   ## Open questions
 
 
-  - **Her surname, baptism, marriage and death.** The Salvador da Lama registers have not been
+  - **Her surname, baptism, marriage and death.** The Salvador da Lama registers have not been [Partly resolved 2026-12-22: her marriage, 17 February 1773, is held (PAR-0244): daughter of Antonio Gonçalves × Maria Loureira of São Vicente de Areias; no surname is given for her.]
   examined. [OPEN]
 
 
@@ -121,7 +141,7 @@ profile_pt: >-
   ## Questões em aberto
 
 
-  - **Seu sobrenome, batismo, casamento e óbito.** Os livros de Salvador da Lama não foram examinados.
+  - **Seu sobrenome, batismo, casamento e óbito.** Os livros de Salvador da Lama não foram examinados. [Resolvido em parte em 2026-12-22: o casamento, a 17 de fevereiro de 1773, está guardado (PAR-0244): filha de Antonio Gonçalves × Maria Loureira, de São Vicente de Areias; não se lhe dá apelido.]
   [OPEN]
 
 

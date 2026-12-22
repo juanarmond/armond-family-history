@@ -1,0 +1,53 @@
+schema_version: 1
+id: F-0103
+partners:
+  - person_id: P-0203
+    role: spouse
+  - person_id: P-0204
+    role: spouse
+partner_relationship:
+  status: confirmed
+  source_ids:
+    - PAR-0239
+  notes:
+    - text: >-
+        Married at Mãe de Deus on 8 December 1726 (PAR-0239, E-0236); she died his wife before October
+        1730 (PAR-0240).
+      text_pt: >-
+        Casaram em Mãe de Deus a 8 de dezembro de 1726 (PAR-0239, E-0236); ela morreu mulher dele antes
+        de outubro de 1730 (PAR-0240).
+children:
+  - person_id: P-0155
+    parent_relationships:
+      - parent_id: P-0203
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0238
+          - PAR-0233
+        notes:
+          - text: >-
+              Stated in Maria's 1728 baptism (PAR-0238; identification strong-evidence) and her 1758 marriage
+              (PAR-0233).
+            text_pt: >-
+              Declarado no batismo de Maria em 1728 (PAR-0238; identificação strong-evidence) e no casamento
+              de 1758 (PAR-0233).
+      - parent_id: P-0204
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0238
+          - PAR-0233
+        notes:
+          - text: As for the paternal link (PAR-0238, PAR-0233).
+            text_pt: Como para o vínculo paterno (PAR-0238, PAR-0233).
+    notes: []
+event_ids:
+  - E-0236
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Maria de Medeiros (P-0155), of Mãe de Deus; Juan's
+      7×-great-grandparents.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Maria de Medeiros (P-0155), de Mãe de Deus; octavós
+      de Juan.

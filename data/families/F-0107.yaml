@@ -1,0 +1,50 @@
+schema_version: 1
+id: F-0107
+partners:
+  - person_id: P-0209
+    role: spouse
+  - person_id: P-0210
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0239
+  notes:
+    - text: >-
+        Named together in the marriage of their child Mattheus de Medeiros (PAR-0239); their own marriage
+        is not located.
+      text_pt: >-
+        Nomeados juntos no casamento do filho/filha Mattheus de Medeiros (PAR-0239); o casamento deles
+        não está localizado.
+children:
+  - person_id: P-0203
+    parent_relationships:
+      - parent_id: P-0209
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0239
+        notes:
+          - text: >-
+              Stated once, as parents in Mattheus de Medeiros's marriage (PAR-0239): informant-reported,
+              strong-evidence by the repository's rule for a single act.
+            text_pt: >-
+              Declarado uma vez, como pais no casamento de Mattheus de Medeiros (PAR-0239): de declarante,
+              strong-evidence pela regra do repositório para um só assento.
+      - parent_id: P-0210
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0239
+        notes:
+          - text: As for the paternal link (PAR-0239).
+            text_pt: Como para o vínculo paterno (PAR-0239).
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Mattheus de Medeiros (P-0203). Known only from that
+      marriage.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Mattheus de Medeiros (P-0203). Conhecidos só por
+      esse casamento.

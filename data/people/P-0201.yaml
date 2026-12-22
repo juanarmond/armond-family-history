@@ -1,0 +1,103 @@
+schema_version: 1
+id: P-0201
+preferred_name: Manoel Rabello Pimentel
+privacy: deceased
+sex: male
+name_variants:
+  - value: Manoel Rabello Pimentel
+    type: source
+    source_ids:
+      - PAR-0237
+      - PAR-0236
+    note: His 1734 marriage and his son Manoel's 1735 baptism.
+  - value: Manoel [Botelho / Rabello]
+    type: source
+    source_ids:
+      - PAR-0233
+    note: >-
+      Father of the groom in the 1758 marriage, read "B[o]telho" first and "Rabello" on re-reading.
+event_ids:
+  - E-0228
+  - E-0231
+  - E-0232
+  - E-0235
+family_ids:
+  - F-0105
+  - F-0102
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give the parish but no nacionalidade or foreign naturalidade;
+      nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia mas nenhuma nacionalidade nem naturalidade
+      estrangeira; nada se infere.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: No record; dead by 10 May 1758 ("ja defuntos", PAR-0233).
+    reason_pt: Sem registo; defunto em 10 de maio de 1758 ("ja defuntos", PAR-0233).
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Manoel do Amaral (P-0154). Married Maria do Amaral
+      at Mãe de Deus in August 1734 (PAR-0237), as son of the late Manoel Alvres Bottelho and Maria Rabella
+      (F-0105); their son Manoel was baptised in September 1735 (PAR-0236). Dead by 1758 (PAR-0233). Nationality
+      deliberately unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Manoel do Amaral (P-0154). Casou com Maria do Amaral
+      em Mãe de Deus em agosto de 1734 (PAR-0237), como filho do falecido Manoel Alvres Bottelho e de
+      Maria Rabella (F-0105); o filho Manoel foi batizado em setembro de 1735 (PAR-0236). Defunto em 1758
+      (PAR-0233). Nacionalidade deixada em branco de propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Manoel Rabello Pimentel** — father of Manoel do Amaral; of Mãe de Deus (Povoação). [PROVEN as named]
+
+
+  - **Relationship:** father of Manoel do Amaral (P-0154); Juan's 7×-great-grandfather [derived from families
+  F-0102, F-0078, F-0040 and onward; chain Juan < … < João Monis Bittencourt (P-0019) < Manoel Muniz Bytancourt
+  (P-0042) < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082) < Tereza do Amaral (P-0083)
+  < Manoel do Amaral (P-0154)].
+
+
+  - **Wife:** Maria do Amaral (P-0202), F-0102. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0237, PAR-0236, PAR-0233.
+profile_pt: >-
+  ## Identidade
+
+
+  **Manoel Rabello Pimentel** — pai de Manoel do Amaral; de Mãe de Deus (Povoação). [PROVEN como nomeado]
+
+
+  - **Parentesco:** pai de Manoel do Amaral (P-0154); octavô de Juan [derivado das famílias F-0102, F-0078,
+  F-0040 and onward; cadeia Juan < … < João Monis Bittencourt (P-0019) < Manoel Muniz Bytancourt (P-0042)
+  < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082) < Tereza do Amaral (P-0083) < Manoel
+  do Amaral (P-0154)].
+
+
+  - **Mulher:** Maria do Amaral (P-0202), F-0102. [PROVEN como nomeada]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0237, PAR-0236, PAR-0233.

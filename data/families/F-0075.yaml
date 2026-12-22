@@ -9,6 +9,7 @@ partner_relationship:
   status: strong-evidence
   source_ids:
   - PAR-0109
+  - PAR-0244
   notes:
   - text: Named together as Bento's maternal grandparents (PAR-0109).
     text_pt: Nomeados juntos como avós maternos de Bento (PAR-0109).
@@ -21,6 +22,8 @@ children:
     source_ids:
     - PAR-0109
     - PAR-0114
+    - PAR-0242
+    - PAR-0241
     notes:
     - text: >-
         Strong evidence: Bento's probable baptism names André Domingues and Maria Luiza as his
@@ -34,6 +37,8 @@ children:
     source_ids:
     - PAR-0109
     - PAR-0114
+    - PAR-0242
+    - PAR-0241
     notes:
     - text: As for the paternal link.
       text_pt: Como para o vínculo paterno.
@@ -45,7 +50,22 @@ documented_children:
   note: >-
     "Benta solteyra thia materna do baptizado", of Salvador da Lama: godmother of Bento in 1807
     (PAR-0109).
-event_ids: []
+- name: Maria Domingues
+  source_ids:
+    - PAR-0245
+  lifespan: m. 1797
+  note: >-
+    Married José Bento, son of João Domingues and Antonia Domingues of Azevedinho, at Salvador da Lama
+    in February 1797 (PAR-0245).
+- name: Anna Joaquina
+  source_ids:
+    - PAR-0246
+  lifespan: m. 1803
+  note: >-
+    Married João Domingues, son of Pedro Domingues and Francisca Domingues of the Outeiral, at Salvador
+    da Lama on 20 April 1803 (PAR-0246).
+event_ids:
+- E-0241
 notes:
 - text: >-
     André Domingues and Maria Luiza, of Salvador da Lama, Couto de Azevedo: parents of Jozefa
@@ -53,3 +73,11 @@ notes:
   text_pt: >-
     André Domingues e Maria Luiza, de Salvador da Lama, Couto de Azevedo: pais de Jozefa Maria
     Domingues (P-0144).
+- text: >-
+    2026-12-22 (drop fe29857b) — The couple's marriage is held: Salvador da Lama, 17 February 1773 (PAR-0244,
+    E-0241); Jozefa's baptism (1780, PAR-0242) and two sisters' marriages are held; both partners' parents
+    are modelled (F-0111, F-0112).
+  text_pt: >-
+    2026-12-22 (entrega fe29857b) — O casamento do casal está guardado: Salvador da Lama, 17 de fevereiro
+    de 1773 (PAR-0244, E-0241); o batismo de Jozefa (1780, PAR-0242) e os casamentos de duas irmãs estão
+    guardados; os pais de ambos estão modelados (F-0111, F-0112).

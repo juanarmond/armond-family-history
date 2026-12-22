@@ -1,0 +1,31 @@
+schema_version: 1
+id: E-0236
+event_type: marriage
+date:
+  kind: exact
+  value: '1726-12-08'
+place_text: >-
+  Igreja de Nossa Senhora Mãe de Deus, lugar da Povoação, Ilha de São Miguel, Açores, Portugal
+participants:
+  - person_id: P-0203
+    role: principal
+  - person_id: P-0204
+    role: principal
+  - person_id: P-0209
+    role: parent
+  - person_id: P-0210
+    role: parent
+  - person_id: P-0211
+    role: parent
+  - person_id: P-0212
+    role: parent
+status: confirmed
+source_ids:
+  - PAR-0239
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Marriage of Mattheus de Medeiros and Antonia Furtada; the nuptial
+      blessings on 14 January 1727 (PAR-0239).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Casamento de Mattheus de Medeiros e Antonia Furtada; as
+      bênçãos nupciais a 14 de janeiro de 1727 (PAR-0239).

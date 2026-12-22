@@ -1,0 +1,50 @@
+schema_version: 1
+id: F-0109
+partners:
+  - person_id: P-0213
+    role: spouse
+  - person_id: P-0214
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0243
+  notes:
+    - text: >-
+        Named together in the marriage of their child Constantino Fernandes (PAR-0243); their own marriage
+        is not located.
+      text_pt: >-
+        Nomeados juntos no casamento do filho/filha Constantino Fernandes (PAR-0243); o casamento deles
+        não está localizado.
+children:
+  - person_id: P-0147
+    parent_relationships:
+      - parent_id: P-0213
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0243
+        notes:
+          - text: >-
+              Stated once, as parents in Constantino Fernandes's marriage (PAR-0243): informant-reported,
+              strong-evidence by the repository's rule for a single act.
+            text_pt: >-
+              Declarado uma vez, como pais no casamento de Constantino Fernandes (PAR-0243): de declarante,
+              strong-evidence pela regra do repositório para um só assento.
+      - parent_id: P-0214
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0243
+        notes:
+          - text: As for the paternal link (PAR-0243).
+            text_pt: Como para o vínculo paterno (PAR-0243).
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Constantino Fernandes (P-0147). Known only from that
+      marriage.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Constantino Fernandes (P-0147). Conhecidos só por
+      esse casamento.

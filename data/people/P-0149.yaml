@@ -9,9 +9,23 @@ name_variants:
   type: source
   source_ids:
   - PAR-0109
-event_ids: []
+- value: André Domingues
+  type: source
+  source_ids:
+    - PAR-0244
+    - PAR-0242
+    - PAR-0241
+    - PAR-0245
+    - PAR-0246
+  note: His 1773 marriage and his daughters' records 1780–1804.
+event_ids:
+- E-0237
+- E-0238
+- E-0239
+- E-0241
 family_ids:
 - F-0075
+- F-0111
 notes:
 - text: >-
     Antenor Muniz's 4×-great-grandfather: named with Maria Luiza as Bento's maternal grandparents,
@@ -32,6 +46,16 @@ notes:
     Nacionalidade dada como portuguesa apenas pela residência: todos os registros descrevem ele
     como de Salvador da Lama, em Barcelos, Portugal; nenhum registro declara local de nascimento
     nem nacionalidade.
+- text: >-
+    2026-12-22 — DROP fe29857b. Married Maria Luiza at Salvador da Lama on 17 February 1773, son of José
+    Domingues and Maria Francisca of the lugar de Gondumar (PAR-0244, E-0241; parents F-0111). Three daughters'
+    records are held: Jozefa's baptism (1780) and marriage (1804), Maria Domingues's marriage (1797) and
+    Anna Joaquina's (1803).
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Casou com Maria Luiza no Salvador da Lama a 17 de fevereiro de 1773,
+    filho de José Domingues e Maria Francisca, do lugar de Gondumar (PAR-0244, E-0241; pais F-0111). Guardam-se
+    registos de três filhas: o batismo (1780) e o casamento (1804) de Jozefa, o casamento de Maria Domingues
+    (1797) e o de Anna Joaquina (1803).
 profile: >-
   ## Interesting facts
 
@@ -87,7 +111,7 @@ profile: >-
   ## Open questions
 
 
-  - **His baptism, marriage and death.** The Salvador da Lama registers have not been examined.
+  - **His baptism, marriage and death.** The Salvador da Lama registers have not been examined. [Partly resolved 2026-12-22: his marriage, 17 February 1773, is held (PAR-0244), naming his parents José Domingues × Maria Francisca of Gondumar.]
   [OPEN]
 
   - **André Domingues de Macedo of Quintã** (PAR-0106). It is unknown whether he is this André
@@ -160,7 +184,7 @@ profile_pt: >-
   ## Questões em aberto
 
 
-  - **Seu batismo, casamento e óbito.** Os livros de Salvador da Lama não foram examinados. [OPEN]
+  - **Seu batismo, casamento e óbito.** Os livros de Salvador da Lama não foram examinados. [OPEN] [Resolvido em parte em 2026-12-22: o casamento, a 17 de fevereiro de 1773, está guardado (PAR-0244), com os pais José Domingues × Maria Francisca, de Gondumar.]
 
   - **André Domingues de Macedo, da Quintã** (PAR-0106). Não se sabe se é este mesmo André casado
   de novo, um parente (por exemplo um filho) ou alguém sem relação. [OPEN]

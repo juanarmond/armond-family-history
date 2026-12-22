@@ -9,15 +9,58 @@ name_variants:
   type: source
   source_ids:
   - PAR-0144
+- value: Manoel do Amaral
+  type: source
+  source_ids:
+    - PAR-0233
+    - PAR-0235
+    - PAR-0221
+    - PAR-0222
+    - PAR-0223
+    - PAR-0224
+  note: His marriages of 1758 and 1790 and his children's baptisms 1761–1770.
+- value: Manoel de Amaral Carreiro
+  type: source
+  source_ids:
+    - PAR-0234
+  note: Husband named in his first wife's burial, 1790.
+- value: Manoel
+  type: source
+  source_ids:
+    - PAR-0236
+  note: His baptism, 1735, son of Manoel Rabello Pimentel.
 event_ids:
 - E-0156
+- E-0222
+- E-0223
+- E-0228
+- E-0229
+- E-0230
+- E-0231
+- E-0232
 family_ids:
 - F-0078
+- F-0102
+- F-0104
 notes:
 - text: >-
     Father of Thereza do Amaral — Tereza do Amaral (P-0083) — and husband of Maria de Medeiros (P-0155), family F-0078; hence the paternal 2×-great-grandfather of the emigrant João Muniz Bittencourt (P-0019). Named in his daughter's 21 September 1796 Mãe de Deus marriage (PAR-0144), living, his wife already dead. Identity strong, not proven: Tereza do Amaral was a common name in the parish (see E-0156). A witness who signed by mark as "Manoel do Amaral" at the 1799 baptism of the couple's daughter Maria (PAR-0146) may be he [LEAD; not asserted].
   text_pt: >-
     Pai de Thereza do Amaral — Tereza do Amaral (P-0083) — e marido de Maria de Medeiros (P-0155), família F-0078; portanto, o trisavô paterno do emigrante João Muniz Bittencourt (P-0019). Nomeado no casamento da filha em Mãe de Deus a 21 de setembro de 1796 (PAR-0144), vivo, com a mulher já falecida. Identidade forte, não provada: Tereza do Amaral era nome comum na freguesia (ver E-0156). Uma testemunha que assinou de cruz como "Manoel do Amaral" no batismo de 1799 da filha do casal, Maria (PAR-0146), pode ser ele [LEAD; não afirmado].
+- text: >-
+    2026-12-22 — DROP fe29857b. Born 22 September 1735 at Mãe de Deus, son of Manoel Rabello Pimentel
+    and Maria do Amaral (PAR-0236, E-0231/E-0232; he took his mother's surname); married Maria de Medeyros
+    on 10 May 1758 (PAR-0233, E-0228); widowed February 1790 (PAR-0234); married secondly Maria de Medeiros,
+    widow of João Munis de Bitancurt, on 24 November 1790 (PAR-0235, F-0104). Children documented on F-0078:
+    Francisca (1761), Manoel (1767), João (1770) and Thereza (1764, our line). Identity strong-evidence
+    (more than one Manoel do Amaral lived in the parish).
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Nascido a 22 de setembro de 1735 em Mãe de Deus, filho de Manoel Rabello
+    Pimentel e Maria do Amaral (PAR-0236, E-0231/E-0232; tomou o apelido da mãe); casou com Maria de Medeyros
+    a 10 de maio de 1758 (PAR-0233, E-0228); enviuvou em fevereiro de 1790 (PAR-0234); casou em segundas
+    núpcias com Maria de Medeiros, viúva de João Munis de Bitancurt, a 24 de novembro de 1790 (PAR-0235,
+    F-0104). Filhos documentados em F-0078: Francisca (1761), Manoel (1767), João (1770) e Thereza (1764,
+    a nossa linha). Identidade strong-evidence (vivia na freguesia mais de um Manoel do Amaral).
 profile: >-
   ## Identity
 
@@ -43,9 +86,9 @@ profile: >-
 
   ## Open questions
 
-  - His own baptism, marriage and death — in the Mãe de Deus books (FamilySearch); and whether he is the "Manoel do Amaral" who witnessed by mark in 1799 (PAR-0146). [OPEN]
+  - His own baptism, marriage and death — in the Mãe de Deus books (FamilySearch); and whether he is the "Manoel do Amaral" who witnessed by mark in 1799 (PAR-0146). [OPEN] [Partly resolved 2026-12-22: baptism 1735 (PAR-0236), marriages 1758 (PAR-0233) and 1790 (PAR-0235). His death remains open.]
 
-  - Does any baptism of the couple's children name him as a grandparent? That would close the identification of the 1796 couple with P-0082 × P-0083 (requested of the retrieval agent, 2026-12-18). [OPEN]
+  - Does any baptism of the couple's children name him as a grandparent? That would close the identification of the 1796 couple with P-0082 × P-0083 (requested of the retrieval agent, 2026-12-18). [OPEN] [Answered in part 2026-12-22: Tereza's own baptism names him as father (PAR-0221).]
 
   ## Sources held (this repository)
 
@@ -75,9 +118,9 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - O seu batismo, casamento e óbito — nos livros de Mãe de Deus (FamilySearch); e se é o "Manoel do Amaral" que testemunhou de cruz em 1799 (PAR-0146). [OPEN]
+  - O seu batismo, casamento e óbito — nos livros de Mãe de Deus (FamilySearch); e se é o "Manoel do Amaral" que testemunhou de cruz em 1799 (PAR-0146). [OPEN] [Resolvido em parte em 2026-12-22: batismo 1735 (PAR-0236), casamentos 1758 (PAR-0233) e 1790 (PAR-0235). A morte continua em aberto.]
 
-  - Algum batismo dos filhos do casal nomeia-o como avô ou avó? Isso fecharia a identificação do casal de 1796 com P-0082 × P-0083 (pedido ao agente de recolha, 2026-12-18). [OPEN]
+  - Algum batismo dos filhos do casal nomeia-o como avô ou avó? Isso fecharia a identificação do casal de 1796 com P-0082 × P-0083 (pedido ao agente de recolha, 2026-12-18). [OPEN] [Respondido em parte em 2026-12-22: o próprio batismo de Tereza nomeia-o como pai (PAR-0221).]
 
   ## Fontes disponíveis (neste repositório)
 

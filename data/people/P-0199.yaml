@@ -1,0 +1,95 @@
+schema_version: 1
+id: P-0199
+preferred_name: Maria Dutra
+privacy: deceased
+sex: female
+name_variants:
+  - value: Maria Dutra
+    type: source
+    source_ids:
+      - PAR-0227
+      - PAR-0225
+    note: Native of Fenais da Vera Cruz, parish of the Santos Reis Magos (1738).
+event_ids:
+  - E-0224
+  - E-0226
+  - E-0227
+family_ids:
+  - F-0100
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give the parish but no nacionalidade or foreign naturalidade;
+      nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia mas nenhuma nacionalidade nem naturalidade
+      estrangeira; nada se infere.
+  - field: parents
+    reason: Not named in any held record.
+    reason_pt: Não nomeados em nenhum registo guardado.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of João Munis (P-0152), "natural dos Fenais da Vera Cruz,
+      freguesia dos Santos Reis Magos" in his 1738 Maia baptism (PAR-0227); also named in his 1761 marriage
+      (PAR-0225). Nationality deliberately unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de João Munis (P-0152), "natural dos Fenais da Vera
+      Cruz, freguesia dos Santos Reis Magos" no batismo dele na Maia em 1738 (PAR-0227); também nomeada
+      no casamento de 1761 (PAR-0225). Nacionalidade deixada em branco de propósito; nada se infere do
+      apelido.
+profile: >-
+  ## Identity
+
+
+  **Maria Dutra** — mother of João Munis; native of Fenais da Vera Cruz (São Miguel). [PROVEN as named]
+
+
+  - **Relationship:** mother of João Munis (P-0152); Juan's 7×-great-grandmother [derived from families
+  F-0100, F-0077, F-0040 and onward; chain Juan < … < João Monis Bittencourt (P-0019) < Manoel Muniz Bytancourt
+  (P-0042) < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082) < João Munis (P-0152)].
+
+
+  - **Husband:** Manoel Moniz de Bettancurt (P-0198), F-0100. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0227, PAR-0225.
+profile_pt: >-
+  ## Identidade
+
+
+  **Maria Dutra** — mãe de João Munis; natural dos Fenais da Vera Cruz (São Miguel). [PROVEN como nomeada]
+
+
+  - **Parentesco:** mãe de João Munis (P-0152); octavó de Juan [derivado das famílias F-0100, F-0077,
+  F-0040 and onward; cadeia Juan < … < João Monis Bittencourt (P-0019) < Manoel Muniz Bytancourt (P-0042)
+  < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082) < João Munis (P-0152)].
+
+
+  - **Marido:** Manoel Moniz de Bettancurt (P-0198), F-0100. [PROVEN como nomeado]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0227, PAR-0225.

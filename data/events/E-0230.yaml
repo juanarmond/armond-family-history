@@ -1,0 +1,25 @@
+schema_version: 1
+id: E-0230
+event_type: marriage
+date:
+  kind: exact
+  value: '1790-11-24'
+place_text: >-
+  Igreja de Nossa Senhora Mãe de Deus, lugar da Povoação, Ilha de São Miguel, Açores, Portugal
+participants:
+  - person_id: P-0154
+    role: principal
+  - person_id: P-0153
+    role: principal
+status: strong-evidence
+source_ids:
+  - PAR-0235
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Second marriages of both: Manoel do Amaral, widower, and Maria
+      de Medeiros, widow of João Munis de Bitancurt (PAR-0235). Strong-evidence (identification by names
+      and widowhoods).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Segundos casamentos de ambos: Manoel do Amaral, viúvo,
+      e Maria de Medeiros, viúva de João Munis de Bitancurt (PAR-0235). Strong-evidence (identificação
+      pelos nomes e viuvezes).

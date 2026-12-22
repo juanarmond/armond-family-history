@@ -1,0 +1,53 @@
+schema_version: 1
+id: F-0100
+partners:
+  - person_id: P-0198
+    role: spouse
+  - person_id: P-0199
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0227
+    - PAR-0225
+  notes:
+    - text: >-
+        Named together as husband and wife in their son Joam's 1738 baptism (PAR-0227) and as his parents
+        in his 1761 marriage (PAR-0225); their marriage is not located.
+      text_pt: >-
+        Nomeados juntos como marido e mulher no batismo do filho Joam em 1738 (PAR-0227) e como pais dele
+        no casamento de 1761 (PAR-0225); o casamento deles não está localizado.
+children:
+  - person_id: P-0152
+    parent_relationships:
+      - parent_id: P-0198
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0227
+          - PAR-0225
+        notes:
+          - text: >-
+              Stated in João's own 1738 baptism (PAR-0227; identification strong-evidence) and 1761 marriage
+              (PAR-0225).
+            text_pt: >-
+              Declarado no próprio batismo de João em 1738 (PAR-0227; identificação strong-evidence) e
+              no casamento de 1761 (PAR-0225).
+      - parent_id: P-0199
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0227
+          - PAR-0225
+        notes:
+          - text: As for the paternal link (PAR-0227, PAR-0225).
+            text_pt: Como para o vínculo paterno (PAR-0227, PAR-0225).
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of João Munis (P-0152), of Maia (São Miguel); Juan's
+      7×-great-grandparents.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de João Munis (P-0152), da Maia (São Miguel); octavós
+      de Juan.

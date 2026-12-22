@@ -32,12 +32,19 @@ name_variants:
   type: source
   source_ids:
   - PAR-0147
+- value: Thereza
+  type: source
+  source_ids:
+    - PAR-0221
+  note: Her baptism, 1764.
 event_ids:
 - E-0156
 - E-0157
 - E-0158
 - E-0159
 - E-0160
+- E-0222
+- E-0223
 family_ids:
 - F-0040
 - F-0078
@@ -63,6 +70,20 @@ notes:
     2026-12-18 (second drop) — Death found. "Tereza do Amaral mulher de Manoel Muniz", aged fifty, died intestate on 6 October 1818 and was buried in the parish church of Mãe de Deus in a habit of sayal (PAR-0148, event E-0159, strong-evidence) — so born about 1768. Her husband was buried on 23 December 1819 as "Manoel Muniz Bitancurt viuvo de Tereza do Amaral" (PAR-0149, E-0160). She had died twelve weeks before her daughter Maria Jacintha's marriage of 30 December 1818 (PAR-0048), whose act names her without a deceased marker; the earlier working inference that she died between that marriage and October 1819 is superseded. A third child, Roza, born 14 December 1802 (PAR-0150), is a documented child of F-0040.
   text_pt: >-
     2026-12-18 (segunda entrega) — Encontrado o óbito. "Tereza do Amaral mulher de Manoel Muniz", com cinquenta anos, faleceu sem testamento a 6 de outubro de 1818 e foi sepultada na igreja paroquial de Mãe de Deus em hábito de saial (PAR-0148, evento E-0159, strong-evidence) — portanto nascida por volta de 1768. O marido foi sepultado a 23 de dezembro de 1819 como "Manoel Muniz Bitancurt viuvo de Tereza do Amaral" (PAR-0149, E-0160). Morrera doze semanas antes do casamento da filha Maria Jacintha, a 30 de dezembro de 1818 (PAR-0048), cujo assento a nomeia sem indicativo de falecida; fica superada a inferência de trabalho anterior de que morreu entre esse casamento e outubro de 1819. Uma terceira filha, Roza, nascida a 14 de dezembro de 1802 (PAR-0150), é filha documentada de F-0040.
+- text: >-
+    2026-12-22 — DROP fe29857b. Her baptism is found: born 26 August 1764, baptised 31 August at Mãe de
+    Deus, "Thereza filha de Manoel do Amaral, e de Maria de Medeyros sua molher" (PAR-0221, E-0222/E-0223).
+    Identity strong-evidence (same parents as her 1796 marriage; the only Thereza of such a couple in
+    the 1760–1776 book). She was about 54, not 50, at her burial in 1818. Her parents' 1758 marriage,
+    both their baptisms (1735, 1728) and her four grandparents' marriages (1734, 1726) are held; three
+    siblings are documented on F-0078.
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. O batismo foi encontrado: nascida a 26 de agosto de 1764, batizada
+    a 31 de agosto em Mãe de Deus, "Thereza filha de Manoel do Amaral, e de Maria de Medeyros sua molher"
+    (PAR-0221, E-0222/E-0223). Identidade strong-evidence (os mesmos pais do casamento de 1796; a única
+    Thereza de tal casal no livro de 1760–1776). Tinha cerca de 54 anos, e não 50, ao ser sepultada em
+    1818. O casamento dos pais em 1758, os batismos de ambos (1735, 1728) e os casamentos dos quatro avós
+    (1734, 1726) estão guardados; três irmãos ficam documentados em F-0078.
 profile: >-
   ## Interesting facts
 
@@ -166,7 +187,7 @@ profile: >-
   - Her burial — found: 6 October 1818 (PAR-0148). [CLOSED 2026-12-18]
 
   - Her own baptism (about 1768; FamilySearch Batismos before 1770, DGS 5228521, and 1770–1790,
-  DGS 5228522). [OPEN]
+  DGS 5228522). [OPEN] [RESOLVED 2026-12-22: baptised 31 August 1764 at Mãe de Deus, born the 26th (PAR-0221); her parents' 1758 marriage is held (PAR-0233).]
 
   ## Sources held (this repository)
 
@@ -302,7 +323,7 @@ profile_pt: >-
   - O seu sepultamento — encontrado: 6 de outubro de 1818 (PAR-0148). [FECHADO 2026-12-18]
 
   - O seu batismo (por volta de 1768; FamilySearch Batismos anteriores a 1770, DGS 5228521, e
-  1770–1790, DGS 5228522). [OPEN]
+  1770–1790, DGS 5228522). [OPEN] [RESOLVIDO em 2026-12-22: batizada a 31 de agosto de 1764 em Mãe de Deus, nascida a 26 (PAR-0221); o casamento dos pais em 1758 está guardado (PAR-0233).]
 
   ## Fontes disponíveis (neste repositório)
 

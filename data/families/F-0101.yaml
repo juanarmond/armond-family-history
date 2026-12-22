@@ -1,0 +1,29 @@
+schema_version: 1
+id: F-0101
+partners:
+  - person_id: P-0200
+    role: parent
+children:
+  - person_id: P-0153
+    parent_relationships:
+      - parent_id: P-0200
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0225
+        notes:
+          - text: >-
+              Stated in Maria's own 1761 marriage: daughter of "Pay não sabido" and Roza de Medeyros (PAR-0225).
+              The father is unknown by record and is not modelled.
+            text_pt: >-
+              Declarado no próprio casamento de Maria em 1761: filha de "Pay não sabido" e de Roza de
+              Medeyros (PAR-0225). O pai é desconhecido por registo e não é modelado.
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Roza de Medeyros and her daughter Maria de Medeiros (P-0153);
+      the father is "Pay não sabido" (PAR-0225), so the family has one partner. Juan's 7×-great-grandmother.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Roza de Medeyros e a filha Maria de Medeiros (P-0153);
+      o pai é "Pay não sabido" (PAR-0225), pelo que a família tem uma só parceira. Octavó de Juan.

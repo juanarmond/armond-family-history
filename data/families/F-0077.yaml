@@ -9,6 +9,7 @@ partner_relationship:
   status: strong-evidence
   source_ids:
   - PAR-0144
+  - PAR-0225
   notes:
   - text: >-
       João Munis (P-0152) and Maria de Medeiros (P-0153) are named together as the parents of Manoel Munis (Manoel Muniz Bitancourt the elder) in the 21 September 1796 Mãe de Deus marriage (PAR-0144), which attests the couple; their own marriage record is not located. João Munis was already dead ("ja defuncto") by then; Maria de Medeiros was living. This Maria de Medeiros is not the bride's mother of the same name (P-0155, F-0078) — never merge.
@@ -22,6 +23,7 @@ children:
     status: strong-evidence
     source_ids:
     - PAR-0144
+    - PAR-0220
     notes:
     - text: >-
         Strong-evidence, not confirmed: the 1796 act states the parentage directly ("filho/filha de ..."), but it is the only record naming these parents, and its identification with P-0082 is itself strong rather than proven (see E-0156 and PAR-0144).
@@ -30,13 +32,53 @@ children:
     status: strong-evidence
     source_ids:
     - PAR-0144
+    - PAR-0220
     notes:
     - text: >-
         Strong-evidence, not confirmed, on the same single record and identification as the paternal link (PAR-0144, E-0156).
   notes: []
-event_ids: []
+documented_children:
+- name: Joanna (Dona Joanna Maria)
+  source_ids:
+    - PAR-0228
+    - PAR-0229
+  lifespan: bapt. 3 October 1762; m. 1780
+  note: >-
+    Born 23 September and baptised 3 October 1762 at Maia (PAR-0228); married Adriano de Medeyros at Mãe
+    de Deus on 20 November 1780, her baptism there misdated 1752 (PAR-0229).
+- name: Maria
+  source_ids:
+    - PAR-0230
+  lifespan: bapt. 17 April 1765
+  note: Born 9 and baptised 17 April 1765 at Mãe de Deus (PAR-0230).
+- name: Joze
+  source_ids:
+    - PAR-0231
+  lifespan: bapt. [5] July 1771
+  note: >-
+    Born 28 June 1771, baptised [5] July (PAR-0231); the father written "Joaõ [Mais] de Betancourt", same
+    origins [INFERRED same couple].
+- name: Maria (second of the name)
+  source_ids:
+    - PAR-0232
+  lifespan: bapt. 8 October 1773
+  note: >-
+    Born 2 and baptised 8 October 1773, daughter of "Joam Moniz" of Maia and Maria de Medeiros (PAR-0232).
+event_ids:
+- E-0224
 notes:
 - text: >-
     Parents of Manoel Munis (Manoel Muniz Bitancourt the elder) (P-0082), established by the 1796 Mãe de Deus marriage (PAR-0144), all "naturaes e freguezes" of Nossa Senhora Mãe de Deus, Povoação, Ilha de São Miguel (Açores). Extends the Muniz Bittencourt line one further generation. Only P-0082 is modelled as a child here.
   text_pt: >-
     Pais de Manoel Munis (Manoel Muniz Bitancourt the elder) (P-0082), estabelecidos pelo casamento de 1796 em Mãe de Deus (PAR-0144), todos "naturaes e freguezes" de Nossa Senhora Mãe de Deus, Povoação, Ilha de São Miguel (Açores). Estende a linha Muniz Bittencourt mais uma geração. Apenas P-0082 é modelado como filho aqui.
+- text: >-
+    2026-12-22 (drop fe29857b) — The couple's marriage is held: Maia, 10 September 1761 (PAR-0225, E-0224);
+    he was buried 26 January 1790 (PAR-0226) and she married Manoel do Amaral that November (PAR-0235).
+    The elder Manoel's baptism (1776, PAR-0220) and four siblings' records are held; both partners' parents
+    are modelled (F-0100, F-0101). The 1773 baptism where they stood godparents is FAN-0027.
+  text_pt: >-
+    2026-12-22 (entrega fe29857b) — O casamento do casal está guardado: Maia, 10 de setembro de 1761 (PAR-0225,
+    E-0224); ele foi sepultado a 26 de janeiro de 1790 (PAR-0226) e ela casou com Manoel do Amaral em
+    novembro (PAR-0235). O batismo do velho Manoel (1776, PAR-0220) e registos de quatro irmãos estão
+    guardados; os pais de ambos estão modelados (F-0100, F-0101). O batismo de 1773 em que foram padrinhos
+    é FAN-0027.

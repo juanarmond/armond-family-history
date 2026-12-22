@@ -20,9 +20,22 @@ name_variants:
   type: source
   source_ids:
   - PAR-0114
+- value: Jozefa Maria
+  type: source
+  source_ids:
+    - PAR-0241
+  note: Bride in her 1804 marriage.
+- value: Jozefa
+  type: source
+  source_ids:
+    - PAR-0242
+  note: Her baptism, 1780.
 event_ids:
 - E-0146
 - E-0147
+- E-0237
+- E-0238
+- E-0239
 family_ids:
 - F-0075
 - F-0072
@@ -44,6 +57,16 @@ notes:
     Nacionalidade dada como portuguesa apenas pela residência: todos os registros descrevem ela
     como de the lugar de Quintã, São Romão da Ucha, em Barcelos, Portugal; nenhum registro declara
     local de nascimento nem nacionalidade.
+- text: >-
+    2026-12-22 — DROP fe29857b. Born 30 October 1780 in the lugar de Gondumar and baptised 5 November
+    at Salvador da Lama, daughter of André Domingues and Maria Luiza (PAR-0242, E-0238/E-0239); married
+    Manoel Fernandes there on 30 November 1804 (PAR-0241, E-0237). Two of her sisters' marriages (1797,
+    1803) are documented on F-0075.
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Nascida a 30 de outubro de 1780 no lugar de Gondumar e batizada a 5
+    de novembro no Salvador da Lama, filha de André Domingues e Maria Luiza (PAR-0242, E-0238/E-0239);
+    casou ali com Manoel Fernandes a 30 de novembro de 1804 (PAR-0241, E-0237). Os casamentos de duas
+    irmãs (1797, 1803) ficam documentados em F-0075.
 profile: >-
   ## Interesting facts
 
@@ -94,7 +117,7 @@ profile: >-
 
 
   - **Her own baptism**, presumably at Salvador da Lama, and her marriage to Manoel Fernandes
-  (before c. 1806). Neither has been searched for. [OPEN]
+  (before c. 1806). Neither has been searched for. [OPEN] [RESOLVED 2026-12-22: baptism 5 November 1780 (PAR-0242), marriage 30 November 1804 (PAR-0241), both at Salvador da Lama.]
 
   - **Her death entry** (before March 1837). It has not been identified. [OPEN]
 
@@ -157,7 +180,7 @@ profile_pt: >-
 
 
   - **Seu próprio batismo**, presumivelmente em Salvador da Lama, e seu casamento com Manoel Fernandes
-  (antes de c. 1806). Nenhum dos dois foi procurado. [OPEN]
+  (antes de c. 1806). Nenhum dos dois foi procurado. [OPEN] [RESOLVIDO em 2026-12-22: batismo a 5 de novembro de 1780 (PAR-0242), casamento a 30 de novembro de 1804 (PAR-0241), ambos no Salvador da Lama.]
 
   - **Seu assento de óbito** (antes de março de 1837). Não foi identificado. [OPEN]
 

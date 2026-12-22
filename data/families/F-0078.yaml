@@ -9,6 +9,7 @@ partner_relationship:
   status: strong-evidence
   source_ids:
   - PAR-0144
+  - PAR-0233
   notes:
   - text: >-
       Manoel do Amaral (P-0154) and Maria de Medeiros (P-0155) are named together as the parents of Thereza do Amaral (Tereza do Amaral) in the 21 September 1796 Mãe de Deus marriage (PAR-0144), which attests the couple; their own marriage record is not located. Maria de Medeiros was already dead ("ja defuncta") by then; Manoel do Amaral was living. This Maria de Medeiros is not the groom's mother of the same name (P-0153, F-0077) — never merge.
@@ -22,6 +23,7 @@ children:
     status: strong-evidence
     source_ids:
     - PAR-0144
+    - PAR-0221
     notes:
     - text: >-
         Strong-evidence, not confirmed: the 1796 act states the parentage directly ("filho/filha de ..."), but it is the only record naming these parents, and its identification with P-0083 is itself strong rather than proven (see E-0156 and PAR-0144).
@@ -30,13 +32,45 @@ children:
     status: strong-evidence
     source_ids:
     - PAR-0144
+    - PAR-0221
     notes:
     - text: >-
         Strong-evidence, not confirmed, on the same single record and identification as the paternal link (PAR-0144, E-0156).
   notes: []
-event_ids: []
+documented_children:
+- name: Francisca
+  source_ids:
+    - PAR-0222
+  lifespan: bapt. 8 March 1761
+  note: >-
+    Born 2 and baptised 8 March 1761 at Mãe de Deus; the same godparents as Thereza's in 1764 (PAR-0222).
+- name: Manoel
+  source_ids:
+    - PAR-0223
+  lifespan: bapt. 25 March 1767
+  note: >-
+    Born 21 and baptised 25 March 1767 (PAR-0223); probably the "Manoel Carreiro" godfather with his sister
+    in 1796 [INFERRED].
+- name: João
+  source_ids:
+    - PAR-0224
+  lifespan: bapt. 10 May 1770
+  note: Born 4 and baptised 10 May 1770 (PAR-0224).
+event_ids:
+- E-0228
 notes:
 - text: >-
     Parents of Thereza do Amaral (Tereza do Amaral) (P-0083), established by the 1796 Mãe de Deus marriage (PAR-0144), all "naturaes e freguezes" of Nossa Senhora Mãe de Deus, Povoação, Ilha de São Miguel (Açores). Extends the Muniz Bittencourt line one further generation. Only P-0083 is modelled as a child here.
   text_pt: >-
     Pais de Thereza do Amaral (Tereza do Amaral) (P-0083), estabelecidos pelo casamento de 1796 em Mãe de Deus (PAR-0144), todos "naturaes e freguezes" de Nossa Senhora Mãe de Deus, Povoação, Ilha de São Miguel (Açores). Estende a linha Muniz Bittencourt mais uma geração. Apenas P-0083 é modelado como filho aqui.
+- text: >-
+    2026-12-22 (drop fe29857b) — The couple's marriage is held: Mãe de Deus, 10 May 1758 (PAR-0233, E-0228);
+    she was probably buried 14 February 1790 (PAR-0234) and he remarried in November 1790 (PAR-0235, F-0104).
+    Tereza's baptism (1764, PAR-0221) and three siblings' are held; both partners' baptisms (1735, 1728)
+    and parents' marriages (1734, 1726) are held, with the parents modelled (F-0102, F-0103).
+  text_pt: >-
+    2026-12-22 (entrega fe29857b) — O casamento do casal está guardado: Mãe de Deus, 10 de maio de 1758
+    (PAR-0233, E-0228); ela foi provavelmente sepultada a 14 de fevereiro de 1790 (PAR-0234) e ele casou
+    de novo em novembro de 1790 (PAR-0235, F-0104). O batismo de Tereza (1764, PAR-0221) e os de três
+    irmãos estão guardados; os batismos de ambos (1735, 1728) e os casamentos dos pais (1734, 1726) estão
+    guardados, com os pais modelados (F-0102, F-0103).

@@ -1,0 +1,93 @@
+schema_version: 1
+id: P-0214
+preferred_name: Maria de Oliveira
+privacy: deceased
+sex: female
+name_variants:
+  - value: Maria de Oliveira
+    type: source
+    source_ids:
+      - PAR-0243
+event_ids:
+  - E-0240
+family_ids:
+  - F-0109
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give the parish but no nacionalidade or foreign naturalidade;
+      nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia mas nenhuma nacionalidade nem naturalidade
+      estrangeira; nada se infere.
+  - field: parents
+    reason: Not named in any held record.
+    reason_pt: Não nomeados em nenhum registo guardado.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Constantino Fernandes (P-0147), named in Constantino
+      Fernandes's own marriage (PAR-0243), deceased by 1770, of Santa Marinha de Oleiros. Previously a
+      lead from the 1771 Ucha baptism of Constantino's son Manoel (PAR-0112); now named in Constantino's
+      marriage. Nationality deliberately unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Constantino Fernandes (P-0147), nomeada no próprio
+      casamento de Constantino Fernandes (PAR-0243), falecidos em 1770, de Santa Marinha de Oleiros. Antes
+      pista pelo batismo do filho de Constantino, Manoel, em Ucha em 1771 (PAR-0112); agora nomeada no
+      casamento de Constantino. Nacionalidade deixada em branco de propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Maria de Oliveira** — mother of Constantino Fernandes. [PROVEN as named]
+
+
+  - **Relationship:** mother of Constantino Fernandes (P-0147); Juan's 7×-great-grandmother [derived from
+  families F-0109, F-0074/F-0075, F-0072 and onward; chain Juan < Antenor Muniz (P-0006) < … < Bento José
+  Fernandes (P-0141) < Manoel Fernandes (P-0143) / Jozefa Maria Domingues (P-0144) < Constantino Fernandes
+  (P-0147)].
+
+
+  - **Husband:** Manoel Fernandes (of Oleiros) (P-0213), F-0109. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0243.
+profile_pt: >-
+  ## Identidade
+
+
+  **Maria de Oliveira** — mãe de Constantino Fernandes. [PROVEN como nomeada]
+
+
+  - **Parentesco:** mãe de Constantino Fernandes (P-0147); octavó de Juan [derivado das famílias F-0109,
+  F-0074/F-0075, F-0072 and onward; cadeia Juan < Antenor Muniz (P-0006) < … < Bento José Fernandes (P-0141)
+  < Manoel Fernandes (P-0143) / Jozefa Maria Domingues (P-0144) < Constantino Fernandes (P-0147)].
+
+
+  - **Marido:** Manoel Fernandes (of Oleiros) (P-0213), F-0109. [PROVEN como nomeado]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0243.

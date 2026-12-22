@@ -1,0 +1,26 @@
+schema_version: 1
+id: E-0220
+event_type: birth
+date:
+  kind: exact
+  value: '1776-10-15'
+place_text: >-
+  Lomba do Botão, Paróquia de Nossa Senhora Mãe de Deus, lugar da Povoação, Ilha de São Miguel, Açores,
+  Portugal
+participants:
+  - person_id: P-0082
+    role: principal
+  - person_id: P-0152
+    role: parent
+  - person_id: P-0153
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0220
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Birth date stated in the baptism (PAR-0220). Strong-evidence
+      (identification with P-0082).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Data de nascimento declarada no batismo (PAR-0220). Strong-evidence
+      (identificação com P-0082).

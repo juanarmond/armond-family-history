@@ -10,9 +10,18 @@ name_variants:
   source_ids:
   - PAR-0109
   - PAR-0112
-event_ids: []
+- value: Roza Maria
+  type: source
+  source_ids:
+    - PAR-0243
+    - PAR-0241
+  note: Bride in 1770; mother of the groom in 1804.
+event_ids:
+- E-0237
+- E-0240
 family_ids:
 - F-0074
+- F-0110
 notes:
 - text: >-
     Antenor Muniz's 4×-great-grandmother: wife of Constantino Fernandes, named as Bento's paternal
@@ -30,6 +39,14 @@ notes:
     Nacionalidade dada como portuguesa apenas pela residência: todos os registros descrevem ela
     como de the lugar de Quintam, São Romão da Ucha, em Barcelos, Portugal; nenhum registro declara
     local de nascimento nem nacionalidade.
+- text: >-
+    2026-12-22 — DROP fe29857b. Married Constantino de Oliveira on 21 September 1770, daughter of Antonio
+    José Ferreira and Marianna Lopes of the lugar de Vilela, Santa Eulália de Oliveira (PAR-0243, E-0240;
+    parents F-0110).
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Casou com Constantino de Oliveira a 21 de setembro de 1770, filha de
+    Antonio José Ferreira e Marianna Lopes, do lugar de Vilela, Santa Eulália de Oliveira (PAR-0243, E-0240;
+    pais F-0110).
 profile: >-
   ## Interesting facts
 
@@ -76,7 +93,7 @@ profile: >-
   (1777), Antonio José (1779) and Anna Maria (1781) to the couple. None is filed. [LEAD]
 
   - **Her marriage, her own baptism (perhaps at Santa Eulália de Oliveira) and her death.** None
-  has been searched for. [OPEN]
+  has been searched for. [OPEN] [Partly resolved 2026-12-22: her 1770 marriage is held (PAR-0243), naming her parents Antonio José Ferreira × Marianna Lopes of Vilela.]
 
 
   ## Sources held (this repository)
@@ -132,7 +149,7 @@ profile_pt: >-
   Thereza (1777), Antonio José (1779) e Anna Maria (1781) do casal. Nenhum está arquivado. [LEAD]
 
   - **Seu casamento, seu próprio batismo (talvez em Santa Eulália de Oliveira) e seu óbito.**
-  Nenhum foi procurado. [OPEN]
+  Nenhum foi procurado. [OPEN] [Resolvido em parte em 2026-12-22: o casamento de 1770 está guardado (PAR-0243), com os pais Antonio José Ferreira × Marianna Lopes, de Vilela.]
 
 
   ## Fontes disponíveis (neste repositório)

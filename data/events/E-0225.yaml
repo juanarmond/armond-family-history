@@ -1,0 +1,24 @@
+schema_version: 1
+id: E-0225
+event_type: death
+date:
+  kind: exact
+  value: '1790-01-26'
+place_text: >-
+  Paróquia de Nossa Senhora Mãe de Deus, lugar da Povoação, Ilha de São Miguel, Açores, Portugal; buried
+  in the parish church
+participants:
+  - person_id: P-0152
+    role: principal
+  - person_id: P-0153
+    role: spouse
+status: strong-evidence
+source_ids:
+  - PAR-0226
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Death of "João Muniz de Bitancor casado com Maria de Medeiros",
+      aged about fifty, without a will (PAR-0226). Strong-evidence (identification with P-0152).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Óbito de "João Muniz de Bitancor casado com Maria de Medeiros",
+      de cerca de cinquenta anos, sem testamento (PAR-0226). Strong-evidence (identificação com P-0152).

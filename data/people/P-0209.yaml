@@ -1,0 +1,93 @@
+schema_version: 1
+id: P-0209
+preferred_name: Joam [Velho?]
+privacy: deceased
+sex: male
+name_variants:
+  - value: Joam [Velho?]
+    type: source
+    source_ids:
+      - PAR-0239
+    note: Partly uncertain reading.
+event_ids:
+  - E-0236
+family_ids:
+  - F-0107
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give the parish but no nacionalidade or foreign naturalidade;
+      nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia mas nenhuma nacionalidade nem naturalidade
+      estrangeira; nada se infere.
+  - field: parents
+    reason: Not named in any held record.
+    reason_pt: Não nomeados em nenhum registo guardado.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Mattheus de Medeiros (P-0203), named in Mattheus de
+      Medeiros's own marriage at Mãe de Deus (PAR-0239), deceased by 1726; the surname uncertain. Nationality
+      deliberately unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Mattheus de Medeiros (P-0203), nomeado no próprio
+      casamento de Mattheus de Medeiros em Mãe de Deus (PAR-0239), falecido em 1726; o apelido incerto.
+      Nacionalidade deixada em branco de propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Joam [Velho?]** — father of Mattheus de Medeiros. [PROVEN as named]
+
+
+  - **Relationship:** father of Mattheus de Medeiros (P-0203); Juan's 8×-great-grandfather [derived from
+  families F-0107, the families below it, F-0078 and onward; chain Juan < … < João Monis Bittencourt (P-0019)
+  < Manoel Muniz Bytancourt (P-0042) < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082)
+  < Tereza do Amaral (P-0083) < Maria de Medeiros (P-0155) < Mattheus de Medeiros (P-0203)].
+
+
+  - **Wife:** [Margarida?] de Medeiros (P-0210), F-0107. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0239.
+profile_pt: >-
+  ## Identidade
+
+
+  **Joam [Velho?]** — pai de Mattheus de Medeiros. [PROVEN como nomeado]
+
+
+  - **Parentesco:** pai de Mattheus de Medeiros (P-0203); eneavô de Juan [derivado das famílias F-0107,
+  the families below it, F-0078 and onward; cadeia Juan < … < João Monis Bittencourt (P-0019) < Manoel
+  Muniz Bytancourt (P-0042) < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082) < Tereza
+  do Amaral (P-0083) < Maria de Medeiros (P-0155) < Mattheus de Medeiros (P-0203)].
+
+
+  - **Mulher:** [Margarida?] de Medeiros (P-0210), F-0107. [PROVEN como nomeada]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0239.
