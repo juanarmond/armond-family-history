@@ -139,6 +139,9 @@ def main() -> int:
         return None
 
     public_dates = git_public_dates("data/sources", git_add_dates("data/sources"))
+    # A source with no commit yet is being added now: date it today rather than leave it
+    # undated and stranded at the foot of the feed.
+    today = _dt.date.today().isoformat()
 
     auto: list[dict] = []
     withheld_sources: set[str] = set()
@@ -151,7 +154,7 @@ def main() -> int:
             continue  # never surface a private (living-adjacent) record
         rel = os.path.relpath(path, ROOT)
         entry = {
-            "date": public_dates.get(rel, ""),
+            "date": public_dates.get(rel) or today,
             "kind": "document",
             "title": source.get("title", sid),
             "title_pt": source.get("title_pt", source.get("title", sid)),

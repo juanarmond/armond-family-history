@@ -341,6 +341,15 @@ class PublishedScanTest(unittest.TestCase):
         fake.write_bytes(b"\xff\xd8\xff\xe0 fake")
         self.assertEqual(build_pages_site.published_scan("evidence/fake.jpg"), fake)
 
+    def test_zero_padding_after_the_end_marker_is_not_published(self) -> None:
+        rel = self._jpeg("padded.jpg", (1000, 1500))
+        source = self.root / rel
+        image_bytes = source.read_bytes()
+        source.write_bytes(image_bytes + b"\0" * 4096)
+        published = build_pages_site.published_scan(rel)
+        self.assertEqual(published.read_bytes(), image_bytes)
+        self.assertEqual(build_pages_site.published_scan(rel), published)
+
 
 if __name__ == "__main__":
     unittest.main()

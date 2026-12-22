@@ -34,6 +34,9 @@ also remain traceable through source records and research logs.
   README item 4) and the duplicated "nationality deliberately unset" sentences removed; spouse omissions recorded in
   `deliberate_omissions` (P-0200, P-0203, P-0223); drift fixed in P-0036 (age at death, sibling count), P-0093,
   P-0143, P-0157, P-0160, P-0170, P-0171, P-0200, E-0189, FAN-0027, PAR-0220 and the record-coverage request state.
+- **Build:** the Pages build publishes JPEGs without the zero-byte padding some archive downloads carry after the end
+  marker (28 scans, about 5 MB; site 796 MB); `build_updates.py` dates a not-yet-committed source today instead of
+  leaving it undated at the foot of the feed (33 entries were).
 
 ### Added — Ruivães (1637–1679) and Viana (1690–1732) (2026-12-22)
 

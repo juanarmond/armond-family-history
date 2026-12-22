@@ -148,29 +148,44 @@ SCAN_CACHE = ".pages-scan-cache"
 SITE_LIMIT_BYTES = 1_000_000_000
 
 
+def without_padding(data: bytes) -> bytes | None:
+    """The JPEG cut at its last end-of-image marker when only zero bytes follow it, else None."""
+    end = data.rfind(b"\xff\xd9") + 2
+    tail = data[end:]
+    return data[:end] if end > 1 and tail and not tail.strip(b"\0") else None
+
+
 def published_scan(rel: str) -> Path:
     """The file to publish for one evidence scan: the scan itself, or a reduced copy of it.
 
     Only a readable JPEG whose long side exceeds SCAN_MAX_SIDE is reduced, and only when
-    the reduced copy is smaller; anything else is published byte for byte.
+    the reduced copy is smaller. A smaller JPEG padded with zero bytes after its end marker
+    (as some archive downloads are) is published without the padding; anything else is
+    published byte for byte.
     """
     src = ROOT / rel
     if src.suffix.lower() not in (".jpg", ".jpeg"):
         return src
-    digest = hashlib.sha256(src.read_bytes()).hexdigest()
+    data = src.read_bytes()
+    digest = hashlib.sha256(data).hexdigest()
     stem = ROOT / SCAN_CACHE / f"{digest}-{SCAN_MAX_SIDE}-q{SCAN_QUALITY}"
     reduced, keep = stem.with_suffix(".jpg"), stem.with_suffix(".keep")
     if reduced.exists():
         return reduced
-    if keep.exists():
+    if keep.exists() and without_padding(data) is None:
         return src
     stem.parent.mkdir(parents=True, exist_ok=True)
     partial = stem.with_suffix(".partial")
     try:
         with Image.open(src) as image:
             if max(image.size) <= SCAN_MAX_SIDE:
-                keep.touch()
-                return src
+                trimmed = without_padding(data)
+                if trimmed is None:
+                    keep.touch()
+                    return src
+                partial.write_bytes(trimmed)
+                partial.replace(reduced)
+                return reduced
             icc = image.info.get("icc_profile")
             small = ImageOps.exif_transpose(image)
             if small.mode not in ("RGB", "L"):
