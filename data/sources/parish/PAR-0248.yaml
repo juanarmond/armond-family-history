@@ -29,18 +29,15 @@ repository:
   image: ADB digital image, frame 01033
   catalogue_reference: >-
     Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/002/0024 (desc 1015527), frame 01033, page 13, right-hand
-    page, last entry. Filed by the retrieval agent in its 2026-12-21/22 (deepADB) stream and synced on
-    2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-joao-goncalves-golespa-madalena-goncalves-marriage-1637-ruivaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    page, last entry.
   repository_path: >-
     evidence/parish/PAR-0248-joao-goncalves-golespa-madalena-goncalves-marriage-1637-ruivaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's reading (its dossier rec-rodrigues-valle-joao-goncalves-golespa-madalena-goncalves-marriage-1637-ruivaes.md),
-  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
-  are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [margin, partly in the gutter] "[P.o Br]anco c[om] / [Isa]bel / [João] G[lz] c[om] / [Mad]alena"
@@ -51,24 +48,6 @@ transcription: >-
   e a João Glz f.o do mesmo golerpa co[m] / madalena Glz f.a de G.lo Branco e sua m.er M.a Glz pais /
   tambem do dito P.o Branco t.as Ant.o [uncertain: Gil de Saldanha] e to-/dos de ruivaes e muita parte
   da freg.a // Amaro D[ias]"
-
-
-  The surname is written "golerpa" both times (r and s are not distinguishable in this hand; the same
-  family is written "Golespa", "Golerpa" and "Galexpa" elsewhere in the Ruivães books).
-transcription_pt: >-
-  [Transcrição segundo a leitura do lado da recolha (o seu dossier rec-rodrigues-valle-joao-goncalves-golespa-madalena-goncalves-marriage-1637-ruivaes.md),
-  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
-  são marcas do leitor.]
-
-
-  [margin, partly in the gutter] "[P.o Br]anco c[om] / [Isa]bel / [João] G[lz] c[om] / [Mad]alena"
-
-
-  "Aos quinze dias de Jan.ro de mil seiscentos trinta e sete re-/cebi em facia de igreja (dados os banhos
-  na forma do / Sag. Conc. Trid.) a P.o Branco do valle co[m] Isabel Glz f.a de / golerpa de ruivaes,
-  e a João Glz f.o do mesmo golerpa co[m] / madalena Glz f.a de G.lo Branco e sua m.er M.a Glz pais /
-  tambem do dito P.o Branco t.as Ant.o [incerto: Gil de Saldanha] e to-/dos de ruivaes e muita parte da
-  freg.a // Amaro D[ias]"
 
 
   The surname is written "golerpa" both times (r and s are not distinguishable in this hand; the same
@@ -114,10 +93,4 @@ linked_events:
   - E-0243
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

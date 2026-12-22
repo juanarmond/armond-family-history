@@ -6,7 +6,7 @@ partners:
   - person_id: P-0189
     role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
     - PAR-0218
     - PAR-0213
@@ -18,30 +18,54 @@ partner_relationship:
       text_pt: >-
         Nomeados juntos como marido e mulher no batismo da filha Maria em 1749 (PAR-0218), no casamento
         dela em 1770 (PAR-0213) e como avós em 1773 (PAR-0216); casamento não localizado.
+    - text: >-
+        2026-12-22 — raised from strong-evidence to confirmed: named as a couple in their daughter's own
+        1770 marriage, "João da S.a e de sua m.er Thereza da S.a" (PAR-0213), and again as the maternal
+        grandparents in their granddaughter Roza's 1773 baptism, "João da S.a e de sua m.er Thereza da
+        S.a de Gueifaens de baixo" (PAR-0216) — a child's marriage plus a grandchild's baptism — with
+        her 1749 baptism (PAR-0218) consistent. Their own marriage is still not located.
+      text_pt: >-
+        2026-12-22 — elevado de strong-evidence a confirmed: nomeados como casal no próprio casamento da
+        filha em 1770, "João da S.a e de sua m.er Thereza da S.a" (PAR-0213), e de novo como avós
+        maternos no batismo da neta Roza em 1773, "João da S.a e de sua m.er Thereza da S.a de Gueifaens
+        de baixo" (PAR-0216) — o casamento de uma filha e o batismo de uma neta —, com o batismo dela de
+        1749 (PAR-0218) concordante. O casamento deles continua por localizar.
 children:
   - person_id: P-0183
     parent_relationships:
       - parent_id: P-0188
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0218
           - PAR-0213
+          - PAR-0216
         notes:
           - text: >-
               Stated in Maria's own baptism (PAR-0218; identification strong-evidence) and marriage (PAR-0213).
             text_pt: >-
               Declarado no próprio batismo de Maria (PAR-0218; identificação strong-evidence) e no casamento
               (PAR-0213).
+          - text: >-
+              2026-12-22 — raised from strong-evidence to confirmed: the parentage is stated in Maria's
+              own 1770 marriage (PAR-0213) and again in the grandparent clause of her daughter Roza's
+              1773 baptism (PAR-0216); her 1749 baptism (PAR-0218), whose identification with her stays
+              strong-evidence, adds a third consistent record.
+            text_pt: >-
+              2026-12-22 — elevado de strong-evidence a confirmed: a filiação é declarada no próprio
+              casamento de Maria em 1770 (PAR-0213) e de novo na cláusula de avós do batismo da filha
+              Roza em 1773 (PAR-0216); o batismo de 1749 (PAR-0218), cuja identificação com ela continua
+              strong-evidence, junta um terceiro registo concordante.
       - parent_id: P-0189
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0218
           - PAR-0213
+          - PAR-0216
         notes:
-          - text: As for the paternal link (PAR-0218, PAR-0213).
-            text_pt: Como para o vínculo paterno (PAR-0218, PAR-0213).
+          - text: As for the paternal link (PAR-0218, PAR-0213, PAR-0216).
+            text_pt: Como para o vínculo paterno (PAR-0218, PAR-0213, PAR-0216).
     notes: []
 event_ids: []
 notes:

@@ -22,9 +22,9 @@ family_ids:
 deliberate_omissions:
 - field: nationality
   reason: >-
-    No nationality is asserted: the only record naming him (PAR-0177, 1711) gives residence in the Rua da Bandeira, Viana, but no birthplace or naturalidade.
+    No nationality is asserted: the records naming him (PAR-0277, 1690; PAR-0177, 1711; PAR-0274 and PAR-0275, his 1724 burial) give residence in the Rua da Bandeira, Viana, but no birthplace or naturalidade.
   reason_pt: >-
-    Não se atribui nacionalidade: o único registo que o nomeia (PAR-0177, 1711) dá a morada na Rua da Bandeira, Viana, mas não a naturalidade.
+    Não se atribui nacionalidade: os registos que o nomeiam (PAR-0277, 1690; PAR-0177, 1711; PAR-0274 e PAR-0275, o enterro de 1724) dão a morada na Rua da Bandeira, Viana, mas não a naturalidade.
 - field: parents
   reason: Not named in any held record.
   reason_pt: Não nomeados em nenhum registo guardado.
@@ -35,9 +35,9 @@ deliberate_omissions:
     Não se guarda data nem lugar de nascimento; era pai de uma noiva de 1711 (nascido até cerca de 1680 [INFERRED]).
 notes:
 - text: >-
-    Created 2026-12-21. Father of Maria Nunes (P-0169), named in her 9 February 1711 Viana marriage: "Maria Nunes filha de Amaro Nunes, e de sua mulher Anna Frz todos moradores na Rua da Bandeira fregueses desta Colegiada" (PAR-0177). Hence great-grandfather of Ignez Francisca de Lima (P-0060) and Juan's 8×-great-grandfather (twice over, through Mathilde Maria de Jesus, P-0027). Nationality deliberately unset (see deliberate_omissions); nothing is inferred from the surname.
+    Created 2026-12-21. Father of Maria Nunes (P-0169), named in her 9 February 1711 Viana marriage: "Maria Nunes filha de Amaro Nunes, e de sua mulher Anna Frz todos moradores na Rua da Bandeira fregueses desta Colegiada" (PAR-0177). Hence great-grandfather of Ignez Francisca de Lima (P-0060) and Juan's 8×-great-grandfather (twice over, through Mathilde Maria de Jesus, P-0027).
   text_pt: >-
-    Criado em 2026-12-21. Pai de Maria Nunes (P-0169), nomeado no casamento dela em Viana a 9 de fevereiro de 1711: "Maria Nunes filha de Amaro Nunes, e de sua mulher Anna Frz todos moradores na Rua da Bandeira fregueses desta Colegiada" (PAR-0177). Portanto bisavô de Ignez Francisca de Lima (P-0060) e octavô de Juan (por dois caminhos, através de Mathilde Maria de Jesus, P-0027). Nacionalidade deixada em branco de propósito (ver deliberate_omissions); nada se infere do apelido.
+    Criado em 2026-12-21. Pai de Maria Nunes (P-0169), nomeado no casamento dela em Viana a 9 de fevereiro de 1711: "Maria Nunes filha de Amaro Nunes, e de sua mulher Anna Frz todos moradores na Rua da Bandeira fregueses desta Colegiada" (PAR-0177). Portanto bisavô de Ignez Francisca de Lima (P-0060) e eneavô de Juan (por dois caminhos, através de Mathilde Maria de Jesus, P-0027).
 - text: >-
     2026-12-22 — DROP fe29857b. His death is held, entered twice: 31 January 1724, of the Rua da Bandeira,
     buried in the Igreja Matriz, with a will whose executors were "seu filho o padre Antonio Nunes" and
@@ -67,7 +67,7 @@ profile: >-
 
   ## Open questions
 
-  - His own baptism, marriage and death; his daughter Maria's baptism (Viana, before 1696), which would name him and his wife again. [OPEN] [RESOLVED 2026-12-22: died 31 January 1724 (PAR-0274, PAR-0275).]
+  - His own baptism, marriage and death; his daughter Maria's baptism (Viana, before 1696), which would name him and his wife again. [RESOLVED 2026-12-22: died 31 January 1724 (PAR-0274, PAR-0275).]
 
   ## Sources held (this repository)
 
@@ -77,7 +77,7 @@ profile_pt: >-
 
   **Amaro Nunes** — nomeado uma vez, como pai da noiva Maria Nunes no casamento dela em Viana em 1711 (PAR-0177). [PROVEN record]
 
-  - **Parentesco:** pai de Maria Nunes (P-0169) e portanto avô materno de João Rodrigues de Mello (P-0066); octavô de Juan por dois caminhos, através de Ignez Francisca de Lima (P-0060) e de Mathilde Maria de Jesus (P-0027). [derivado das famílias F-0086, F-0085, F-0032, F-0029, F-0027 e seguintes]
+  - **Parentesco:** pai de Maria Nunes (P-0169) e portanto avô materno de João Rodrigues de Mello (P-0066); eneavô de Juan por dois caminhos, através de Ignez Francisca de Lima (P-0060) e de Mathilde Maria de Jesus (P-0027). [derivado das famílias F-0086, F-0085, F-0032, F-0029, F-0027 e seguintes]
 
   - **Mulher:** Anna Frz (Fernandes) (P-0171), família F-0086. [PROVEN as named]
 
@@ -89,7 +89,7 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - O batismo, o casamento e a morte dele; o batismo da filha Maria (Viana, antes de 1696), que o nomearia de novo com a mulher. [OPEN] [RESOLVIDO em 2026-12-22: faleceu a 31 de janeiro de 1724 (PAR-0274, PAR-0275).]
+  - O batismo, o casamento e a morte dele; o batismo da filha Maria (Viana, antes de 1696), que o nomearia de novo com a mulher. [RESOLVIDO em 2026-12-22: faleceu a 31 de janeiro de 1724 (PAR-0274, PAR-0275).]
 
   ## Fontes guardadas (neste repositório)
 

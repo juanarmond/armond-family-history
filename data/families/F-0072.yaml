@@ -6,7 +6,7 @@ partners:
 - person_id: P-0144
   role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
   - PAR-0106
   - PAR-0109
@@ -15,11 +15,25 @@ partner_relationship:
   - text: >-
       "Manoel Fernandes, e de sua mulher Jozefa Maria" (PAR-0106); parents of a legitimate son
       in 1807 (PAR-0109). Strong evidence: stated in grandchildren's and a probable child's baptisms;
-      their marriage is not located.
+      their marriage is not located. [Superseded 2026-12-22: confirmed, see below.]
     text_pt: >-
       "Manoel Fernandes, e de sua mulher Jozefa Maria" (PAR-0106); pais de filho legítimo em 1807
       (PAR-0109). Evidência forte: declarado em batismos de netos e de um provável filho; o casamento
-      não foi localizado.
+      não foi localizado. [Superado em 2026-12-22: confirmado, ver abaixo.]
+  - text: >-
+      2026-12-22 — raised from strong-evidence to confirmed: the couple's own marriage is held (Salvador
+      da Lama, 30 November 1804, PAR-0241), and the four parents it names are exactly the grandparents,
+      with the same parishes, of the 1807 Quintã baptism of their son (PAR-0109); the eight baptisms of
+      Bento's children name them as "Manoel Fernandes, e de sua mulher Jozefa Maria" (PAR-0106 and
+      others). The union does not depend on Bento's identity with the 1807 child, which stays
+      strong-evidence (the child links below).
+    text_pt: >-
+      2026-12-22 — elevado de strong-evidence a confirmed: o casamento do próprio casal está guardado
+      (Salvador da Lama, 30 de novembro de 1804, PAR-0241), e os quatro pais que nomeia são exatamente
+      os avós, com as mesmas freguesias, do batismo de 1807 do filho na Quintã (PAR-0109); os oito
+      batismos dos filhos de Bento nomeiam-nos como "Manoel Fernandes, e de sua mulher Jozefa Maria"
+      (PAR-0106 e outros). A união não depende da identidade de Bento com a criança de 1807, que
+      continua strong-evidence (os vínculos de filiação abaixo).
 children:
 - person_id: P-0141
   parent_relationships:

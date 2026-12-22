@@ -6,45 +6,76 @@ partners:
   - person_id: P-0214
     role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
     - PAR-0243
+    - PAR-0112
   notes:
     - text: >-
         Named together in the marriage of their child Constantino Fernandes (PAR-0243); their own marriage
         is not located.
       text_pt: >-
-        Nomeados juntos no casamento do filho/filha Constantino Fernandes (PAR-0243); o casamento deles
-        não está localizado.
+        Nomeados juntos no casamento do filho Constantino Fernandes (PAR-0243); o casamento deles não
+        está localizado.
+    - text: >-
+        2026-12-22 — raised from strong-evidence to confirmed: named as a couple in their son
+        Constantino's own 1770 marriage, "Manoel Fernandes e de sua mulher Maria de Oliveira … de Santa
+        Marinha de Oleiros" (PAR-0243), and again, with the same parish, as the paternal grandparents in
+        the 1771 Quintã baptism of Constantino's son Manoel (PAR-0112) — a child's marriage plus a
+        grandchild's baptism. Their own marriage is still not located.
+      text_pt: >-
+        2026-12-22 — elevado de strong-evidence a confirmed: nomeados como casal no próprio casamento do
+        filho Constantino em 1770, "Manoel Fernandes e de sua mulher Maria de Oliveira … de Santa
+        Marinha de Oleiros" (PAR-0243), e de novo, com a mesma freguesia, como avós paternos no batismo
+        de 1771, na Quintã, de Manoel, filho de Constantino (PAR-0112) — o casamento de um filho e o
+        batismo de um neto. O casamento deles continua por localizar.
 children:
   - person_id: P-0147
     parent_relationships:
       - parent_id: P-0213
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0243
+          - PAR-0112
         notes:
           - text: >-
               Stated once, as parents in Constantino Fernandes's marriage (PAR-0243): informant-reported,
               strong-evidence by the repository's rule for a single act.
+              [Superseded 2026-12-22: confirmed, see below.]
             text_pt: >-
               Declarado uma vez, como pais no casamento de Constantino Fernandes (PAR-0243): de declarante,
               strong-evidence pela regra do repositório para um só assento.
+              [Superado em 2026-12-22: confirmado, ver abaixo.]
+          - text: >-
+              2026-12-22 — raised from strong-evidence to confirmed: the parentage is not stated once
+              only, as written above — the 1771 Quintã baptism of Constantino's son Manoel names "Manoel
+              Fernandes, e … Maria de Oliveira da freiguezia de Santa Marinha de Oleiros" as the child's
+              paternal grandparents (PAR-0112), consistent with Constantino's own marriage (PAR-0243):
+              his own marriage plus his child's baptism.
+            text_pt: >-
+              2026-12-22 — elevado de strong-evidence a confirmed: a filiação não é declarada uma só
+              vez, como acima se diz — o batismo de 1771, na Quintã, de Manoel, filho de Constantino,
+              nomeia "Manoel Fernandes, e … Maria de Oliveira da freiguezia de Santa Marinha de Oleiros"
+              como avós paternos da criança (PAR-0112), em concordância com o próprio casamento de
+              Constantino (PAR-0243): o casamento dele e o batismo de um filho.
       - parent_id: P-0214
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0243
+          - PAR-0112
         notes:
-          - text: As for the paternal link (PAR-0243).
-            text_pt: Como para o vínculo paterno (PAR-0243).
+          - text: As for the paternal link (PAR-0243, PAR-0112).
+            text_pt: Como para o vínculo paterno (PAR-0243, PAR-0112).
     notes: []
 event_ids: []
 notes:
   - text: >-
-      Created 2026-12-22 (drop fe29857b). Parents of Constantino Fernandes (P-0147). Known only from that
-      marriage.
+      Created 2026-12-22 (drop fe29857b). Parents of Constantino Fernandes (P-0147). Known only from their
+      son's marriage (PAR-0243), which names them. [Superseded 2026-12-22: also named, as the paternal
+      grandparents, in the 1771 Ucha baptism of Constantino's son Manoel (PAR-0112).]
     text_pt: >-
-      Criada em 2026-12-22 (entrega fe29857b). Pais de Constantino Fernandes (P-0147). Conhecidos só por
-      esse casamento.
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Constantino Fernandes (P-0147). Conhecidos só pelo
+      casamento do filho (PAR-0243), que os nomeia. [Superado em 2026-12-22: também nomeados, como avós
+      paternos, no batismo de Manoel, filho de Constantino, em Ucha em 1771 (PAR-0112).]

@@ -30,28 +30,13 @@ repository:
   image: DigitArq viewer idx 19, frame m0135, fileId 61485641
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/003/0001O, viewer idx 19, frame m0135, fileId 61485641.
-    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-francisco-rafael-obito-1825-gueifaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0212-raphael-francisco-death-1825-gueifaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-francisco-rafael-obito-1825-gueifaes.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
-
-
-  [margin "x"] "Aos Vinte e Sinco dias do mez de Dezembro, e / anno de mil oito Sentos e Vinte e Sinco
-  faleceo / da Vida prezente com todos os Sacramentos Ra- / phael Francisco do Lugar de Monixe e por não
-  / achar seo assento, governeime pela abertura / do seo Testamento, e por tudo ser verdade fiz este /
-  assento, e foi sepultado dentro desta Igreja / de Gueifaens era ut Supra / O Abb.e Fr. Manoel da S.a
-  Neves"
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-francisco-rafael-obito-1825-gueifaes.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [margin "x"] "Aos Vinte e Sinco dias do mez de Dezembro, e / anno de mil oito Sentos e Vinte e Sinco
@@ -85,10 +70,4 @@ linked_events:
   - E-0209
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

@@ -6,6 +6,35 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-22 — Review of drop fe29857b: rulings on the identifications, three conflicts, clean-up
+
+Question: the owner asked for recommendations on the decisions the drop left open, and ran /code-review and /simplify on
+the drop's commits. Method: one reviewer enumerated by script every status the drop set or extended at strong-evidence
+(137, in 30 identification questions) and weighed each against research/README.md "Confidence statuses", reading the
+decisive words on PAR-0070, 0181, 0185, 0214, 0216, 0241–0244, 0248, 0274 and 0276; the rulings were then applied with
+dated superseding notes. PAR-0197 and PAR-0198 (the two Joaquims) were read on the image here.
+
+- Raised to confirmed (42 statuses): the Fernandes line (E-0237, E-0240, E-0241; F-0072, F-0074, F-0075, F-0109–F-0112),
+  F-0094/F-0095, Roza Maria Angélica's baptism and parents (E-0210, E-0211, F-0092), the F-0088/F-0089 unions, and the
+  deaths E-0208 and E-0245–E-0249, plus F-0086. Lowered: E-0219. Everything else stays strong-evidence; the gating
+  links are named in each group: PAR-0181 is forename-only and no book survives for 1753–62; the Gueifães family rests
+  on one 1859 record naming two common parents and a phonetic parish (next test: a Porto passport 1847–59, or his
+  Nova Friburgo burial or inventário; a negative search of Guifões baptisms c.1824–32); the Azores on E-0156; the 1659
+  marriage on elimination.
+- Conflicts: "Ana gonçalves" (PAR-0275) resolved as a slip; the two Joaquims are both sons of the couple (next: the
+  1836–1849 Gueifães baptisms); Maria de Medeiros's burial age is an informant's estimate (next: the BPARPD 1791
+  inventário, requested 2026-12-22).
+- The three archive requests: the drop's send packet records that the owner approved them on 2026-12-22 and an email
+  assistant sent them from the owner's mailbox; nothing was sent from this repository.
+- Portuguese degree terms one generation off in eleven older profiles and F-0086 were corrected; a test now checks
+  the labels against the family graph.
+- Clean-up (/simplify): duplicated transcriptions, transfer notes and provenance prose removed from the 104 new records;
+  template placeholders filled; nationality per data README item 4 for four people; the Pages build drops JPEG zero
+  padding; the feed no longer leaves uncommitted sources undated. Skipped, for the owner or a later engineering pass:
+  computing kinship labels in the viewer instead of typing them, a structured "reading basis" field for transcriptions,
+  coverage entries for the 52 new direct ancestors, the "Not found." omission entries, and the nationality rule for
+  people known only by residence (older entities set Portuguese; the newer leave it unset).
+
 ## 2026-12-22 — Drop fe29857b: Joaquim José's baptism, Antonio da Silva Ferreira's Gueifães family, the Azorean and Minho lines two generations deeper, Ruivães 1637 and Viana
 
 Question: process the retrieval drop of 2026-12-22 (`fe29857b…`, 452 files; streams fs2, lineD/lineD2/deepD, lineC/lineC2/

@@ -30,17 +30,14 @@ repository:
     image 0008
   catalogue_reference: >-
     Culturaçores SMG-RG-MAIA-B-1762-1774 (Maia baptisms, 1762–1774; BPARPD fonds PT/BPARPD/PRQ/PRGR07),
-    image 0008. Filed by the retrieval agent in its 2026-12-21/22 (deepAz) stream and synced on 2026-12-22
-    (handoff fe29857b…); read in place at the producer's evidence/images/rec-muniz-joanna-filha-joao-muniz-bittancurt-baptism-1762-maia.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    image 0008.
   repository_path: evidence/parish/PAR-0228-joanna-bittancurt-baptism-1762-maia.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-muniz-joanna-filha-joao-muniz-bittancurt-baptism-1762-maia.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   "Joanna filha de Joaõ Muniz de Bittancurt natural / desta Parroquial do Divino Espirito Santo Lugar
@@ -52,29 +49,6 @@ transcription: >-
   / que assigney com as testemunhas Jozé Muniz Dutra e Ma-/noel de Souza [uncertain: Pacheco] desta ditta
   freguezia. Dia / mes e anno supra / Cura Pedro da Costa e Med[eyro]s / Sinal de Jozé + Muniz Dutra /
   Sinal de Ma+noel de Souza [uncertain: Pacheco]"
-
-
-  Read at 2.4×: "Joaõ Muniz de Bittancurt", "Maria de Medeyros natural da Parroquial da Senhora May de
-  Deos Lugar da Povoaçam", "Septembro", "sessenta e dous", "tres dias do mes de Outubro" and "Jozé Muniz
-  Dutra" are clear. The day of birth is written "vinte e trez" with the "e" run into the numeral; a reading
-  pass read "23" too. The godparents "Francisco Botelho Barbosa e sua molher Dona Joanna de Sá" are the
-  couple married at Maia on 3 Jul 1757 (Dona Joanna, daughter of Manoel de Sá Bitancurt and Maria Moniz;
-  `SMG-RG-MAIA-C-1742-1761` image 0117 R, reading pass), which confirms the reading of their names.
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-muniz-joanna-filha-joao-muniz-bittancurt-baptism-1762-maia.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
-
-
-  "Joanna filha de Joaõ Muniz de Bittancurt natural / desta Parroquial do Divino Espirito Santo Lugar
-  da Maya / e de sua molher Maria de Medeyros natural da Parroqui-/al da Senhora May de Deos Lugar da
-  Povoaçam, nas-/ceo em os vinte e [incerto: tres] dias do mes de Septembro de mil sette / centos sessenta
-  e dous annos; e em os tres dias do mes de / Outubro do mesmo anno foy baptizada nesta mesma / Igreja
-  Parroquial de seus Pays por mim Pedro da Costa / e Medeyros Cura della; foraõ Padrinhos Francisco /
-  Botelho Barbosa e sua molher Domna Joanna de Sá / desta mesma freguezia; e para constar fiz este termo
-  / que assigney com as testemunhas Jozé Muniz Dutra e Ma-/noel de Souza [incerto: Pacheco] desta ditta
-  freguezia. Dia / mes e anno supra / Cura Pedro da Costa e Med[eyro]s / Sinal de Jozé + Muniz Dutra /
-  Sinal de Ma+noel de Souza [incerto: Pacheco]"
 
 
   Read at 2.4×: "Joaõ Muniz de Bittancurt", "Maria de Medeyros natural da Parroquial da Senhora May de
@@ -96,8 +70,8 @@ abstract_pt: >-
   mulher Maria de Medeyros, natural de Mãe de Deus, foi batizada na Maia a 3 de outubro de 1762 — a primeira
   filha do casal, um ano depois do casamento. É a Dona Joanna Maria que casou com Adriano de Medeyros
   em 1780 (PAR-0229), cujo casamento dá o batismo a 3 de outubro de "1752": o ano ali é lapso por 1762
-  (conflito resolvido do lado da recolha). Irmão/irmã do velho Manoel Muniz Bitancourt (P-0082); filho(a)
-  documentado(a) de F-0077.
+  (conflito resolvido do lado da recolha). Irmã do velho Manoel Muniz Bitancourt (P-0082); filha documentada
+  de F-0077.
 reliability:
   assessment: >-
     Original register entry; primary and direct for the baptism and the parents named.
@@ -117,9 +91,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filha colateral documentada).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

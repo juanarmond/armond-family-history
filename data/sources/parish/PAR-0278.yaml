@@ -28,29 +28,14 @@ repository:
   image: DigitArq viewer image 28 (m0029), fileId 52879894
   catalogue_reference: >-
     Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT43/001/00006, viewer image 28 (m0029) (fileId
-    52879894). Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced on 2026-12-22
-    (handoff fe29857b…); read in place at the producer's evidence/images/rec-silva-xavier-mello-antonia-baptism-1711-viana.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    52879894).
   repository_path: evidence/parish/PAR-0278-antonia-roiz-lima-baptism-1711-viana.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
-  are the reader's marks.]
-
-
-  [margin:] "Antonia" / "Filha legitima de Domingos Roiz Lima e Maria / Nunes meus fregueses da rua da
-  Bandeyra nasceo / aos des deste mes e a batizey em Caza per necessidade / aos onze, e lhe pus os Santos
-  oleos hoje aos treze des-/te mes de Outubro deste anno de mil e sete sentos / e onze; Forão padrinhos
-  o tio Antonio Nunes, e Te-/reza Nunes per seu procurador Amaro Nunes em fee / do que fis este assento
-  que o padrinho assinou e Manoel / Ferreyra Vianna dia mes e anno ut supra // Ant.o Nunes // O Conego
-  Cura Dionizio P[erei]r.a da Cruz // Manoel Fr.a da silva"
-transcription_pt: >-
-  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
-  são marcas do leitor.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [margin:] "Antonia" / "Filha legitima de Domingos Roiz Lima e Maria / Nunes meus fregueses da rua da
@@ -68,7 +53,7 @@ abstract: >-
 abstract_pt: >-
   Antonia, filha de Domingos Rodrigues Lima e Maria Nunes, da Rua da Bandeira, batizada a 13 de outubro
   de 1711 (nascida a 10, batizada em casa a 11). Padrinhos "o tio Antonio Nunes" e Tereza Nunes, por procurador
-  Amaro Nunes — o irmão e o pai da noiva. Irmão/irmã de João Rodrigues de Mello (P-0066); filho(a) documentado(a)
+  Amaro Nunes — o irmão e o pai da noiva. Irmã de João Rodrigues de Mello (P-0066); filha documentada
   de F-0085.
 reliability:
   assessment: >-
@@ -90,9 +75,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filho colateral documentado).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

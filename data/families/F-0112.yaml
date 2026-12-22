@@ -6,43 +6,76 @@ partners:
   - person_id: P-0220
     role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
     - PAR-0244
+    - PAR-0242
   notes:
     - text: >-
         Named together in the marriage of their child Maria Luiza (PAR-0244); their own marriage is not
         located.
       text_pt: >-
-        Nomeados juntos no casamento do filho/filha Maria Luiza (PAR-0244); o casamento deles não está
-        localizado.
+        Nomeados juntos no casamento da filha Maria Luiza (PAR-0244); o casamento deles não está localizado.
+    - text: >-
+        2026-12-22 — raised from strong-evidence to confirmed: named together as the parents of the
+        legitimate bride in Maria Luiza's own 1773 marriage, "filha legitima de Antonio Gonçalves e de
+        Maria Loureira da freguezia de São Vicente de Areas" (PAR-0244), and again as the maternal
+        grandparents in their granddaughter Jozefa's 1780 baptism, "Avos Maternos: Antonio Gonçalves, e
+        Maria Loureira, da freguezia de São Vicente de Areas" (PAR-0242) — a child's marriage plus a
+        grandchild's baptism. Their own marriage is still not located.
+      text_pt: >-
+        2026-12-22 — elevado de strong-evidence a confirmed: nomeados juntos como pais da noiva legítima
+        no próprio casamento de Maria Luiza em 1773, "filha legitima de Antonio Gonçalves e de Maria
+        Loureira da freguezia de São Vicente de Areas" (PAR-0244), e de novo como avós maternos no
+        batismo da neta Jozefa em 1780, "Avos Maternos: Antonio Gonçalves, e Maria Loureira, da
+        freguezia de São Vicente de Areas" (PAR-0242) — o casamento de uma filha e o batismo de uma
+        neta. O casamento deles continua por localizar.
 children:
   - person_id: P-0150
     parent_relationships:
       - parent_id: P-0219
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0244
+          - PAR-0242
         notes:
           - text: >-
               Stated once, as parents in Maria Luiza's marriage (PAR-0244): informant-reported, strong-evidence
-              by the repository's rule for a single act.
+              by the repository's rule for a single act. [Superseded 2026-12-22: confirmed, see below.]
             text_pt: >-
               Declarado uma vez, como pais no casamento de Maria Luiza (PAR-0244): de declarante, strong-evidence
               pela regra do repositório para um só assento.
+              [Superado em 2026-12-22: confirmado, ver abaixo.]
+          - text: >-
+              2026-12-22 — raised from strong-evidence to confirmed: the parentage is not stated once
+              only, as written above — the 1780 baptism of Maria Luiza's daughter Jozefa names "Avos
+              Maternos: Antonio Gonçalves, e Maria Loureira, da freguezia de São Vicente de Areas"
+              (PAR-0242), consistent with Maria Luiza's own marriage (PAR-0244): her own marriage plus
+              her child's baptism.
+            text_pt: >-
+              2026-12-22 — elevado de strong-evidence a confirmed: a filiação não é declarada uma só
+              vez, como acima se diz — o batismo de 1780 de Jozefa, filha de Maria Luiza, nomeia "Avos
+              Maternos: Antonio Gonçalves, e Maria Loureira, da freguezia de São Vicente de Areas"
+              (PAR-0242), em concordância com o próprio casamento de Maria Luiza (PAR-0244): o casamento
+              dela e o batismo de uma filha.
       - parent_id: P-0220
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0244
+          - PAR-0242
         notes:
-          - text: As for the paternal link (PAR-0244).
-            text_pt: Como para o vínculo paterno (PAR-0244).
+          - text: As for the paternal link (PAR-0244, PAR-0242).
+            text_pt: Como para o vínculo paterno (PAR-0244, PAR-0242).
     notes: []
 event_ids: []
 notes:
   - text: >-
-      Created 2026-12-22 (drop fe29857b). Parents of Maria Luiza (P-0150). Known only from that marriage.
+      Created 2026-12-22 (drop fe29857b). Parents of Maria Luiza (P-0150). Known only from their daughter's
+      marriage (PAR-0244), which names them. [Superseded 2026-12-22: also named, as the maternal
+      grandparents, in the 1780 baptism of Maria Luiza's daughter Jozefa (PAR-0242).]
     text_pt: >-
-      Criada em 2026-12-22 (entrega fe29857b). Pais de Maria Luiza (P-0150). Conhecidos só por esse casamento.
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Maria Luiza (P-0150). Conhecidos só pelo casamento
+      da filha (PAR-0244), que os nomeia. [Superado em 2026-12-22: também nomeados, como avós maternos, no
+      batismo de Jozefa, filha de Maria Luiza, em 1780 (PAR-0242).]

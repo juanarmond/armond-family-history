@@ -6,14 +6,32 @@ partners:
 - person_id: P-0171
   role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
   - PAR-0177
+  - PAR-0274
+  - PAR-0276
+  - PAR-0277
   notes:
   - text: >-
       Amaro Nunes (P-0170) and Anna Frz (Fernandes) (P-0171) are named together as "Amaro Nunes, e de sua mulher Anna Frz" in their daughter Maria Nunes's 1711 Viana marriage (PAR-0177), which attests the couple; their own marriage is not located.
     text_pt: >-
       Amaro Nunes (P-0170) e Anna Frz (Fernandes) (P-0171) são nomeados juntos como "Amaro Nunes, e de sua mulher Anna Frz" no casamento da filha Maria Nunes em Viana em 1711 (PAR-0177), que atesta o casal; o casamento deles não está localizado.
+  - text: >-
+      2026-12-22 — raised from strong-evidence to confirmed: the union rests on four independent primary
+      records — their son Antonio's 1690 baptism, son of Amaro Nunes "e de sua mulher Anna Frz"
+      (PAR-0277); their daughter Maria's 1711 marriage (PAR-0177); his burial in 1724, "cazado que de
+      prezente era com Anna Fernandes da Rua da Bandeira" (PAR-0274); and her burial in 1731 as "veuva
+      que ficou de Amaro Nunes" (PAR-0276) — with no material conflict (the duplicate burial entry's
+      "Ana gonçalves", PAR-0275, is a clerical slip). Their own marriage is still not located.
+    text_pt: >-
+      2026-12-22 — elevado de strong-evidence a confirmed: a união assenta em quatro registos primários
+      independentes — o batismo do filho Antonio em 1690, filho de Amaro Nunes "e de sua mulher Anna
+      Frz" (PAR-0277); o casamento da filha Maria em 1711 (PAR-0177); o enterro dele em 1724, "cazado
+      que de prezente era com Anna Fernandes da Rua da Bandeira" (PAR-0274); e o enterro dela em 1731
+      como "veuva que ficou de Amaro Nunes" (PAR-0276) —, sem conflito material (o "Ana gonçalves" do
+      assento duplicado do enterro, PAR-0275, é lapso do escrivão). O casamento deles continua por
+      localizar.
 children:
 - person_id: P-0169
   parent_relationships:
@@ -51,7 +69,7 @@ notes:
 - text: >-
     Created 2026-12-21. Parents of Maria Nunes (P-0169), hence great-grandparents of Ignez Francisca de Lima (P-0060) and Juan's 8×-great-grandparents through the Mathilde line [derived from F-0086 → F-0085 → F-0032 → F-0029 → F-0027 …]. In 1711 the family lived in the Rua da Bandeira, Viana; no origin is stated for Amaro or Anna. Next: Maria Nunes's baptism (Viana, before 1696), which would name them again.
   text_pt: >-
-    Criado em 2026-12-21. Pais de Maria Nunes (P-0169), portanto bisavós de Ignez Francisca de Lima (P-0060) e octavós de Juan pela linha de Mathilde [derivado de F-0086 → F-0085 → F-0032 → F-0029 → F-0027 …]. Em 1711 a família morava na Rua da Bandeira, Viana; não se declara a origem de Amaro nem de Anna. Próximo: o batismo de Maria Nunes (Viana, antes de 1696), que os nomearia de novo.
+    Criado em 2026-12-21. Pais de Maria Nunes (P-0169), portanto bisavós de Ignez Francisca de Lima (P-0060) e eneavós de Juan pela linha de Mathilde [derivado de F-0086 → F-0085 → F-0032 → F-0029 → F-0027 …]. Em 1711 a família morava na Rua da Bandeira, Viana; não se declara a origem de Amaro nem de Anna. Próximo: o batismo de Maria Nunes (Viana, antes de 1696), que os nomearia de novo.
 - text: >-
     2026-12-22 (drop fe29857b) — Both deaths are held: Amaro Nunes, 31 January 1724 (PAR-0274, PAR-0275),
     and Anna Fernandes, August 1731 (PAR-0276); their son the priest Antonio Nunes (b. 1690, PAR-0277)

@@ -27,38 +27,26 @@ repository:
   image: ADB digital image, frame 01083
   catalogue_reference: >-
     Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01083, baptisms 0002,
-    right page, 2nd entry. Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced
-    on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-pedro-joao-goncalves-golespa-baptism-1643-ruivaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    right page, 2nd entry.
   repository_path: evidence/parish/PAR-0268-pedro-joao-goncalves-golespa-baptism-1643-ruivaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  made by its reader sub-agent and not re-read on screen there or here. " / " marks a line break; [uncertain:
-  …] and [illegible] are the reader's marks.]
+  not re-read on the image by either side. " / " marks a line break; [uncertain: …] and [illegible] are
+  the reader's marks.]
 
 
   "Aos nove de Março de mil seiscentos corenta / e tres baptizei a P.º f.º de Joaõ g.lz golerpa [uncertain:
   golespa] / e de sua m.er Madalena g.lz forão padrinhos / Jorge Roiz de frades e Isabel Lopes solteira
   de Ruivaes / Amaro Dias" †
-transcription_pt: >-
-  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  feita pelo seu leitor auxiliar e não relida no ecrã ali nem aqui. " / " marca mudança de linha; [uncertain:
-  …] e [illegible] são marcas do leitor.]
-
-
-  "Aos nove de Março de mil seiscentos corenta / e tres baptizei a P.º f.º de Joaõ g.lz golerpa [incerto:
-  golespa] / e de sua m.er Madalena g.lz forão padrinhos / Jorge Roiz de frades e Isabel Lopes solteira
-  de Ruivaes / Amaro Dias" †
 reading_reliability: complete
 abstract: >-
   Baptism at Ruivães on 9 March 1643 of Pedro, son of João Gonçalves Golespa and Madalena Gonçalves. A
-  sister/brother of Maria Gonçalves (P-0157); documented child of F-0113.
+  brother of Maria Gonçalves (P-0157); documented child of F-0113.
 abstract_pt: >-
   Batismo em Ruivães a 9 de março de 1643 de Pedro, filho de João Gonçalves Golespa e Madalena Gonçalves.
-  Irmão/irmã de Maria Gonçalves (P-0157); filho(a) documentado(a) de F-0113.
+  Irmão de Maria Gonçalves (P-0157); filho documentado de F-0113.
 reliability:
   assessment: >-
     Original register entry; primary and direct for the baptism and the parents named.
@@ -78,9 +66,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filho colateral documentado).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

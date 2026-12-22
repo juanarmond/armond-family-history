@@ -31,18 +31,14 @@ repository:
   image: ADB digital images, pages 55–56 (frames _01011 and _01012)
   catalogue_reference: >-
     Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PBCL42/002/0014, ADB digital images, pages 55–56 (frames
-    _01011 and _01012). Filed by the retrieval agent in its 2026-12-21/22 (deepADB) stream and synced
-    on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-fernandes-maria-domingues-filha-andre-domingues-marriage-1797-lama-p1.jpg,
-    evidence/images/rec-fernandes-maria-domingues-filha-andre-domingues-marriage-1797-lama-p2.jpg and
-    copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    _01011 and _01012).
   repository_path: evidence/parish/PAR-0245-maria-domingues-marriage-1797-lama-p1.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-fernandes-maria-domingues-filha-andre-domingues-marriage-1797-lama.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [page 1]
@@ -56,38 +52,6 @@ transcription: >-
   em prezença de mim Manoel Joze de Vascon-/cellos Parocho desta freguezia do Salvador da Lama, e de /
   varias pessoas que prezentes estavão: Joze Bento filho / legitimo de João Domingues, e de sua mulher
   Antonia Do-"
-
-
-  [page 2]
-
-
-  "[Do]mingues, do Lugar de Azevedinho freguezia de / Santa Eulalia de Oliveira; e Maria Domingues, filha
-  Legitima / de André Domingues, e de sua mulher Maria Luiza do Lugar / de Gondumar desta freguezia do
-  Salvador da Lama: Tiverão / Benções: obtiverão Licença do Doutor Juis dos Cazamentos / de Braga: e a
-  tudo estiverão prezentes por testemunhas / Joaquim Joze, e Antonio Domingues, e João Francisco, / que
-  comigo assignarão. de que para constar fis este termo / era ut supra / O Par.co Manoel Joze de Vas.cos
-  / Joaquim Joze / João Fr.co / de Antonio + Domingues"
-
-
-  The day is partly covered by the archive's watermark ("de Braga"); "dezoito" is the probable reading.
-  The visitation note above the act reads "Visto em Viz.am de 14 d'Agosto de 1797 / [signature]".
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-fernandes-maria-domingues-filha-andre-domingues-marriage-1797-lama.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
-
-
-  [page 1]
-
-
-  [margin] "Joze Bento / e Maria Do-/mingues"
-
-
-  "Aos [incerto: dezoito] dias do mes de Fevereiro de mil e sete centos e noven-/ta e sete annos: na forma
-  do Sagrado Concilio Tridentino / e Constituição deste Arcebispado de Braga Primas: Se / Receberão em
-  prezença de mim Manoel Joze de Vascon-/cellos Parocho desta freguezia do Salvador da Lama, e de / varias
-  pessoas que prezentes estavão: Joze Bento filho / legitimo de João Domingues, e de sua mulher Antonia
-  Do-"
 
 
   [page 2]
@@ -136,9 +100,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filha colateral documentada).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

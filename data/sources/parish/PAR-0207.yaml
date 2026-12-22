@@ -28,17 +28,13 @@ repository:
   image: DigitArq viewer idx 75, frame m00076, fileId 61482933
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/001/0002, viewer idx 75, frame m00076, fileId 61482933.
-    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-francisco-anna-filha-rafael-roza-baptism-1804-gueifaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0207-anna-francisco-baptism-1804-gueifaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-francisco-anna-filha-rafael-roza-baptism-1804-gueifaes.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [left page, foot; margin "Monixe / pagou a galinha e Riqueisa"] "Anna filha Legitima de Raffa[el] /
@@ -50,21 +46,6 @@ transcription: >-
   Lou- / renço Martins e [uncertain: Bazilio] da S.a / e por Verdade fis este assento que assinei / dia
   mes e anno era ut supra / O Abb.e Fr. Joze da Costa Guerr.o / [uncertain: Bazilio] + [uncertain: da
   S.a]  [uncertain: Lourenço] + Martins"
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-francisco-anna-filha-rafael-roza-baptism-1804-gueifaes.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
-
-
-  [left page, foot; margin "Monixe / pagou a galinha e Riqueisa"] "Anna filha Legitima de Raffa[el] /
-  Fran.co e de Sua m.er Roza Maria / Angelica da Aldea de Monixe / Neta pelo parte Paterna de a- / vos
-  incognitos e pela Materna / de Geronimo Martins e de / Maria da S.a do mesmo Lugar / [right page, top]
-  Nasceu aos [incerto: tres] dias do mes / de Janeiro e foi bautizada / por mim Fr. Joze da Costa Guerr.o
-  / Abb.e desta freg.a de Gueifaens / aos seis dias do d.o mes e anno / de mil hoito sentos e quatro e
-  / Forão Padrinhos Geronimo Ma- / rtins avo da bautizada e [incerto: Joaquim] / Martins, Forão testemunhas
-  Lou- / renço Martins e [incerto: Bazilio] da S.a / e por Verdade fis este assento que assinei / dia
-  mes e anno era ut supra / O Abb.e Fr. Joze da Costa Guerr.o / [incerto: Bazilio] + [incerto: da S.a]  [incerto:
-  Lourenço] + Martins"
 reading_reliability: complete
 abstract: >-
   Baptism at Gueifães on 6 January 1804 of Anna, born on [3] January 1804, legitimate daughter of Rafael
@@ -74,8 +55,8 @@ abstract: >-
 abstract_pt: >-
   Batismo em Gueifães a 6 de janeiro de 1804 de Anna, nascida a [3] de janeiro de 1804, filha legítima
   de Rafael Francisco e Roza Maria Angélica, do Lugar de Monixe. O assento nomeia os mesmos avós que o
-  de Maria (incógnitos do lado paterno; Jeronimo Martins × Maria da Silva do materno). Irmão/irmã de Maria
-  Angélica (P-0112); filho(a) documentado(a) de F-0089.
+  de Maria (incógnitos do lado paterno; Jeronimo Martins × Maria da Silva do materno). Irmã de Maria Angélica
+  (P-0112); filha documentada de F-0089.
 reliability:
   assessment: >-
     Original register entry; primary and direct for the baptism and the parents named.
@@ -97,9 +78,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filho colateral documentado).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

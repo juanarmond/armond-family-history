@@ -3,6 +3,7 @@ id: P-0183
 preferred_name: Maria da Silva
 privacy: deceased
 sex: female
+nationality: Portuguese
 name_variants:
   - value: Maria da S.a
     type: source
@@ -33,14 +34,6 @@ event_ids:
 family_ids:
   - F-0095
   - F-0092
-deliberate_omissions:
-  - field: nationality
-    reason: >-
-      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
-      but no nacionalidade or naturalidade abroad; nothing is inferred.
-    reason_pt: >-
-      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
-      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
 notes:
   - text: >-
       Created 2026-12-22 (drop fe29857b). Mother of Roza Maria Angélica (P-0177). Born 16 November 1749
@@ -52,6 +45,12 @@ notes:
       de 1749 em Gueifães de Baixo, filha de João da Sylva × Thereza da Sylva de Jezus (PAR-0218; identificação
       strong-evidence). Casou com Jerónimo Martins Pereira a 28 de novembro de 1770 (PAR-0213); faleceu
       a 20 de março de 1794, aos quarenta e quatro anos (PAR-0214).
+  - text: >-
+      Nationality Portuguese, from her birth at São Faustino de Gueifães (Maia), Portugal (E-0217; PAR-0218) — data/README.md
+      checklist item 4.
+    text_pt: >-
+      Nacionalidade portuguesa, por ter nascida em São Faustino de Gueifães (Maia), Portugal (E-0217; PAR-0218) — item 4 da
+      lista de data/README.md.
 profile: >-
   ## Identity
 
@@ -61,9 +60,7 @@ profile: >-
 
 
   - **Relationship:** mother of Roza Maria Angélica (P-0177); Juan's 6×-great-grandmother [derived from
-  families F-0092, F-0089, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer
-  (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica
-  (P-0112) < Roza Maria Angélica (P-0177)].
+  families F-0092, F-0089, F-0055 and onward].
 
 
   - **Birth:** 16 November 1749, Gueifães de Baixo; baptised 20 November (PAR-0218). [PROVEN record; STRONG]
@@ -72,7 +69,7 @@ profile: >-
   - **Marriage:** Jerónimo Martins Pereira (P-0182), 28 November 1770 (PAR-0213). [PROVEN]
 
 
-  - **Death:** 20 March 1794 (PAR-0214). [PROVEN]
+  - **Death:** 20 March 1794 (PAR-0214). [PROVEN record; STRONG]
 
 
   - **Parents:** João da Silva × Thereza da Silva de Jesus (F-0095); grandparents Manoel Dias × Natalia
@@ -98,9 +95,7 @@ profile_pt: >-
 
 
   - **Parentesco:** mãe de Roza Maria Angélica (P-0177); heptavó de Juan [derivado das famílias F-0092,
-  F-0089, F-0055 e seguintes; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda
-  Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112) < Roza Maria
-  Angélica (P-0177)].
+  F-0089, F-0055 e seguintes].
 
 
   - **Nascimento:** 16 de novembro de 1749, Gueifães de Baixo; batizada a 20 de novembro (PAR-0218). [PROVEN;
@@ -110,7 +105,7 @@ profile_pt: >-
   - **Casamento:** Jerónimo Martins Pereira (P-0182), 28 de novembro de 1770 (PAR-0213). [PROVEN]
 
 
-  - **Morte:** 20 de março de 1794 (PAR-0214). [PROVEN]
+  - **Morte:** 20 de março de 1794 (PAR-0214). [PROVEN; STRONG]
 
 
   - **Pais:** João da Silva × Thereza da Silva de Jesus (F-0095); avós Manoel Dias × Natalia [Jorge],

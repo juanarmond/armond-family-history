@@ -6,11 +6,12 @@ partners:
 - person_id: P-0148
   role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
   - PAR-0109
   - PAR-0112
   - PAR-0243
+  - PAR-0241
   notes:
   - text: >-
       Named together as Bento's paternal grandparents (PAR-0109) and as "Roza Maria sua mulher"
@@ -18,27 +19,59 @@ partner_relationship:
     text_pt: >-
       Nomeados juntos como avós paternos de Bento (PAR-0109) e como "Roza Maria sua mulher" em
       1771 (PAR-0112).
+  - text: >-
+      2026-12-22 — raised from strong-evidence to confirmed: the couple's own marriage (Santa Eulália de
+      Oliveira, 21 September 1770, PAR-0243) gives the groom's parents as Manoel Fernandes × Maria de
+      Oliveira of Santa Marinha de Oleiros and the bride's as Antonio José Ferreira × Marianna Lopes of
+      Santa Eulália de Oliveira — exactly the four grandparents, with the same parishes, of the 1771
+      Quintã baptism of a son of "Custantantino Fernandes de Oliveira, e … Roza Maria sua mulher"
+      (PAR-0112), which also bridges "de Oliveira" with "Fernandes". Their son's 1804 marriage
+      (PAR-0241) and grandson's 1807 baptism (PAR-0109) name the couple again.
+    text_pt: >-
+      2026-12-22 — elevado de strong-evidence a confirmed: o casamento do próprio casal (Santa Eulália
+      de Oliveira, 21 de setembro de 1770, PAR-0243) dá como pais do noivo Manoel Fernandes × Maria de
+      Oliveira, de Santa Marinha de Oleiros, e como pais da noiva Antonio José Ferreira × Marianna
+      Lopes, de Santa Eulália de Oliveira — exatamente os quatro avós, com as mesmas freguesias, do
+      batismo de 1771, na Quintã, de um filho de "Custantantino Fernandes de Oliveira, e … Roza Maria
+      sua mulher" (PAR-0112), que liga também "de Oliveira" a "Fernandes". O casamento do filho em 1804
+      (PAR-0241) e o batismo do neto em 1807 (PAR-0109) voltam a nomear o casal.
 children:
 - person_id: P-0143
   parent_relationships:
   - parent_id: P-0147
     relationship_type: biological
-    status: strong-evidence
+    status: confirmed
     source_ids:
     - PAR-0109
     - PAR-0241
     notes:
     - text: >-
         Strong evidence, from Bento's probable baptism (PAR-0109), which names them as his paternal
-        grandparents of the same lugar. PAR-0112, the 1771 baptism of a Manoel of this couple,
+        grandparents of the same lugar.
+        [Superseded 2026-12-22: confirmed, see below.]
+        PAR-0112, the 1771 baptism of a Manoel of this couple,
         is cited on the family only: that he is P-0143 is a hypothesis.
       text_pt: >-
         Evidência forte, pelo provável batismo de Bento (PAR-0109), que os nomeia avós paternos
-        do mesmo lugar. PAR-0112, o batismo de 1771 de um Manoel deste casal, só é citado na família:
+        do mesmo lugar.
+        [Superado em 2026-12-22: confirmado, ver abaixo.]
+        PAR-0112, o batismo de 1771 de um Manoel deste casal, só é citado na família:
         que ele seja P-0143 é hipótese.
+    - text: >-
+        2026-12-22 — raised from strong-evidence to confirmed: Manoel's own 1804 marriage names him
+        "filho de Constantino Fernandes e de Roza Maria da freguezia de S. Romão da Ucha" (PAR-0241),
+        and the 1807 Quintã baptism of his son names the same couple as the paternal grandparents
+        (PAR-0109): his own marriage plus his child's baptism. That the 1771 Manoel (PAR-0112) is P-0143
+        stays a hypothesis.
+      text_pt: >-
+        2026-12-22 — elevado de strong-evidence a confirmed: o próprio casamento de Manoel em 1804 di-lo
+        "filho de Constantino Fernandes e de Roza Maria da freguezia de S. Romão da Ucha" (PAR-0241), e
+        o batismo de 1807 do filho, na Quintã, nomeia o mesmo casal como avós paternos (PAR-0109): o
+        casamento dele e o batismo de um filho. Que o Manoel de 1771 (PAR-0112) seja P-0143 continua
+        hipótese.
   - parent_id: P-0148
     relationship_type: biological
-    status: strong-evidence
+    status: confirmed
     source_ids:
     - PAR-0109
     - PAR-0241

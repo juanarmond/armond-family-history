@@ -3,6 +3,7 @@ id: P-0175
 preferred_name: Quitéria Domingas do Reiz
 privacy: deceased
 sex: female
+nationality: Portuguese
 name_variants:
   - value: Quiteria Domingas do Reiz
     type: source
@@ -55,14 +56,6 @@ event_ids:
 family_ids:
   - F-0091
   - F-0088
-deliberate_omissions:
-  - field: nationality
-    reason: >-
-      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
-      but no nacionalidade or naturalidade abroad; nothing is inferred.
-    reason_pt: >-
-      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
-      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
 notes:
   - text: >-
       Created 2026-12-22 (drop fe29857b). Mother of Justino da Silva (P-0111). Born 15 May 1782 and baptised
@@ -79,6 +72,12 @@ notes:
       da Silva (P-0174), do Lugar da Costela, Gueifães; ali faleceu a 1 de setembro de 1812, aos trinta
       anos, sem testamento (PAR-0206). O nome aparece em sete formas; "Quitéria" e "Guiteria" são o mesmo
       nome.
+  - text: >-
+      Nationality Portuguese, from her birth at São Gonçalo de Mosteiró (Vila do Conde), Portugal (E-0206; PAR-0219) — data/README.md
+      checklist item 4.
+    text_pt: >-
+      Nacionalidade portuguesa, por ter nascida em São Gonçalo de Mosteiró (Vila do Conde), Portugal (E-0206; PAR-0219) — item 4 da
+      lista de data/README.md.
 profile: >-
   ## Identity
 
@@ -88,9 +87,7 @@ profile: >-
 
 
   - **Relationship:** mother of Justino da Silva (P-0111) and paternal grandmother of Antonio da Silva
-  Ferreira (P-0036); Juan's 5×-great-grandmother [derived from families F-0088, F-0055, F-0017 and onward;
-  chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031)
-  < Antonio da Silva Ferreira (P-0036) < Justino da Silva (P-0111)].
+  Ferreira (P-0036); Juan's 5×-great-grandmother [derived from families F-0088, F-0055, F-0017 and onward].
 
 
   - **Birth:** 15 May 1782, Aldeia de [Cazello/Carello], São Gonçalo de Mosteiró; baptised 16 May (PAR-0219,
@@ -130,9 +127,7 @@ profile_pt: >-
 
 
   - **Parentesco:** mãe de Justino da Silva (P-0111) e avó paterna de Antonio da Silva Ferreira (P-0036);
-  hexavó de Juan [derivado das famílias F-0088, F-0055, F-0017 e seguintes; cadeia Juan < Iris Bohrer Muniz
-  (P-0007) < Celina Bohrer (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036)
-  < Justino da Silva (P-0111)].
+  hexavó de Juan [derivado das famílias F-0088, F-0055, F-0017 e seguintes].
 
 
   - **Nascimento:** 15 de maio de 1782, Aldeia de [Cazello/Carello], São Gonçalo de Mosteiró; batizada

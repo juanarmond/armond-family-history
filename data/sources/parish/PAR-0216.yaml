@@ -31,17 +31,13 @@ repository:
   image: DigitArq viewer idx 187, frame m0070, fileId 61483252
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/001/0001, viewer idx 187, frame m0070, fileId 61483252.
-    Filed by the retrieval agent in its 2026-12-21/22 (deepD) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-martins-roza-filha-jeronimo-baptism-1773-gueifaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0216-roza-martins-baptism-1773-gueifaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-martins-roza-filha-jeronimo-baptism-1773-gueifaes.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [margin] "Monixe"
@@ -56,24 +52,6 @@ transcription: >-
   Thereza solteyra [uncertain: f.a de Bernardo Antunes] / de Monixe forão t.as João da S.a de Gueifaens
   de baixo / e João Ant.o de Monixe e por verdade fis este / termo que assiney dia mes e anno era ut supra
   / Abb.e Fr. Joze da Costa Guim.es"
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-martins-roza-filha-jeronimo-baptism-1773-gueifaes.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
-
-
-  [margin] "Monixe"
-
-
-  "Roza filha Legitima de Jeronimo Mar- / tins e de sua mulher Maria da S.a do Lugar / de Monixe desta
-  freg.a de Gueifaens Netta pella / parte paterna de [ink blot] João da S.a e de [ilegível] Ne- / ta pella
-  parte paterna de Antonio Martins / e de Anna Maria do mesmo lugar, e pella / Materna de João da S.a
-  e de sua m.er Thereza / da S.a de Gueifaens de baixo Nasceo aos / vinte e dous do mes de 10.bro foi
-  bautizada / por mim Joze da Costa Guim.es aos vinte / e tres do d.o mes e anno de mil sete sentos /
-  e setenta e tres e forão padrinhos Antonio / solteyro f.o de João da S.a de Gueifaens de / baixo e Thereza
-  solteyra [incerto: f.a de Bernardo Antunes] / de Monixe forão t.as João da S.a de Gueifaens de baixo
-  / e João Ant.o de Monixe e por verdade fis este / termo que assiney dia mes e anno era ut supra / Abb.e
-  Fr. Joze da Costa Guim.es"
 reading_reliability: complete
 abstract: >-
   On 23 December 1773 the abbot Joze da Costa Guimarães baptised at Gueifães Roza, born 22 December, legitimate
@@ -81,20 +59,27 @@ abstract: >-
   father's side of Antonio Martins and Anna Maria of the same place and on the mother's side of João da
   Silva and his wife Thereza da Silva of Gueifães de Baixo (the scribe began the paternal line with "João
   da S.a" and restarted it); godparents Antonio, single, son of João da Silva of Gueifães de Baixo, and
-  Thereza, single, of Monixe. Very probably the baptism of Roza Maria Angélica (P-0177) [strong-evidence:
-  the only Roza among the couple's children baptised November 1770 – February 1789].
+  Thereza, single, of Monixe. The baptism of Roza Maria Angélica (P-0177) [confirmed:
+  the only Roza among the couple's children baptised November 1770 – February 1789, a window she must
+  fall in, having borne a child in 1802; her daughter's 1802 baptism and 1824 marriage name the same
+  parents (PAR-0200, PAR-0186)].
 abstract_pt: >-
   A 23 de dezembro de 1773 o abade Joze da Costa Guimarães batizou em Gueifães Roza, nascida a 22 de dezembro,
   filha legítima de Jeronimo Martins e de sua mulher Maria da Silva, do Lugar de Monixe, neta paterna
   de Antonio Martins e Anna Maria, do mesmo lugar, e materna de João da Silva e de sua mulher Thereza
   da Silva, de Gueifães de Baixo (o escrivão começou a linha paterna por "João da S.a" e recomeçou-a);
   padrinhos Antonio, solteiro, filho de João da Silva de Gueifães de Baixo, e Thereza, solteira, de Monixe.
-  Muito provavelmente o batismo de Roza Maria Angélica (P-0177) [strong-evidence: a única Roza entre os
-  filhos do casal batizados de novembro de 1770 a fevereiro de 1789].
+  O batismo de Roza Maria Angélica (P-0177) [confirmed: a única Roza entre os
+  filhos do casal batizados de novembro de 1770 a fevereiro de 1789, janela em que tem de cair, pois
+  teve uma filha em 1802; o batismo da filha em 1802 e o casamento em 1824 nomeiam os mesmos pais
+  (PAR-0200, PAR-0186)].
 reliability:
   assessment: >-
     Original register entry; primary and direct for the birth, the baptism, the parents and the grandparents.
-    Identification with P-0177 strong-evidence.
+    Identification with P-0177 confirmed, raised from strong-evidence on 2026-12-22: three independent
+    records name the same parents (PAR-0216, PAR-0200, PAR-0186), and a read of the couple's baptisms to
+    February
+    1789 finds no other Roza.
   informant: Not named; the parents or godparents declaring to the priest.
   limitations: None beyond the marks in the transcription.
 digital_file:
@@ -117,10 +102,4 @@ linked_events:
   - E-0211
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

@@ -6,7 +6,7 @@ partners:
   - person_id: P-0187
     role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
     - PAR-0217
     - PAR-0213
@@ -18,15 +18,28 @@ partner_relationship:
       text_pt: >-
         Nomeados juntos como marido e mulher no batismo do filho Hyronimo em 1742 (PAR-0217), no casamento
         dele em 1770 (PAR-0213) e como avós em 1773 (PAR-0216); casamento não localizado.
+    - text: >-
+        2026-12-22 — raised from strong-evidence to confirmed: named as a couple in their son's own 1770
+        marriage, "Antonio Martins P.a e de sua m.er Anna Maria de Jezus" (PAR-0213), and as the
+        paternal grandparents in their granddaughter Roza's 1773 baptism (PAR-0216) — a child's marriage
+        plus a grandchild's baptism — with his 1742 baptism (PAR-0217) consistent. Their own marriage is
+        still not located.
+      text_pt: >-
+        2026-12-22 — elevado de strong-evidence a confirmed: nomeados como casal no próprio casamento do
+        filho em 1770, "Antonio Martins P.a e de sua m.er Anna Maria de Jezus" (PAR-0213), e como avós
+        paternos no batismo da neta Roza em 1773 (PAR-0216) — o casamento de um filho e o batismo de uma
+        neta —, com o batismo dele de 1742 (PAR-0217) concordante. O casamento deles continua por
+        localizar.
 children:
   - person_id: P-0182
     parent_relationships:
       - parent_id: P-0186
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0217
           - PAR-0213
+          - PAR-0216
         notes:
           - text: >-
               Stated in Jerónimo's own baptism (PAR-0217; identification strong-evidence) and marriage
@@ -34,15 +47,26 @@ children:
             text_pt: >-
               Declarado no próprio batismo de Jerónimo (PAR-0217; identificação strong-evidence) e no
               casamento (PAR-0213).
+          - text: >-
+              2026-12-22 — raised from strong-evidence to confirmed: the parentage is stated in
+              Jerónimo's own 1770 marriage (PAR-0213) and again in the grandparent clause of his
+              daughter Roza's 1773 baptism (PAR-0216); his 1742 baptism (PAR-0217), whose identification
+              with him stays strong-evidence, adds a third consistent record.
+            text_pt: >-
+              2026-12-22 — elevado de strong-evidence a confirmed: a filiação é declarada no próprio
+              casamento de Jerónimo em 1770 (PAR-0213) e de novo na cláusula de avós do batismo da filha
+              Roza em 1773 (PAR-0216); o batismo de 1742 (PAR-0217), cuja identificação com ele continua
+              strong-evidence, junta um terceiro registo concordante.
       - parent_id: P-0187
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0217
           - PAR-0213
+          - PAR-0216
         notes:
-          - text: As for the paternal link (PAR-0217, PAR-0213).
-            text_pt: Como para o vínculo paterno (PAR-0217, PAR-0213).
+          - text: As for the paternal link (PAR-0217, PAR-0213, PAR-0216).
+            text_pt: Como para o vínculo paterno (PAR-0217, PAR-0213, PAR-0216).
     notes: []
 event_ids: []
 notes:

@@ -29,39 +29,16 @@ repository:
   image: DigitArq viewer idx 41, frame m00177, fileId 61483861
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/003/0002, viewer idx 41, frame m00177, fileId 61483861.
-    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-silva-quiteria-domingues-obito-1812-gueifaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0206-quiteria-domingues-death-1812-gueifaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-silva-quiteria-domingues-obito-1812-gueifaes.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [margin: "Sem testam.to / Seo marido / lhe man- / dou fazer / [illegible] officio / de 5 P.es [illegible]
-  / pg"] "Guiteria Domingues mulher de Joze / da Silva do Lugar da Costella desta fre- / guezia de São
-  Faustino de Gueifaens faleceo / da vida prezente com todos os Sacramentos / ao primeiro dia do Mez de
-  Setembro, e anno / de mil e oito sentos e doze, e foi Sepultada / dentro desta Igreja junto á porta
-  Principal, / e de que para Constar fiz este a Sento que / a Sinei dia, mez, e anno era ut Supra / O
-  Abb.e Fr. Manoel da S.a Neves."
-
-
-  [margin "pg"] "Maria filha Legitima de Joze da Silva viuvo / do Lugar da Costella desta freguezia de
-  São Fau- / tino de Gueifaens faleceo da vida prezente / sendo de menor idade aos vinte e quatro dias
-  / do mez de Setembro, e anno de mil e oito centos / e doze, e foi sepultada dentro desta Igreja / junto
-  á porta principal, e de que para Constar / fiz este a Sento que a Sinei dia, mez, e anno / era ut supra.
-  / O Abb.e Fr. Manoel da S.a Neves"
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-silva-quiteria-domingues-obito-1812-gueifaes.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
-
-
-  [margin: "Sem testam.to / Seo marido / lhe man- / dou fazer / [ilegível] officio / de 5 P.es [ilegível]
   / pg"] "Guiteria Domingues mulher de Joze / da Silva do Lugar da Costella desta fre- / guezia de São
   Faustino de Gueifaens faleceo / da vida prezente com todos os Sacramentos / ao primeiro dia do Mez de
   Setembro, e anno / de mil e oito sentos e doze, e foi Sepultada / dentro desta Igreja junto á porta
@@ -92,7 +69,9 @@ abstract_pt: >-
 reliability:
   assessment: >-
     Original register entries; primary and direct for the two deaths and the husband/father named. Identification
-    with P-0175 strong-evidence (wife of Joze da Silva of the Costela, the parents' lugar in 1804–1811).
+    with P-0175 confirmed, raised from strong-evidence on 2026-12-22 (wife of Joze da Silva of the Costela,
+    the parents' lugar in 1804–1811; the next entry is the death of their daughter Maria, baptised 1811
+    (PAR-0203), her father then "viuvo").
   informant: Not named; the family declaring to the priest.
   limitations: None beyond the marks in the transcription.
 digital_file:
@@ -107,10 +86,4 @@ linked_events:
   - E-0208
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

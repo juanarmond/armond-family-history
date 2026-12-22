@@ -28,17 +28,14 @@ repository:
   image: DigitArq viewer image 104 (m0105), fileId 52879997
   catalogue_reference: >-
     Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT43/001/00006, viewer image 104 (m0105) (fileId
-    52879997). Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced on 2026-12-22
-    (handoff fe29857b…); read in place at the producer's evidence/images/rec-silva-xavier-mello-antonio-joseph-baptism-1717-viana.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    52879997).
   repository_path: evidence/parish/PAR-0280-antonio-joseph-roiz-lima-baptism-1717-viana.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
-  are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [margin:] "Antonio Joseph" / "filho legitimo de Domingos Rodrigues Lim[a] / e Maria Nunes meus fregueses
@@ -50,21 +47,6 @@ transcription: >-
   meus fregueses Vianna / era ut supra" [inserted in the right margin:] "aos seis do dito mes e anno"
   // "O Conego Cura o L.do D.os de Campos Soares // Manoel Cazado Jacome // Ant.o de Barros // o P.e Fran.co
   Leite [illegible]"
-transcription_pt: >-
-  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
-  são marcas do leitor.]
-
-
-  [margin:] "Antonio Joseph" / "filho legitimo de Domingos Rodrigues Lim[a] / e Maria Nunes meus fregueses
-  da Rua de Ban-/dera nasceo a primeiro de Junho de mil sete ce-/ntos e desasete foi baptizado e posto
-  os Santos O-/leos de minha licença pello Reverendo Antonio Nu-/nes nesta parochial de S. Maria Maior
-  foram pa-/drinhos Manoel Cazado Jacome [struck word] Clerigo / in minoribus meu fregues Madrinha D.
-  Maria / Ferreira Villas boas mulher de Martim Cazado / Jacome meus fregueses. Em fe de verdade / fis
-  o prezente termo sendo testemunhas o Re-/verendo Francisco Leite [ilegível] e Anto-/nio de Barros todos
-  meus fregueses Vianna / era ut supra" [inserted in the right margin:] "aos seis do dito mes e anno"
-  // "O Conego Cura o L.do D.os de Campos Soares // Manoel Cazado Jacome // Ant.o de Barros // o P.e Fran.co
-  Leite [ilegível]"
 reading_reliability: complete
 abstract: >-
   Antonio Joseph, son of Domingos Rodrigues Lima and Maria Nunes of the Rua da Bandeira, baptised on 6
@@ -74,8 +56,7 @@ abstract: >-
 abstract_pt: >-
   Antonio Joseph, filho de Domingos Rodrigues Lima e Maria Nunes, da Rua da Bandeira, batizado a 6 de
   junho de 1717 (nascido a 1). Batizado pelo Reverendo Antonio Nunes, irmão da mãe [INFERRED]. Faleceu
-  a 7 de agosto de 1732 (PAR-0281). Irmão/irmã de João Rodrigues de Mello (P-0066); filho(a) documentado(a)
-  de F-0085.
+  a 7 de agosto de 1732 (PAR-0281). Irmão de João Rodrigues de Mello (P-0066); filho documentado de F-0085.
 reliability:
   assessment: >-
     Original register entry; primary and direct for the baptism and the parents named. Two shoemakers
@@ -96,9 +77,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filho colateral documentado).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

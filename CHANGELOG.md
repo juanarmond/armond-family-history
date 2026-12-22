@@ -5,6 +5,36 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Changed — Rulings on the drop fe29857b identifications; clean-up of the drop's records (2026-12-22)
+
+- **Identification rulings** (owner: "please for those decisions do your recommendation"), each checked against the
+  evidence policy and, for the key entries, on the image. **Raised to confirmed** where a coherent body of independent
+  records now exists: the Fernandes line in Barcelos (E-0237, E-0240, E-0241; F-0072, F-0074, F-0075, F-0109–F-0112 —
+  each couple's own marriage plus their child's baptism), the upper Gueifães couples (F-0094, F-0095), Roza Maria
+  Angélica's 1773 baptism and parents (E-0210, E-0211, F-0092 child links — a full read of the couple's baptisms has
+  one Roza), the unions of Justino's and Maria Angélica's parents (F-0088, F-0089), and deaths naming a matching spouse
+  or son (E-0208, E-0245–E-0249; Amaro Nunes × Anna Fernandes, F-0086). **Kept at strong-evidence:** the 1753 baptism
+  of "Joaquim" (PAR-0181, forename only), the Gueifães ↔ Nova Friburgo link (one 1859 record) and the line above it,
+  the Azorean links (they hang on the 1796 marriage, E-0156), the 1659 Ruivães marriage, and every couple named in a
+  single act. **Lowered:** E-0219 (Maria da Silva's 1794 death; surname faint, no lugar). Old wording is marked
+  superseded, not deleted.
+- **Conflicts assessed:** Amaro Nunes's wife "Ana gonçalves" (PAR-0275) is a slip in a duplicate burial entry —
+  resolved; the two Joaquims of Justino × Maria Angélica are both their sons, and the 1836–1849 baptism book settles
+  whether there were two (F-0055); Maria de Medeiros's burial age is an informant's estimate, and the requested 1791
+  inventário would settle her identity (E-0229).
+- **Portuguese degree terms** were one generation off in eleven older profiles and F-0086 (e.g. "hexavô" for a
+  6×-great-grandparent, which is "heptavô"); corrected. New test `tests/test_kinship_labels.py` checks every English
+  and Portuguese "… of Juan" label against the family graph.
+- **Clean-up of the drop's records:** `transcription_pt` removed from the 104 new Portuguese-language records (the
+  2026-08-12 rule: it only re-localised the editorial brackets); the per-source transfer note dropped and
+  `catalogue_reference` and inventory `provenance` cut back to the archival citation (the transfer block keeps the
+  authorisation); transcription headers use three fixed phrasings without the producer's role names; the hand-written
+  "chain Juan < …" removed from 52 profiles; template placeholders ("sister/brother", "filho(a)", "filho/filha", "that
+  marriage") filled in; nationality set to Portuguese for the four new people whose Portuguese baptism is held (data
+  README item 4) and the duplicated "nationality deliberately unset" sentences removed; spouse omissions recorded in
+  `deliberate_omissions` (P-0200, P-0203, P-0223); drift fixed in P-0036 (age at death, sibling count), P-0093,
+  P-0143, P-0157, P-0160, P-0170, P-0171, P-0200, E-0189, FAN-0027, PAR-0220 and the record-coverage request state.
+
 ### Added — Ruivães (1637–1679) and Viana (1690–1732) (2026-12-22)
 
 - Drop `fe29857b…`, streams lineA, lineA2 and deepADB: 38 producer scans value-gated — 34 promoted, 1 FAN (FAN-0028,

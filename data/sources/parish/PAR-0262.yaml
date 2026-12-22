@@ -27,26 +27,14 @@ repository:
   image: ADB digital image, frame 00021
   catalogue_reference: >-
     Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00021, baptisms 0003,
-    left page, 3rd entry. Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced
-    on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-salvador-goncalo-jorge-baptism-1670-ruivaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    left page, 3rd entry.
   repository_path: evidence/parish/PAR-0262-salvador-goncalo-jorge-baptism-1670-ruivaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  made by its reader sub-agent and not re-read on screen there or here. " / " marks a line break; [uncertain:
-  …] and [illegible] are the reader's marks.]
-
-
-  "Aos oito de Abril de mil e seisc.tos e setenta bau-/tizei a Salvador f.º de G.lo Jorge de Ruivais e
-  de / sua m.er M.a [Glz, blotted] forão padrinhos João Ferr.a da / Botiqua e Magdalena f.a de G.lo Lopes
-  de Rui-/vais dia ut sup." †
-transcription_pt: >-
-  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  feita pelo seu leitor auxiliar e não relida no ecrã ali nem aqui. " / " marca mudança de linha; [uncertain:
-  …] e [illegible] são marcas do leitor.]
+  not re-read on the image by either side. " / " marks a line break; [uncertain: …] and [illegible] are
+  the reader's marks.]
 
 
   "Aos oito de Abril de mil e seisc.tos e setenta bau-/tizei a Salvador f.º de G.lo Jorge de Ruivais e
@@ -56,11 +44,11 @@ reading_reliability: complete
 abstract: >-
   Baptism at Ruivães on 8 April 1670 of Salvador, son of Gonçalo Jorge of Ruivães and Maria Gonçalves.
   The Salvador Rodrigues, single, who stood godfather in 1699 as a son of "Gonçalo Jorge ja defunto" (PRB-0023)
-  [INFERRED]. A sister/brother of Gonçalo Rodrigues (P-0088); documented child of F-0079.
+  [INFERRED]. A brother of Gonçalo Rodrigues (P-0088); documented child of F-0079.
 abstract_pt: >-
   Batismo em Ruivães a 8 de abril de 1670 de Salvador, filho de Gonçalo Jorge de Ruivães e Maria Gonçalves.
   O Salvador Rodrigues, solteiro, que foi padrinho em 1699 como filho de "Gonçalo Jorge ja defunto" (PRB-0023)
-  [INFERRED]. Irmão/irmã de Gonçalo Rodrigues (P-0088); filho(a) documentado(a) de F-0079.
+  [INFERRED]. Irmão de Gonçalo Rodrigues (P-0088); filho documentado de F-0079.
 reliability:
   assessment: >-
     Original register entry; primary and direct for the baptism and the parents named.
@@ -80,9 +68,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filho colateral documentado).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

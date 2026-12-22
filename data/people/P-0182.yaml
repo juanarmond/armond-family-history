@@ -3,6 +3,7 @@ id: P-0182
 preferred_name: Jerónimo Martins Pereira
 privacy: deceased
 sex: male
+nationality: Portuguese
 name_variants:
   - value: Jeronimo Martins P.a
     type: source
@@ -40,14 +41,6 @@ event_ids:
 family_ids:
   - F-0094
   - F-0092
-deliberate_omissions:
-  - field: nationality
-    reason: >-
-      No nationality is asserted: the records give his or her parish in the Porto district of Portugal,
-      but no nacionalidade or naturalidade abroad; nothing is inferred.
-    reason_pt: >-
-      Não se atribui nacionalidade: os registos dão a freguesia no distrito do Porto, em Portugal, mas
-      nenhuma nacionalidade nem naturalidade no estrangeiro; nada se infere.
 notes:
   - text: >-
       Created 2026-12-22 (drop fe29857b). Father of Roza Maria Angélica (P-0177). Born 20 September 1742
@@ -63,6 +56,12 @@ notes:
       pais e os avós de ambos. Enviuvou a 20 de março de 1794 (PAR-0214); faleceu viúvo em Monixe a 28
       de janeiro de 1808, com testamento, pagando o genro o ofício fúnebre (PAR-0215). Nomeado como avô
       materno de Maria Angélica em 1802 e 1824.
+  - text: >-
+      Nationality Portuguese, from his birth at São Faustino de Gueifães (Maia), Portugal (E-0213; PAR-0217) — data/README.md
+      checklist item 4.
+    text_pt: >-
+      Nacionalidade portuguesa, por ter nascido em São Faustino de Gueifães (Maia), Portugal (E-0213; PAR-0217) — item 4 da
+      lista de data/README.md.
 profile: >-
   ## Identity
 
@@ -72,9 +71,7 @@ profile: >-
 
 
   - **Relationship:** father of Roza Maria Angélica (P-0177); Juan's 6×-great-grandfather [derived from
-  families F-0092, F-0089, F-0055 and onward; chain Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer
-  (P-0015) < Lucinda Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica
-  (P-0112) < Roza Maria Angélica (P-0177)].
+  families F-0092, F-0089, F-0055 and onward].
 
 
   - **Birth:** 20 September 1742; baptised 3 October (PAR-0217). [PROVEN record; STRONG]
@@ -111,9 +108,7 @@ profile_pt: >-
 
 
   - **Parentesco:** pai de Roza Maria Angélica (P-0177); heptavô de Juan [derivado das famílias F-0092,
-  F-0089, F-0055 e seguintes; cadeia Juan < Iris Bohrer Muniz (P-0007) < Celina Bohrer (P-0015) < Lucinda
-  Ferreira da Silva (P-0031) < Antonio da Silva Ferreira (P-0036) < Maria Angélica (P-0112) < Roza Maria
-  Angélica (P-0177)].
+  F-0089, F-0055 e seguintes].
 
 
   - **Nascimento:** 20 de setembro de 1742; batizado a 3 de outubro (PAR-0217). [PROVEN; STRONG]

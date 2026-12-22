@@ -28,28 +28,13 @@ repository:
   image: DigitArq viewer idx 51, frame m00187, fileId 61483871
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/003/0002, viewer idx 51, frame m00187, fileId 61483871.
-    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-silva-antonio-filho-jose-quiteria-obito-1817-gueifaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0205-antonio-silva-death-1817-gueifaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-silva-antonio-filho-jose-quiteria-obito-1817-gueifaes.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
-
-
-  [margin "pg"] "Antonio filho Legitimo de Joze da Silva, e de sua mulher Quiteria / Domingues do Lugar
-  da Costella faleceo da vida prezente sendo / de menor idade aos vinte e oito dias do mez de Fevereiro,
-  e anno / de mil e oito Sentos e dezasete, e foi sepultado dentro desta Igreja / de São Faustino de Gueifaens
-  e de que para constar fiz este / aSento que aSignei dia, mez, e anno era ut Supra. / O Abb.e Fr. Manoel
-  da S.a Neves"
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-silva-antonio-filho-jose-quiteria-obito-1817-gueifaes.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [margin "pg"] "Antonio filho Legitimo de Joze da Silva, e de sua mulher Quiteria / Domingues do Lugar
@@ -66,8 +51,8 @@ abstract: >-
 abstract_pt: >-
   Antonio, menor, filho de Joze da Silva e Quiteria Domingues, do Lugar da Costella, faleceu a 28 de fevereiro
   de 1817 e foi sepultado na igreja de Gueifães. O Antonio nascido a 8 de janeiro de 1808 (PAR-0202).
-  O assento nomeia a mãe, falecida em 1812 (PAR-0206). Irmão/irmã de Justino da Silva (P-0111); filho(a)
-  documentado(a) de F-0088.
+  O assento nomeia a mãe, falecida em 1812 (PAR-0206). Irmão de Justino da Silva (P-0111); filho documentado
+  de F-0088.
 reliability:
   assessment: Original register entry; primary and direct for the death and the parents named.
   informant: Not named; the family declaring to the priest.
@@ -86,9 +71,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filho colateral documentado).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

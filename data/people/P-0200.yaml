@@ -30,17 +30,22 @@ deliberate_omissions:
   - field: death
     reason: Not found.
     reason_pt: Não encontrado.
+  - field: spouse
+    reason: >-
+      Her daughter Maria's 1761 marriage gives the father as "Pay não sabido" (PAR-0225); no husband is
+      recorded, so none is modelled (F-0101 has her as the only partner).
+    reason_pt: >-
+      O casamento da filha Maria em 1761 dá o pai como "Pay não sabido" (PAR-0225); nenhum marido está
+      registado, pelo que nenhum é modelado (F-0101 tem-na como único membro do casal).
 notes:
   - text: >-
       Created 2026-12-22 (drop fe29857b). Mother of Maria de Medeiros (P-0153), named in Maria's 1761
       marriage at Maia, the father being "Pay não sabido" (PAR-0225). No husband is modelled: the record
-      gives none. Family F-0101 has her as the only partner. Nationality deliberately unset; nothing is
-      inferred from the surname.
+      gives none. Family F-0101 has her as the only partner.
     text_pt: >-
       Criada em 2026-12-22 (entrega fe29857b). Mãe de Maria de Medeiros (P-0153), nomeada no casamento
       de Maria na Maia em 1761, sendo o pai "Pay não sabido" (PAR-0225). Não se modela marido: o registo
-      não o dá. A família F-0101 tem-na como única parceira. Nacionalidade deixada em branco de propósito;
-      nada se infere do apelido.
+      não o dá. A família F-0101 tem-na como única parceira.
 profile: >-
   ## Identity
 
@@ -49,9 +54,7 @@ profile: >-
 
 
   - **Relationship:** mother of Maria de Medeiros (P-0153), wife of João Munis; Juan's 7×-great-grandmother
-  [derived from families F-0101, F-0077, F-0040 and onward; chain Juan < … < João Monis Bittencourt (P-0019)
-  < Manoel Muniz Bytancourt (P-0042) < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082)
-  < Maria de Medeiros (P-0153)].
+  [derived from families F-0101, F-0077, F-0040 and onward].
 
 
   - **Daughter's father:** not named ("Pay não sabido", PAR-0225).
@@ -74,10 +77,8 @@ profile_pt: >-
   **Roza de Medeyros** — mãe de Maria de Medeiros, mulher de João Munis. [PROVEN como nomeada]
 
 
-  - **Parentesco:** mãe de Maria de Medeiros (P-0153), wife of João Munis; octavó de Juan [derivado das
-  famílias F-0101, F-0077, F-0040 e seguintes; cadeia Juan < … < João Monis Bittencourt (P-0019) < Manoel
-  Muniz Bytancourt (P-0042) < João Muniz Bytancourt (P-0048) < Manoel Muniz Bitancourt (P-0082) < Maria
-  de Medeiros (P-0153)].
+  - **Parentesco:** mãe de Maria de Medeiros (P-0153), mulher de João Munis; octavó de Juan [derivado das
+  famílias F-0101, F-0077, F-0040 e seguintes].
 
 
   - **Pai da filha:** não nomeado ("Pay não sabido", PAR-0225).

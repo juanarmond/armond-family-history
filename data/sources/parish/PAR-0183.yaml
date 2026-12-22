@@ -33,10 +33,6 @@ repository:
   image: FamilySearch DGS 004644143, image 524 (DAS TH-1-15066-45762-27)
   catalogue_reference: >-
     FamilySearch DGS 004644143, image 524; left-hand page, second entry (photograph of the original page).
-    Filed by the retrieval agent in its 2026-12-21/22 (fs2) stream and synced on 2026-12-22 (handoff fe29857b…);
-    read in place at the producer's evidence/images/rec-toledo-manoel-baptism-1743-saojoaodelrei.jpg and
-    copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0183-manoel-toledo-baptism-1743-saojoaodelrei.jpg
 access_date: '2026-12-22'
 language: pt
@@ -58,24 +54,6 @@ transcription: >-
 
 
   [Signature:] "O P.e Miguel de Castilho e Góes"
-transcription_pt: >-
-  [Página esquerda, segundo assento, numa fotografia da página original montada em álbum. Transcrição
-  segundo a leitura integral do lado da recolha, conferida em 2026-12-22 na imagem quanto aos nomes e
-  à correção do ano; o nome da mãe depois de "Getr" perdeu-se.]
-
-
-  [margem:] "Manoel"
-
-
-  "Aos quatorze dias do Mez de Agosto de mil / sete centos e quarenta e quatro annos na Cappella / de
-  Nossa Senhora de Nazareth desta freguezia; bapti-/zou e pos os santos oleos o P.e Manoel Affon-/so Cappellão
-  da dita Cappella a Manoel filho / de Gaspar Ferreira e de sua mulher Getr[udes] / [incerto: M.ª]; forão
-  padrinhos o Padre Manoel Affon-/so e Ignacia da Silva solteira todos desta freguezia / de que fiz este
-  assento como substituto do Rev.do / Vigario João da Fé. E declaro que o anno / [ilegível] he de quarenta
-  e tres no / dia, e Mes assima declarado."
-
-
-  [Assinatura:] "O P.e Miguel de Castilho e Góes"
 reading_reliability: complete
 abstract: >-
   On 14 August 1743 Padre Manoel Affonso, chaplain of the Capela de Nossa Senhora de Nazareth, baptised
@@ -121,9 +99,3 @@ notes:
       Nenhum evento é modelado (filho colateral documentado). Ligado em F-0045 ao filho documentado já
       existente "Manoel Francisco de Tolledo" (c. 1767) como o seu provável batismo [INFERRED: prenome,
       nome do pai e freguesia].
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

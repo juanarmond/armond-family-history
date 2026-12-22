@@ -30,17 +30,13 @@ repository:
   image: DigitArq viewer idx 128, frame m0011, fileId 61483193
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/001/0001, viewer idx 128, frame m0011, fileId 61483193.
-    Filed by the retrieval agent in its 2026-12-21/22 (deepD) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-martins-jeronimo-baptism-1742-gueifaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0217-jeronimo-martins-baptism-1742-gueifaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-martins-jeronimo-baptism-1742-gueifaes.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   "Hyronimo filho legitimo de Antonio M.rz e de sua / molher Anna Maria de Jezus naceo em vinte / de Setembro
@@ -49,18 +45,6 @@ transcription: >-
   quinta de [uncertain: Lageas] t.as Bazillio da Sylva / Joseph da Sylva Joaõ Ant.o todos desta freg.a
   / e por verd.e fiz este t.o de asento q. asigney / Fr. Fellicio P.ra de Carv.o / Bazilio + da Silva
   / Joseph + da Sylva / Joaõ + Ant.o"
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-martins-jeronimo-baptism-1742-gueifaes.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
-
-
-  "Hyronimo filho legitimo de Antonio M.rz e de sua / molher Anna Maria de Jezus naceo em vinte / de Setembro
-  de mil e sete sentos e corenta e dous, / foy baptizado por mim Parocho em tres de Outubro / do mesmo
-  anno foraõ Padrinhos Antonio Afonso / da Aldeya do Arco, e Maria solt.ra f.a de Domingos / Fr.co da
-  quinta de [incerto: Lageas] t.as Bazillio da Sylva / Joseph da Sylva Joaõ Ant.o todos desta freg.a /
-  e por verd.e fiz este t.o de asento q. asigney / Fr. Fellicio P.ra de Carv.o / Bazilio + da Silva /
-  Joseph + da Sylva / Joaõ + Ant.o"
 reading_reliability: complete
 abstract: >-
   On 3 October 1742 the parish priest Frei Fellicio Pereira de Carvalho baptised at Gueifães Hyronimo,
@@ -94,10 +78,4 @@ linked_events:
   - E-0214
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

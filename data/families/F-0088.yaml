@@ -6,12 +6,13 @@ partners:
   - person_id: P-0175
     role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
     - PAR-0199
     - PAR-0186
     - PAR-0201
     - PAR-0206
+    - PAR-0205
   notes:
     - text: >-
         José da Silva and Quitéria Domingas do Reiz are named together as husband and wife in the baptisms
@@ -23,6 +24,22 @@ partner_relationship:
         dos filhos (1804–1811, PAR-0199, PAR-0201–PAR-0203), no casamento de Justino em 1824 (PAR-0186)
         e no óbito dela (1812, "mulher de Joze da Silva", PAR-0206). O casamento deles (c.1797–1803) não
         está localizado.
+    - text: >-
+        2026-12-22 — raised from strong-evidence to confirmed: the union is stated as "sua mulher" /
+        "mulher de" in several independent primary records of the couple's own family — the baptisms of
+        Justino (PAR-0199) and Anna (PAR-0201), the death of their son Antonio (PAR-0205), Justino's
+        1824 marriage (PAR-0186) and her own death, "Guiteria Domingues mulher de Joze da Silva do Lugar
+        da Costella" (PAR-0206) — a coherent body with no conflict. It does not depend on the
+        identification of this Justino with P-0111, which stays strong-evidence (the child links below).
+        Their own marriage is still not located.
+      text_pt: >-
+        2026-12-22 — elevado de strong-evidence a confirmed: a união é declarada como "sua mulher" /
+        "mulher de" em vários registos primários independentes da própria família do casal — os batismos
+        de Justino (PAR-0199) e de Anna (PAR-0201), o óbito do filho Antonio (PAR-0205), o casamento de
+        Justino em 1824 (PAR-0186) e o óbito dela, "Guiteria Domingues mulher de Joze da Silva do Lugar
+        da Costella" (PAR-0206) —, um conjunto coerente sem conflito. Não depende da identificação deste
+        Justino com P-0111, que continua strong-evidence (os vínculos de filiação abaixo). O casamento
+        deles continua por localizar.
 children:
   - person_id: P-0111
     parent_relationships:

@@ -33,9 +33,9 @@ family_ids:
 deliberate_omissions:
 - field: nationality
   reason: >-
-    No nationality is asserted: the only record naming her (PAR-0177, 1711) gives residence in the Rua da Bandeira, Viana, but no birthplace or naturalidade.
+    No nationality is asserted: the records naming her (PAR-0277, 1690; PAR-0177, 1711; PAR-0274, 1724; PAR-0276, her 1731 burial) give residence in the Rua da Bandeira, Viana, but no birthplace or naturalidade.
   reason_pt: >-
-    Não se atribui nacionalidade: o único registo que a nomeia (PAR-0177, 1711) dá a morada na Rua da Bandeira, Viana, mas não a naturalidade.
+    Não se atribui nacionalidade: os registos que a nomeiam (PAR-0277, 1690; PAR-0177, 1711; PAR-0274, 1724; PAR-0276, o enterro dela em 1731) dão a morada na Rua da Bandeira, Viana, mas não a naturalidade.
 - field: parents
   reason: Not named in any held record.
   reason_pt: Não nomeados em nenhum registo guardado.
@@ -46,9 +46,9 @@ deliberate_omissions:
     Não se guarda data nem lugar de nascimento; era mãe de uma noiva de 1711.
 notes:
 - text: >-
-    Created 2026-12-21. Mother of Maria Nunes (P-0169), named as "sua mulher Anna Frz" (Fernandes) of Amaro Nunes in her daughter's 9 February 1711 Viana marriage (PAR-0177); Juan's 8×-great-grandmother (twice over, through Mathilde Maria de Jesus, P-0027). Nationality deliberately unset (residence only).
+    Created 2026-12-21. Mother of Maria Nunes (P-0169), named as "sua mulher Anna Frz" (Fernandes) of Amaro Nunes in her daughter's 9 February 1711 Viana marriage (PAR-0177); Juan's 8×-great-grandmother (twice over, through Mathilde Maria de Jesus, P-0027).
   text_pt: >-
-    Criado em 2026-12-21. Mãe de Maria Nunes (P-0169), nomeada como "sua mulher Anna Frz" (Fernandes) de Amaro Nunes no casamento da filha em Viana a 9 de fevereiro de 1711 (PAR-0177); octavó de Juan (por dois caminhos, através de Mathilde Maria de Jesus, P-0027). Nacionalidade deixada em branco de propósito (só morada).
+    Criado em 2026-12-21. Mãe de Maria Nunes (P-0169), nomeada como "sua mulher Anna Frz" (Fernandes) de Amaro Nunes no casamento da filha em Viana a 9 de fevereiro de 1711 (PAR-0177); eneavó de Juan (por dois caminhos, através de Mathilde Maria de Jesus, P-0027).
 - text: >-
     2026-12-22 — DROP fe29857b. Her death is held: [12] August 1731, "veuva que ficou de Amaro Nunes",
     of the Rua da Bandeira, buried on the 13th, her son the priest Antonio Nunes accounting for her will
@@ -60,7 +60,7 @@ notes:
 profile: >-
   ## Identity
 
-  **Anna Fernandes** — written "Anna Frz" (the standard abbreviation of Fernandes) in her daughter Maria Nunes's 1711 Viana marriage, the only record naming her (PAR-0177). [PROVEN record]
+  **Anna Fernandes** — written "Anna Frz" (the standard abbreviation of Fernandes) in her daughter Maria Nunes's 1711 Viana marriage (PAR-0177); she is also named in her son Antonio's 1690 baptism (PAR-0277), her husband's 1724 burial (PAR-0274) and her own 1731 burial (PAR-0276). [PROVEN records]
 
   - **Relationship:** mother of Maria Nunes (P-0169), maternal grandmother of João Rodrigues de Mello (P-0066); Juan's 8×-great-grandmother twice over. [derived from families F-0086, F-0085, F-0032 and onward]
 
@@ -72,7 +72,7 @@ profile: >-
 
   ## Open questions
 
-  - Her baptism, marriage and death; her daughter's baptism. [OPEN] [RESOLVED 2026-12-22: died August 1731 (PAR-0276).]
+  - Her baptism, marriage and death; her daughter's baptism. [RESOLVED 2026-12-22: died August 1731 (PAR-0276).]
 
   ## Sources held (this repository)
 
@@ -80,9 +80,9 @@ profile: >-
 profile_pt: >-
   ## Identidade
 
-  **Anna Fernandes** — escrita "Anna Frz" (a abreviatura habitual de Fernandes) no casamento da filha Maria Nunes em Viana em 1711, o único registo que a nomeia (PAR-0177). [PROVEN record]
+  **Anna Fernandes** — escrita "Anna Frz" (a abreviatura habitual de Fernandes) no casamento da filha Maria Nunes em Viana em 1711 (PAR-0177); é também nomeada no batismo do filho Antonio em 1690 (PAR-0277), no enterro do marido em 1724 (PAR-0274) e no seu próprio enterro em 1731 (PAR-0276). [PROVEN records]
 
-  - **Parentesco:** mãe de Maria Nunes (P-0169), avó materna de João Rodrigues de Mello (P-0066); octavó de Juan por dois caminhos. [derivado das famílias F-0086, F-0085, F-0032 e seguintes]
+  - **Parentesco:** mãe de Maria Nunes (P-0169), avó materna de João Rodrigues de Mello (P-0066); eneavó de Juan por dois caminhos. [derivado das famílias F-0086, F-0085, F-0032 e seguintes]
 
   - **Marido:** Amaro Nunes (P-0170). **Morada:** a Rua da Bandeira, Viana, em 1711. Não se declara naturalidade; não se atribui nacionalidade. [PROVEN para a morada]
 
@@ -92,7 +92,7 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - O batismo, o casamento e a morte dela; o batismo da filha. [OPEN] [RESOLVIDO em 2026-12-22: faleceu em agosto de 1731 (PAR-0276).]
+  - O batismo, o casamento e a morte dela; o batismo da filha. [RESOLVIDO em 2026-12-22: faleceu em agosto de 1731 (PAR-0276).]
 
   ## Fontes guardadas (neste repositório)
 

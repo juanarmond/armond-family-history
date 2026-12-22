@@ -28,17 +28,13 @@ repository:
   image: DigitArq viewer idx 25, frame m00161, fileId 61483845
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/003/0002, viewer idx 25, frame m00161, fileId 61483845.
-    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-silva-anna-filha-jose-quiteria-obito-1805-gueifaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0204-anna-silva-death-1805-gueifaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-silva-anna-filha-jose-quiteria-obito-1805-gueifaes.md),
-  read on the retrieval side by a range reader only and not re-read on screen there; not re-read here.
-  " / " marks a line break; [uncertain: …] and [illegible] are the reader's marks.]
+  not re-read on the image by either side. " / " marks a line break; [uncertain: …] and [illegible] are
+  the reader's marks.]
 
 
   [margin: "Pagou tudo 240"] "Anna filha Legitima de Jozé da Silva, / e de sua molher Guiteria Domingas
@@ -46,17 +42,6 @@ transcription: >-
   onze dias do mêz d'Agosto de mil / e oito centos e sinco, e esta sepultada / dentro desta Igreja de
   São Faustino / de Gueifaens, e por verdade fiz este asen- / to dia mêz, e anno, era ut supra. / O Abb.e
   Manoel da S.a Neves"
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-silva-anna-filha-jose-quiteria-obito-1805-gueifaes.md),
-  lida do lado da recolha só por um leitor de intervalo e não relida no ecrã ali; não relida aqui. " /
-  " marca mudança de linha; [uncertain: …] e [illegible] são marcas do leitor.]
-
-
-  [margin: "Pagou tudo 240"] "Anna filha Legitima de Jozé da Silva, / e de sua molher Guiteria Domingas
-  / dos [incerto: Reis] da Aldeia da Costela, falesceo / da vida prezente sendo de menor idade / aos onze
-  dias do mêz d'Agosto de mil / e oito centos e sinco, e esta sepultada / dentro desta Igreja de São Faustino
-  / de Gueifaens, e por verdade fiz este asen- / to dia mêz, e anno, era ut supra. / O Abb.e Manoel da
-  S.a Neves"
 reading_reliability: complete
 abstract: >-
   Anna, a minor, daughter of Jozé da Silva and Guiteria Domingas dos [Reis], of the Aldeia da Costela,
@@ -65,7 +50,7 @@ abstract: >-
 abstract_pt: >-
   Anna, menor, filha de Jozé da Silva e Guiteria Domingas dos [Reis], da Aldeia da Costela, faleceu a
   11 de agosto de 1805 e foi sepultada na igreja de Gueifães. A Anna batizada a 22 de julho de 1804 (PAR-0201).
-  Irmão/irmã de Justino da Silva (P-0111); filho(a) documentado(a) de F-0088.
+  Irmã de Justino da Silva (P-0111); filha documentada de F-0088.
 reliability:
   assessment: >-
     Original register entry; primary and direct for the death and the parents named. Read on the retrieval
@@ -87,9 +72,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filho colateral documentado).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

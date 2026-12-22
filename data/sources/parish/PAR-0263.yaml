@@ -28,42 +28,29 @@ repository:
   image: ADB digital image, frame 00026
   catalogue_reference: >-
     Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00026, baptisms 0003,
-    right page, 4th entry. Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced
-    on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-child-goncalo-jorge-baptism-1672-ruivaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    right page, 4th entry.
   repository_path: evidence/parish/PAR-0263-child-goncalo-jorge-baptism-1672-ruivaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  made by its reader sub-agent and not re-read on screen there or here. " / " marks a line break; [uncertain:
-  …] and [illegible] are the reader's marks.]
+  not re-read on the image by either side. " / " marks a line break; [uncertain: …] and [illegible] are
+  the reader's marks.]
 
 
   "Aos [illegible] de [illegible] de mil e seisc.tos setenta e dous bau-/tizei a [illegible] f.[º?] de
   G.lo Jorge de Ruivais, e de sua / m.er M.a Glz forão padrinhos João [illegible] [uncertain: Pinto] de
   Ruivais / e Isabel Jorge m.er de D.os A.º de Lama Longa dia ut / sup." (after 26 Mar 1672; child's name
   illegible) †
-transcription_pt: >-
-  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  feita pelo seu leitor auxiliar e não relida no ecrã ali nem aqui. " / " marca mudança de linha; [uncertain:
-  …] e [illegible] são marcas do leitor.]
-
-
-  "Aos [ilegível] de [ilegível] de mil e seisc.tos setenta e dous bau-/tizei a [ilegível] f.[º?] de G.lo
-  Jorge de Ruivais, e de sua / m.er M.a Glz forão padrinhos João [ilegível] [incerto: Pinto] de Ruivais
-  / e Isabel Jorge m.er de D.os A.º de Lama Longa dia ut / sup." (after 26 Mar 1672; child's name illegible)
-  †
 reading_reliability: partial
 abstract: >-
   Baptism at Ruivães on a day of 1672 after 26 March of a child (name illegible), son of Gonçalo Jorge
-  of Ruivães and Maria Gonçalves. The child's name and the day are illegible. A sister/brother of Gonçalo
-  Rodrigues (P-0088); documented child of F-0079.
+  of Ruivães and Maria Gonçalves. The child's name and the day are illegible. A brother of Gonçalo Rodrigues
+  (P-0088); documented child of F-0079.
 abstract_pt: >-
   Batismo em Ruivães a um dia de 1672 depois de 26 de março de a child (name illegible), filho de Gonçalo
-  Jorge de Ruivães e Maria Gonçalves. O nome da criança e o dia são ilegíveis. Irmão/irmã de Gonçalo Rodrigues
-  (P-0088); filho(a) documentado(a) de F-0079.
+  Jorge de Ruivães e Maria Gonçalves. O nome da criança e o dia são ilegíveis. Irmão de Gonçalo Rodrigues
+  (P-0088); filho documentado de F-0079.
 reliability:
   assessment: >-
     Original register entry; primary and direct for the baptism and the parents named.
@@ -83,9 +70,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filho colateral documentado).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

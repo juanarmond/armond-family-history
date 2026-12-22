@@ -6,44 +6,73 @@ partners:
   - person_id: P-0218
     role: spouse
 partner_relationship:
-  status: strong-evidence
+  status: confirmed
   source_ids:
     - PAR-0244
+    - PAR-0242
   notes:
     - text: >-
         Named together in the marriage of their child André Domingues (PAR-0244); their own marriage is
         not located.
       text_pt: >-
-        Nomeados juntos no casamento do filho/filha André Domingues (PAR-0244); o casamento deles não
-        está localizado.
+        Nomeados juntos no casamento do filho André Domingues (PAR-0244); o casamento deles não está localizado.
+    - text: >-
+        2026-12-22 — raised from strong-evidence to confirmed: named as a couple in their son André's
+        own 1773 marriage, "José Domingues e de sua mulher Maria Francisca do Lugar de Gondumar"
+        (PAR-0244), and again as the paternal grandparents in their granddaughter Jozefa's 1780 baptism,
+        "Avos Paternos José Domingues, e Maria Francisca, do Lugar de Gondumar" (PAR-0242) — a child's
+        marriage plus a grandchild's baptism. Their own marriage is still not located.
+      text_pt: >-
+        2026-12-22 — elevado de strong-evidence a confirmed: nomeados como casal no próprio casamento do
+        filho André em 1773, "José Domingues e de sua mulher Maria Francisca do Lugar de Gondumar"
+        (PAR-0244), e de novo como avós paternos no batismo da neta Jozefa em 1780, "Avos Paternos José
+        Domingues, e Maria Francisca, do Lugar de Gondumar" (PAR-0242) — o casamento de um filho e o
+        batismo de uma neta. O casamento deles continua por localizar.
 children:
   - person_id: P-0149
     parent_relationships:
       - parent_id: P-0217
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0244
+          - PAR-0242
         notes:
           - text: >-
               Stated once, as parents in André Domingues's marriage (PAR-0244): informant-reported, strong-evidence
-              by the repository's rule for a single act.
+              by the repository's rule for a single act. [Superseded 2026-12-22: confirmed, see below.]
             text_pt: >-
               Declarado uma vez, como pais no casamento de André Domingues (PAR-0244): de declarante,
               strong-evidence pela regra do repositório para um só assento.
+              [Superado em 2026-12-22: confirmado, ver abaixo.]
+          - text: >-
+              2026-12-22 — raised from strong-evidence to confirmed: the parentage is not stated once
+              only, as written above — the 1780 baptism of André's daughter Jozefa names "Avos Paternos
+              José Domingues, e Maria Francisca, do Lugar de Gondumar" (PAR-0242), consistent with
+              André's own marriage (PAR-0244): his own marriage plus his child's baptism.
+            text_pt: >-
+              2026-12-22 — elevado de strong-evidence a confirmed: a filiação não é declarada uma só
+              vez, como acima se diz — o batismo de 1780 de Jozefa, filha de André, nomeia "Avos
+              Paternos José Domingues, e Maria Francisca, do Lugar de Gondumar" (PAR-0242), em
+              concordância com o próprio casamento de André (PAR-0244): o casamento dele e o batismo de
+              uma filha.
       - parent_id: P-0218
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0244
+          - PAR-0242
         notes:
-          - text: As for the paternal link (PAR-0244).
-            text_pt: Como para o vínculo paterno (PAR-0244).
+          - text: As for the paternal link (PAR-0244, PAR-0242).
+            text_pt: Como para o vínculo paterno (PAR-0244, PAR-0242).
     notes: []
 event_ids: []
 notes:
   - text: >-
-      Created 2026-12-22 (drop fe29857b). Parents of André Domingues (P-0149). Known only from that marriage.
+      Created 2026-12-22 (drop fe29857b). Parents of André Domingues (P-0149). Known only from their son's
+      marriage (PAR-0244), which names them. [Superseded 2026-12-22: also named, as the paternal
+      grandparents, in the 1780 baptism of André's daughter Jozefa (PAR-0242).]
     text_pt: >-
-      Criada em 2026-12-22 (entrega fe29857b). Pais de André Domingues (P-0149). Conhecidos só por esse
-      casamento.
+      Criada em 2026-12-22 (entrega fe29857b). Pais de André Domingues (P-0149). Conhecidos só pelo casamento
+      do filho (PAR-0244), que os nomeia. [Superado em 2026-12-22: também nomeados, como avós paternos, no
+      batismo de Jozefa, filha de André, em 1780 (PAR-0242).]

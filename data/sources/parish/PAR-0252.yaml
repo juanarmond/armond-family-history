@@ -27,17 +27,14 @@ repository:
   image: ADB digital image, frame 01136
   catalogue_reference: >-
     Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/003/0036 (desc 1015539), frame 01136, óbitos 0036,
-    right page, 1st and 3rd entries. Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream
-    and synced on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-vicente-ferreira-botica-obito-1658-ruivaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    right page, 1st and 3rd entries.
   repository_path: evidence/parish/PAR-0252-vicente-ferreira-botica-death-1658-ruivaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
-  are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [First entry:] [margin, partly legible:] "fesselhe no enter-/ro hu' off.o de no-/ve lições cõ nove /
@@ -53,45 +50,31 @@ transcription: >-
   de dous / testões a cada / hu' mais sete / missas rezadas" / "Aos seis de Mayo de mil seiscentos sincoenta
   e oito fal-/leceo Gorge Piz de Ruivaes não fes manda con-/forme disse G.lo Gorge seu anteado / Tem quitação
   / Amaro Dias"
-transcription_pt: >-
-  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
-  são marcas do leitor.]
-
-
-  [First entry:] [margin, partly legible:] "fesselhe no enter-/ro hu' off.o de no-/ve lições cõ nove /
-  p.es mais no mes-/mo [ilegível] / gentar e esmola / de testão [ilegível]" / "Aos 11 de Fev.ro de mil
-  seiscentos sincoenta e oito / falleceo V.te Ferr.a da Botica [incerto: cirurgião e enqueredor des-/te
-  c.o] fes manda de q dara conta seu f.o João Ferr.a / na qual deixou oito mil reis para gastos de sua
-  alma / e deixou sinco missas [incerto: a S. P.o de Braga], sinco / ao S.mo, hua o nome de Jesus e cada
-  sua / a Senhora do Rozario da Botica, e abadia todas [ilegível] / [ilegível] a da abbadia não / Tem
-  quitação / Amaro Dias"
-
-
-  [Third entry:] [margin:] "fesselhe no en-/terro hu' off.o / de nove lições / cõ 4 p.es a seco / cõ esmola
-  de dous / testões a cada / hu' mais sete / missas rezadas" / "Aos seis de Mayo de mil seiscentos sincoenta
-  e oito fal-/leceo Gorge Piz de Ruivaes não fes manda con-/forme disse G.lo Gorge seu anteado / Tem quitação
-  / Amaro Dias"
 reading_reliability: complete
 abstract: >-
   Vicente Ferreira da Botica [surgeon and inquirer of this parish — uncertain] died on 11 February 1658,
   leaving a will of which "dara conta seu f.o João Ferr.a", with legacies to the Senhora do Rosário da
-  Botica. The death of Vicente Ferreira da Botica (P-0162), father of Madalena Dias and great-grandfather
-  of Eusébia Francisca [strong-evidence]. The third entry on the same page records the death on 6 May
+  Botica. The death of Vicente Ferreira da Botica (P-0162) [confirmed: name, place and the son João Ferreira as
+  executor, and his widow Catarina Dias's death ten months later, PAR-0253, as in the 1650 marriage,
+  PAR-0161], father of Madalena Dias and great-grandfather of Eusébia Francisca [strong-evidence for
+  these descent links]. The third entry on the same page records the death on 6 May
   1658 of "Gorge Piz de Ruivaes", who made no will "conforme disse G.lo Gorge seu anteado" — a Gonçalo
   Jorge was his stepson; that he is our Gonçalo Jorge (P-0156) is an inference (the Soutelos namesake
   is the alternative).
 abstract_pt: >-
   Vicente Ferreira da Botica [cirurgião e inquiridor desta freguesia — incerto] faleceu a 11 de fevereiro
   de 1658, deixando manda de que "dara conta seu f.o João Ferr.a", com legados à Senhora do Rosário da
-  Botica. A morte de Vicente Ferreira da Botica (P-0162), pai de Madalena Dias e bisavô de Eusébia Francisca
-  [strong-evidence]. O terceiro assento da mesma página regista a morte, a 6 de maio de 1658, de "Gorge
+  Botica. A morte de Vicente Ferreira da Botica (P-0162) [confirmed: nome, lugar e o filho João Ferreira
+  testamenteiro, e a morte da viúva, Catarina Dias, dez meses depois, PAR-0253, como no casamento de
+  1650, PAR-0161], pai de Madalena Dias e bisavô de Eusébia Francisca [strong-evidence quanto a estes
+  vínculos de ascendência]. O terceiro assento da mesma página regista a morte, a 6 de maio de 1658, de "Gorge
   Piz de Ruivaes", que não fez manda "conforme disse G.lo Gorge seu anteado" — um Gonçalo Jorge era seu
   enteado; que seja o nosso Gonçalo Jorge (P-0156) é inferência (a alternativa é o homónimo de Soutelos).
 reliability:
   assessment: >-
-    Original register entries; primary and direct for the two deaths. Vicente's identification strong-evidence;
-    the stepson's identity an inference.
+    Original register entries; primary and direct for the two deaths. Vicente's identification
+    confirmed, raised from strong-evidence on 2026-12-22
+    (PAR-0161, PAR-0253); the stepson's identity an inference.
   informant: Not named; the family declaring to the priest.
   limitations: None beyond the marks in the transcription.
 digital_file:
@@ -106,10 +89,4 @@ linked_events:
   - E-0246
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

@@ -27,17 +27,13 @@ repository:
   image: ADB digital image, page 34 (frame PT-UM-ADB-PRQ-PBCL42-002-0014_00990)
   catalogue_reference: >-
     Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PBCL42/002/0014, ADB digital image, page 34 (frame PT-UM-ADB-PRQ-PBCL42-002-0014_00990).
-    Filed by the retrieval agent in its 2026-12-21/22 (deepADB) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-fernandes-andre-domingues-maria-luiza-marriage-1773-lama.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0244-andre-domingues-maria-luiza-marriage-1773-lama.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-fernandes-andre-domingues-maria-luiza-marriage-1773-lama.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [margin, fol. 32v] "André D.oz / e Maria Luiza"
@@ -56,43 +52,24 @@ transcription: >-
 
   The priest corrected the third witness in the text ("Antonio Gonçalves da freguezia digo Pedro Domingues
   de Gondumar"); the bride's father of the same name is not a witness.
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-fernandes-andre-domingues-maria-luiza-marriage-1773-lama.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
-
-
-  [margin, fol. 32v] "André D.oz / e Maria Luiza"
-
-
-  [fol. 32v] "Aos dezasete dias do mes de Fevereiro de mil e sete centos e se-/tenta e tres annos na forma
-  do Sagrado Concilio Trident[ino] e Consti-/tuição do Arcebispado Primas se receberão em prezença de
-  mim o Pa-/dre Antonio José da Silva Parocho desta freguezia do Sal-/vador da Lama e de muita mais gente
-  André Domingues / filho legitimo de José Domingues e de sua mulher Maria / Francisca do Lugar de Gondumar
-  desta freguezia do Salvador / [fol. 33] da Lama com Maria Luiza filha legitima de / Antonio Gonçalves
-  e de Maria Loureira da freguezia de São Vicente / de Areas receberão as benções sendo testemunhas prezentes
-  Manoel / Francisco do lugar da Lama, e José Domingues assistente na caza de / Azevedo, e Antonio Gonçalves
-  da freguezia digo Pedro Domingues / de Gondumar que todos assignarão e para constar fis este assento
-  era / ut supra // O Par.o Antonio José da Silva // Manoel Fr.co // [incerto: Pedro D.es] // João Domingues"
-
-
-  The priest corrected the third witness in the text ("Antonio Gonçalves da freguezia digo Pedro Domingues
-  de Gondumar"); the bride's father of the same name is not a witness.
 reading_reliability: complete
 abstract: >-
   On 17 February 1773 at Salvador da Lama André Domingues, son of José Domingues and Maria Francisca of
   the lugar de Gondumar, married Maria Luiza, daughter of Antonio Gonçalves and Maria Loureira of the
-  parish of São Vicente de Areias. The marriage of André Domingues (P-0149) and Maria Luiza (P-0150) [strong-evidence:
-  names and lugar, as in their daughters' records 1780–1804].
+  parish of São Vicente de Areias. The marriage of André Domingues (P-0149) and Maria Luiza (P-0150) [confirmed:
+  the four parents named are exactly the grandparents, with the same places, of their daughter Jozefa's
+  1780 baptism (PAR-0242); names and lugar as in their daughters' records 1780–1804].
 abstract_pt: >-
   A 17 de fevereiro de 1773, no Salvador da Lama, André Domingues, filho de José Domingues e Maria Francisca,
   do lugar de Gondumar, casou com Maria Luiza, filha de Antonio Gonçalves e Maria Loureira, da freguesia
-  de São Vicente de Areias. O casamento de André Domingues (P-0149) e Maria Luiza (P-0150) [strong-evidence:
-  nomes e lugar, como nos registos das filhas 1780–1804].
+  de São Vicente de Areias. O casamento de André Domingues (P-0149) e Maria Luiza (P-0150) [confirmed:
+  os quatro pais nomeados são exatamente os avós, com os mesmos lugares, do batismo da filha Jozefa em
+  1780 (PAR-0242); nomes e lugar como nos registos das filhas 1780–1804].
 reliability:
   assessment: >-
     Original register entry; primary and direct for the marriage and the parents named. Identification
-    with P-0149 × P-0150 strong-evidence.
+    with P-0149 × P-0150 confirmed, raised from strong-evidence on 2026-12-22 (the four parents named
+    match the grandparents of PAR-0242).
   informant: The parties and witnesses before the priest.
   limitations: None beyond the marks in the transcription.
 digital_file:
@@ -113,10 +90,4 @@ linked_events:
   - E-0241
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

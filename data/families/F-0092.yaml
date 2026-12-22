@@ -12,16 +12,16 @@ partner_relationship:
   notes:
     - text: >-
         Married at Gueifães on 28 November 1770 (PAR-0213, event E-0215), the act read on the image; she
-        died his wife in 1794 (PAR-0214).
+        probably died his wife in 1794 (PAR-0214).
       text_pt: >-
         Casaram em Gueifães a 28 de novembro de 1770 (PAR-0213, evento E-0215), assento lido na imagem;
-        ela morreu mulher dele em 1794 (PAR-0214).
+        ela provavelmente morreu mulher dele em 1794 (PAR-0214).
 children:
   - person_id: P-0177
     parent_relationships:
       - parent_id: P-0182
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0216
           - PAR-0200
@@ -29,15 +29,29 @@ children:
         notes:
           - text: >-
               Roza's 1773 baptism names these parents (PAR-0216); that she is Roza Maria Angélica is strong-evidence
+              [superseded 2026-12-22: confirmed, see below]
               (the couple's only Roza 1770–1789), and her daughter's 1802 baptism and 1824 marriage name
               Jeronimo Martins × Maria da Silva as the maternal grandparents (PAR-0200, PAR-0186).
             text_pt: >-
               O batismo de Roza em 1773 nomeia estes pais (PAR-0216); que seja Roza Maria Angélica é strong-evidence
+              [superado em 2026-12-22: confirmado, ver abaixo]
               (a única Roza do casal 1770–1789), e o batismo da filha em 1802 e o casamento em 1824 nomeiam
               Jeronimo Martins × Maria da Silva como avós maternos (PAR-0200, PAR-0186).
+          - text: >-
+              2026-12-22 — raised from strong-evidence to confirmed: Roza's 1773 baptism (PAR-0216), her
+              daughter's 1802 baptism (PAR-0200) and her daughter's 1824 marriage (PAR-0186)
+              independently name Jeronimo Martins × Maria da Silva as her parents, and a read of all the
+              couple's baptisms from their marriage in November 1770 to February 1789 finds only one
+              Roza — a window she must fall in, having borne a child in 1802.
+            text_pt: >-
+              2026-12-22 — elevado de strong-evidence a confirmed: o batismo de Roza em 1773 (PAR-0216),
+              o batismo da filha em 1802 (PAR-0200) e o casamento da filha em 1824 (PAR-0186) nomeiam,
+              de forma independente, Jeronimo Martins × Maria da Silva como pais dela, e a leitura de
+              todos os batismos do casal desde o casamento, em novembro de 1770, até fevereiro de 1789
+              só encontra uma Roza — janela em que tem de cair, pois teve uma filha em 1802.
       - parent_id: P-0183
         relationship_type: biological
-        status: strong-evidence
+        status: confirmed
         source_ids:
           - PAR-0216
           - PAR-0200

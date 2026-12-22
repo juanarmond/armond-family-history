@@ -28,28 +28,13 @@ repository:
   image: DigitArq viewer idx 30, frame m0146, fileId 61485652
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/003/0001O, viewer idx 30, frame m0146, fileId 61485652.
-    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-silva-antonia-filha-justino-obito-1836-gueifaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0195-antonia-silva-death-1836-gueifaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-silva-antonia-filha-justino-obito-1836-gueifaes.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
-
-
-  "Antonia filha Legitima de Justino da Silva, e de / sua mulher Maria Angelica do Lugar de monixe / desta
-  freguezia de São de Gueifaens faleceo da vida / prezente sendo de menor idade aos Vinte e Sinco / dias
-  do mez d'Outubro, e anno de mil oito Sentos / e trinta e seis, e foi sepultada dentro desta / Igreja
-  de Gueifaens, e de que para constar fiz / este assento, que assinei dia, mez, e anno era / ut supra.
-  / O Abb.e Fr. Manoel da S.a Neves."
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-silva-antonia-filha-justino-obito-1836-gueifaes.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   "Antonia filha Legitima de Justino da Silva, e de / sua mulher Maria Angelica do Lugar de monixe / desta
@@ -65,7 +50,7 @@ abstract: >-
 abstract_pt: >-
   Antonia, menor, filha de Justino da Silva e Maria Angélica, faleceu a 25 de outubro de 1836 e foi sepultada
   na igreja de Gueifães. Muito provavelmente a Antonia nascida a 15 de fevereiro de 1835 (PAR-0191) [INFERRED].
-  Irmão/irmã de Antonio da Silva Ferreira (P-0036); filho(a) documentado(a) de F-0055.
+  Irmã de Antonio da Silva Ferreira (P-0036); filha documentada de F-0055.
 reliability:
   assessment: Original register entry; primary and direct for the death and the parents named.
   informant: Not named; the family declaring to the priest.
@@ -84,9 +69,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filho colateral documentado).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

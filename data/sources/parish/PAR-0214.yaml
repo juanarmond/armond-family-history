@@ -28,42 +28,30 @@ repository:
   image: DigitArq viewer idx 10, frame m00146, fileId 61483892
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/003/0002, viewer idx 10, frame m00146, fileId 61483892.
-    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-martins-maria-silva-mulher-jeronimo-obito-1794-gueifaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0214-maria-silva-death-1794-gueifaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-martins-maria-silva-mulher-jeronimo-obito-1794-gueifaes.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [margin: "Seu Marido / lhe mandou / fazer 3 officios / de 5 Padres / pg"] "Maria da S.a Mulher de Geronimo
   / [uncertain: Mrz] faleceo da vida prezente Com / todos os Sacramentos aos vinte dias do / Mes de Março
   de mil e Sete Sentos e / Noventa e quatro, esta Sepultada / dentro desta Ig.a de S. Faustino de / Gueyfaens
   e por Verdade fiz este a- / Sento dia mes e anno era ut / supra / O Abb.e Fr. Joze da Costa Guim.es"
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-martins-maria-silva-mulher-jeronimo-obito-1794-gueifaes.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
-
-
-  [margin: "Seu Marido / lhe mandou / fazer 3 officios / de 5 Padres / pg"] "Maria da S.a Mulher de Geronimo
-  / [incerto: Mrz] faleceo da vida prezente Com / todos os Sacramentos aos vinte dias do / Mes de Março
-  de mil e Sete Sentos e / Noventa e quatro, esta Sepultada / dentro desta Ig.a de S. Faustino de / Gueyfaens
-  e por Verdade fiz este a- / Sento dia mes e anno era ut / supra / O Abb.e Fr. Joze da Costa Guim.es"
 reading_reliability: complete
 abstract: >-
   Maria da Silva, wife of Geronimo [Martins], died with all the sacraments on 20 March 1794 and was buried
   in the church of Gueifães; her husband had three offices of five priests said. The death of the mother
-  of Roza Maria Angélica (P-0177), at forty-four [from her 1749 baptism, PAR-0218].
+  of Roza Maria Angélica (P-0177) [strong-evidence: only the husband's forename is secure, and no
+  lugar is given], at forty-four [from her 1749 baptism, PAR-0218].
 abstract_pt: >-
   Maria da Silva, mulher de Geronimo [Martins], faleceu com todos os sacramentos a 20 de março de 1794
   e foi sepultada na igreja de Gueifães; o marido mandou fazer três ofícios de cinco padres. A morte da
-  mãe de Roza Maria Angélica (P-0177), aos quarenta e quatro anos [pelo batismo de 1749, PAR-0218].
+  mãe de Roza Maria Angélica (P-0177) [strong-evidence: só o nome próprio do marido é seguro, e não
+  se dá lugar], aos quarenta e quatro anos [pelo batismo de 1749, PAR-0218].
 reliability:
   assessment: >-
     Original register entry; primary and direct for the death and the husband named; the husband's surname
@@ -82,10 +70,4 @@ linked_events:
   - E-0219
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

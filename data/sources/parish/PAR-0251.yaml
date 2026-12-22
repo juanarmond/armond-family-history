@@ -25,25 +25,14 @@ repository:
   image: ADB digital image, frame 01131
   catalogue_reference: >-
     Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/003/0036 (desc 1015539), frame 01131, óbitos 0036,
-    right page, 2nd entry. Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced
-    on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-pedro-francisco-obito-1654-ruivaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    right page, 2nd entry.
   repository_path: evidence/parish/PAR-0251-pedro-francisco-death-1654-ruivaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
-  are the reader's marks.]
-
-
-  "Aos onze de Abril de mil seiscentos sincoenta e quatro / falleceo P.o Fr.co de santalocaya fes manda
-  de q dara conta / seu f.o João Fr.co / Tem quitação / Amaro Dias" [margin: funeral offices, partly legible]
-transcription_pt: >-
-  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
-  são marcas do leitor.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   "Aos onze de Abril de mil seiscentos sincoenta e quatro / falleceo P.o Fr.co de santalocaya fes manda
@@ -51,15 +40,19 @@ transcription_pt: >-
 reading_reliability: complete
 abstract: >-
   Pedro Francisco of Santa Leocádia (written "santalocaya") died on 11 April 1654; he made a will, "de
-  q dara conta seu f.o João Fr.co". The death of Pedro Francisco (P-0160), father of João Francisco (P-0158)
-  and grandfather of Eusébia Francisca [strong-evidence: name, lugar and the son named as executor].
+  q dara conta seu f.o João Fr.co". The death of Pedro Francisco (P-0160) [confirmed: name, lugar and the son João
+  Francisco named as executor, as in the 1650 marriage, PAR-0161], father of João Francisco (P-0158)
+  and grandfather of Eusébia Francisca [strong-evidence for these descent links].
 abstract_pt: >-
   Pedro Francisco, de Santa Leocádia ("santalocaya"), faleceu a 11 de abril de 1654; fez manda, "de q
-  dara conta seu f.o João Fr.co". A morte de Pedro Francisco (P-0160), pai de João Francisco (P-0158)
-  e avô de Eusébia Francisca [strong-evidence: nome, lugar e o filho nomeado testamenteiro].
+  dara conta seu f.o João Fr.co". A morte de Pedro Francisco (P-0160) [confirmed: nome, lugar e o filho João Francisco
+  nomeado testamenteiro, como no casamento de 1650, PAR-0161], pai de João Francisco (P-0158) e avô de
+  Eusébia Francisca [strong-evidence quanto a estes vínculos de ascendência].
 reliability:
   assessment: >-
-    Original register entry; primary and direct for the death and the son named. Identification strong-evidence.
+    Original register entry; primary and direct for the death and the son named. Identification of the decedent with P-0160
+    confirmed, raised from strong-evidence on 2026-12-22 (name, lugar and the son João Francisco as
+    executor, matching PAR-0161); his place in the descent stays strong-evidence.
   informant: Not named; the family declaring to the priest.
   limitations: None beyond the marks in the transcription.
 digital_file:
@@ -74,10 +67,4 @@ linked_events:
   - E-0245
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

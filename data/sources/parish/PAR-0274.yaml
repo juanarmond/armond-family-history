@@ -28,32 +28,13 @@ repository:
     DigitArq viewer image 56 (PT-ADVCT-PRQ-PVCT43-003-00004_m0060.jpg), fileId 52878887
   catalogue_reference: >-
     Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT43/003/00004, viewer image 56 (fileId 52878887).
-    Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-silva-xavier-mello-amaro-nunes-obito-1724-viana.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0274-amaro-nunes-death-1724-viana.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
-  are the reader's marks.]
-
-
-  [margin:] "Registou na / visita or-/dinaria de / Braga de / 29 de Dezbr.o / de 1725 / Pinh[eir]o" /
-  "Amaro Nunes cazado que de prezente era com Anna Fernan-/des da Rua da Bandeira freguezes desta Igreja
-  Matris fale-/ceo com todos os Sacramentos em trinta e hum do mes de Ja-/neiro de mil e sete centos e
-  vinte e quatro annos sepultouce / na Igreja Matris, fes testamento em que deixou se lhe di-/cecem vinte
-  Missas no altar do Santo Christo, no dia de seu / falicimento de esmolla de cento e vinte reis, e mais
-  sacenta / Missas ditas em qualquer parte de esmolla de tostam, e mais / se lhe dicece hua Missa em todas
-  as quartas feiras de hum / anno em a Capella de Santo Andre do monte desta villa. Seus / testamenteiros
-  seu filho o padre Antonio Nunes e a dita sua / mulher da Rua da Bandeira daram conta de que fis este
-  / asento Viana dia mes e anno ut supra. // O Conego Cura Manoel Pinheiro Lima"
-transcription_pt: >-
-  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
-  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
-  são marcas do leitor.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [margin:] "Registou na / visita or-/dinaria de / Braga de / 29 de Dezbr.o / de 1725 / Pinh[eir]o" /
@@ -70,8 +51,10 @@ abstract: >-
   Amaro Nunes, then married to Anna Fernandes, of the Rua da Bandeira, died with all the sacraments on
   31 January 1724 and was buried in the Igreja Matriz; he made a will leaving twenty masses at the altar
   of the Santo Cristo, sixty more, and a Wednesday mass for a year at the chapel of Santo André do Monte;
-  his executors were "seu filho o padre Antonio Nunes e a dita sua mulher". The death of Amaro Nunes (P-0170),
-  father of Maria Nunes [strong-evidence: the couple and the street of the 1711 marriage, PAR-0177]. The
+  his executors were "seu filho o padre Antonio Nunes e a dita sua mulher". The death of Amaro Nunes (P-0170)
+  [confirmed: the wife and the street of the 1711 marriage, PAR-0177, and the son Antonio baptised to
+  the couple in 1690, PAR-0277], father of Maria Nunes [strong-evidence: her 1711 marriage alone names
+  her parents]. The
   priest Antonio Nunes is Maria Nunes's brother, baptised 1690 (PAR-0277). The same death is entered again
   in the Arcipreste's register (PAR-0275).
 abstract_pt: >-
@@ -79,7 +62,9 @@ abstract_pt: >-
   31 de janeiro de 1724 e foi sepultado na Igreja Matriz; fez testamento deixando vinte missas no altar
   do Santo Cristo, mais sessenta, e uma missa às quartas-feiras durante um ano na capela de Santo André
   do Monte; testamenteiros "seu filho o padre Antonio Nunes e a dita sua mulher". A morte de Amaro Nunes
-  (P-0170), pai de Maria Nunes [strong-evidence: o casal e a rua do casamento de 1711, PAR-0177]. O padre
+  (P-0170) [confirmed: a mulher e a rua do casamento de 1711, PAR-0177, e o filho Antonio batizado ao
+  casal em 1690, PAR-0277], pai de Maria Nunes [strong-evidence: só o casamento dela, de 1711, lhe nomeia
+  os pais]. O padre
   Antonio Nunes é irmão de Maria Nunes, batizado em 1690 (PAR-0277). A mesma morte é lançada de novo no
   livro do Arcipreste (PAR-0275).
 reliability:
@@ -99,10 +84,4 @@ linked_events:
   - E-0248
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

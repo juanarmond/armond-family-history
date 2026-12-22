@@ -31,17 +31,13 @@ repository:
   image: DigitArq viewer idx 49, frame m0804, fileId 62402338
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PVCD18/001/0003, viewer idx 49, frame m0804, fileId 62402338.
-    Filed by the retrieval agent in its 2026-12-21/22 (deepD) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-reis-quiteria-filha-silvestre-baptism-1782-mosteiro.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0219-quiteria-reis-baptism-1782-mosteiro.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-reis-quiteria-filha-silvestre-baptism-1782-mosteiro.md),
-  re-read on screen by the retrieval side's coordinating agent; not re-read here. " / " marks a line break;
-  [uncertain: …] and [illegible] are the reader's marks.]
+  re-read on the image by the retrieval side; not re-read here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
 
 
   [top right] "51 · S. Tomaz [uncertain]"
@@ -53,24 +49,6 @@ transcription: >-
   / desta freguezia. Nasceo aos quinze dias do mes de Mayo / do Anno de mil sete centos oitenta e dois,
   foi baptizada e pos- / to os Santos Oleos por mim o Parocho abaixo assignado aos de- / zaseis dias do
   mesmo mes e anno. Foram Padrinhos Domingos / Luis, e Maria Domingues da Silva mulher de Antonio [uncertain:
-  Velante] / ambos desta mesma freguezia; foram testemunhas Joze More- / ira da Costa e Bento Joze da
-  Costa ambos assistentes nesta / freguezia era ut supra / O Abb.e Manoel Francisco Martins / Joze M.ra
-  da Costa / Bento Joze da Costa"
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-reis-quiteria-filha-silvestre-baptism-1782-mosteiro.md),
-  relida no ecrã pelo agente coordenador do lado da recolha; não relida aqui. " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
-
-
-  [top right] "51 · S. Tomaz [uncertain]"
-
-
-  "Guiteria filha Legitima de Sylvestre Joze dos Reis / e de sua mulher Custodia Domingues da Aldeya de
-  [incerto: Cazello / Carello] / desta freguezia de Sam Gonçalo de Mosteyro netta pella / parte Paterna
-  de Avos incognitos, e pella parte Materna / netta de Manoel da Costa e de sua mulher Anna Domingues
-  / desta freguezia. Nasceo aos quinze dias do mes de Mayo / do Anno de mil sete centos oitenta e dois,
-  foi baptizada e pos- / to os Santos Oleos por mim o Parocho abaixo assignado aos de- / zaseis dias do
-  mesmo mes e anno. Foram Padrinhos Domingos / Luis, e Maria Domingues da Silva mulher de Antonio [incerto:
   Velante] / ambos desta mesma freguezia; foram testemunhas Joze More- / ira da Costa e Bento Joze da
   Costa ambos assistentes nesta / freguezia era ut supra / O Abb.e Manoel Francisco Martins / Joze M.ra
   da Costa / Bento Joze da Costa"
@@ -115,10 +93,4 @@ linked_events:
   - E-0207
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

@@ -33,10 +33,7 @@ repository:
     image 0115
   catalogue_reference: >-
     Culturaçores SMG-PV-MAEDEDEUS-B-1770-1790 (Mãe de Deus baptisms, 1770–1790; BPARPD PT/BPARPD/PRQ/PPVÇ05/001/0008),
-    image 0115. Filed by the retrieval agent in its 2026-12-21/22 (lineC2) stream and synced on 2026-12-22
-    (handoff fe29857b…); read in place at the producer's evidence/images/rec-muniz-manoel-elder-baptism-1776-maededeus.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
+    image 0115.
   repository_path: evidence/parish/PAR-0220-manoel-muniz-baptism-1776-maededeus.jpg
 access_date: '2026-12-22'
 language: pt
@@ -44,28 +41,6 @@ transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-muniz-manoel-elder-baptism-1776-maededeus.md),
   checked 2026-12-22 on the image here (names, dates and filiation agree). " / " marks a line break; [uncertain:
   …] and [illegible] are the reader's marks.]
-
-
-  [beside the folio number, top right: a short note, illegible — probably a later certidão note]
-
-
-  "Manoel filho de Joam Monis de Bitancourt / natural da parochial do Devino Espirito Santo / lugar da
-  Maya, e de sua mulher Maria de Mede-/yros natural desta Igreja parochial da Senhora / May de Deos lugar
-  da Povoação, donde sam fre-/gueses, e moradores na Lomba do Bottam; nasceo / em os quinze dias do mes
-  de Outubro de mil sete cen-/tos setenta e seis annos; foi baptizado em os dezase-/is dias do ditto mes
-  em caza pella Parteyra des-/te lugar Joseffa Affonço, e lhe pus os Santos / Oleos em os vinte e seis
-  dias do ditto mes e era / nesta ditta Igreja parochial de seus pais por / mim Cura della Antonio de
-  Medeyros Araujo / e para constar fis este termo, que assigney / com as testemunhas Manoel Carreyro de
-  Mel-/lo e seu filho Andre de Mello deste ditto / lugar dia mes e era ut supra. / O Cura Ant.o de Med.os
-  Araujo / M.el Carr.o de Mello / Andre de Mello"
-
-
-  No godparents are named (an emergency home baptism, completed by the curate with the holy oils). The
-  midwife's surname reads "Affonço" (Affonso).
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-muniz-manoel-elder-baptism-1776-maededeus.md),
-  conferida em 2026-12-22 na imagem (nomes, datas e filiação concordam). " / " marca mudança de linha;
-  [uncertain: …] e [illegible] são marcas do leitor.]
 
 
   [beside the folio number, top right: a short note, illegible — probably a later certidão note]
@@ -92,7 +67,7 @@ abstract: >-
   church on 26 October by the curate Antonio de Medeyros Araujo. Very probably the baptism of the elder
   Manoel Muniz Bitancourt (P-0082) [strong-evidence]: his 1796 marriage names the same parents, João Munis
   (dead) and Maria de Medeyros, and he is the couple's only Manoel in the books of 1760–1790. His burial
-  "aged 50" in 1819 understated his age by about seven years.
+  "aged 50" in 1819 overstated his age by about seven years (he was 43).
 abstract_pt: >-
   Manoel, nascido a 15 de outubro de 1776, filho de João Monis de Bitancourt, natural do Divino Espírito
   Santo (Maia), e de sua mulher Maria de Medeyros, natural de Mãe de Deus, fregueses moradores na Lomba
@@ -100,7 +75,7 @@ abstract_pt: >-
   os santos óleos na igreja a 26 de outubro pelo cura Antonio de Medeyros Araujo. Muito provavelmente
   o batismo do velho Manoel Muniz Bitancourt (P-0082) [strong-evidence]: o casamento de 1796 nomeia os
   mesmos pais, João Munis (defunto) e Maria de Medeyros, e é o único Manoel do casal nos livros de 1760–1790.
-  O enterro "de 50 anos" em 1819 diminuía a idade em cerca de sete anos.
+  O enterro "de 50 anos" em 1819 aumentava a idade em cerca de sete anos (tinha 43).
 reliability:
   assessment: >-
     Original register entry; primary and direct for the birth, the baptism and the parents named. Identification
@@ -121,10 +96,4 @@ linked_events:
   - E-0221
 linked_places: []
 private: false
-notes:
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
+notes: []

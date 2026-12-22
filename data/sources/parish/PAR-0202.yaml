@@ -28,34 +28,13 @@ repository:
   image: DigitArq viewer idx 6, frame m00662, fileId 61483951
   catalogue_reference: >-
     Arquivo Distrital do Porto, PT/ADPRT/PRQ/PMAI06/001/0003, viewer idx 6, frame m00662, fileId 61483951.
-    Filed by the retrieval agent in its 2026-12-21/22 (lineD2) stream and synced on 2026-12-22 (handoff
-    fe29857b…); read in place at the producer's evidence/images/rec-bohrer-silva-antonio-filho-jose-quiteria-baptism-1808-gueifaes.jpg
-    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
-    2026-12-22.
   repository_path: evidence/parish/PAR-0202-antonio-silva-baptism-1808-gueifaes.jpg
 access_date: '2026-12-22'
 language: pt
 transcription: >-
   [Transcription after the retrieval side's whole reading (its dossier rec-bohrer-silva-antonio-filho-jose-quiteria-baptism-1808-gueifaes.md),
-  read on the retrieval side by a range reader only and not re-read on screen there; not re-read here.
-  " / " marks a line break; [uncertain: …] and [illegible] are the reader's marks.]
-
-
-  "Antonio filho Legitimo de Jozé da Silva, / e de sua mulher Guiteria Domingues / dos Reis do lugar da
-  Costela desta freguezia de São / Faustino de Gueifaens. Neto Paterno de João / da Silva, e de sua mulher
-  Roza Maria da Silva / desta freguezia de Gueifaens, e Materno de Silves- / tre Jozé dos Reis e de sua
-  mulher Custodia Domin- / gues dos Reis da freguezia de Vilar de Pinheiro. / Nasceo aos oito dias do
-  mez de Janeiro, e anno de / mil oito Centos oito, e foi por mim Fr. Manoel / da Silva Neves Abbade da
-  mesma freguezia so- / lemne mente baptizado aos dez dias do mesmo mez / e anno de mil oito Centos oito,
-  e forão Padrinho, e / Madrinha, Antonio Jozé de Oliveira, e Maria / solteira filha de Pedro Jozé do
-  lugar da Costela, / e forão testemunhas Pedro Jozé, e Manoel Francisco / do lugar de Emxinhaens, que
-  todos aqui comigo / a signarão, e eu tambem pella Madrinha por / não saber e me pedir, e por ser verdade
-  fiz es- / te asento que asignei dia, mez, e anno era / ut supra. / Ant.o + J.e de Oliv.ra / A rogo da
-  Maria solt.ra Madrinha, e como tt.a Fr. Manoel da S.a Neves / O Abb.e Fr. Manoel da Silva Neves."
-transcription_pt: >-
-  [Transcrição segundo a leitura integral do lado da recolha (o seu dossier rec-bohrer-silva-antonio-filho-jose-quiteria-baptism-1808-gueifaes.md),
-  lida do lado da recolha só por um leitor de intervalo e não relida no ecrã ali; não relida aqui. " /
-  " marca mudança de linha; [uncertain: …] e [illegible] são marcas do leitor.]
+  not re-read on the image by either side. " / " marks a line break; [uncertain: …] and [illegible] are
+  the reader's marks.]
 
 
   "Antonio filho Legitimo de Jozé da Silva, / e de sua mulher Guiteria Domingues / dos Reis do lugar da
@@ -77,7 +56,7 @@ abstract: >-
 abstract_pt: >-
   Batismo em Gueifães a 10 de janeiro de 1808 de Antonio, nascido a 8 de janeiro de 1808, filho legítimo
   de Jozé da Silva e Quitéria Domingas do Reiz, do Lugar da Costela. Faleceu menor a 28 de fevereiro de
-  1817 (PAR-0205). Irmão/irmã de Justino da Silva (P-0111); filho(a) documentado(a) de F-0088.
+  1817 (PAR-0205). Irmão de Justino da Silva (P-0111); filho documentado de F-0088.
 reliability:
   assessment: >-
     Original register entry; primary and direct for the baptism and the parents named. Read on the retrieval
@@ -103,9 +82,3 @@ private: false
 notes:
   - text: No event is modelled (documented collateral child).
     text_pt: Nenhum evento é modelado (filho colateral documentado).
-  - text: >-
-      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
-      for byte (SHA-256 verified) on 2026-12-22.
-    text_pt: >-
-      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
-      copiada byte a byte (SHA-256 verificado) em 2026-12-22.
