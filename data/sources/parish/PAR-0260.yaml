@@ -1,0 +1,88 @@
+schema_version: 1
+id: PAR-0260
+title: >-
+  Baptism of Balthasar, son of Gonçalo Jorge of Ruivães and Maria Gonçalves — São Martinho de Ruivães
+  (Braga), 16 December 1665
+title_pt: >-
+  Batismo de Balthasar, filho de Gonçalo Jorge de Ruivães e Maria Gonçalves — São Martinho de Ruivães
+  (Braga), 16 de dezembro de 1665
+record_type: Parish baptism register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: exact
+  value: '1665-12-16'
+event_place_text: >-
+  Paróquia de São Martinho de Ruivães (Vieira do Minho, distrito de Braga), Portugal
+repository:
+  name: Arquivo Distrital de Braga (Universidade do Minho)
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho, Arcebispado de Braga) — parish registers held
+    by the Arquivo Distrital de Braga
+  collection: PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506)
+  page: frame 00007, baptisms 0003, right page, 3rd entry
+  image: ADB digital image, frame 00007
+  catalogue_reference: >-
+    Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00007, baptisms 0003,
+    right page, 3rd entry. Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced
+    on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-balthasar-goncalo-jorge-baptism-1665-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0260-balthasar-goncalo-jorge-baptism-1665-ruivaes.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
+  are the reader's marks.]
+
+
+  [margin:] "Balthasar" / "Aos dezaseis de Dezembro de mil e seisc.tos sesenta e / cinco baptizei a Balthasar
+  f.º de G.lo Jorge de Rui-/vais, e de sua m.er M.a Glz forão padrinhos Jorge / [uncertain: Miz] [e] Isabel
+  Freixeira ambos de Lama Longa / dia ut sup. / Sebastião Piz"
+transcription_pt: >-
+  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
+  são marcas do leitor.]
+
+
+  [margin:] "Balthasar" / "Aos dezaseis de Dezembro de mil e seisc.tos sesenta e / cinco baptizei a Balthasar
+  f.º de G.lo Jorge de Rui-/vais, e de sua m.er M.a Glz forão padrinhos Jorge / [incerto: Miz] [e] Isabel
+  Freixeira ambos de Lama Longa / dia ut sup. / Sebastião Piz"
+reading_reliability: complete
+abstract: >-
+  Baptism at Ruivães on 16 December 1665 of Balthasar, son of Gonçalo Jorge of Ruivães and Maria Gonçalves.
+  The "Balthesar f.o de G.co jorge de Ruivais" who stood godfather in 1691. A sister/brother of Gonçalo
+  Rodrigues (P-0088); documented child of F-0079.
+abstract_pt: >-
+  Batismo em Ruivães a 16 de dezembro de 1665 de Balthasar, filho de Gonçalo Jorge de Ruivães e Maria
+  Gonçalves. O "Balthesar f.o de G.co jorge de Ruivais" que foi padrinho em 1691. Irmão/irmã de Gonçalo
+  Rodrigues (P-0088); filho(a) documentado(a) de F-0079.
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the baptism and the parents named.
+  informant: Not named; the parents or godparents declaring to the priest.
+  limitations: None beyond the marks in the transcription.
+digital_file:
+  path: evidence/parish/PAR-0260-balthasar-goncalo-jorge-baptism-1665-ruivaes.jpg
+  sha256: 89d44c440e6d947f470acbffbd3c04cae62f6294c9bd0629b4ad6419d52cd059
+linked_people:
+  - P-0156
+  - P-0157
+linked_families:
+  - F-0079
+linked_events: []
+linked_places: []
+private: false
+notes:
+  - text: No event is modelled (documented collateral child).
+    text_pt: Nenhum evento é modelado (filho colateral documentado).
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

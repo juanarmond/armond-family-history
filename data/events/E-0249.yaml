@@ -1,0 +1,25 @@
+schema_version: 1
+id: E-0249
+event_type: death
+date:
+  kind: month
+  year: 1731
+  month: 8
+  original_text: 'died [uncertain: 12] August 1731, buried 13 August'
+place_text: >-
+  Rua da Bandeira, Colegiada de Santa Maria Maior, Viana (do Castelo), distrito de Viana do Castelo, Portugal;
+  buried in the Igreja Matriz
+participants:
+  - person_id: P-0171
+    role: principal
+  - person_id: P-0170
+    role: spouse
+status: strong-evidence
+source_ids:
+  - PAR-0276
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Death of "Ana Fernandes veuva que ficou de Amaro Nunes" (PAR-0276).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Óbito de "Ana Fernandes veuva que ficou de Amaro Nunes"
+      (PAR-0276).

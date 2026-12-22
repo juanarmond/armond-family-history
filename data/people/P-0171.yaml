@@ -10,9 +10,24 @@ name_variants:
   - PAR-0177
   note: >-
     "Frz" is the usual abbreviation of Fernandes.
+- value: Ana Fernandes
+  type: source
+  source_ids:
+    - PAR-0276
+    - PAR-0274
+  note: Her death (1731) and her husband's (1724, Cónego Cura's register).
+- value: Ana gonçalves
+  type: source
+  source_ids:
+    - PAR-0275
+  note: >-
+    So written in the Arcipreste's entry of her husband's death (1724) — a conflict with every other record;
+    probably the curate's slip [INFERRED].
 event_ids:
 - E-0194
 - E-0196
+- E-0248
+- E-0249
 family_ids:
 - F-0086
 deliberate_omissions:
@@ -29,14 +44,19 @@ deliberate_omissions:
     No birth date or place is held; she was the mother of a bride of 1711.
   reason_pt: >-
     Não se guarda data nem lugar de nascimento; era mãe de uma noiva de 1711.
-- field: death
-  reason: No death record or bound is held.
-  reason_pt: Não se guarda registo nem limite de morte.
 notes:
 - text: >-
     Created 2026-12-21. Mother of Maria Nunes (P-0169), named as "sua mulher Anna Frz" (Fernandes) of Amaro Nunes in her daughter's 9 February 1711 Viana marriage (PAR-0177); Juan's 8×-great-grandmother (twice over, through Mathilde Maria de Jesus, P-0027). Nationality deliberately unset (residence only).
   text_pt: >-
     Criado em 2026-12-21. Mãe de Maria Nunes (P-0169), nomeada como "sua mulher Anna Frz" (Fernandes) de Amaro Nunes no casamento da filha em Viana a 9 de fevereiro de 1711 (PAR-0177); octavó de Juan (por dois caminhos, através de Mathilde Maria de Jesus, P-0027). Nacionalidade deixada em branco de propósito (só morada).
+- text: >-
+    2026-12-22 — DROP fe29857b. Her death is held: [12] August 1731, "veuva que ficou de Amaro Nunes",
+    of the Rua da Bandeira, buried on the 13th, her son the priest Antonio Nunes accounting for her will
+    (PAR-0276, E-0249). The death omission is withdrawn.
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. O óbito está guardado: [12] de agosto de 1731, "veuva que ficou de
+    Amaro Nunes", da Rua da Bandeira, sepultada no dia 13, dando conta do testamento o filho, o padre
+    Antonio Nunes (PAR-0276, E-0249). A omissão da morte é retirada.
 profile: >-
   ## Identity
 
@@ -52,11 +72,11 @@ profile: >-
 
   ## Open questions
 
-  - Her baptism, marriage and death; her daughter's baptism. [OPEN]
+  - Her baptism, marriage and death; her daughter's baptism. [OPEN] [RESOLVED 2026-12-22: died August 1731 (PAR-0276).]
 
   ## Sources held (this repository)
 
-  - PAR-0177 (the 1711 marriage of her daughter Maria Nunes).
+  - PAR-0177 (the 1711 marriage of her daughter Maria Nunes) · PAR-0276 (her death, 1731) · PAR-0274, PAR-0275 (her husband's death, 1724) · PAR-0277 (her son Antonio's baptism, 1690).
 profile_pt: >-
   ## Identidade
 
@@ -72,8 +92,8 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - O batismo, o casamento e a morte dela; o batismo da filha. [OPEN]
+  - O batismo, o casamento e a morte dela; o batismo da filha. [OPEN] [RESOLVIDO em 2026-12-22: faleceu em agosto de 1731 (PAR-0276).]
 
   ## Fontes guardadas (neste repositório)
 
-  - PAR-0177 (o casamento da filha Maria Nunes em 1711).
+  - PAR-0177 (o casamento da filha Maria Nunes em 1711) · PAR-0276 (o seu óbito, 1731) · PAR-0274, PAR-0275 (óbito do marido, 1724) · PAR-0277 (batismo do filho Antonio, 1690).

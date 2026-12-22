@@ -1,0 +1,26 @@
+schema_version: 1
+id: E-0248
+event_type: death
+date:
+  kind: exact
+  value: '1724-01-31'
+place_text: >-
+  Rua da Bandeira, Colegiada de Santa Maria Maior, Viana (do Castelo), distrito de Viana do Castelo, Portugal;
+  buried in the Igreja Matriz
+participants:
+  - person_id: P-0170
+    role: principal
+  - person_id: P-0171
+    role: spouse
+status: strong-evidence
+source_ids:
+  - PAR-0274
+  - PAR-0275
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Death of Amaro Nunes, entered in both the Cónego Cura's (PAR-0274)
+      and the Arcipreste's (PAR-0275) burial books; the second calls the wife "Ana gonçalves" (conflict
+      noted).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Óbito de Amaro Nunes, lançado nos livros de óbitos do Cónego
+      Cura (PAR-0274) e do Arcipreste (PAR-0275); o segundo chama à mulher "Ana gonçalves" (conflito anotado).

@@ -1,0 +1,98 @@
+schema_version: 1
+id: PAR-0278
+title: >-
+  Baptism of Antonia, daughter of Domingos Rodrigues Lima and Maria Nunes, of the Rua da Bandeira — Colegiada
+  de Santa Maria Maior, Viana, on 13 October 1711 (born the 10th, baptised at home on the 11th)
+title_pt: >-
+  Batismo de Antonia, filha de Domingos Rodrigues Lima e Maria Nunes, da Rua da Bandeira — Colegiada de
+  Santa Maria Maior, Viana, a 13 de outubro de 1711 (nascida a 10, batizada em casa a 11)
+record_type: Parish baptism register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: exact
+  value: '1711-10-13'
+event_place_text: >-
+  Colegiada de Santa Maria Maior, Viana (do Castelo), distrito de Viana do Castelo, Portugal
+repository:
+  name: Arquivo Distrital de Viana do Castelo (DigitArq)
+  archive_or_registry: >-
+    Colegiada de Santa Maria Maior, Viana (do Castelo), Arcebispado de Braga — parish registers held by
+    the Arquivo Distrital de Viana do Castelo
+  collection: >-
+    PT/ADVCT/PRQ/PVCT43/001/00006 — the Cónego Cura's baptisms, Santa Maria Maior, 1709–1740
+  page: right-hand page, first entry
+  image: DigitArq viewer image 28 (m0029), fileId 52879894
+  catalogue_reference: >-
+    Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT43/001/00006, viewer image 28 (m0029) (fileId
+    52879894). Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced on 2026-12-22
+    (handoff fe29857b…); read in place at the producer's evidence/images/rec-silva-xavier-mello-antonia-baptism-1711-viana.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0278-antonia-roiz-lima-baptism-1711-viana.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
+  are the reader's marks.]
+
+
+  [margin:] "Antonia" / "Filha legitima de Domingos Roiz Lima e Maria / Nunes meus fregueses da rua da
+  Bandeyra nasceo / aos des deste mes e a batizey em Caza per necessidade / aos onze, e lhe pus os Santos
+  oleos hoje aos treze des-/te mes de Outubro deste anno de mil e sete sentos / e onze; Forão padrinhos
+  o tio Antonio Nunes, e Te-/reza Nunes per seu procurador Amaro Nunes em fee / do que fis este assento
+  que o padrinho assinou e Manoel / Ferreyra Vianna dia mes e anno ut supra // Ant.o Nunes // O Conego
+  Cura Dionizio P[erei]r.a da Cruz // Manoel Fr.a da silva"
+transcription_pt: >-
+  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
+  são marcas do leitor.]
+
+
+  [margin:] "Antonia" / "Filha legitima de Domingos Roiz Lima e Maria / Nunes meus fregueses da rua da
+  Bandeyra nasceo / aos des deste mes e a batizey em Caza per necessidade / aos onze, e lhe pus os Santos
+  oleos hoje aos treze des-/te mes de Outubro deste anno de mil e sete sentos / e onze; Forão padrinhos
+  o tio Antonio Nunes, e Te-/reza Nunes per seu procurador Amaro Nunes em fee / do que fis este assento
+  que o padrinho assinou e Manoel / Ferreyra Vianna dia mes e anno ut supra // Ant.o Nunes // O Conego
+  Cura Dionizio P[erei]r.a da Cruz // Manoel Fr.a da silva"
+reading_reliability: complete
+abstract: >-
+  Antonia, daughter of Domingos Rodrigues Lima and Maria Nunes of the Rua da Bandeira, baptised on 13
+  October 1711 (born the 10th, baptised at home on the 11th). Godparents "o tio Antonio Nunes" and Tereza
+  Nunes, by proxy of Amaro Nunes — the bride's brother and father. A sibling of João Rodrigues de Mello
+  (P-0066); documented child of F-0085.
+abstract_pt: >-
+  Antonia, filha de Domingos Rodrigues Lima e Maria Nunes, da Rua da Bandeira, batizada a 13 de outubro
+  de 1711 (nascida a 10, batizada em casa a 11). Padrinhos "o tio Antonio Nunes" e Tereza Nunes, por procurador
+  Amaro Nunes — o irmão e o pai da noiva. Irmão/irmã de João Rodrigues de Mello (P-0066); filho(a) documentado(a)
+  de F-0085.
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the baptism and the parents named. Two shoemakers
+    named Domingos Rodrigues Lima lived in the Rua da Bandeira; this one is fixed by his wife, Maria Nunes.
+  informant: Not named; the parents or godparents declaring to the priest.
+  limitations: None beyond the marks in the transcription.
+digital_file:
+  path: evidence/parish/PAR-0278-antonia-roiz-lima-baptism-1711-viana.jpg
+  sha256: 35ca7be8db23804b1c724b1cc65eeb69a8993e352dc4c3dd5ad3b0ed123b77af
+linked_people:
+  - P-0168
+  - P-0169
+linked_families:
+  - F-0085
+linked_events: []
+linked_places: []
+private: false
+notes:
+  - text: No event is modelled (documented collateral child).
+    text_pt: Nenhum evento é modelado (filho colateral documentado).
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

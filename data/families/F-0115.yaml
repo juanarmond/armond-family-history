@@ -1,0 +1,48 @@
+schema_version: 1
+id: F-0115
+partners:
+  - person_id: P-0224
+    role: spouse
+  - person_id: P-0225
+    role: spouse
+partner_relationship:
+  status: strong-evidence
+  source_ids:
+    - PAR-0248
+  notes:
+    - text: >-
+        Named together as "G.lo Branco e sua m.er M.a Glz", parents of Madalena and of Pedro Branco, in
+        the 1637 marriage (PAR-0248); their marriage is not located.
+      text_pt: >-
+        Nomeados juntos como "G.lo Branco e sua m.er M.a Glz", pais de Madalena e de Pedro Branco, no
+        casamento de 1637 (PAR-0248); o casamento deles não está localizado.
+children:
+  - person_id: P-0222
+    parent_relationships:
+      - parent_id: P-0224
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0248
+        notes:
+          - text: Stated in Madalena's own 1637 marriage (PAR-0248).
+            text_pt: Declarado no próprio casamento de Madalena em 1637 (PAR-0248).
+      - parent_id: P-0225
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0248
+        notes:
+          - text: As for the paternal link (PAR-0248).
+            text_pt: Como para o vínculo paterno (PAR-0248).
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Madalena Gonçalves (P-0222), of the lugar do Valle,
+      Ruivães; Juan's 11×-great-grandparents. Their son Pedro Branco do Valle married João Gonçalves Golespa's
+      sister Isabel the same day (not modelled).
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Madalena Gonçalves (P-0222), do lugar do Valle,
+      Ruivães; duodecavós de Juan. O filho Pedro Branco do Valle casou no mesmo dia com Isabel, irmã de
+      João Gonçalves Golespa (não modelado).

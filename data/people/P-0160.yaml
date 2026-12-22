@@ -10,8 +10,14 @@ name_variants:
   source_ids:
   - PAR-0161
   note: "\"P.o Fr.co de S.ta Locaja\", father of the groom João Francisco."
+- value: P.o Fr.co de santalocaya
+  type: source
+  source_ids:
+    - PAR-0251
+  note: His death, 1654.
 event_ids:
 - E-0180
+- E-0245
 family_ids:
 - F-0081
 notes:
@@ -33,6 +39,12 @@ notes:
   text_pt: >-
     Nacionalidade portuguesa: nomeado no casamento de 1650 como de um lugar da freguesia de São
     Martinho de Ruivães (Braga) nos seus próprios registos; nenhuma origem estrangeira é declarada.
+- text: >-
+    2026-12-22 — DROP fe29857b. His death is held: 11 April 1654, "P.o Fr.co de santalocaya", his son
+    João Francisco executor (PAR-0251, E-0245). The death omission is withdrawn.
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. O óbito está guardado: 11 de abril de 1654, "P.o Fr.co de santalocaya",
+    sendo o filho João Francisco testamenteiro (PAR-0251, E-0245). A omissão da morte é retirada.
 deliberate_omissions:
 - field: parents
   reason: Not named in any held record.
@@ -40,9 +52,6 @@ deliberate_omissions:
 - field: birth
   reason: Not found.
   reason_pt: Não encontrado.
-- field: death
-  reason: "Not found; not stated whether alive in 1650."
-  reason_pt: "Não encontrado; não se diz se estava vivo em 1650."
 profile: >-
   ## Identity
 
@@ -57,7 +66,7 @@ profile: >-
 
   ## Sources held (this repository)
 
-  - PAR-0161.
+  - PAR-0161 · PAR-0251 (his death, 1654).
 profile_pt: >-
   ## Identidade
 
@@ -72,4 +81,4 @@ profile_pt: >-
 
   ## Fontes disponíveis (neste repositório)
 
-  - PAR-0161.
+  - PAR-0161 · PAR-0251 (his death, 1654).

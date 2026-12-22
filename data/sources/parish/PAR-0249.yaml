@@ -1,0 +1,87 @@
+schema_version: 1
+id: PAR-0249
+title: >-
+  Death of Pedro Gonçalves Golespa of Ruivães — São Martinho de Ruivães (Braga), 26 March 1650
+title_pt: >-
+  Óbito de Pedro Gonçalves Golespa, de Ruivães — São Martinho de Ruivães (Braga), 26 de março de 1650
+record_type: Parish death register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: exact
+  value: '1650-03-26'
+event_place_text: >-
+  Paróquia de São Martinho de Ruivães (Vieira do Minho, distrito de Braga), Portugal
+repository:
+  name: Arquivo Distrital de Braga (Universidade do Minho)
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho, Arcebispado de Braga) — parish registers held
+    by the Arquivo Distrital de Braga
+  collection: PT/UM-ADB/PRQ/PVRM14/003/0036 (desc 1015539)
+  page: frame 01127, óbitos 0036, left page, last entry
+  image: ADB digital image, frame 01127
+  catalogue_reference: >-
+    Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/003/0036 (desc 1015539), frame 01127, óbitos 0036,
+    left page, last entry. Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced
+    on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-pedro-goncalves-golespa-obito-1650-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0249-pedro-goncalves-golespa-death-1650-ruivaes.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
+  are the reader's marks.]
+
+
+  [margin, partly legible:] "fesselhe [hu' off.o] no en-/terro de nove lições / de seis p.es cõ gentar
+  / e esmola de cem reis / mais dous officios na / mesma conformidade" / "Aos vinte e seis de Março de
+  mil / seiscentos e sincoenta falleceo P.o Glz Go-/[uncertain: lespa] de Ruivaes fes manda de q dara
+  / conta seu f.o João Glz / Registum / Amaro Dias"
+transcription_pt: >-
+  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
+  são marcas do leitor.]
+
+
+  [margin, partly legible:] "fesselhe [hu' off.o] no en-/terro de nove lições / de seis p.es cõ gentar
+  / e esmola de cem reis / mais dous officios na / mesma conformidade" / "Aos vinte e seis de Março de
+  mil / seiscentos e sincoenta falleceo P.o Glz Go-/[incerto: lespa] de Ruivaes fes manda de q dara /
+  conta seu f.o João Glz / Registum / Amaro Dias"
+reading_reliability: complete
+abstract: >-
+  Pedro Gonçalves Go[lespa] of Ruivães died on 26 March 1650; he made a will, "de q dara conta seu f.o
+  João Glz"; funeral offices of nine lessons with six priests. The death of the father of João Gonçalves
+  Golespa (P-0223) [strong-evidence: the by-name, and his son João named as executor].
+abstract_pt: >-
+  Pedro Gonçalves Go[lespa], de Ruivães, faleceu a 26 de março de 1650; fez manda, "de q dara conta seu
+  f.o João Glz"; ofícios de nove lições com seis padres. A morte do pai de João Gonçalves Golespa (P-0223)
+  [strong-evidence: a alcunha, e o filho João nomeado testamenteiro].
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the death and the son named. Identification strong-evidence.
+  informant: Not named; the family declaring to the priest.
+  limitations: None beyond the marks in the transcription.
+digital_file:
+  path: evidence/parish/PAR-0249-pedro-goncalves-golespa-death-1650-ruivaes.jpg
+  sha256: 5d5fe5433785579e1cc8fa1e0f329a5965f1091bbe001e7b62d4bd0491ffa464
+linked_people:
+  - P-0223
+  - P-0221
+linked_families:
+  - F-0114
+linked_events:
+  - E-0244
+linked_places: []
+private: false
+notes:
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

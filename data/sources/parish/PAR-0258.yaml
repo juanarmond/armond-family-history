@@ -1,0 +1,90 @@
+schema_version: 1
+id: PAR-0258
+title: >-
+  Baptism of Pedro, son of João Francisco of Santa Leocádia and Madalena Dias — São Martinho de Ruivães
+  (Braga), 19 March 1663
+title_pt: >-
+  Batismo de Pedro, filho de João Francisco de Santa Leocádia e Madalena Dias — São Martinho de Ruivães
+  (Braga), 19 de março de 1663
+record_type: Parish baptism register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: exact
+  value: '1663-03-19'
+event_place_text: >-
+  Paróquia de São Martinho de Ruivães (Vieira do Minho, distrito de Braga), Portugal
+repository:
+  name: Arquivo Distrital de Braga (Universidade do Minho)
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho, Arcebispado de Braga) — parish registers held
+    by the Arquivo Distrital de Braga
+  collection: PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505)
+  page: frame 01154, baptisms 0002, left page, 2nd entry
+  image: ADB digital image, frame 01154
+  catalogue_reference: >-
+    Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01154, baptisms 0002,
+    left page, 2nd entry. Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced
+    on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-pedro-joao-francisco-baptism-1663-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0258-pedro-joao-francisco-baptism-1663-ruivaes.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  made by its reader sub-agent and not re-read on screen there or here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
+
+
+  [margin:] "P.o" / "Aos dezanove de Março de mil seiscentos sesenta e tres baptizei a P.o filho de João
+  Fr.co de Santa Locaya forão padrinhos Simão [uncertain: Pr.a] de Campos e Ines f.a de G.lo G.lz de Soutellos
+  / Amaro Dias" (mother not named) †
+transcription_pt: >-
+  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  feita pelo seu leitor auxiliar e não relida no ecrã ali nem aqui. " / " marca mudança de linha; [uncertain:
+  …] e [illegible] são marcas do leitor.]
+
+
+  [margin:] "P.o" / "Aos dezanove de Março de mil seiscentos sesenta e tres baptizei a P.o filho de João
+  Fr.co de Santa Locaya forão padrinhos Simão [incerto: Pr.a] de Campos e Ines f.a de G.lo G.lz de Soutellos
+  / Amaro Dias" (mother not named) †
+reading_reliability: complete
+abstract: >-
+  Baptism at Ruivães on 19 March 1663 of Pedro, son of João Francisco of Santa Leocádia and Madalena Dias.
+  The mother is not named in the entry; that this Pedro is the Pedro Francisco who married Anna, Gonçalo
+  Rodrigues's sister, in 1690 is an inference. A sister/brother of Eusébia Francisca (P-0089); documented
+  child of F-0080.
+abstract_pt: >-
+  Batismo em Ruivães a 19 de março de 1663 de Pedro, filho de João Francisco de Santa Leocádia e Madalena
+  Dias. A mãe não é nomeada no assento; que este Pedro seja o Pedro Francisco que casou em 1690 com Anna,
+  irmã de Gonçalo Rodrigues, é inferência. Irmão/irmã de Eusébia Francisca (P-0089); filho(a) documentado(a)
+  de F-0080.
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the baptism and the parents named.
+  informant: Not named; the parents or godparents declaring to the priest.
+  limitations: Read on the retrieval side by a reader sub-agent only.
+digital_file:
+  path: evidence/parish/PAR-0258-pedro-joao-francisco-baptism-1663-ruivaes.jpg
+  sha256: b876f4aad3be9c413f70531b7e10ef130320605f2e1c79652f4c26557558b3dc
+linked_people:
+  - P-0158
+  - P-0159
+linked_families:
+  - F-0080
+linked_events: []
+linked_places: []
+private: false
+notes:
+  - text: No event is modelled (documented collateral child).
+    text_pt: Nenhum evento é modelado (filho colateral documentado).
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

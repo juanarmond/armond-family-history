@@ -1,0 +1,28 @@
+schema_version: 1
+id: E-0242
+event_type: marriage
+date:
+  kind: exact
+  value: '1659-07-28'
+place_text: Igreja de São Martinho de Ruivães (Vieira do Minho, Braga), Portugal
+participants:
+  - person_id: P-0156
+    role: principal
+  - person_id: P-0157
+    role: principal
+  - person_id: P-0221
+    role: parent
+  - person_id: P-0222
+    role: parent
+status: strong-evidence
+source_ids:
+  - PAR-0247
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Marriage of Gonçalo Jorge of Ruivães and Maria Gonçalves, daughter
+      of João Gonçalves Golespa and Madalena Gonçalves, before the abbot Amaro Dias (PAR-0247). Strong-evidence:
+      the choice of this marriage over the 1655 candidate rests on the 1655 bride's death (PAR-0250).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Casamento de Gonçalo Jorge de Ruivães e Maria Gonçalves,
+      filha de João Gonçalves Golespa e Madalena Gonçalves, perante o abade Amaro Dias (PAR-0247). Strong-evidence:
+      a escolha deste casamento em vez do candidato de 1655 assenta na morte da noiva de 1655 (PAR-0250).

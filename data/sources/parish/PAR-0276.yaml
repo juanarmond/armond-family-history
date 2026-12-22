@@ -1,0 +1,111 @@
+schema_version: 1
+id: PAR-0276
+title: >-
+  Death of Ana Fernandes, widow of Amaro Nunes, of the Rua da Bandeira — Colegiada de Santa Maria Maior,
+  Viana, August 1731
+title_pt: >-
+  Óbito de Ana Fernandes, viúva de Amaro Nunes, da Rua da Bandeira — Colegiada de Santa Maria Maior, Viana,
+  agosto de 1731
+record_type: Parish death register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: month
+  year: 1731
+  month: 8
+  original_text: >-
+    em os [uncertain: doze] de Agosto de mil e sete centos e trinta e hum annos / Sepultouse hoje em os
+    treze
+event_place_text: >-
+  Colegiada de Santa Maria Maior, Viana (do Castelo), distrito de Viana do Castelo, Portugal
+repository:
+  name: Arquivo Distrital de Viana do Castelo (DigitArq)
+  archive_or_registry: >-
+    Colegiada de Santa Maria Maior, Viana (do Castelo), Arcebispado de Braga — parish registers held by
+    the Arquivo Distrital de Viana do Castelo
+  collection: >-
+    PT/ADVCT/PRQ/PVCT31/003/00005 — the Arcipreste's burials, Santa Maria Maior, 1702–1734
+  page: see the dossier
+  image: DigitArq viewer image 233 (m0234), fileId 52455050
+  catalogue_reference: >-
+    Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT31/003/00005, viewer image 233 (fileId 52455050).
+    Filed by the retrieval agent in its 2026-12-21/22 (lineA2) stream and synced on 2026-12-22 (handoff
+    fe29857b…); read in place at the producer's evidence/images/rec-silva-xavier-mello-anna-fernandes-obito-1731-viana.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0276-anna-fernandes-death-1731-viana.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's reading (its dossier rec-silva-xavier-mello-anna-fernandes-obito-1731-viana.md),
+  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
+  are the reader's marks.]
+
+
+  [right margin:] "Provedor"
+
+
+  "Ana Fernandes veuva que ficou de Amaro / Nunes faleceo na Rua da Bandeyra com / todos os Sacramentos
+  em os [uncertain: doze] de Agos-/to de mil e sete centos e trinta e hum annos / Sepultouse hoje em os
+  treze dias do dito / mes e anno nesta Igreja Matris fes / testamento em que deixou cento e vinte / missas
+  digo cento e [uncertain: tres] missas e hum / officio de obrada quatro centos reis aos / Reverendos
+  Conegos seu filho o padre An-/tonio Nunes dará conta."
+
+
+  [signature:] "Cura Jozeph Pereira da Sylva"
+transcription_pt: >-
+  [Transcrição segundo a leitura do lado da recolha (its dossier rec-silva-xavier-mello-anna-fernandes-obito-1731-viana.md),
+  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
+  são marcas do leitor.]
+
+
+  [right margin:] "Provedor"
+
+
+  "Ana Fernandes veuva que ficou de Amaro / Nunes faleceo na Rua da Bandeyra com / todos os Sacramentos
+  em os [incerto: doze] de Agos-/to de mil e sete centos e trinta e hum annos / Sepultouse hoje em os
+  treze dias do dito / mes e anno nesta Igreja Matris fes / testamento em que deixou cento e vinte / missas
+  digo cento e [incerto: tres] missas e hum / officio de obrada quatro centos reis aos / Reverendos Conegos
+  seu filho o padre An-/tonio Nunes dará conta."
+
+
+  [signature:] "Cura Jozeph Pereira da Sylva"
+reading_reliability: complete
+abstract: >-
+  Ana Fernandes, "veuva que ficou de Amaro Nunes", died in the Rua da Bandeira on [12] August 1731 and
+  was buried in the Igreja Matriz on the 13th; she made a will leaving masses and an office to the canons,
+  "seu filho o padre Antonio Nunes dará conta". The death of Anna Fernandes (P-0171), mother of Maria
+  Nunes [strong-evidence].
+abstract_pt: >-
+  Ana Fernandes, "veuva que ficou de Amaro Nunes", faleceu na Rua da Bandeira a [12] de agosto de 1731
+  e foi sepultada na Igreja Matriz no dia 13; fez testamento deixando missas e um ofício aos cónegos,
+  "seu filho o padre Antonio Nunes dará conta". A morte de Anna Fernandes (P-0171), mãe de Maria Nunes
+  [strong-evidence].
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the death, the late husband and the son named; the
+    death day is uncertain.
+  informant: Not named; the family declaring to the priest.
+  limitations: None beyond the marks in the transcription.
+digital_file:
+  path: evidence/parish/PAR-0276-anna-fernandes-death-1731-viana.jpg
+  sha256: e93f861191d0fd48b80028cf9d7d09a4ebfc8c9a2b35c681e3ca345eaaf9f0db
+linked_people:
+  - P-0171
+  - P-0170
+linked_families:
+  - F-0086
+linked_events:
+  - E-0249
+linked_places: []
+private: false
+notes:
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

@@ -1,0 +1,98 @@
+schema_version: 1
+id: PAR-0279
+title: >-
+  Baptism of Jozeph, son of Domingos Rodrigues Lima and Maria Nunes, of the Rua da Bandeira — Colegiada
+  de Santa Maria Maior, Viana, in March 1713 (born the 18th)
+title_pt: >-
+  Batismo de Jozeph, filho de Domingos Rodrigues Lima e Maria Nunes, da Rua da Bandeira — Colegiada de
+  Santa Maria Maior, Viana, em março de 1713 (nascido a 18)
+record_type: Parish baptism register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: month
+  year: 1713
+  month: 3
+  original_text: 'nasceo aos dezoito / de Março e o batizey … hoje aos [uncertain: vinte e tres]'
+event_place_text: >-
+  Colegiada de Santa Maria Maior, Viana (do Castelo), distrito de Viana do Castelo, Portugal
+repository:
+  name: Arquivo Distrital de Viana do Castelo (DigitArq)
+  archive_or_registry: >-
+    Colegiada de Santa Maria Maior, Viana (do Castelo), Arcebispado de Braga — parish registers held by
+    the Arquivo Distrital de Viana do Castelo
+  collection: >-
+    PT/ADVCT/PRQ/PVCT43/001/00006 — the Cónego Cura's baptisms, Santa Maria Maior, 1709–1740
+  page: left-hand page, third entry
+  image: DigitArq viewer image 47 (m0048), fileId 52879937
+  catalogue_reference: >-
+    Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT43/001/00006, viewer image 47 (m0048) (fileId
+    52879937). Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced on 2026-12-22
+    (handoff fe29857b…); read in place at the producer's evidence/images/rec-silva-xavier-mello-jozeph-baptism-1713-viana.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0279-jozeph-roiz-lima-baptism-1713-viana.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
+  are the reader's marks.]
+
+
+  [margin:] "Jozeph" / "Filho legitimo de Domingos Rodrigues Sapateyro e de Maria / Nunes meus fregueses
+  da rua da Bandeyra nasceo aos dezoito / de Março e o batizey e lhe pus os Santos oleos hoje aos [uncertain:
+  vinte e tres] / deste anno de mil e sete sentos e treze; Forão padrinhos Ma-/noel Luis da Costa [uncertain:
+  Pires da Rocha] e Tereza de Barros filha / de Gonsallo de Lima Rego e Angella de Barros todos meus /
+  fregueses em fee do que fis este assento que o padrinho / assinou e [illegible] testemunhas Vianna dia
+  mes / e anno ut supra // O Conego Cura [Dionizio P.ra da Cruz] // Manoel Luis [illegible]"
+transcription_pt: >-
+  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
+  são marcas do leitor.]
+
+
+  [margin:] "Jozeph" / "Filho legitimo de Domingos Rodrigues Sapateyro e de Maria / Nunes meus fregueses
+  da rua da Bandeyra nasceo aos dezoito / de Março e o batizey e lhe pus os Santos oleos hoje aos [incerto:
+  vinte e tres] / deste anno de mil e sete sentos e treze; Forão padrinhos Ma-/noel Luis da Costa [incerto:
+  Pires da Rocha] e Tereza de Barros filha / de Gonsallo de Lima Rego e Angella de Barros todos meus /
+  fregueses em fee do que fis este assento que o padrinho / assinou e [ilegível] testemunhas Vianna dia
+  mes / e anno ut supra // O Conego Cura [Dionizio P.ra da Cruz] // Manoel Luis [ilegível]"
+reading_reliability: complete
+abstract: >-
+  Jozeph, son of Domingos Rodrigues Lima and Maria Nunes of the Rua da Bandeira, baptised in March 1713
+  (born the 18th). The father written "Domingos Rodrigues Sapateyro"; the page is faded. A sibling of
+  João Rodrigues de Mello (P-0066); documented child of F-0085.
+abstract_pt: >-
+  Jozeph, filho de Domingos Rodrigues Lima e Maria Nunes, da Rua da Bandeira, batizado em março de 1713
+  (nascido a 18). O pai escrito "Domingos Rodrigues Sapateyro"; a página está desbotada. Irmão/irmã de
+  João Rodrigues de Mello (P-0066); filho(a) documentado(a) de F-0085.
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the baptism and the parents named. Two shoemakers
+    named Domingos Rodrigues Lima lived in the Rua da Bandeira; this one is fixed by his wife, Maria Nunes.
+  informant: Not named; the parents or godparents declaring to the priest.
+  limitations: None beyond the marks in the transcription.
+digital_file:
+  path: evidence/parish/PAR-0279-jozeph-roiz-lima-baptism-1713-viana.jpg
+  sha256: a4cff7ac0ff5ea5a5a063e298b2c31a6896530fee423f0208f1c996ad6790f88
+linked_people:
+  - P-0168
+  - P-0169
+linked_families:
+  - F-0085
+linked_events: []
+linked_places: []
+private: false
+notes:
+  - text: No event is modelled (documented collateral child).
+    text_pt: Nenhum evento é modelado (filho colateral documentado).
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

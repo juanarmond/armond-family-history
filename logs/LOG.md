@@ -6,6 +6,33 @@ sessions. Detailed reproducible notes live under `logs/` using
 entry they amend; they must not erase it.
 
 
+## 2026-12-22 — Drop fe29857b: Joaquim José's baptism, Antonio da Silva Ferreira's Gueifães family, the Azorean and Minho lines two generations deeper, Ruivães 1637 and Viana
+
+Question: process the retrieval drop of 2026-12-22 (`fe29857b…`, 452 files; streams fs2, lineD/lineD2/deepD, lineC/lineC2/
+deepAz/deepADB, lineA/lineA2/deepADB). Owner: "please do your work" — taken, as for the two previous drops, as the
+drop cycle with evidence transfer (Channel B) authorised for this task.
+
+- Intake: pinned `fe29857b…` (contract v0; intake text unchanged). Triage audit: 115 new producer scans, all now with a
+  disposition — 105 promoted, 6 reviewed-lead, 3 FAN, 1 duplicate; the 1659 Ruivães marriage, a lead since drop
+  `dfb7e146…`, promoted. Every copy SHA-256-checked against the producer file.
+- Read on the images here: PAR-0181 (Joaquim, 1753), PAR-0182–0184 and FAN-0026 (enlarged crops), PAR-0185 and PAR-0186
+  (Gueifães 1828 and 1824), PAR-0199 (Justino, 1806), PAR-0213 (1770), PAR-0220 (Manoel, 1776), PAR-0247 (1659). The other
+  transcriptions follow the retrieval side's whole readings, each source saying whether its reader re-read the entry.
+- Results: São João del-Rei — Joaquim José Ferreira de Toledo's baptism (strong-evidence) and three siblings. Gueifães —
+  Antonio da Silva Ferreira born 31 Aug 1828, his parents' marriage (1824) and baptisms, their parents and grandparents
+  to the 1740s (24 new ancestors). Azores — the elder Manoel Muniz (1776) and Tereza do Amaral (1764) baptisms, their
+  parents' marriages, baptisms and burials, the 1790 remarriage of the two widowed parents, the 1726/1734 grandparent
+  marriages (15 new ancestors). Minho — the 1804 Fernandes marriage and both parent couples' (8 new). Ruivães — the 1659
+  marriage decided by the 1655 bride's death; the 1637 Golespa × Branco exchange marriage (5 new); three deaths. Viana —
+  Amaro Nunes (1724) and Anna Fernandes (1731) burials; their son the priest Antonio Nunes; four grandchildren.
+- Conflicts kept open: the Joaquim of Justino × Maria Angélica d. 1842 vs Joaquim da Silva d. 1860 (PAR-0197/0198); Amaro
+  Nunes's wife "Ana gonçalves" in one of his two death entries (PAR-0275); Maria de Medeiros's burial age (PAR-0234).
+- Leads not promoted: the two Josés of the Costela (Justino's father; the 1781 one favoured), the 1637 candidate baptism
+  of the 1659 bride, the 1698 candidate baptism (Viana). Corrections proposed on the retrieval side and adopted here:
+  Justino's mother Quitéria (not "Victoria"); Maria Angélica's grandparents; Joaquim José's birth window (C14).
+- Next: owner rulings on the strong-evidence identifications; answers to the three requests the retrieval side reports
+  sent on 2026-12-22 (BPARPD, ADB, IPHAN São João del-Rei); Gaspar × Gertrudes's marriage (FamilySearch Center).
+
 ## 2026-12-21 — Drop 70e95afa: the Lisbon cases of the Ruivães heirs (PRB-0023, PRB-0024) and whole-entry re-readings
 
 Question: process the retrieval drop of 2026-12-21 (`70e95afa…`; findings/armond-toledo.md §"★★ 2026-12-21"): three ANTT

@@ -5,9 +5,26 @@ also remain traceable through source records and research logs.
 
 ## Unreleased
 
+### Added — Ruivães (1637–1679) and Viana (1690–1732) (2026-12-22)
+
+- Drop `fe29857b…`, streams lineA, lineA2 and deepADB: 38 producer scans value-gated — 34 promoted, 1 FAN (FAN-0028,
+  Madalena Gonçalves as godmother, 1657), 3 reviewed-lead (the 1637 candidate baptism of the 1659 bride; the 1698
+  candidate baptism, two pages); and the 1659 marriage, held since drop dfb7e146 as a lead, promoted (PAR-0247).
+  Evidence transfer authorised by the owner; copies SHA-256-checked.
+- PAR-0247–PAR-0273 (ADB, São Martinho de Ruivães): the 1659 marriage decided as Gonçalo Jorge × Maria Gonçalves's
+  (E-0242) by the 1655 candidate bride's death (PAR-0250); the 1637 exchange marriage of João Gonçalves Golespa ×
+  Madalena Gonçalves (E-0243); deaths of Pedro Gonçalves Golespa (1650), Pedro Francisco (1654), Vicente Ferreira da
+  Botica and Catarina Dias (1658); nineteen collateral baptisms (F-0079, F-0080, F-0113).
+- PAR-0274–PAR-0281 (ADVCT, Santa Maria Maior, Viana): Amaro Nunes's death entered twice (1724; the second entry calls
+  his wife "Ana gonçalves" — conflict noted), Anna Fernandes's (1731), their son the priest Antonio Nunes (1690), and
+  four children of Domingos Rodrigues Lima × Maria Nunes (1711–1732).
+- New ancestors P-0221–P-0225, families F-0113–F-0115, events E-0242–E-0249; deliberate omissions withdrawn where the
+  records now exist (P-0157 parents; deaths of P-0160, P-0162, P-0163, P-0170, P-0171); family story (EN/PT); one
+  What's-new entry.
+
 ### Added — The Azorean Muniz/Amaral and Minho Fernandes lines, 1726–1804 (2026-12-22)
 
-- Drop `fe29857b…`, streams lineC, lineC2, deepAz and deepADB: 32 producer scans value-gated — 29 promoted, 1 FAN
+- Drop `fe29857b…`, streams lineC, lineC2, deepAz and deepADB: 31 producer scans value-gated — 29 promoted, 1 FAN
   (FAN-0027, the 1773 baptism where João Moniz de Bitancurt and Maria de Medeyros stood godparents), 1 duplicate (the
   Culturaçores master of the 1796 marriage, PAR-0144); evidence transfer authorised by the owner, copies SHA-256-checked.
 - PAR-0220–PAR-0240 (Culturaçores / BPARPD; Mãe de Deus and Maia, São Miguel): the elder Manoel's baptism (1776) and

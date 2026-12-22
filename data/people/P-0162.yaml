@@ -12,8 +12,16 @@ name_variants:
   note: >-
     "Vicente Fer-/reira da Botica", father of the bride Madalena Dias; "da Botica" names the lugar
     da Botica of the parish.
+- value: V.te Ferr.a da Botica
+  type: source
+  source_ids:
+    - PAR-0252
+    - PAR-0253
+  note: His death, 1658, and his widow's.
 event_ids:
 - E-0180
+- E-0246
+- E-0247
 family_ids:
 - F-0082
 notes:
@@ -35,6 +43,14 @@ notes:
   text_pt: >-
     Nacionalidade portuguesa: nomeado no casamento de 1650 como de um lugar da freguesia de São
     Martinho de Ruivães (Braga) nos seus próprios registos; nenhuma origem estrangeira é declarada.
+- text: >-
+    2026-12-22 — DROP fe29857b. His death is held: 11 February 1658, "V.te Ferr.a da Botica", his son
+    João Ferreira executor, with legacies to the Senhora do Rosário da Botica (PAR-0252, E-0246). The
+    death omission is withdrawn.
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. O óbito está guardado: 11 de fevereiro de 1658, "V.te Ferr.a da Botica",
+    sendo o filho João Ferreira testamenteiro, com legados à Senhora do Rosário da Botica (PAR-0252, E-0246).
+    A omissão da morte é retirada.
 deliberate_omissions:
 - field: parents
   reason: Not named in any held record.
@@ -42,9 +58,6 @@ deliberate_omissions:
 - field: birth
   reason: Not found.
   reason_pt: Não encontrado.
-- field: death
-  reason: "Not found; not stated whether alive in 1650."
-  reason_pt: "Não encontrado; não se diz se estava vivo em 1650."
 profile: >-
   ## Identity
 
@@ -59,7 +72,7 @@ profile: >-
 
   ## Sources held (this repository)
 
-  - PAR-0161.
+  - PAR-0161 · PAR-0252 (his death, 1658) · PAR-0253 (his widow's death, 1658).
 profile_pt: >-
   ## Identidade
 
@@ -74,4 +87,4 @@ profile_pt: >-
 
   ## Fontes disponíveis (neste repositório)
 
-  - PAR-0161.
+  - PAR-0161 · PAR-0252 (his death, 1658) · PAR-0253 (his widow's death, 1658).

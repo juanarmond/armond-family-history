@@ -1,0 +1,110 @@
+schema_version: 1
+id: P-0223
+preferred_name: Pedro Gonçalves Golespa
+privacy: deceased
+sex: male
+name_variants:
+  - value: P.o Glz Go[lespa]
+    type: source
+    source_ids:
+      - PAR-0249
+    note: His death, 1650; the by-name partly legible.
+  - value: golerpa de ruivaes
+    type: source
+    source_ids:
+      - PAR-0248
+    note: By-name only, as the father of the grooms' pair Isabel and João, 1637.
+event_ids:
+  - E-0243
+  - E-0244
+family_ids:
+  - F-0114
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give the parish but no nacionalidade or foreign naturalidade;
+      nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia mas nenhuma nacionalidade nem naturalidade
+      estrangeira; nada se infere.
+  - field: parents
+    reason: Not named in any held record.
+    reason_pt: Não nomeados em nenhum registo guardado.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of João Gonçalves Golespa (P-0221): the 1637 marriage
+      calls João "f.o do mesmo golerpa", and João's sister Isabel is "filha de Pedro Glz o Golespa" as
+      a godmother in 1633 and 1635 (read on the retrieval side, not held). He died on 26 March 1650, João
+      executing his will (PAR-0249, E-0244). He witnessed marriages at Ruivães in 1611 and 1612 (retrieval
+      side), so was born before about 1590 [INFERRED]. His wife is not named in any held record (family
+      F-0114 has him as the only partner). Nationality deliberately unset; nothing is inferred from the
+      surname.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de João Gonçalves Golespa (P-0221): o casamento de
+      1637 chama a João "f.o do mesmo golerpa", e a irmã de João, Isabel, é "filha de Pedro Glz o Golespa"
+      como madrinha em 1633 e 1635 (lido do lado da recolha, não guardado). Faleceu a 26 de março de 1650,
+      sendo João testamenteiro (PAR-0249, E-0244). Testemunhou casamentos em Ruivães em 1611 e 1612 (lado
+      da recolha), pelo que nasceu antes de c. 1590 [INFERRED]. A mulher não é nomeada em nenhum registo
+      guardado (a família F-0114 tem-no como único parceiro). Nacionalidade deixada em branco de propósito;
+      nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Pedro Gonçalves Golespa** — father of João Gonçalves Golespa; of Ruivães. [PROVEN as named]
+
+
+  - **Relationship:** father of João Gonçalves Golespa (P-0221); Juan's 11×-great-grandfather [derived
+  from families F-0114, F-0113, F-0079 and onward; chain Juan < … < Ritta Angélica Rodrigues (P-0058)
+  < João Rodrigues Valle (P-0078) < João Rodrigues "da Euzebia" (P-0080) < Gonçalo Rodrigues (P-0088)
+  < Maria Gonçalves (P-0157) < João Gonçalves Golespa (P-0221)].
+
+
+  - **Death:** 26 March 1650, Ruivães; he made a will (PAR-0249). [PROVEN record; identity STRONG]
+
+
+  - **Wife:** not named in any held record.
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0249, PAR-0248.
+profile_pt: >-
+  ## Identidade
+
+
+  **Pedro Gonçalves Golespa** — pai de João Gonçalves Golespa; de Ruivães. [PROVEN como nomeado]
+
+
+  - **Parentesco:** pai de João Gonçalves Golespa (P-0221); duodecavô de Juan [derivado das famílias F-0114,
+  F-0113, F-0079 and onward; cadeia Juan < … < Ritta Angélica Rodrigues (P-0058) < João Rodrigues Valle
+  (P-0078) < João Rodrigues "da Euzebia" (P-0080) < Gonçalo Rodrigues (P-0088) < Maria Gonçalves (P-0157)
+  < João Gonçalves Golespa (P-0221)].
+
+
+  - **Morte:** 26 de março de 1650, Ruivães; fez manda (PAR-0249). [PROVEN; identidade STRONG]
+
+
+  - **Mulher:** não nomeada em nenhum registo guardado.
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0249, PAR-0248.

@@ -1,0 +1,34 @@
+schema_version: 1
+id: F-0114
+partners:
+  - person_id: P-0223
+    role: parent
+children:
+  - person_id: P-0221
+    parent_relationships:
+      - parent_id: P-0223
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0248
+          - PAR-0249
+        notes:
+          - text: >-
+              "João Glz f.o do mesmo golerpa" (1637, PAR-0248), with João as executor of Pedro Gonçalves
+              Golespa's will (1650, PAR-0249); João's sister Isabel is "filha de Pedro Glz o Golespa"
+              in 1633 and 1635 (retrieval side, not held). Strong-evidence: the forename rests on the
+              sister's records and the executorship.
+            text_pt: >-
+              "João Glz f.o do mesmo golerpa" (1637, PAR-0248), sendo João testamenteiro de Pedro Gonçalves
+              Golespa (1650, PAR-0249); a irmã de João, Isabel, é "filha de Pedro Glz o Golespa" em 1633
+              e 1635 (lado da recolha, não guardado). Strong-evidence: o prenome assenta nos registos
+              da irmã e na testamentaria.
+    notes: []
+event_ids: []
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Pedro Gonçalves Golespa and his son João (P-0221); the mother
+      is not named in any held record, so the family has one partner. Juan's 11×-great-grandfather.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pedro Gonçalves Golespa e o filho João (P-0221); a mãe
+      não é nomeada em nenhum registo guardado, pelo que a família tem um só parceiro. Duodecavô de Juan.

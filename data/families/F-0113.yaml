@@ -1,0 +1,107 @@
+schema_version: 1
+id: F-0113
+partners:
+  - person_id: P-0221
+    role: spouse
+  - person_id: P-0222
+    role: spouse
+partner_relationship:
+  status: confirmed
+  source_ids:
+    - PAR-0248
+  notes:
+    - text: >-
+        Married at Ruivães on 15 January 1637 (PAR-0248, E-0243), the act read on the image on the retrieval
+        side; named together in their children's baptisms 1640–1661 and their daughter's 1659 marriage.
+      text_pt: >-
+        Casaram em Ruivães a 15 de janeiro de 1637 (PAR-0248, E-0243), assento lido na imagem do lado
+        da recolha; nomeados juntos nos batismos dos filhos 1640–1661 e no casamento da filha em 1659.
+children:
+  - person_id: P-0157
+    parent_relationships:
+      - parent_id: P-0221
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0247
+        notes:
+          - text: >-
+              Stated in Maria's own 1659 marriage ("M.a Glz f.a de João Glz Golespa e de sua m.er Madallena
+              Glz", PAR-0247, read on the image here). Strong-evidence because that this marriage is P-0157's
+              rests on the 1655 bride's death (PAR-0250).
+            text_pt: >-
+              Declarado no próprio casamento de Maria em 1659 ("M.a Glz f.a de João Glz Golespa e de sua
+              m.er Madallena Glz", PAR-0247, lido na imagem). Strong-evidence porque que este casamento
+              seja o de P-0157 assenta na morte da noiva de 1655 (PAR-0250).
+      - parent_id: P-0222
+        relationship_type: biological
+        status: strong-evidence
+        source_ids:
+          - PAR-0247
+        notes:
+          - text: As for the paternal link (PAR-0247).
+            text_pt: Como para o vínculo paterno (PAR-0247).
+    notes: []
+documented_children:
+  - name: João
+    source_ids:
+      - PAR-0267
+    lifespan: bapt. 11 June 1640
+    note: >-
+      Baptised at Ruivães, 11 June 1640, child of João Gonçalves Golespa (Golerpa / Galexpa) and Madalena
+      Gonçalves (PAR-0267; read on the retrieval side by a reader sub-agent).
+  - name: Pedro
+    source_ids:
+      - PAR-0268
+    lifespan: bapt. 9 March 1643
+    note: >-
+      Baptised at Ruivães, 9 March 1643, child of João Gonçalves Golespa (Golerpa / Galexpa) and Madalena
+      Gonçalves (PAR-0268; read on the retrieval side by a reader sub-agent).
+  - name: Appellonia
+    source_ids:
+      - PAR-0269
+    lifespan: bapt. 11 February 1646
+    note: >-
+      Baptised at Ruivães, 11 February 1646, child of João Gonçalves Golespa (Golerpa / Galexpa) and Madalena
+      Gonçalves (PAR-0269; read on the retrieval side by a reader sub-agent).
+  - name: Catarina
+    source_ids:
+      - PAR-0270
+    lifespan: bapt. 29 November 1648
+    note: >-
+      Baptised at Ruivães, 29 November 1648, child of João Gonçalves Golespa (Golerpa / Galexpa) and Madalena
+      Gonçalves (PAR-0270; read on the retrieval side by a reader sub-agent).
+  - name: Benta
+    source_ids:
+      - PAR-0271
+    lifespan: bapt. 25 March 1652
+    note: >-
+      Baptised at Ruivães, 25 March 1652, child of João Gonçalves Golespa (Golerpa / Galexpa) and Madalena
+      Gonçalves (PAR-0271; read on the retrieval side by a reader sub-agent).
+  - name: Domingos
+    source_ids:
+      - PAR-0272
+    lifespan: bapt. 27 February 1656
+    note: >-
+      Baptised at Ruivães, 27 February 1656, child of João Gonçalves Golespa (Golerpa / Galexpa) and Madalena
+      Gonçalves (PAR-0272; read on the retrieval side by a reader sub-agent).
+  - name: Silvestre
+    source_ids:
+      - PAR-0273
+    lifespan: bapt. [2]1 March 1661
+    note: >-
+      Baptised at Ruivães, [2]1 March 1661, child of João Gonçalves Golespa (Golerpa / Galexpa) and Madalena
+      Gonçalves (PAR-0273; read on the retrieval side by a reader sub-agent).
+event_ids:
+  - E-0243
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Parents of Maria Gonçalves (P-0157), the 1659 bride; Juan's
+      10×-great-grandparents by the modelled chain. The by-name is written Golespa, Golerpa and Galexpa.
+      A candidate baptism of their daughter Maria, 19 November 1637, ten months after the marriage, is
+      held as a lead (the mother's name illegible).
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Pais de Maria Gonçalves (P-0157), a noiva de 1659; undecavós
+      de Juan pela cadeia modelada. A alcunha escreve-se Golespa, Golerpa e Galexpa. Um batismo candidato
+      da filha Maria, 19 de novembro de 1637, dez meses depois do casamento, fica como pista (o nome da
+      mãe ilegível).

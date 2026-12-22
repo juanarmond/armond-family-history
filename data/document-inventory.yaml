@@ -19228,3 +19228,1439 @@ documents:
     resolution: max-res
     authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
     transferred_at: '2026-12-22'
+- inventory_id: DOC-0299
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish marriage register entry (original) — São Martinho de Ruivães, 1659-07-28
+    — ADB digital image
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  - P-0221 (P-0221)
+  - P-0222 (P-0222)
+  apparent_event: marriage
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/002/0025 (desc 1015528), frame 01172, left-hand
+    page, third entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced on 2026-12-22
+    (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-goncalo-jorge-marriage-1659-ruivaes-candidate.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0247-goncalo-jorge-maria-goncalves-marriage-1659-ruivaes.jpg
+    sha256: 1f8a77ea3295ab3f77509cdd4b94c695d6e3d7e396047f2606e8997a2445f623
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2268
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0247
+  notes:
+  - Marriage of Gonçalo Jorge × Maria Gonçalves, daughter of João Gonçalves Golespa × Madalena Gonçalves
+    (P-0156 × P-0157). Held since drop dfb7e146 as a reviewed lead; promoted 2026-12-22. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-goncalo-jorge-marriage-1659-ruivaes-candidate.jpg
+    producer_sha256: 1f8a77ea3295ab3f77509cdd4b94c695d6e3d7e396047f2606e8997a2445f623
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0300
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish marriage register entry (original) — São Martinho de Ruivães, 1637-01-15
+    — ADB digital image
+  apparent_people:
+  - P-0221 (P-0221)
+  - P-0222 (P-0222)
+  - P-0223 (P-0223)
+  - P-0224 (P-0224)
+  - P-0225 (P-0225)
+  apparent_event: marriage
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/002/0024 (desc 1015527), frame 01033, page
+    13, right-hand page, last entry. Filed by the retrieval agent (2026-12-21/22, stream deepADB) and
+    synced on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-joao-goncalves-golespa-madalena-goncalves-marriage-1637-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0248-joao-goncalves-golespa-madalena-goncalves-marriage-1637-ruivaes.jpg
+    sha256: 72c1817c505a1c08baf7f63287c629bd1fd354326041087e5132d8787b9a5fc9
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2000
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0248
+  notes:
+  - Exchange marriage of 1637 including João Gonçalves × Madalena Gonçalves — parents of P-0157. All persons
+    deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joao-goncalves-golespa-madalena-goncalves-marriage-1637-ruivaes.jpg
+    producer_sha256: 72c1817c505a1c08baf7f63287c629bd1fd354326041087e5132d8787b9a5fc9
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0301
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish death register entry (original) — São Martinho de Ruivães, 1650-03-26 —
+    ADB digital image
+  apparent_people:
+  - P-0223 (P-0223)
+  - P-0221 (P-0221)
+  apparent_event: death
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/003/0036 (desc 1015539), frame 01127, óbitos
+    0036, left page, last entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-pedro-goncalves-golespa-obito-1650-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0249-pedro-goncalves-golespa-death-1650-ruivaes.jpg
+    sha256: 5d5fe5433785579e1cc8fa1e0f329a5965f1091bbe001e7b62d4bd0491ffa464
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2273
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0249
+  notes:
+  - Death of Pedro Gonçalves Golespa (P-0223), father of João Gonçalves Golespa. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-pedro-goncalves-golespa-obito-1650-ruivaes.jpg
+    producer_sha256: 5d5fe5433785579e1cc8fa1e0f329a5965f1091bbe001e7b62d4bd0491ffa464
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0302
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish death register entry (original) — São Martinho de Ruivães, 1655-12-26 —
+    ADB digital image
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  apparent_event: death
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/003/0036 (desc 1015539), frame 01133, óbitos
+    0036, left page, 3rd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-maria-goncalves-vale-obito-1655-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0250-maria-goncalves-vale-death-1655-ruivaes.jpg
+    sha256: 54f5c6c3c18d553c3d25fec84b49a80029bb44fba4a791f15a48fdd2a3c816d6
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2214
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0250
+  notes:
+  - Death of Maria Gonçalves de Vale, wife of a Gonçalo Jorge — the record that decides which marriage
+    was P-0157's. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-maria-goncalves-vale-obito-1655-ruivaes.jpg
+    producer_sha256: 54f5c6c3c18d553c3d25fec84b49a80029bb44fba4a791f15a48fdd2a3c816d6
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0303
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish death register entry (original) — São Martinho de Ruivães, 1654-04-11 —
+    ADB digital image
+  apparent_people:
+  - Pedro Francisco (P-0160)
+  - João Francisco (P-0158)
+  apparent_event: death
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/003/0036 (desc 1015539), frame 01131, óbitos
+    0036, right page, 2nd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-pedro-francisco-obito-1654-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0251-pedro-francisco-death-1654-ruivaes.jpg
+    sha256: a7bbe45921a935f1a1aad518dba31cc36503eba34a0ae7549b73d080f11dcb37
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2236
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0251
+  notes:
+  - Death of Pedro Francisco of Santa Leocádia (P-0160). All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-pedro-francisco-obito-1654-ruivaes.jpg
+    producer_sha256: a7bbe45921a935f1a1aad518dba31cc36503eba34a0ae7549b73d080f11dcb37
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0304
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish death register entry (original) — São Martinho de Ruivães, 1658-02-11 —
+    ADB digital image
+  apparent_people:
+  - Vicente Ferreira da Botica (P-0162)
+  - Gonçalo Jorge (P-0156)
+  apparent_event: death
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/003/0036 (desc 1015539), frame 01136, óbitos
+    0036, right page, 1st and 3rd entries. Filed by the retrieval agent (2026-12-21/22, stream lineA)
+    and synced on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-vicente-ferreira-botica-obito-1658-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0252-vicente-ferreira-botica-death-1658-ruivaes.jpg
+    sha256: b6e9e13f80944946ca64355d57e2d653383a14b9d4dde52127fc257dbda61108
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2268
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0252
+  notes:
+  - 'Death of Vicente Ferreira da Botica (P-0162); same page: Jorge Pires, stepfather of a Gonçalo Jorge.
+    All persons deceased.'
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-vicente-ferreira-botica-obito-1658-ruivaes.jpg
+    producer_sha256: b6e9e13f80944946ca64355d57e2d653383a14b9d4dde52127fc257dbda61108
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0305
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish death register entry (original) — São Martinho de Ruivães, 1658-12-16 —
+    ADB digital image
+  apparent_people:
+  - '[Catarina] Dias (P-0163)'
+  - Vicente Ferreira da Botica (P-0162)
+  apparent_event: death
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/003/0036 (desc 1015539), frame 01138, óbitos
+    0036, left page, 2nd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-catarina-dias-botica-obito-1658-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0253-catarina-dias-botica-death-1658-ruivaes.jpg
+    sha256: 39ac03dd9504e3a3a057f3ca127d3a6df0d2abab2e05cdd0e4282f9c7545ae38
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2168
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0253
+  notes:
+  - Death of Catarina Dias da Botica, widow of Vicente Ferreira (P-0163). All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-catarina-dias-botica-obito-1658-ruivaes.jpg
+    producer_sha256: 39ac03dd9504e3a3a057f3ca127d3a6df0d2abab2e05cdd0e4282f9c7545ae38
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0306
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish death register entry (original) — São Martinho de Ruivães, 1662 — ADB digital
+    image
+  apparent_people:
+  - João Francisco (P-0158)
+  apparent_event: death
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/003/0036 (desc 1015539), frame 01143, óbitos
+    0036, right page, 4th entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-francisca-joao-francisco-obito-1662-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0254-francisca-joao-francisco-death-1662-ruivaes.jpg
+    sha256: 9f0c1e744508b4420363cd183b55fb0bb92f6378d533d81a518cc2c833e6a7c3
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2135
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0254
+  notes:
+  - Death of Francisca, daughter of João Francisco — documented collateral of F-0080. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-francisca-joao-francisco-obito-1662-ruivaes.jpg
+    producer_sha256: 9f0c1e744508b4420363cd183b55fb0bb92f6378d533d81a518cc2c833e6a7c3
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0307
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1652-01-28
+    — ADB digital image
+  apparent_people:
+  - João Francisco (P-0158)
+  - Madalena Dias (P-0159)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01103, baptisms
+    0002, right page, 5th entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-maria-joao-francisco-baptism-1652-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0255-maria-joao-francisco-baptism-1652-ruivaes.jpg
+    sha256: 8f62bb52844b94843f4ec967ddc33d3821b85e909a329f440bac0a46008c60d0
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2164
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0255
+  notes:
+  - Baptism of Maria, daughter of João Francisco of Santa Leocádia and Madalena Dias — documented collateral
+    of F-0080. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-maria-joao-francisco-baptism-1652-ruivaes.jpg
+    producer_sha256: 8f62bb52844b94843f4ec967ddc33d3821b85e909a329f440bac0a46008c60d0
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0308
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1654-03-08
+    — ADB digital image
+  apparent_people:
+  - João Francisco (P-0158)
+  - Madalena Dias (P-0159)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01107, baptisms
+    0002, left page, 5th entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-francisca-joao-francisco-baptism-1654-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0256-francisca-joao-francisco-baptism-1654-ruivaes.jpg
+    sha256: 2bc6551a2014181b089c3acfa27afb2ba71772add74a3b16fbce7efe47c3e2d5
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2031
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0256
+  notes:
+  - Baptism of Francisca, daughter of João Francisco of Santa Leocádia and Madalena Dias — documented
+    collateral of F-0080. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-francisca-joao-francisco-baptism-1654-ruivaes.jpg
+    producer_sha256: 2bc6551a2014181b089c3acfa27afb2ba71772add74a3b16fbce7efe47c3e2d5
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0309
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1658-02-10
+    — ADB digital image
+  apparent_people:
+  - João Francisco (P-0158)
+  - Madalena Dias (P-0159)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01146, baptisms
+    0002, right page, 6th entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-isabel-joao-francisco-baptism-1658-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0257-isabel-joao-francisco-baptism-1658-ruivaes.jpg
+    sha256: 9d0e237fba4e3c0037da2c40cb2aa539beba5a2aa70e06c2fa9710318152d622
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2176
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0257
+  notes:
+  - Baptism of Isabel, daughter of João Francisco of Santa Leocádia and Madalena Dias — documented collateral
+    of F-0080. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-isabel-joao-francisco-baptism-1658-ruivaes.jpg
+    producer_sha256: 9d0e237fba4e3c0037da2c40cb2aa539beba5a2aa70e06c2fa9710318152d622
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0310
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1663-03-19
+    — ADB digital image
+  apparent_people:
+  - João Francisco (P-0158)
+  - Madalena Dias (P-0159)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01154, baptisms
+    0002, left page, 2nd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-pedro-joao-francisco-baptism-1663-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0258-pedro-joao-francisco-baptism-1663-ruivaes.jpg
+    sha256: b876f4aad3be9c413f70531b7e10ef130320605f2e1c79652f4c26557558b3dc
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2144
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0258
+  notes:
+  - Baptism of Pedro, son of João Francisco of Santa Leocádia and Madalena Dias — documented collateral
+    of F-0080. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-pedro-joao-francisco-baptism-1663-ruivaes.jpg
+    producer_sha256: b876f4aad3be9c413f70531b7e10ef130320605f2e1c79652f4c26557558b3dc
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0311
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1661-12-26
+    — ADB digital image
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01152, baptisms
+    0002, left page, 2nd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-anna-goncalo-jorge-baptism-1661-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0259-anna-goncalo-jorge-baptism-1661-ruivaes.jpg
+    sha256: 0e3ae95788066edda130ea0624fcbabc26edad6e68d2b0d824f5703a7f176b3b
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2255
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0259
+  notes:
+  - Baptism of Anna, daughter of Gonçalo Jorge of Ruivães and Maria Gonçalves — documented collateral
+    of F-0079. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-anna-goncalo-jorge-baptism-1661-ruivaes.jpg
+    producer_sha256: 0e3ae95788066edda130ea0624fcbabc26edad6e68d2b0d824f5703a7f176b3b
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0312
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1665-12-16
+    — ADB digital image
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00007, baptisms
+    0003, right page, 3rd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-balthasar-goncalo-jorge-baptism-1665-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0260-balthasar-goncalo-jorge-baptism-1665-ruivaes.jpg
+    sha256: 89d44c440e6d947f470acbffbd3c04cae62f6294c9bd0629b4ad6419d52cd059
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2018
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0260
+  notes:
+  - Baptism of Balthasar, son of Gonçalo Jorge of Ruivães and Maria Gonçalves — documented collateral
+    of F-0079. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-balthasar-goncalo-jorge-baptism-1665-ruivaes.jpg
+    producer_sha256: 89d44c440e6d947f470acbffbd3c04cae62f6294c9bd0629b4ad6419d52cd059
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0313
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1668 — ADB
+    digital image
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00013, baptisms
+    0003, right page, 3rd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-maria-goncalo-jorge-baptism-1668-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0261-maria-goncalo-jorge-baptism-1668-ruivaes.jpg
+    sha256: d0701b99c3609955f5b9c4e8bf7954627b34071e0059ec22b78d1d0cac265e86
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2027
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0261
+  notes:
+  - Baptism of Maria, daughter of Gonçalo Jorge of Ruivães and Maria Gonçalves — documented collateral
+    of F-0079. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-maria-goncalo-jorge-baptism-1668-ruivaes.jpg
+    producer_sha256: d0701b99c3609955f5b9c4e8bf7954627b34071e0059ec22b78d1d0cac265e86
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0314
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1670-04-08
+    — ADB digital image
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00021, baptisms
+    0003, left page, 3rd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-salvador-goncalo-jorge-baptism-1670-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0262-salvador-goncalo-jorge-baptism-1670-ruivaes.jpg
+    sha256: fc3864f6c51f1ce170c0cdc7ae865c055b6c7e97136c79f852c454b2e7658e4c
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2030
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0262
+  notes:
+  - Baptism of Salvador, son of Gonçalo Jorge of Ruivães and Maria Gonçalves — documented collateral of
+    F-0079. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-salvador-goncalo-jorge-baptism-1670-ruivaes.jpg
+    producer_sha256: fc3864f6c51f1ce170c0cdc7ae865c055b6c7e97136c79f852c454b2e7658e4c
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0315
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1672 — ADB
+    digital image
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  apparent_event: baptism
+  image_quality: partly-illegible
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00026, baptisms
+    0003, right page, 4th entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-child-goncalo-jorge-baptism-1672-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0263-child-goncalo-jorge-baptism-1672-ruivaes.jpg
+    sha256: 20abb42fff8e73952ab69d9437a65531c6d4baae479dd34191db3477ceca438a
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2018
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0263
+  notes:
+  - Baptism of a child (name illegible), son of Gonçalo Jorge of Ruivães and Maria Gonçalves — documented
+    collateral of F-0079. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-child-goncalo-jorge-baptism-1672-ruivaes.jpg
+    producer_sha256: 20abb42fff8e73952ab69d9437a65531c6d4baae479dd34191db3477ceca438a
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0316
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1675-02-07
+    — ADB digital image
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00036, baptisms
+    0003, left page, 3rd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-gracia-goncalo-jorge-baptism-1675-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0264-gracia-goncalo-jorge-baptism-1675-ruivaes.jpg
+    sha256: 392daece21655c932aade6174123c1e3b2ae86889a2ebc88adc488988cb3a2d0
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2060
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0264
+  notes:
+  - Baptism of Gracia, daughter of Gonçalo Jorge of Ruivães and Maria Gonçalves — documented collateral
+    of F-0079. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-gracia-goncalo-jorge-baptism-1675-ruivaes.jpg
+    producer_sha256: 392daece21655c932aade6174123c1e3b2ae86889a2ebc88adc488988cb3a2d0
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0317
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1677-08-15
+    — ADB digital image
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00046, baptisms
+    0003, right page, 4th entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-joanna-goncalo-jorge-baptism-1677-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0265-joanna-goncalo-jorge-baptism-1677-ruivaes.jpg
+    sha256: 72bbbb3098e2e872f75139f24753da0687147ff0dc0a36088c5dd4033b61504c
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2051
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0265
+  notes:
+  - Baptism of Joanna, daughter of Gonçalo Jorge of Ruivães and Maria Gonçalves — documented collateral
+    of F-0079. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joanna-goncalo-jorge-baptism-1677-ruivaes.jpg
+    producer_sha256: 72bbbb3098e2e872f75139f24753da0687147ff0dc0a36088c5dd4033b61504c
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0318
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1679 — ADB
+    digital image
+  apparent_people:
+  - Gonçalo Jorge (P-0156)
+  - Maria Gonçalves (P-0157)
+  apparent_event: baptism
+  image_quality: partly-illegible
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00054, baptisms
+    0003, left page, 2nd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-catarina-goncalo-jorge-baptism-1679-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0266-catarina-goncalo-jorge-baptism-1679-ruivaes.jpg
+    sha256: 011c78ac01a615783364dc85ed9297cec7c25a274ec88c3a011bd58ee8a18d34
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2072
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0266
+  notes:
+  - Baptism of Catarina, daughter of Gonçalo Jorge of Ruivães and Maria Gonçalves — documented collateral
+    of F-0079. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-catarina-goncalo-jorge-baptism-1679-ruivaes.jpg
+    producer_sha256: 011c78ac01a615783364dc85ed9297cec7c25a274ec88c3a011bd58ee8a18d34
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0319
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1640-06-11
+    — ADB digital image
+  apparent_people:
+  - P-0221 (P-0221)
+  - P-0222 (P-0222)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01078, baptisms
+    0002, left page, 6th entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-joao-joao-goncalves-golespa-baptism-1640-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0267-joao-joao-goncalves-golespa-baptism-1640-ruivaes.jpg
+    sha256: af012a8ff66709ea0ab6df14295c943ebebc067f80625301e80eb9590a023d31
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2120
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0267
+  notes:
+  - Baptism of João, son of João Gonçalves Golespa and Madalena Gonçalves — documented collateral of F-0113.
+    All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-joao-joao-goncalves-golespa-baptism-1640-ruivaes.jpg
+    producer_sha256: af012a8ff66709ea0ab6df14295c943ebebc067f80625301e80eb9590a023d31
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0320
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1643-03-09
+    — ADB digital image
+  apparent_people:
+  - P-0221 (P-0221)
+  - P-0222 (P-0222)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01083, baptisms
+    0002, right page, 2nd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-pedro-joao-goncalves-golespa-baptism-1643-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0268-pedro-joao-goncalves-golespa-baptism-1643-ruivaes.jpg
+    sha256: a30c9c72ddc1d8da4ef19569e054f65dbcaffb7dd6df973dd2eb5c6c941a541b
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2181
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0268
+  notes:
+  - Baptism of Pedro, son of João Gonçalves Golespa and Madalena Gonçalves — documented collateral of
+    F-0113. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-pedro-joao-goncalves-golespa-baptism-1643-ruivaes.jpg
+    producer_sha256: a30c9c72ddc1d8da4ef19569e054f65dbcaffb7dd6df973dd2eb5c6c941a541b
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0321
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1646-02-11
+    — ADB digital image
+  apparent_people:
+  - P-0221 (P-0221)
+  - P-0222 (P-0222)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01090, baptisms
+    0002, left page, 2nd entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-appellonia-joao-goncalves-golespa-baptism-1646-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0269-appellonia-joao-goncalves-golespa-baptism-1646-ruivaes.jpg
+    sha256: 03b344a7084f780dcd3848fec2ba2d17b12df446e416b697e66f013d6a879202
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2194
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0269
+  notes:
+  - Baptism of Appellonia, daughter of João Gonçalves Golespa and Madalena Gonçalves — documented collateral
+    of F-0113. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-appellonia-joao-goncalves-golespa-baptism-1646-ruivaes.jpg
+    producer_sha256: 03b344a7084f780dcd3848fec2ba2d17b12df446e416b697e66f013d6a879202
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0322
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1648-11-29
+    — ADB digital image
+  apparent_people:
+  - P-0221 (P-0221)
+  - P-0222 (P-0222)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01096, baptisms
+    0002, right page, 4th entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-catarina-joao-goncalves-golespa-baptism-1648-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0270-catarina-joao-goncalves-golespa-baptism-1648-ruivaes.jpg
+    sha256: 8e7af73fe83b7bd89477109403e442a8dc92619f6e14ab025429794e3eede05d
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1973
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0270
+  notes:
+  - Baptism of Catarina, daughter of João Gonçalves Golespa and Madalena Gonçalves — documented collateral
+    of F-0113. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-catarina-joao-goncalves-golespa-baptism-1648-ruivaes.jpg
+    producer_sha256: 8e7af73fe83b7bd89477109403e442a8dc92619f6e14ab025429794e3eede05d
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0323
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1652-03-25
+    — ADB digital image
+  apparent_people:
+  - P-0221 (P-0221)
+  - P-0222 (P-0222)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01104, baptisms
+    0002, right page, 1st entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-benta-joao-goncalves-golespa-baptism-1652-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0271-benta-joao-goncalves-golespa-baptism-1652-ruivaes.jpg
+    sha256: bde3d53d5b1b3dedd44bba6ac403959665b56a9f2c334a72a85b8c6be3311b75
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2194
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0271
+  notes:
+  - Baptism of Benta, daughter of João Gonçalves Golespa and Madalena Gonçalves — documented collateral
+    of F-0113. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-benta-joao-goncalves-golespa-baptism-1652-ruivaes.jpg
+    producer_sha256: bde3d53d5b1b3dedd44bba6ac403959665b56a9f2c334a72a85b8c6be3311b75
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0324
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1656-02-27
+    — ADB digital image
+  apparent_people:
+  - P-0221 (P-0221)
+  - P-0222 (P-0222)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01110, baptisms
+    0002, right page, 5th entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-domingos-joao-goncalves-golespa-baptism-1656-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0272-domingos-joao-goncalves-golespa-baptism-1656-ruivaes.jpg
+    sha256: 143c4d0b3685f0c7b7915d703fe0eff1d311feb9c1d403b35cae7a30a724c7ce
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2155
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0272
+  notes:
+  - Baptism of Domingos, son of João Gonçalves Golespa and Madalena Gonçalves — documented collateral
+    of F-0113. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-domingos-joao-goncalves-golespa-baptism-1656-ruivaes.jpg
+    producer_sha256: 143c4d0b3685f0c7b7915d703fe0eff1d311feb9c1d403b35cae7a30a724c7ce
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0325
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — São Martinho de Ruivães, 1661 — ADB
+    digital image
+  apparent_people:
+  - P-0221 (P-0221)
+  - P-0222 (P-0222)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01151, baptisms
+    0002, left page, 4th entry. Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced
+    on 2026-12-22 (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-rodrigues-valle-silvestre-joao-goncalves-golespa-baptism-1661-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0273-silvestre-joao-goncalves-golespa-baptism-1661-ruivaes.jpg
+    sha256: c3290dff3e5a4f9c7d5153123785d2dbb97fc4e5aeb258b2ccd1064c0569744a
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2186
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0273
+  notes:
+  - Baptism of Silvestre, son of João Gonçalves Golespa and Madalena Gonçalves — documented collateral
+    of F-0113. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-silvestre-joao-goncalves-golespa-baptism-1661-ruivaes.jpg
+    producer_sha256: c3290dff3e5a4f9c7d5153123785d2dbb97fc4e5aeb258b2ccd1064c0569744a
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0326
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish death register entry (original) — Viana do Castelo, 1724-01-31 — DigitArq
+    image
+  apparent_people:
+  - Amaro Nunes (P-0170)
+  - Anna Fernandes (P-0171)
+  apparent_event: death
+  image_quality: adequate
+  provenance: Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT43/003/00004, viewer image 56 (fileId
+    52878887). Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced on 2026-12-22 (handoff
+    fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-amaro-nunes-obito-1724-viana.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0274-amaro-nunes-death-1724-viana.jpg
+    sha256: 1486b1886db448d40f6e874e15c9c0ef980b503046737e55dcca4b8ba5389662
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3656
+      pixel_height: 2600
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0274
+  notes:
+  - Death of Amaro Nunes (P-0170), the Cónego Cura's register. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-amaro-nunes-obito-1724-viana.jpg
+    producer_sha256: 1486b1886db448d40f6e874e15c9c0ef980b503046737e55dcca4b8ba5389662
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0327
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish death register entry (original) — Viana do Castelo, 1724-01-31 — DigitArq
+    image
+  apparent_people:
+  - Amaro Nunes (P-0170)
+  - Anna Fernandes (P-0171)
+  apparent_event: death
+  image_quality: adequate
+  provenance: Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT31/003/00005, viewer image 148 (fileId
+    52454977). Filed by the retrieval agent (2026-12-21/22, stream lineA2) and synced on 2026-12-22 (handoff
+    fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-amaro-nunes-obito-1724-viana-arcipreste.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0275-amaro-nunes-death-1724-viana-arcipreste.jpg
+    sha256: 5464d4dcb638428f48afcc98e267f22e67a0f1e6ce00a79be5bd60f4ceb6e137
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 1979
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0275
+  notes:
+  - Second entry of the death of Amaro Nunes (P-0170), the Arcipreste's register. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-amaro-nunes-obito-1724-viana-arcipreste.jpg
+    producer_sha256: 5464d4dcb638428f48afcc98e267f22e67a0f1e6ce00a79be5bd60f4ceb6e137
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0328
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish death register entry (original) — Viana do Castelo, 1731 — DigitArq image
+  apparent_people:
+  - Anna Fernandes (P-0171)
+  - Amaro Nunes (P-0170)
+  apparent_event: death
+  image_quality: adequate
+  provenance: Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT31/003/00005, viewer image 233 (fileId
+    52455050). Filed by the retrieval agent (2026-12-21/22, stream lineA2) and synced on 2026-12-22 (handoff
+    fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-anna-fernandes-obito-1731-viana.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0276-anna-fernandes-death-1731-viana.jpg
+    sha256: e93f861191d0fd48b80028cf9d7d09a4ebfc8c9a2b35c681e3ca345eaaf9f0db
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2031
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0276
+  notes:
+  - Death of Ana Fernandes, widow of Amaro Nunes (P-0171). All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-anna-fernandes-obito-1731-viana.jpg
+    producer_sha256: e93f861191d0fd48b80028cf9d7d09a4ebfc8c9a2b35c681e3ca345eaaf9f0db
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0329
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — Viana do Castelo, 1690-06-08 — DigitArq
+    image
+  apparent_people:
+  - Amaro Nunes (P-0170)
+  - Anna Fernandes (P-0171)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT31/001/00004, viewer image 5 (fileId
+    52469990). Filed by the retrieval agent (2026-12-21/22, stream lineA2) and synced on 2026-12-22 (handoff
+    fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-antonio-nunes-baptism-1690-viana.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0277-antonio-nunes-baptism-1690-viana.jpg
+    sha256: 820c228a9e887fc663d8b3c959709395c5954bd4aeb1b5a128c809bf0513e153
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 9622
+      pixel_height: 7411
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0277
+  notes:
+  - Baptism of Antonio, son of Amaro Nunes × Anna Fernandes — documented collateral of F-0086. All persons
+    deceased.
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-antonio-nunes-baptism-1690-viana.jpg
+    producer_sha256: 820c228a9e887fc663d8b3c959709395c5954bd4aeb1b5a128c809bf0513e153
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0330
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — Viana do Castelo, 1711-10-13 — DigitArq
+    image
+  apparent_people:
+  - Domingos Rodrigues Lima (P-0168)
+  - Maria Nunes (P-0169)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT43/001/00006, viewer image 28 (m0029)
+    (fileId 52879894). Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced on 2026-12-22
+    (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-antonia-baptism-1711-viana.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0278-antonia-roiz-lima-baptism-1711-viana.jpg
+    sha256: 35ca7be8db23804b1c724b1cc65eeb69a8993e352dc4c3dd5ad3b0ed123b77af
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 3992
+      pixel_height: 3000
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0278
+  notes:
+  - Baptism of Antonia, daughter of Domingos Rodrigues Lima × Maria Nunes — documented collateral of F-0085.
+    All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-antonia-baptism-1711-viana.jpg
+    producer_sha256: 35ca7be8db23804b1c724b1cc65eeb69a8993e352dc4c3dd5ad3b0ed123b77af
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0331
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — Viana do Castelo, 1713-03-18 — DigitArq
+    image
+  apparent_people:
+  - Domingos Rodrigues Lima (P-0168)
+  - Maria Nunes (P-0169)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT43/001/00006, viewer image 47 (m0048)
+    (fileId 52879937). Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced on 2026-12-22
+    (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-jozeph-baptism-1713-viana.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0279-jozeph-roiz-lima-baptism-1713-viana.jpg
+    sha256: a4cff7ac0ff5ea5a5a063e298b2c31a6896530fee423f0208f1c996ad6790f88
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4008
+      pixel_height: 3016
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0279
+  notes:
+  - Baptism of Jozeph, son of Domingos Rodrigues Lima × Maria Nunes — documented collateral of F-0085.
+    All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-jozeph-baptism-1713-viana.jpg
+    producer_sha256: a4cff7ac0ff5ea5a5a063e298b2c31a6896530fee423f0208f1c996ad6790f88
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0332
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry (original) — Viana do Castelo, 1717-06-06 — DigitArq
+    image
+  apparent_people:
+  - Domingos Rodrigues Lima (P-0168)
+  - Maria Nunes (P-0169)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT43/001/00006, viewer image 104 (m0105)
+    (fileId 52879997). Filed by the retrieval agent (2026-12-21/22, stream lineA) and synced on 2026-12-22
+    (handoff fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-antonio-joseph-baptism-1717-viana.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0280-antonio-joseph-roiz-lima-baptism-1717-viana.jpg
+    sha256: e97a9d6de5889ab4791bc6471c9ba62f8ba044f3e4affe166d4e27b592fd7ac3
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 4104
+      pixel_height: 3000
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0280
+  notes:
+  - Baptism of Antonio Joseph, son of Domingos Rodrigues Lima × Maria Nunes — documented collateral of
+    F-0085. All persons deceased.
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-antonio-joseph-baptism-1717-viana.jpg
+    producer_sha256: e97a9d6de5889ab4791bc6471c9ba62f8ba044f3e4affe166d4e27b592fd7ac3
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0333
+  status: catalogued
+  added_date: '2026-12-22'
+  apparent_record_type: Parish death register entry (original) — Viana do Castelo, 1732-08-07 — DigitArq
+    image
+  apparent_people:
+  - Domingos Rodrigues Lima (P-0168)
+  apparent_event: death
+  image_quality: adequate
+  provenance: Arquivo Distrital de Viana do Castelo, PT/ADVCT/PRQ/PVCT31/003/00005, viewer image 242 (fileId
+    52455062). Filed by the retrieval agent (2026-12-21/22, stream lineA2) and synced on 2026-12-22 (handoff
+    fe29857b…, pinned snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer's research/evidence/images/rec-silva-xavier-mello-antonio-joseph-obito-1732-viana.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.
+  rights_status: private-research
+  files:
+  - path: evidence/parish/PAR-0281-antonio-joseph-roiz-lima-death-1732-viana.jpg
+    sha256: d3a9b0c5b5853b7c645e850346499d7b93c9665a34fa9d912468fef5a70f3828
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2031
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: PAR-0281
+  notes:
+  - Death of Antonio Joseph, son of Domingos Rodrigues Lima — documented collateral of F-0085. All persons
+    deceased.
+  transfer:
+    producer_path: evidence/images/rec-silva-xavier-mello-antonio-joseph-obito-1732-viana.jpg
+    producer_sha256: d3a9b0c5b5853b7c645e850346499d7b93c9665a34fa9d912468fef5a70f3828
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'
+- inventory_id: DOC-0334
+  status: reviewed
+  added_date: '2026-12-22'
+  apparent_record_type: Parish baptism register entry — São Martinho de Ruivães, 1657 — godmother of the
+    family — ADB digital image
+  apparent_people:
+  - Tomas (child; not modelled)
+  - Madalena Gonçalves (godmother; P-0222)
+  apparent_event: baptism
+  image_quality: adequate
+  provenance: 'Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01112,
+    baptisms 0002, left page, last entry (the closing note below it: baptisms continue at fol. 68). Filed
+    by the retrieval agent (2026-12-21, stream lineA) and synced on 2026-12-22 (handoff fe29857b…, pinned
+    snapshot research/.intake/snapshots/fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf).
+    Read in place at the producer''s research/evidence/images/rec-rodrigues-valle-madalena-goncalves-golespa-madrinha-1657-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) on 2026-12-22.'
+  rights_status: private-research
+  files:
+  - path: evidence/references/FAN-0028.jpg
+    sha256: 16dfc82c264b28fb84bf1f61814dd39caa6395063b43dd2b855692bae2f16f54
+    media_type: image/jpeg
+    role: primary
+    preservation:
+      acquisition_method: authorised-original-download
+      resolution_status: highest-authorised
+      pixel_width: 2168
+      pixel_height: 1500
+    privacy_review: cleared
+    sensitive_content: []
+  duplicate_of: null
+  proposed_source_id: null
+  notes:
+  - Catalogued as the FAN entity FAN-0028 (usage context, never evidence); proposed_source_id null, status
+    reviewed (DOC-0228 precedent). All persons long deceased.
+  transfer:
+    producer_path: evidence/images/rec-rodrigues-valle-madalena-goncalves-golespa-madrinha-1657-ruivaes.jpg
+    producer_sha256: 16dfc82c264b28fb84bf1f61814dd39caa6395063b43dd2b855692bae2f16f54
+    handoff_digest: fe29857b6de3d3377c3403136b577fbc7d57d9cfc8ff2f10b979cba066fe7bdf
+    resolution: max-res
+    authorisation: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+    transferred_at: '2026-12-22'

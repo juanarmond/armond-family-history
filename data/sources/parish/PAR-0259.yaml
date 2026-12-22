@@ -1,0 +1,88 @@
+schema_version: 1
+id: PAR-0259
+title: >-
+  Baptism of Anna, daughter of Gonçalo Jorge of Ruivães and Maria Gonçalves — São Martinho de Ruivães
+  (Braga), 26 December 1661
+title_pt: >-
+  Batismo de Anna, filha de Gonçalo Jorge de Ruivães e Maria Gonçalves — São Martinho de Ruivães (Braga),
+  26 de dezembro de 1661
+record_type: Parish baptism register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: exact
+  value: '1661-12-26'
+event_place_text: >-
+  Paróquia de São Martinho de Ruivães (Vieira do Minho, distrito de Braga), Portugal
+repository:
+  name: Arquivo Distrital de Braga (Universidade do Minho)
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho, Arcebispado de Braga) — parish registers held
+    by the Arquivo Distrital de Braga
+  collection: PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505)
+  page: frame 01152, baptisms 0002, left page, 2nd entry
+  image: ADB digital image, frame 01152
+  catalogue_reference: >-
+    Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01152, baptisms 0002,
+    left page, 2nd entry. Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced
+    on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-anna-goncalo-jorge-baptism-1661-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0259-anna-goncalo-jorge-baptism-1661-ruivaes.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  re-read on the image by its agent; not re-read here. " / " marks a line break; [uncertain: …] and [illegible]
+  are the reader's marks.]
+
+
+  [margin:] "Anna" / "Aos vinte e seis de Dezembro de mil e seiscentos se-/senta e hu' baptizei a Anna
+  f.a de G.lo Gorge de / Ruivaes e de sua m.er [struck word] M.a Glz forão padrinhos Gervas / João de
+  Ruivaes e M.a f.a de D.os A.o de Vale / Amaro Dias"
+transcription_pt: >-
+  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  relida na imagem pelo seu agente; não relida aqui. " / " marca mudança de linha; [uncertain: …] e [illegible]
+  são marcas do leitor.]
+
+
+  [margin:] "Anna" / "Aos vinte e seis de Dezembro de mil e seiscentos se-/senta e hu' baptizei a Anna
+  f.a de G.lo Gorge de / Ruivaes e de sua m.er [struck word] M.a Glz forão padrinhos Gervas / João de
+  Ruivaes e M.a f.a de D.os A.o de Vale / Amaro Dias"
+reading_reliability: complete
+abstract: >-
+  Baptism at Ruivães on 26 December 1661 of Anna, daughter of Gonçalo Jorge of Ruivães and Maria Gonçalves.
+  She married Pedro Francisco in 1690 (read on the retrieval side). A sister/brother of Gonçalo Rodrigues
+  (P-0088); documented child of F-0079.
+abstract_pt: >-
+  Batismo em Ruivães a 26 de dezembro de 1661 de Anna, filha de Gonçalo Jorge de Ruivães e Maria Gonçalves.
+  Casou com Pedro Francisco em 1690 (lido do lado da recolha). Irmão/irmã de Gonçalo Rodrigues (P-0088);
+  filho(a) documentado(a) de F-0079.
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the baptism and the parents named.
+  informant: Not named; the parents or godparents declaring to the priest.
+  limitations: None beyond the marks in the transcription.
+digital_file:
+  path: evidence/parish/PAR-0259-anna-goncalo-jorge-baptism-1661-ruivaes.jpg
+  sha256: 0e3ae95788066edda130ea0624fcbabc26edad6e68d2b0d824f5703a7f176b3b
+linked_people:
+  - P-0156
+  - P-0157
+linked_families:
+  - F-0079
+linked_events: []
+linked_places: []
+private: false
+notes:
+  - text: No event is modelled (documented collateral child).
+    text_pt: Nenhum evento é modelado (filho colateral documentado).
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

@@ -1,0 +1,97 @@
+schema_version: 1
+id: P-0224
+preferred_name: Gonçalo Branco
+privacy: deceased
+sex: male
+name_variants:
+  - value: G.lo Branco
+    type: source
+    source_ids:
+      - PAR-0248
+    note: Father of the bride Madalena and of Pedro Branco, 1637.
+event_ids:
+  - E-0243
+family_ids:
+  - F-0115
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give the parish but no nacionalidade or foreign naturalidade;
+      nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia mas nenhuma nacionalidade nem naturalidade
+      estrangeira; nada se infere.
+  - field: parents
+    reason: Not named in any held record.
+    reason_pt: Não nomeados em nenhum registo guardado.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Madalena Gonçalves (P-0222) and of Pedro Branco do
+      Valle, named in their 1637 exchange marriage (PAR-0248). The retrieval side reads a "G.lo Branco
+      dahy" as a witness in 1630 and a daughter "[Paula] Glz f.a de G.lo branco … moradores no Valle"
+      married in 1635 (not held): the household lived in the lugar do Valle. Nationality deliberately
+      unset; nothing is inferred from the surname.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Madalena Gonçalves (P-0222) e de Pedro Branco do
+      Valle, nomeado no casamento de troca de 1637 (PAR-0248). O lado da recolha lê um "G.lo Branco dahy"
+      como testemunha em 1630 e uma filha "[Paula] Glz f.a de G.lo branco … moradores no Valle" casada
+      em 1635 (não guardados): a casa vivia no lugar do Valle. Nacionalidade deixada em branco de propósito;
+      nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Gonçalo Branco** — father of Madalena Gonçalves; of the lugar do Valle, Ruivães. [PROVEN as named]
+
+
+  - **Relationship:** father of Madalena Gonçalves (P-0222); Juan's 11×-great-grandfather [derived from
+  families F-0115, F-0113, F-0079 and onward; chain Juan < … < Ritta Angélica Rodrigues (P-0058) < João
+  Rodrigues Valle (P-0078) < João Rodrigues "da Euzebia" (P-0080) < Gonçalo Rodrigues (P-0088) < Maria
+  Gonçalves (P-0157) < Madalena Gonçalves (P-0222)].
+
+
+  - **Wife:** Maria Gonçalves (wife of Gonçalo Branco) (P-0225), F-0115. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0248.
+profile_pt: >-
+  ## Identidade
+
+
+  **Gonçalo Branco** — pai de Madalena Gonçalves; do lugar do Valle, Ruivães. [PROVEN como nomeado]
+
+
+  - **Parentesco:** pai de Madalena Gonçalves (P-0222); duodecavô de Juan [derivado das famílias F-0115,
+  F-0113, F-0079 and onward; cadeia Juan < … < Ritta Angélica Rodrigues (P-0058) < João Rodrigues Valle
+  (P-0078) < João Rodrigues "da Euzebia" (P-0080) < Gonçalo Rodrigues (P-0088) < Maria Gonçalves (P-0157)
+  < Madalena Gonçalves (P-0222)].
+
+
+  - **Mulher:** Maria Gonçalves (wife of Gonçalo Branco) (P-0225), F-0115. [PROVEN como nomeada]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0248.

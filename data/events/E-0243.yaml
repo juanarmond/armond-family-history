@@ -1,0 +1,29 @@
+schema_version: 1
+id: E-0243
+event_type: marriage
+date:
+  kind: exact
+  value: '1637-01-15'
+place_text: Igreja de São Martinho de Ruivães (Vieira do Minho, Braga), Portugal
+participants:
+  - person_id: P-0221
+    role: principal
+  - person_id: P-0222
+    role: principal
+  - person_id: P-0223
+    role: parent
+  - person_id: P-0224
+    role: parent
+  - person_id: P-0225
+    role: parent
+status: confirmed
+source_ids:
+  - PAR-0248
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Marriage of João Gonçalves, son of the Golerpa, and Madalena
+      Gonçalves, daughter of Gonçalo Branco and Maria Gonçalves — one of two marriages in a single act
+      (PAR-0248).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Casamento de João Gonçalves, filho do Golerpa, e Madalena
+      Gonçalves, filha de Gonçalo Branco e Maria Gonçalves — um de dois casamentos num só assento (PAR-0248).

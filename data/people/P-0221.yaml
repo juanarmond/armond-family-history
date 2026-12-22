@@ -1,0 +1,119 @@
+schema_version: 1
+id: P-0221
+preferred_name: João Gonçalves Golespa
+privacy: deceased
+sex: male
+name_variants:
+  - value: João Glz Golespa
+    type: source
+    source_ids:
+      - PAR-0247
+    note: Father of the bride in the 1659 marriage (also legible "golerpa").
+  - value: João Glz
+    type: source
+    source_ids:
+      - PAR-0248
+      - PAR-0249
+    note: >-
+      "f.o do mesmo golerpa" in his 1637 marriage; executor in his father's 1650 death.
+  - value: João Glz Galexpa
+    type: source
+    source_ids:
+      - PAR-0270
+      - PAR-0271
+      - PAR-0272
+      - PAR-0273
+    note: >-
+      So written in several of his children's baptisms; "golerpa / golespa" in 1640 and 1643 (PAR-0267,
+      PAR-0268), "[gallexpa]" in 1646 (PAR-0269).
+event_ids:
+  - E-0242
+  - E-0243
+  - E-0244
+family_ids:
+  - F-0114
+  - F-0113
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give the parish but no nacionalidade or foreign naturalidade;
+      nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia mas nenhuma nacionalidade nem naturalidade
+      estrangeira; nada se infere.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Father of Maria Gonçalves (P-0157). Son of "the Golerpa" — Pedro
+      Gonçalves Golespa (P-0223), whose 1650 will he executed (PAR-0249). Married Madalena Gonçalves,
+      daughter of Gonçalo Branco and Maria Gonçalves, on 15 January 1637 in an exchange marriage with
+      her brother Pedro Branco and his own sister Isabel (PAR-0248). Children baptised 1640–1661 (PAR-0267–PAR-0273);
+      his daughter Maria married Gonçalo Jorge in 1659 (PAR-0247). Her own baptism is a candidate of 19
+      November 1637 (held as a lead; mother illegible). Nationality deliberately unset; nothing is inferred
+      from the surname.
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Pai de Maria Gonçalves (P-0157). Filho "do Golerpa" — Pedro
+      Gonçalves Golespa (P-0223), de cujo testamento foi testamenteiro em 1650 (PAR-0249). Casou com Madalena
+      Gonçalves, filha de Gonçalo Branco e Maria Gonçalves, a 15 de janeiro de 1637, num casamento de
+      troca com o irmão dela, Pedro Branco, e a irmã dele, Isabel (PAR-0248). Filhos batizados 1640–1661
+      (PAR-0267–PAR-0273); a filha Maria casou com Gonçalo Jorge em 1659 (PAR-0247). O batismo dela é
+      candidato a 19 de novembro de 1637 (guardado como pista; mãe ilegível). Nacionalidade deixada em
+      branco de propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **João Gonçalves Golespa** — father of Maria Gonçalves, wife of Gonçalo Jorge; of Ruivães. [PROVEN as
+  named]
+
+
+  - **Relationship:** father of Maria Gonçalves (P-0157); Juan's 10×-great-grandfather [derived from families
+  F-0113, F-0079, F-0043 and onward; chain Juan < … < Ritta Angélica Rodrigues (P-0058) < João Rodrigues
+  Valle (P-0078) < João Rodrigues "da Euzebia" (P-0080) < Gonçalo Rodrigues (P-0088) < Maria Gonçalves
+  (P-0157)].
+
+
+  - **Wife:** Madalena Gonçalves (P-0222), F-0113. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0248, PAR-0247, PAR-0249, PAR-0267–PAR-0273.
+profile_pt: >-
+  ## Identidade
+
+
+  **João Gonçalves Golespa** — pai de Maria Gonçalves, mulher de Gonçalo Jorge; de Ruivães. [PROVEN como
+  nomeado]
+
+
+  - **Parentesco:** pai de Maria Gonçalves (P-0157); undecavô de Juan [derivado das famílias F-0113, F-0079,
+  F-0043 and onward; cadeia Juan < … < Ritta Angélica Rodrigues (P-0058) < João Rodrigues Valle (P-0078)
+  < João Rodrigues "da Euzebia" (P-0080) < Gonçalo Rodrigues (P-0088) < Maria Gonçalves (P-0157)].
+
+
+  - **Mulher:** Madalena Gonçalves (P-0222), F-0113. [PROVEN como nomeada]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0248, PAR-0247, PAR-0249, PAR-0267–PAR-0273.

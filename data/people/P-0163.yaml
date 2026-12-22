@@ -12,8 +12,15 @@ name_variants:
   note: >-
     Mother of the bride Madalena Dias; the forename is the abbreviation "Cn.a", read Catarina with
     some uncertainty, hence the brackets in the preferred name.
+- value: Cat.na Dias da Botica
+  type: source
+  source_ids:
+    - PAR-0253
+  note: >-
+    Her death, 1658, "v.a q ficou de V.te Ferr.a" — the forename, bracketed until now, is written here.
 event_ids:
 - E-0180
+- E-0247
 family_ids:
 - F-0082
 notes:
@@ -35,6 +42,14 @@ notes:
   text_pt: >-
     Nacionalidade portuguesa: nomeado no casamento de 1650 como de um lugar da freguesia de São
     Martinho de Ruivães (Braga) nos seus próprios registos; nenhuma origem estrangeira é declarada.
+- text: >-
+    2026-12-22 — DROP fe29857b. Her death is held: 16 December 1658, "Cat.na Dias da Botica v.a q ficou
+    de V.te Ferr.a" (PAR-0253, E-0247) — the forename Catarina, bracketed until now, is written in full.
+    The death omission is withdrawn.
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. O óbito está guardado: 16 de dezembro de 1658, "Cat.na Dias da Botica
+    v.a q ficou de V.te Ferr.a" (PAR-0253, E-0247) — o prenome Catarina, até agora entre colchetes, está
+    escrito por extenso. A omissão da morte é retirada.
 deliberate_omissions:
 - field: parents
   reason: Not named in any held record.
@@ -42,9 +57,6 @@ deliberate_omissions:
 - field: birth
   reason: Not found.
   reason_pt: Não encontrado.
-- field: death
-  reason: "Not found; not stated whether alive in 1650."
-  reason_pt: "Não encontrado; não se diz se estava vivo em 1650."
 profile: >-
   ## Identity
 
@@ -59,7 +71,7 @@ profile: >-
 
   ## Sources held (this repository)
 
-  - PAR-0161.
+  - PAR-0161 · PAR-0253 (her death, 1658).
 profile_pt: >-
   ## Identidade
 
@@ -74,4 +86,4 @@ profile_pt: >-
 
   ## Fontes disponíveis (neste repositório)
 
-  - PAR-0161.
+  - PAR-0161 · PAR-0253 (her death, 1658).

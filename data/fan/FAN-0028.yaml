@@ -1,0 +1,77 @@
+schema_version: 1
+id: FAN-0028
+title: >-
+  7 March 1657 Ruivães baptism of Tomas, son of João Gonçalves da [Escaleira] and Isabel Rodrigues, with
+  "Madallena Glz m.er de João Glz golespa" as godmother
+title_pt: >-
+  Batismo de Tomas, filho de João Gonçalves da [Escaleira] e Isabel Rodrigues, tendo por madrinha "Madallena
+  Glz m.er de João Glz golespa" — Ruivães, 7 de março de 1657
+record_type: Parish baptism register entry (original) — godmother
+record_category: other
+usage: context
+event_date:
+  kind: exact
+  value: '1657-03-07'
+event_place_text: >-
+  Paróquia de São Martinho de Ruivães (Vieira do Minho, distrito de Braga), Portugal
+repository:
+  name: Arquivo Distrital de Braga (Universidade do Minho)
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho, Arcebispado de Braga) — parish registers held
+    by the Arquivo Distrital de Braga
+  collection: PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505)
+  page: >-
+    frame 01112, baptisms 0002, left page, last entry (the closing note below it: baptisms continue at
+    fol. 68)
+  image: ADB digital image, frame 01112
+  catalogue_reference: >-
+    Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0002 (desc 1015505), frame 01112, baptisms 0002,
+    left page, last entry (the closing note below it: baptisms continue at fol. 68). Filed by the retrieval
+    agent in its 2026-12-21 (lineA) stream and synced on 2026-12-22 (handoff fe29857b…) as rec-rodrigues-valle-madalena-goncalves-golespa-madrinha-1657-ruivaes.jpg;
+    value-gated and catalogued here 2026-12-22.
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  re-read on the image by its agent; not re-read here.]
+
+
+  [margin:] "Tomas" / "Aos sete de Março de mil seiscentos sincoenta e sete / baptizei a Tomas f.o de
+  João Glz da [uncertain: escaleira] e de sua m.er / Isabel Roiz forão padrinhos D.os Piz de Ruivaes e
+  Madal-/lena Glz m.er de João Glz golespa / Amaro Dias"
+transcription_pt: >-
+  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  relida na imagem pelo seu agente; não relida aqui.]
+
+
+  [margin:] "Tomas" / "Aos sete de Março de mil seiscentos sincoenta e sete / baptizei a Tomas f.o de
+  João Glz da [uncertain: escaleira] e de sua m.er / Isabel Roiz forão padrinhos D.os Piz de Ruivaes e
+  Madal-/lena Glz m.er de João Glz golespa / Amaro Dias"
+abstract: >-
+  Baptism on 7 March 1657 of Tomas, son of João Gonçalves da [Escaleira] and Isabel Rodrigues; godparents
+  Domingos Pires de Ruivães and "Madallena Glz m.er de João Glz golespa". It names the Golespa by-name
+  of Madalena Gonçalves's husband outside the family's own acts. FAN context.
+abstract_pt: >-
+  Batismo a 7 de março de 1657 de Tomas, filho de João Gonçalves da [Escaleira] e Isabel Rodrigues; padrinhos
+  Domingos Pires de Ruivães e "Madallena Glz m.er de João Glz golespa". Nomeia a alcunha Golespa do marido
+  de Madalena Gonçalves fora dos assentos da própria família. Contexto FAN.
+digital_file:
+  path: evidence/references/FAN-0028.jpg
+  sha256: 16dfc82c264b28fb84bf1f61814dd39caa6395063b43dd2b855692bae2f16f54
+participants:
+  - person_id: P-0222
+    role: madrinha (godmother)
+    note: '"Madallena Glz m.er de João Glz golespa", 1657 [identification strong-evidence].'
+linked_places: []
+private: false
+notes:
+  - text: >-
+      FAN context only, never evidence. The family appears as godparent to a third-party child.
+    text_pt: >-
+      Contexto FAN apenas, nunca evidência. A família aparece como madrinha de uma criança de terceiros.
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

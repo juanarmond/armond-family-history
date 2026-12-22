@@ -1,0 +1,23 @@
+schema_version: 1
+id: E-0245
+event_type: death
+date:
+  kind: exact
+  value: '1654-04-11'
+place_text: >-
+  Santa Leocádia, Paróquia de São Martinho de Ruivães (Vieira do Minho, distrito de Braga), Portugal
+participants:
+  - person_id: P-0160
+    role: principal
+  - person_id: P-0158
+    role: executor
+status: strong-evidence
+source_ids:
+  - PAR-0251
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Death of "P.o Fr.co de santalocaya", his son João Francisco
+      to account for his will (PAR-0251).
+    text_pt: >-
+      Criado em 2026-12-22 (entrega fe29857b). Óbito de "P.o Fr.co de santalocaya", devendo o filho João
+      Francisco dar conta da manda (PAR-0251).

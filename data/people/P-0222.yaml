@@ -1,0 +1,117 @@
+schema_version: 1
+id: P-0222
+preferred_name: Madalena Gonçalves
+privacy: deceased
+sex: female
+name_variants:
+  - value: madalena Glz
+    type: source
+    source_ids:
+      - PAR-0248
+    note: Her 1637 marriage, daughter of Gonçalo Branco and Maria Gonçalves.
+  - value: Madallena Glz
+    type: source
+    source_ids:
+      - PAR-0247
+      - PAR-0267
+      - PAR-0269
+      - PAR-0270
+      - PAR-0271
+      - PAR-0272
+      - PAR-0273
+    note: >-
+      Mother of the bride in 1659 and in her children's baptisms; also "madallena g.lz" (PAR-0267), "Madalena
+      g.lz" (PAR-0268).
+fan_references:
+  - fan_id: FAN-0028
+    role: madrinha (godmother)
+    note: >-
+      Godmother at Ruivães, 7 March 1657, as the wife of João Gonçalves Golespa (FAN-0028; context only).
+event_ids:
+  - E-0242
+  - E-0243
+family_ids:
+  - F-0115
+  - F-0113
+deliberate_omissions:
+  - field: nationality
+    reason: >-
+      No nationality is asserted: the records give the parish but no nacionalidade or foreign naturalidade;
+      nothing is inferred.
+    reason_pt: >-
+      Não se atribui nacionalidade: os registos dão a freguesia mas nenhuma nacionalidade nem naturalidade
+      estrangeira; nada se infere.
+  - field: birth
+    reason: Not found.
+    reason_pt: Não encontrado.
+  - field: death
+    reason: Not found.
+    reason_pt: Não encontrado.
+notes:
+  - text: >-
+      Created 2026-12-22 (drop fe29857b). Mother of Maria Gonçalves (P-0157). Daughter of Gonçalo Branco
+      and Maria Gonçalves of Ruivães (F-0115); married João Gonçalves Golespa on 15 January 1637, the
+      same day as her brother Pedro Branco do Valle married João's sister Isabel (PAR-0248). Godmother
+      in 1657 as "Madallena Glz m.er de João Glz golespa" (FAN-0028). A sister, Francisca Gonçalves de
+      Campos, stood godmother to her daughter Catarina in 1648 (PAR-0270). Nationality deliberately unset;
+      nothing is inferred from the surname.
+    text_pt: >-
+      Criada em 2026-12-22 (entrega fe29857b). Mãe de Maria Gonçalves (P-0157). Filha de Gonçalo Branco
+      e Maria Gonçalves, de Ruivães (F-0115); casou com João Gonçalves Golespa a 15 de janeiro de 1637,
+      no mesmo dia em que o irmão, Pedro Branco do Valle, casou com Isabel, irmã de João (PAR-0248). Madrinha
+      em 1657 como "Madallena Glz m.er de João Glz golespa" (FAN-0028). Uma irmã, Francisca Gonçalves
+      de Campos, foi madrinha da filha Catarina em 1648 (PAR-0270). Nacionalidade deixada em branco de
+      propósito; nada se infere do apelido.
+profile: >-
+  ## Identity
+
+
+  **Madalena Gonçalves** — mother of Maria Gonçalves, wife of Gonçalo Jorge; of the Branco household of
+  the lugar do Valle, Ruivães. [PROVEN as named]
+
+
+  - **Relationship:** mother of Maria Gonçalves (P-0157); Juan's 10×-great-grandmother [derived from families
+  F-0113, F-0079, F-0043 and onward; chain Juan < … < Ritta Angélica Rodrigues (P-0058) < João Rodrigues
+  Valle (P-0078) < João Rodrigues "da Euzebia" (P-0080) < Gonçalo Rodrigues (P-0088) < Maria Gonçalves
+  (P-0157)].
+
+
+  - **Husband:** João Gonçalves Golespa (P-0221), F-0113. [PROVEN as named]
+
+
+  ## Open questions
+
+
+  - Own baptism, marriage and death. [OPEN]
+
+
+  ## Sources held (this repository)
+
+
+  - PAR-0248, PAR-0247, PAR-0267–PAR-0273, FAN-0028 (context).
+profile_pt: >-
+  ## Identidade
+
+
+  **Madalena Gonçalves** — mãe de Maria Gonçalves, mulher de Gonçalo Jorge; da casa dos Branco do lugar
+  do Valle, Ruivães. [PROVEN como nomeada]
+
+
+  - **Parentesco:** mãe de Maria Gonçalves (P-0157); undecavó de Juan [derivado das famílias F-0113, F-0079,
+  F-0043 and onward; cadeia Juan < … < Ritta Angélica Rodrigues (P-0058) < João Rodrigues Valle (P-0078)
+  < João Rodrigues "da Euzebia" (P-0080) < Gonçalo Rodrigues (P-0088) < Maria Gonçalves (P-0157)].
+
+
+  - **Marido:** João Gonçalves Golespa (P-0221), F-0113. [PROVEN como nomeado]
+
+
+  ## Questões em aberto
+
+
+  - O batismo, o casamento e a morte. [OPEN]
+
+
+  ## Fontes guardadas (neste repositório)
+
+
+  - PAR-0248, PAR-0247, PAR-0267–PAR-0273, FAN-0028 (context).

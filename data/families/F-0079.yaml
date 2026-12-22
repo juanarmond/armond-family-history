@@ -12,6 +12,7 @@ partner_relationship:
   - PAR-0152
   - PAR-0160
   - PRB-0024
+  - PAR-0247
   notes:
   - text: >-
       Gonçalo Jorge (P-0156) and Maria Gonçalves (P-0157) are named as husband and wife ("e de sua
@@ -101,7 +102,8 @@ documented_children:
 - name: Salvador Rodrigues
   source_ids:
   - PRB-0023
-  lifespan: "of the villa of Ruivães; unmarried on 14 February 1699"
+  - PAR-0262
+  lifespan: "bapt. 8 April 1670; of the villa of Ruivães; unmarried on 14 February 1699"
   note: >-
     "Salvador Rodrigues, e Izabel Rodrigues solteiros filhos de Gonçalo Jorge ja defunto, e de sua
     molher Maria Gonçalves, todos desta Vila, e freguezia" — godparents, both unmarried, at the
@@ -120,7 +122,50 @@ documented_children:
     molher Maria Gonçalves" (PRB-0023, m0065; read on the image). Same identification caveat as
     Salvador [INFERENCE, strong]. Not the Izabel Rodrigues (b. 1699, daughter of P-0088) who married
     Domingos Gonçalves Figueira. Added 2026-12-21.
-event_ids: []
+- name: Anna
+  source_ids:
+    - PAR-0259
+  lifespan: bapt. 26 December 1661
+  note: >-
+    Baptised 26 December 1661, daughter of "G.lo Gorge de Ruivaes e de sua m.er M.a Glz" (PAR-0259; re-read
+    on the retrieval side); she married Pedro Francisco in 1690 (retrieval side).
+- name: Balthasar
+  source_ids:
+    - PAR-0260
+  lifespan: bapt. 16 December 1665
+  note: >-
+    Baptised 16 December 1665 (PAR-0260; re-read on the retrieval side); the "Balthesar f.o de G.co jorge
+    de Ruivais" who stood godfather in 1691.
+- name: Maria
+  source_ids:
+    - PAR-0261
+  lifespan: bapt. [12] February 1668
+  note: Baptised [12] February 1668 (PAR-0261; reader sub-agent only).
+- name: A child (name illegible)
+  source_ids:
+    - PAR-0263
+  lifespan: bapt. 1672
+  note: >-
+    Baptised after 26 March 1672; name and day illegible (PAR-0263; reader sub-agent only).
+- name: Gracia
+  source_ids:
+    - PAR-0264
+  lifespan: bapt. 7 February 1675
+  note: Baptised 7 February 1675 (PAR-0264; reader sub-agent only).
+- name: Joanna
+  source_ids:
+    - PAR-0265
+  lifespan: bapt. 15 August 1677
+  note: Baptised 15 August 1677 (PAR-0265; reader sub-agent only).
+- name: Catarina
+  source_ids:
+    - PAR-0266
+  lifespan: bapt. 1679
+  note: >-
+    Baptised between July and November 1679, "C.na f.a de G.lo Jorge de Ruivais"; the mother's name illegible
+    (PAR-0266; reader sub-agent only).
+event_ids:
+- E-0242
 notes:
 - text: >-
     Gonçalo Jorge (P-0156) × Maria Gonçalves (P-0157) of the villa of Ruivães, São Martinho de
@@ -171,3 +216,13 @@ notes:
     Gonçalo Jorge antes de 14 de fevereiro de 1699 (registado em P-0156 como limite provável, não como evento). Não decide a
     questão dos casamentos de 1655/1659. A cópia de 1691 (m0064) repete "Balthazar filho de Gonçalo
     Jorge de Reyvaes" (PAR-0153); a mãe continua sem nome, por isso ele fica de fora.
+- text: >-
+    2026-12-22 (drop fe29857b) — The couple's marriage is decided: Ruivães, 28 July 1659 (PAR-0247, E-0242),
+    the 1655 candidate bride having died in December 1655 (PAR-0250); strong-evidence. Seven more children's
+    baptisms are held (1661–1679, documented children; Salvador's 1670 baptism added to his entry). Maria's
+    parents are now modelled (F-0113).
+  text_pt: >-
+    2026-12-22 (entrega fe29857b) — Fica decidido o casamento do casal: Ruivães, 28 de julho de 1659 (PAR-0247,
+    E-0242), tendo a noiva candidata de 1655 morrido em dezembro de 1655 (PAR-0250); strong-evidence.
+    Guardam-se mais sete batismos dos filhos (1661–1679, filhos documentados; o batismo de Salvador em
+    1670 juntou-se à sua entrada). Os pais de Maria estão agora modelados (F-0113).

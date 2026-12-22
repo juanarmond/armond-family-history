@@ -1,0 +1,91 @@
+schema_version: 1
+id: PAR-0266
+title: >-
+  Baptism of Catarina, daughter of Gonçalo Jorge of Ruivães and Maria Gonçalves — São Martinho de Ruivães
+  (Braga), a day of 1679 between July and November
+title_pt: >-
+  Batismo de Catarina, filha de Gonçalo Jorge de Ruivães e Maria Gonçalves — São Martinho de Ruivães (Braga),
+  um dia de 1679 entre julho e novembro
+record_type: Parish baptism register entry (original)
+record_category: parish_register
+source_form: original
+information_quality: primary
+evidence_type: direct
+usage: evidence
+event_date:
+  kind: year
+  year: 1679
+  original_text: between 9 July and [13?] November 1679; day and month illegible
+event_place_text: >-
+  Paróquia de São Martinho de Ruivães (Vieira do Minho, distrito de Braga), Portugal
+repository:
+  name: Arquivo Distrital de Braga (Universidade do Minho)
+  archive_or_registry: >-
+    Paróquia de São Martinho de Ruivães (Vieira do Minho, Arcebispado de Braga) — parish registers held
+    by the Arquivo Distrital de Braga
+  collection: PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506)
+  page: frame 00054, baptisms 0003, left page, 2nd entry
+  image: ADB digital image, frame 00054
+  catalogue_reference: >-
+    Arquivo Distrital de Braga, PT/UM-ADB/PRQ/PVRM14/001/0003 (desc 1015506), frame 00054, baptisms 0003,
+    left page, 2nd entry. Filed by the retrieval agent in its 2026-12-21/22 (lineA) stream and synced
+    on 2026-12-22 (handoff fe29857b…); read in place at the producer's evidence/images/rec-rodrigues-valle-catarina-goncalo-jorge-baptism-1679-ruivaes.jpg
+    and copied byte for byte (SHA-256 verified) under the owner's authorisation of 2026-12-22. Catalogued
+    2026-12-22.
+  repository_path: evidence/parish/PAR-0266-catarina-goncalo-jorge-baptism-1679-ruivaes.jpg
+access_date: '2026-12-22'
+language: pt
+transcription: >-
+  [Transcription after the retrieval side's reading (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  made by its reader sub-agent and not re-read on screen there or here. " / " marks a line break; [uncertain:
+  …] and [illegible] are the reader's marks.]
+
+
+  "Aos [illegible] de [illegible] de mil e seisc.tos setenta e nove annos / baptizou o P.e D.os da Costa
+  coadjutor nesta ig.a a C.na f.a / de G.lo Jorge de Ruivais, e de sua m.er [illegible] forão / padrinhos
+  [illegible] e Apolonia Roiz m.er de Fr.co / [uncertain: Rebello] de Ruivais dia ut sup." (between 9
+  Jul and [13?] Nov 1679; mother illegible) †
+transcription_pt: >-
+  [Transcrição segundo a leitura do lado da recolha (findings/armond-toledo.md §"2026-12-21 (lineA)"),
+  feita pelo seu leitor auxiliar e não relida no ecrã ali nem aqui. " / " marca mudança de linha; [uncertain:
+  …] e [illegible] são marcas do leitor.]
+
+
+  "Aos [ilegível] de [ilegível] de mil e seisc.tos setenta e nove annos / baptizou o P.e D.os da Costa
+  coadjutor nesta ig.a a C.na f.a / de G.lo Jorge de Ruivais, e de sua m.er [ilegível] forão / padrinhos
+  [ilegível] e Apolonia Roiz m.er de Fr.co / [incerto: Rebello] de Ruivais dia ut sup." (between 9 Jul
+  and [13?] Nov 1679; mother illegible) †
+reading_reliability: partial
+abstract: >-
+  Baptism at Ruivães on a day of 1679 between July and November of Catarina, daughter of Gonçalo Jorge
+  of Ruivães and Maria Gonçalves. The mother's name is illegible in the entry. A sister/brother of Gonçalo
+  Rodrigues (P-0088); documented child of F-0079.
+abstract_pt: >-
+  Batismo em Ruivães a um dia de 1679 entre julho e novembro de Catarina, filha de Gonçalo Jorge de Ruivães
+  e Maria Gonçalves. O nome da mãe é ilegível no assento. Irmão/irmã de Gonçalo Rodrigues (P-0088); filho(a)
+  documentado(a) de F-0079.
+reliability:
+  assessment: >-
+    Original register entry; primary and direct for the baptism and the parents named.
+  informant: Not named; the parents or godparents declaring to the priest.
+  limitations: Read on the retrieval side by a reader sub-agent only.
+digital_file:
+  path: evidence/parish/PAR-0266-catarina-goncalo-jorge-baptism-1679-ruivaes.jpg
+  sha256: 011c78ac01a615783364dc85ed9297cec7c25a274ec88c3a011bd58ee8a18d34
+linked_people:
+  - P-0156
+  - P-0157
+linked_families:
+  - F-0079
+linked_events: []
+linked_places: []
+private: false
+notes:
+  - text: No event is modelled (documented collateral child).
+    text_pt: Nenhum evento é modelado (filho colateral documentado).
+  - text: >-
+      Evidence transfer authorised: owner 2026-12-22: 'please do your work' (drop fe29857b); copied byte
+      for byte (SHA-256 verified) on 2026-12-22.
+    text_pt: >-
+      Transferência de evidência autorizada: owner 2026-12-22: 'please do your work' (drop fe29857b);
+      copiada byte a byte (SHA-256 verificado) em 2026-12-22.

@@ -29,12 +29,20 @@ name_variants:
   note: >-
     The 1805 Braga certified copy of the 1714 marriage: "Gonçalo Jorge e sua mulher Maria Gonçalvez
     desta Villa de Ruivaes" (m0072).
+- value: M.a Glz f.a de João Glz Golespa
+  type: source
+  source_ids:
+    - PAR-0247
+  note: >-
+    Her 1659 marriage; also "M.a Glz" as the mother in her children's baptisms 1661–1677 (PAR-0259–PAR-0265).
 event_ids:
 - E-0164
 - E-0165
 - E-0166
+- E-0242
 family_ids:
 - F-0079
+- F-0113
 notes:
 - text: >-
     Wife of Gonçalo Jorge (P-0156) and mother of Gonçalo Rodrigues (P-0088) and Domingos Rodrigues
@@ -88,18 +96,27 @@ notes:
     filhos solteiros Salvador e Izabel Rodrigues foram padrinhos a 14 de fevereiro de 1699 de
     Izabel, filha de Gonçalo Rodrigues (P-0088) [INFERÊNCIA, forte: nome, vila, data e ocasião
     familiar]. Não é dita viúva; nada sobre a morte dela.
+- text: >-
+    2026-12-22 — DROP fe29857b. Which Maria Gonçalves she was is decided [strong-evidence]: the 1655 candidate
+    bride, "M.a Glz de vale f.a de Silvestre Glz", died on 26 December 1655 (PAR-0250), so she cannot
+    be the mother of Gonçalo, born 30 January 1660; she is the 1659 bride, "M.a Glz f.a de João Glz Golespa
+    e de sua m.er Madallena Glz" (PAR-0247, read on the image; event E-0242). Her parents are now modelled
+    (F-0113): João Gonçalves Golespa, son of Pedro Gonçalves Golespa (d. 1650), and Madalena Gonçalves,
+    daughter of Gonçalo Branco and Maria Gonçalves, married 15 January 1637 (PAR-0248). Seven of her own
+    children's baptisms (1661–1679) and seven of her brothers' and sisters' (1640–1661) are documented.
+    The deliberate omission of her parents is withdrawn. Gonçalo was born six months after the wedding
+    — noted, not explained.
+  text_pt: >-
+    2026-12-22 — ENTREGA fe29857b. Fica decidido qual Maria Gonçalves ela era [strong-evidence]: a noiva
+    candidata de 1655, "M.a Glz de vale f.a de Silvestre Glz", morreu a 26 de dezembro de 1655 (PAR-0250),
+    pelo que não pode ser a mãe de Gonçalo, nascido a 30 de janeiro de 1660; é a noiva de 1659, "M.a Glz
+    f.a de João Glz Golespa e de sua m.er Madallena Glz" (PAR-0247, lido na imagem; evento E-0242). Os
+    pais estão agora modelados (F-0113): João Gonçalves Golespa, filho de Pedro Gonçalves Golespa (f.
+    1650), e Madalena Gonçalves, filha de Gonçalo Branco e Maria Gonçalves, casados a 15 de janeiro de
+    1637 (PAR-0248). Ficam documentados sete batismos dos filhos dela (1661–1679) e sete dos irmãos (1640–1661).
+    A omissão deliberada dos pais é retirada. Gonçalo nasceu seis meses depois do casamento — anotado,
+    não explicado.
 deliberate_omissions:
-- field: parents
-  reason: >-
-    Open between the 1655 candidate (daughter of Silvestre Gonçalves de Valle × Maria Gonçalves) and
-    the 1659 candidate (daughter of João Gonçalves [Golespa?] × Madalena Gonçalves); neither
-    marriage is promoted, so no parents are modelled. Deciding records: Ruivães baptisms 1656–59 and
-    deaths 1637–63.
-  reason_pt: >-
-    Em aberto entre a candidata de 1655 (filha de Silvestre Gonçalves de Valle × Maria Gonçalves) e
-    a de 1659 (filha de João Gonçalves [Golespa?] × Madalena Gonçalves); nenhum casamento é
-    promovido, pelo que não se modelam pais. Registos decisivos: batismos de Ruivães de 1656–59 e
-    óbitos de 1637–63.
 - field: birth
   reason: Not found.
   reason_pt: Não encontrado.
@@ -130,7 +147,7 @@ profile: >-
 
   ## Open questions
 
-  - Her own parents: two "G.lo Jorge × M.a Glz" marriages are held as candidates — 1655 (bride
+  - Her own parents: two "G.lo Jorge × M.a Glz" marriages are held as candidates — 1655 (bride [RESOLVED 2026-12-22: the 1655 bride died in December 1655 (PAR-0250); she is the 1659 bride, daughter of João Gonçalves Golespa × Madalena Gonçalves (PAR-0247, F-0113).]
   daughter of Silvestre Gonçalves de Valle × Maria Gonçalves) and 1659 (bride daughter of João
   Gonçalves [Golespa?] × Madalena Gonçalves). Her son was born six months after the 1659 wedding.
   The Ruivães baptisms of 1656–59 (a child of the first couple, or none) and the deaths of 1637–63
@@ -165,7 +182,7 @@ profile_pt: >-
 
   ## Questões em aberto
 
-  - Os pais dela: dois casamentos "G.lo Jorge × M.a Glz" estão guardados como candidatos — 1655
+  - Os pais dela: dois casamentos "G.lo Jorge × M.a Glz" estão guardados como candidatos — 1655 [RESOLVIDO em 2026-12-22: a noiva de 1655 morreu em dezembro de 1655 (PAR-0250); ela é a noiva de 1659, filha de João Gonçalves Golespa × Madalena Gonçalves (PAR-0247, F-0113).]
   (noiva filha de Silvestre Gonçalves de Valle × Maria Gonçalves) e 1659 (noiva filha de João
   Gonçalves [Golespa?] × Madalena Gonçalves). O filho nasceu seis meses depois do casamento de 1659.
   Os batismos de Ruivães de 1656–59 (um filho do primeiro casal, ou nenhum) e os óbitos de 1637–63

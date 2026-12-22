@@ -56,6 +56,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: 011c78ac01a615783364dc85ed9297cec7c25a274ec88c3a011bd58ee8a18d34
+  size: 471000
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-catarina-goncalo-jorge-baptism-1679-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0266
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 011e873aecb1e92f008c9903a432d7a747f2d569ab2832338f3360d2c0d5a222
   size: 123068
   media_type: image/jpeg
@@ -349,6 +359,16 @@ entries:
   - PRB-0008
   decided: '2026-09-02'
   source: ledger-migration-2026-10-11
+- sha256: 03b344a7084f780dcd3848fec2ba2d17b12df446e416b697e66f013d6a879202
+  size: 318518
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-appellonia-joao-goncalves-golespa-baptism-1646-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0269
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 03b9ab05b6f7a169d9989f836cdacf3ebca1f2ce4c769fcc39ceaf43f491f6ca
   size: 389983
   media_type: image/jpeg
@@ -1359,6 +1379,16 @@ entries:
   decided: '2026-12-17'
   authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
   source: value-gate-2026-12-17
+- sha256: 0e3ae95788066edda130ea0624fcbabc26edad6e68d2b0d824f5703a7f176b3b
+  size: 399605
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-anna-goncalo-jorge-baptism-1661-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0259
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 0e5e97d667d0a5ee60e150f0eda076e7306cc2f9c892d0eb920b1b6624dc768e
   size: 671577
   media_type: image/jpeg
@@ -1823,6 +1853,16 @@ entries:
   - PAR-0008
   decided: null
   source: ledger-migration-2026-10-11
+- sha256: 143c4d0b3685f0c7b7915d703fe0eff1d311feb9c1d403b35cae7a30a724c7ce
+  size: 398359
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-domingos-joao-goncalves-golespa-baptism-1656-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0272
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 14616fec3b31e64860eda38eeaef787e2c99e0ec391ea6891418f631727ab8ab
   size: 119478
   media_type: image/jpeg
@@ -1843,6 +1883,16 @@ entries:
   decided: '2026-10-12'
   authorisation_ref: 'owner 2026-10-12: ''please start your work'' (cycle 2026-10-12 promotion checklists)'
   source: value-gate-2026-10-12
+- sha256: 1486b1886db448d40f6e874e15c9c0ef980b503046737e55dcca4b8ba5389662
+  size: 1283697
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-amaro-nunes-obito-1724-viana.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0274
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 149cabf98d9213be41183d069522b2bcd9390b5ab75c0c8ecb4f50373aeb2deb
   size: 218149
   media_type: image/jpeg
@@ -2002,6 +2052,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 16dfc82c264b28fb84bf1f61814dd39caa6395063b43dd2b855692bae2f16f54
+  size: 371731
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-madalena-goncalves-golespa-madrinha-1657-ruivaes.jpg
+  disposition: fan
+  target_ids:
+  - FAN-0028
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 16e2195fc709a44a646182e67e11d327aeeba2537de56082edd69eb975e3d4bb
   size: 869585
   media_type: image/jpeg
@@ -2726,10 +2786,12 @@ entries:
   size: 345791
   media_type: image/jpeg
   producer_path: evidence/images/rec-rodrigues-valle-goncalo-jorge-marriage-1659-ruivaes-candidate.jpg
-  disposition: reviewed-lead
-  target_ids: []
-  decided: '2026-12-21'
-  source: value-gate-2026-12-21
+  disposition: promoted
+  target_ids:
+  - PAR-0247
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 1fa9a4c81cd9476411dd231ea5029dba1b2b756999cac29be88f70c54b943c2f
   size: 169671
   media_type: image/jpeg
@@ -2833,6 +2895,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: 20abb42fff8e73952ab69d9437a65531c6d4baae479dd34191db3477ceca438a
+  size: 432640
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-child-goncalo-jorge-baptism-1672-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0263
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 20abd919e52b13a4fc82c3245cd9ab25d3d24255e3ea03a70344139d61525011
   size: 785275
   media_type: image/jpeg
@@ -3728,6 +3800,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 2bc6551a2014181b089c3acfa27afb2ba71772add74a3b16fbce7efe47c3e2d5
+  size: 369459
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-francisca-joao-francisco-baptism-1654-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0256
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 2c2b3d7a796ec5fa28f2a71177c41291ffd15211f900608d79b93f9484094f6b
   size: 403013
   media_type: image/jpeg
@@ -4683,6 +4765,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 35ca7be8db23804b1c724b1cc65eeb69a8993e352dc4c3dd5ad3b0ed123b77af
+  size: 1008547
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-antonia-baptism-1711-viana.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0278
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 35ce109250986912cc2d0f14203d55dc6e8a740644b160ff0744adad891da0fa
   size: 482217
   media_type: image/jpeg
@@ -4936,6 +5028,16 @@ entries:
   - FAN-0003
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 392daece21655c932aade6174123c1e3b2ae86889a2ebc88adc488988cb3a2d0
+  size: 451491
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-gracia-goncalo-jorge-baptism-1675-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0264
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 3934defb1a60f8fa563120d07cbadd9ab09f160644f0f5c90ba52734f36493ef
   size: 544180
   media_type: image/jpeg
@@ -4994,6 +5096,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 39ac03dd9504e3a3a057f3ca127d3a6df0d2abab2e05cdd0e4282f9c7545ae38
+  size: 339462
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-catarina-dias-botica-obito-1658-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0253
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 39b8b1d375c2e09ec61e07dbc9eac399d69da60635cf63663ba0f5950c19a20f
   size: 407389
   media_type: image/jpeg
@@ -7493,6 +7605,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 5464d4dcb638428f48afcc98e267f22e67a0f1e6ce00a79be5bd60f4ceb6e137
+  size: 266881
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-amaro-nunes-obito-1724-viana-arcipreste.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0275
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 5488248089bb3cee3daff4b8388223598668dfdc14c5d772170543aebd712a9e
   size: 154095
   media_type: image/jpeg
@@ -7545,6 +7667,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 54f5c6c3c18d553c3d25fec84b49a80029bb44fba4a791f15a48fdd2a3c816d6
+  size: 350929
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-maria-goncalves-vale-obito-1655-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0250
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 5573d8de45646767966e6da62456f91e8408fe057e028ce8e93aa413436396ff
   size: 938154
   media_type: image/jpeg
@@ -8235,6 +8367,16 @@ entries:
   decided: '2026-12-21'
   authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop 70e95afa)'
   source: value-gate-2026-12-21
+- sha256: 5d5fe5433785579e1cc8fa1e0f329a5965f1091bbe001e7b62d4bd0491ffa464
+  size: 417875
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-pedro-goncalves-golespa-obito-1650-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0249
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 5d95fee52978fa617fa7587e46a79cdd54040b881bd2235f67ff10b9ac7cebe0
   size: 448282
   media_type: image/jpeg
@@ -10132,6 +10274,26 @@ entries:
   - PRB-0008
   decided: '2026-12-18'
   source: prb-0008-correction-2026-12-18
+- sha256: 72bbbb3098e2e872f75139f24753da0687147ff0dc0a36088c5dd4033b61504c
+  size: 439426
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joanna-goncalo-jorge-baptism-1677-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0265
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
+- sha256: 72c1817c505a1c08baf7f63287c629bd1fd354326041087e5132d8787b9a5fc9
+  size: 315599
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-goncalves-golespa-madalena-goncalves-marriage-1637-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0248
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 72c2d096b06740f6bb7eea9a160f157b5864e06fad6e2d7014f005705cc1b5f5
   size: 381848
   media_type: image/jpeg
@@ -10907,6 +11069,14 @@ entries:
   decided: '2026-12-21'
   authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop 70e95afa)'
   source: value-gate-2026-12-21
+- sha256: 7bc8164c1551c0442d59e7701779d2d1ada824959764a5404a8681ac52c3118a
+  size: 252811
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-maria-joao-goncalves-golespa-baptism-1637-ruivaes-candidate.jpg
+  disposition: reviewed-lead
+  target_ids: []
+  decided: '2026-12-22'
+  source: value-gate-2026-12-22
 - sha256: 7bcecd552f093881ca392a28bd7669aafa91032a1af7c956c005d10fa0691e88
   size: 156773
   media_type: image/jpeg
@@ -11504,6 +11674,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: 820c228a9e887fc663d8b3c959709395c5954bd4aeb1b5a128c809bf0513e153
+  size: 3107645
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-antonio-nunes-baptism-1690-viana.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0277
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 82155bbd5cae079715fc2fbb715005bce94279ae3d9c6c7da3700722adcb6868
   size: 719748
   media_type: image/jpeg
@@ -12103,6 +12283,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 89d44c440e6d947f470acbffbd3c04cae62f6294c9bd0629b4ad6419d52cd059
+  size: 407778
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-balthasar-goncalo-jorge-baptism-1665-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0260
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 89f8daf416a7a3cb84d33111d4da9b6da5ae018b5ce092f37b39a28cb211a5bf
   size: 675085
   media_type: image/jpeg
@@ -12579,6 +12769,16 @@ entries:
   - NWS-0002
   decided: '2026-08-10'
   source: ledger-migration-2026-10-11
+- sha256: 8e7af73fe83b7bd89477109403e442a8dc92619f6e14ab025429794e3eede05d
+  size: 312296
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-catarina-joao-goncalves-golespa-baptism-1648-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0270
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 8e9886e92064ac3598a945f08608d6e9e65241065865d9891f616c9e2e2df19e
   size: 95672
   media_type: image/jpeg
@@ -12657,6 +12857,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: 8f62bb52844b94843f4ec967ddc33d3821b85e909a329f440bac0a46008c60d0
+  size: 375160
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-maria-joao-francisco-baptism-1652-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0255
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 8f829077a1061da3df16cfa0b48e92c87e0fa9680ac261b12497917ae64e4c53
   size: 370494
   media_type: image/jpeg
@@ -13870,6 +14080,16 @@ entries:
   decided: '2026-12-21'
   authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop 70e95afa)'
   source: value-gate-2026-12-21
+- sha256: 9d0e237fba4e3c0037da2c40cb2aa539beba5a2aa70e06c2fa9710318152d622
+  size: 360456
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-isabel-joao-francisco-baptism-1658-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0257
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 9d21c9dfc633c83bfa9ec9f902446e5243abc1085b8d33d719c56490c22b0dd2
   size: 1222124
   media_type: image/jpeg
@@ -13970,6 +14190,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: 9f0c1e744508b4420363cd183b55fb0bb92f6378d533d81a518cc2c833e6a7c3
+  size: 356028
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-francisca-joao-francisco-obito-1662-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0254
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: 9f1e4b8d4e4f81025ad8dff9325d91bdcabf9c7b49f82c961981cbfbcd2968e1
   size: 168676
   media_type: image/jpeg
@@ -14262,6 +14492,16 @@ entries:
   target_ids: []
   decided: '2026-12-19'
   source: value-gate-2026-12-19
+- sha256: a30c9c72ddc1d8da4ef19569e054f65dbcaffb7dd6df973dd2eb5c6c941a541b
+  size: 346669
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-pedro-joao-goncalves-golespa-baptism-1643-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0268
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: a31f86c647d392c046e8c64639841d572c81038ed2a559d4d7cb816e52c55b22
   size: 827639
   media_type: image/jpeg
@@ -14464,6 +14704,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: a4cff7ac0ff5ea5a5a063e298b2c31a6896530fee423f0208f1c996ad6790f88
+  size: 935917
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-jozeph-baptism-1713-viana.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0279
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: a4e39f762275f41f8a3ef8ca9f500ebd7c615bc69372d7eda5ad83f35ef7ae27
   size: 858392
   media_type: image/jpeg
@@ -14738,6 +14988,16 @@ entries:
   decided: '2026-12-21'
   authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop 70e95afa)'
   source: value-gate-2026-12-21
+- sha256: a7bbe45921a935f1a1aad518dba31cc36503eba34a0ae7549b73d080f11dcb37
+  size: 361228
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-pedro-francisco-obito-1654-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0251
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: a7f49cb5dfe88c3ed28e382fbad0eaaa60edecb384834575e0faa7f1e8dbb487
   size: 1493516
   media_type: image/jpeg
@@ -15181,6 +15441,16 @@ entries:
   - NWS-0002
   decided: '2026-08-10'
   source: ledger-migration-2026-10-11
+- sha256: af012a8ff66709ea0ab6df14295c943ebebc067f80625301e80eb9590a023d31
+  size: 345910
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-joao-joao-goncalves-golespa-baptism-1640-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0267
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: af1519028aac32482747da572e12942498165bd7b99c06dedfe2f8db55c4484d
   size: 917695
   media_type: image/jpeg
@@ -15920,6 +16190,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: b6e9e13f80944946ca64355d57e2d653383a14b9d4dde52127fc257dbda61108
+  size: 324007
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-vicente-ferreira-botica-obito-1658-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0252
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: b70b254e4072a303d530384249afd7f3879308720e4a7ede2c33231121b30178
   size: 1033014
   media_type: image/jpeg
@@ -16075,6 +16355,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: b876f4aad3be9c413f70531b7e10ef130320605f2e1c79652f4c26557558b3dc
+  size: 379507
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-pedro-joao-francisco-baptism-1663-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0258
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: b89d4358f16b5675dad82bc98d840f2849b33825150e2e997e0de3706fa37fcc
   size: 471089
   media_type: image/jpeg
@@ -16580,6 +16870,16 @@ entries:
   decided: '2026-12-17'
   authorisation_ref: "owner 2026-12-17: 'please do all your recommendation' (approval of the proposed Itaboraí Lemos/Campello change set, private ledger 2026-12-03 (b))"
   source: value-gate-2026-12-17
+- sha256: bde3d53d5b1b3dedd44bba6ac403959665b56a9f2c334a72a85b8c6be3311b75
+  size: 386597
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-benta-joao-goncalves-golespa-baptism-1652-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0271
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: bdef75184b92d82e8e8b0fd7db51b2f1b1f22ae0877c82e3443b3023d82da480
   size: 1733904
   media_type: image/jpeg
@@ -17004,6 +17304,16 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: c3290dff3e5a4f9c7d5153123785d2dbb97fc4e5aeb258b2ccd1064c0569744a
+  size: 393006
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-silvestre-joao-goncalves-golespa-baptism-1661-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0273
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: c33f9931516e597276b94c17eb76bcd709506018cac5b8fc5012f8a8d7ad187b
   size: 392661
   media_type: image/jpeg
@@ -17142,6 +17452,14 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: c43853dfd0b43bd8e32d57186491ea76b79fabcb404331cc767abf828da1c640
+  size: 1269374
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-luiza-domingos-roiz-lima-maria-mayor-baptism-1698-viana-candidate-p1.jpg
+  disposition: reviewed-lead
+  target_ids: []
+  decided: '2026-12-22'
+  source: value-gate-2026-12-22
 - sha256: c45125e71c042bdc3f77b8f727c9008b139dae6608d409ec1e8952bbe457dec1
   size: 263663
   media_type: image/jpeg
@@ -18124,6 +18442,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: d0701b99c3609955f5b9c4e8bf7954627b34071e0059ec22b78d1d0cac265e86
+  size: 446159
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-maria-goncalo-jorge-baptism-1668-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0261
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: d0908693b38fcea55473f847cb09af960e56ed4b3ed1417106b5f61c11d0307b
   size: 531987
   media_type: image/jpeg
@@ -18339,6 +18667,16 @@ entries:
   target_ids: []
   decided: '2026-12-18'
   source: value-gate-2026-12-18
+- sha256: d3a9b0c5b5853b7c645e850346499d7b93c9665a34fa9d912468fef5a70f3828
+  size: 272872
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-antonio-joseph-obito-1732-viana.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0281
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: d3ae810e688086234375a2e9adeaffd0f08b26be83e2c3e8b96ce051b2f49aa0
   size: 128300
   media_type: image/jpeg
@@ -20250,6 +20588,16 @@ entries:
   decided: '2026-12-22'
   authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
   source: value-gate-2026-12-22
+- sha256: e93f861191d0fd48b80028cf9d7d09a4ebfc8c9a2b35c681e3ca345eaaf9f0db
+  size: 315233
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-anna-fernandes-obito-1731-viana.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0276
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: e94b09fa676d5af3cc94b1dbc93abd1e3ab7d6edce0fa2524e56338552630156
   size: 1072176
   media_type: image/jpeg
@@ -20268,6 +20616,16 @@ entries:
   decided: '2026-12-21'
   authorisation_ref: 'owner 2026-12-21: ''please do your work'' (drop dfb7e146)'
   source: value-gate-2026-12-21
+- sha256: e97a9d6de5889ab4791bc6471c9ba62f8ba044f3e4affe166d4e27b592fd7ac3
+  size: 1130913
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-antonio-joseph-baptism-1717-viana.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0280
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: e983f6f5abce9ff14d376234daff76618fb7d75b6a47a07a0f96783be0a053ed
   size: 873849
   media_type: image/jpeg
@@ -21949,6 +22307,16 @@ entries:
   target_ids: []
   decided: '2026-12-17'
   source: value-gate-2026-12-17
+- sha256: fc3864f6c51f1ce170c0cdc7ae865c055b6c7e97136c79f852c454b2e7658e4c
+  size: 416385
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-rodrigues-valle-salvador-goncalo-jorge-baptism-1670-ruivaes.jpg
+  disposition: promoted
+  target_ids:
+  - PAR-0262
+  decided: '2026-12-22'
+  authorisation_ref: 'owner 2026-12-22: ''please do your work'' (drop fe29857b)'
+  source: value-gate-2026-12-22
 - sha256: fc3d7cd7a608291d7518e533a8ef935d8dd0040c23c1017d2a1aff18bfb92392
   size: 174446
   media_type: image/jpeg
@@ -22050,6 +22418,14 @@ entries:
   target_ids: []
   decided: '2026-08-01'
   source: ledger-migration-2026-10-11
+- sha256: fda174a34be2014baa8cf89e1256f68c73c336a18aa4a673c5aecde4256512c4
+  size: 1017476
+  media_type: image/jpeg
+  producer_path: evidence/images/rec-silva-xavier-mello-luiza-domingos-roiz-lima-maria-mayor-baptism-1698-viana-candidate-p2.jpg
+  disposition: reviewed-lead
+  target_ids: []
+  decided: '2026-12-22'
+  source: value-gate-2026-12-22
 - sha256: fdc765430e3ef86fd48b1b5d5ea7beecd7abc92ca815e2f23dd110001676714d
   size: 878990
   media_type: image/jpeg
